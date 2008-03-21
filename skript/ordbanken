@@ -1,0 +1,6 @@
+#!/bin/sh
+ordbok=~/utvikling/ordbok/nn/fullform_nn.txt
+awk '{ if ( $2 == '\"$1\"') {print $0}}' $ordbok \
+| fgrep -v klammeform | fgrep -v unormert \
+| grep -E " <?$2" | grep -E " <?$3" | grep -E " <?$4" | grep -E " <?$5"
+
