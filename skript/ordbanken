@@ -1,6 +1,22 @@
 #!/bin/sh
-ordbok=~/utvikling/ordbok/nn/fullform_nn.txt
-awk '{ if ( $2 == '\"$1\"') {print $0}}' $ordbok \
-| fgrep -v klammeform | fgrep -v unormert \
-| grep -E " <?$2" | grep -E " <?$3" | grep -E " <?$4" | grep -E " <?$5"
+# ord – oppslag i nynorskordlista etter hovudformer som tilfredstiller visse kriterium.
+# Syntaks: ord kriterium1 kriterium2 ...
+#
+# Forklaring:
+# awk: Trekk ut oppføringar med rett grunnord ($1).
+# sed: Fjern kodar (på forma <kode1>) som inneheld tal.
+# sed: Fjern kodar («ord» utan <>) som inneheld berre tal.
+# sed: Fjern klammeformer og unormerte ord.
+# grep: Filtrer oppføringar etter dei (opptil) 8 kriteria.
+# uniq: Fjern duplikatlinjer som kjem etter kvarandre.
+# column: Formater resultatet som ein fin tabell.
 
+ordbok=~/utvikling/ordbank/fullform_nn.txt
+awk '{ if ( $2 == '\"$1\"') {print $0}}' $ordbok \
+| sed 's/<[^>]*[0-9][^>]*>*//g' \
+| sed 's/\b[0-9]*\b//g' \
+| fgrep -v klammeform | fgrep -v unormert \
+| grep -E "\W<?$2" | grep -E "\W<?$3" | grep -E "\W<?$4" | grep -E "\W<?$5" \
+| grep -E "\W<?$6" | grep -E "\W<?$7" | grep -E "\W<?$8" | grep -E "\W<?$9" \
+| uniq \
+| column -t
