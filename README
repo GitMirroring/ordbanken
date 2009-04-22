@@ -1,0 +1,18 @@
+This package contains full form lexicons (inflection
+dictionaries) for Norwegian Nynorsk and Norwegian
+Bokmål (ISO 639 language codes ‘nn’ and ‘nb’), along
+with an easy-to-use script for looking up, filtering
+and displaying the entries in a variety of formats,
+including HTML. It also contains bash completion
+support for the script.
+
+The dictionaries are part of the Norsk ordbank project,
+and are developed by the University of Oslo. They are
+licensed under GNU GPL 3 or later. The Web site of
+Norsk ordbank can be found at
+http://www.edd.uio.no/prosjekt/ordbanken/
+
+See the file LESMEG (in Norwegian Nynorsk) for more
+information.
+
+Karl Ove Hufthammer <karl@huftis.org>

@@ -1,0 +1,52 @@
+************************************************************************
+*                                                                      *
+* This file is part of an export from Norsk ordbank.                   *
+*                                                                      *
+* Norsk ordbank is a database of Norwegian words, developed            *
+* and maintained by the University of Oslo.                            *
+*                                                                      *
+* You may contact Norsk ordbank (in Norwegian) at ordbanken@iln.uio.no *
+*                                                                      *
+* The contents of the database and this export is subject              *
+* to copyright.                                                        *
+*                                                                      *
+* Copyright © 2006, 2007, 2008, 2009 The University of Oslo            *
+*                                                                      *
+* You may freely use, redistribute and/or modify these data            *
+* under the terms of the GNU General Public License as published by    *
+* the Free Software Foundation, either version 3 of the License, or    *
+* (at your option) any later version.                                  *
+*                                                                      *
+* These data are distributed in the hope that they will be useful,     *
+* but WITHOUT ANY WARRANTY; without even the implied warranty of       *
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the        *
+* GNU General Public License for more details.                         *
+*                                                                      *
+* You should have received a copy of the GNU General Public License    *
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.*
+*                                                                      *
+************************************************************************
+*                                                                      *
+* Denne fila er en del av en eksport av data fra Norsk ordbank.        *
+*                                                                      *
+* Norsk ordbank er en database over norske ord, utviklet og            *
+* vedlikeholdt av Universitetet i Oslo.                                *
+*                                                                      *
+* Ordbanken kan kontaktes på e-post: ordbanken@iln.uio.no              *
+*                                                                      *
+* Innholdet i databasen og i denne eksporten er underlagt normale      *
+* opphavsrettslige begrensninger.                                      *
+*                                                                      *
+* Dataene kan fritt brukes, distribueres og endres i henhold til       *
+* innholdet i GNU General Public License, publisert av the Free        *
+* Software Foundation, versjon 3 eller nyere.                          *
+*                                                                      *
+* Dataene er distribuert i håp om at de vil være til nytte, men uten   *
+* noen form for garanti.                                               *
+*                                                                      *
+* Sammen med disse dataene skal du ha mottatt en kopi av GNU General   *
+* Public License. Har du ikke det, skriv til The Free Software         *
+* Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston,           *
+* MA 02110-1301 USA.                                                   *
+*                                                                      *
+************************************************************************
