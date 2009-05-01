@@ -32,7 +32,7 @@ then
 fi
 
 # Versjonsnummer og copyright-år.
-versjon='2009-01-20'
+versjon='2009-05-01'
 copyar='2008, 2009'
 
 # Namn og adresse for feilrapportar.
@@ -112,7 +112,7 @@ Same, men no utan fargekoding, og utan klammeformer:
 Same som over, berre mindre å skriva:
   ordbanken -FK annan
 
-Lagra resultatet som HTML i fila «annan.html».
+Lagra resultatet som HTML i fila «annan.html»:
   ordbanken --html annan > annan.html
 
 Om ikkje anna er valt, vert nynorsk brukt som
