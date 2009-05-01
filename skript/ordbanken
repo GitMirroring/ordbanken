@@ -136,7 +136,7 @@ $ ordbanken --sprak [tab]
 nb nn
 ordbanken --sprak n
 (Liste med vala «nb» og «nn» vart vist,
-og bokstaven «n» vart lagt til.)
+og bokstaven «n» vart lagd til.)
 
 $ ordbanken -[tab]
 -e                --ikkje-fargekod  --parentes
