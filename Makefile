@@ -54,7 +54,7 @@ install:
 	@sed -i s%$(BUILT_IN_PREFIX)%$(PREFIX)% $(PREFIX)/bin/ordbanken
 	@chmod 755 $(PREFIX)/bin/ordbanken
 	@mkdir -p $(DATA_PREFIX)
-	@cp -vt $(DATA_PREFIX) *.txt
+	@cp -v *.txt $(DATA_PREFIX)
 	@mkdir -vp /etc/bash_completion.d
 	@cp -vf skript/bash_completion_ordbanken /etc/bash_completion.d/ordbanken
 	@sed -i s%$(BUILT_IN_PREFIX)%$(PREFIX)% /etc/bash_completion.d/ordbanken
