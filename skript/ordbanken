@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 # ordbanken – oppslag i Norsk ordbank etter ord som tilfredstiller visse kriterium.
 #
 # Copyright © 2008, 2009 Karl Ove Hufthammer <karl@huftis.org>.
