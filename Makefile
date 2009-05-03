@@ -23,11 +23,14 @@
 # Kor skal ting installerast:
 PREFIX=/usr/local
 
-# Mappeadresse brukt i skripta
+# Mappeadressa brukt i skripta frå før:
 BUILT_IN_PREFIX=/usr
 
 # Kor datafilene skal installerast:
 DATA_PREFIX=$(PREFIX)/share/ordbanken/
+
+# Namna på dei ulike tekstfilene:
+TXT_FILES=$(wildcard *.txt)
 
 
 # «make» utan argument gjev informasjon om installering.
@@ -50,14 +53,18 @@ install:
 	@echo "Installerer Ordbanken til mappa «$(PREFIX)»."
 	@echo
 	@mkdir -p $(PREFIX)/bin
-	@cp -vf skript/ordbanken $(PREFIX)/bin
-	@sed -i s%$(BUILT_IN_PREFIX)%$(PREFIX)% $(PREFIX)/bin/ordbanken
+	@echo 'skript/ordbanken -> '$(PREFIX)/bin/ordbanken
+	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/ordbanken > $(PREFIX)/bin/ordbanken
 	@chmod 755 $(PREFIX)/bin/ordbanken
 	@mkdir -p $(DATA_PREFIX)
-	@cp -v *.txt $(DATA_PREFIX)
-	@mkdir -vp /etc/bash_completion.d
-	@cp -vf skript/bash_completion_ordbanken /etc/bash_completion.d/ordbanken
-	@sed -i s%$(BUILT_IN_PREFIX)%$(PREFIX)% /etc/bash_completion.d/ordbanken
+	@for fil in $(TXT_FILES); \
+	do\
+	  echo $$fil' -> '"$(DATA_PREFIX)$$fil" ; \
+	  cp -f $$fil "$(DATA_PREFIX)$$fil" ; \
+	done
+	@mkdir -p /etc/bash_completion.d
+	@echo 'skript/bash_completion_ordbanken -> /etc/bash_completion.d/ordbanken'
+	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > /etc/bash_completion.d/ordbanken
 	@chmod 755 /etc/bash_completion.d/ordbanken
 	@echo
 
@@ -79,7 +86,10 @@ uninstall:
 	@echo
 	@echo "Avinstallerer ordbanken frå «$(DATA_PREFIX)»."
 	@echo
-	@rm -vf $(PREFIX)/bin/ordbanken
-	@rm -vf /etc/bash_completion.d/ordbanken
-	@rm -vrf $(DATA_PREFIX)
+	@echo "Fjernar programfila $(PREFIX)/bin/ordbanken"
+	@rm -f $(PREFIX)/bin/ordbanken
+	@echo "Fjernar autofullføringsskriptet /etc/bash_completion.d/ordbanken"
+	@rm -f /etc/bash_completion.d/ordbanken
+	@echo "Fjernar datafilene i $(DATA_PREFIX)"
+	@rm -rf $(DATA_PREFIX)
 	@echo
