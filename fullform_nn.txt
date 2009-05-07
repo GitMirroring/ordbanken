@@ -430808,34 +430808,34 @@
 56866	lovstridig	lovstridigare	adj komp normert	510	5
 56866	lovstridig	lovstridigast	adj sup ub normert	510	6
 56866	lovstridig	lovstridigaste	adj sup bu normert	510	7
-56867	lovsynge	lovsynge	verb inf <trans1> normert	177	1
-56867	lovsynge	lovsynga	verb inf <trans1> normert	177	2
-56867	lovsynge	lovsyng	verb pres <trans1> normert	177	3
-56867	lovsynge	lovsynger	verb pres klammeform <trans1> normert	177	4
-56867	lovsynge	lovsyngast	verb inf pres st-form <trans1> normert	177	5
-56867	lovsynge	lovsong	verb pret <trans1> normert	177	6
-56867	lovsynge	lovsungi	verb perf-part <trans1> normert	177	7
-56867	lovsynge	lovsungi	adj <perf-part> nøyt ub eint <trans1> normert	177	8
-56867	lovsynge	lovsungen	adj <perf-part> m/f ub eint <trans1> normert	177	9
-56867	lovsynge	lovsungi	adj <perf-part> fem ub eint <trans1> normert	177	10
-56867	lovsynge	lovsungne	adj <perf-part> bu eint <trans1> normert	177	11
-56867	lovsynge	lovsungne	adj <perf-part> fl <trans1> normert	177	12
-56867	lovsynge	lovsyngande	adj <pres-part> <trans1> normert	177	13
-56867	lovsynge	lovsyng	verb imp <trans1> normert	177	14
-56867	lovsynge	lovsynge	verb inf <trans1> normert	178	1
-56867	lovsynge	lovsynga	verb inf <trans1> normert	178	2
-56867	lovsynge	lovsyng	verb pres <trans1> normert	178	3
-56867	lovsynge	lovsynger	verb pres klammeform <trans1> normert	178	4
-56867	lovsynge	lovsyngast	verb inf pres st-form <trans1> normert	178	5
-56867	lovsynge	lovsong	verb pret <trans1> normert	178	6
-56867	lovsynge	lovsunge	verb perf-part <trans1> normert	178	7
-56867	lovsynge	lovsunge	adj <perf-part> nøyt ub eint <trans1> normert	178	8
-56867	lovsynge	lovsungen	adj <perf-part> m/f ub eint <trans1> normert	178	9
-56867	lovsynge	lovsungi	adj <perf-part> fem ub eint <trans1> normert	178	10
-56867	lovsynge	lovsungne	adj <perf-part> bu eint <trans1> normert	178	11
-56867	lovsynge	lovsungne	adj <perf-part> fl <trans1> normert	178	12
-56867	lovsynge	lovsyngande	adj <pres-part> <trans1> normert	178	13
-56867	lovsynge	lovsyng	verb imp <trans1> normert	178	14
+56867	lovsynge	lovsynge	verb inf <trans1> klammeform	177	1
+56867	lovsynge	lovsynga	verb inf <trans1> klammeform	177	2
+56867	lovsynge	lovsyng	verb pres <trans1> klammeform	177	3
+56867	lovsynge	lovsynger	verb pres klammeform <trans1> klammeform	177	4
+56867	lovsynge	lovsyngast	verb inf pres st-form <trans1> klammeform	177	5
+56867	lovsynge	lovsong	verb pret <trans1> klammeform	177	6
+56867	lovsynge	lovsungi	verb perf-part <trans1> klammeform	177	7
+56867	lovsynge	lovsungi	adj <perf-part> nøyt ub eint <trans1> klammeform	177	8
+56867	lovsynge	lovsungen	adj <perf-part> m/f ub eint <trans1> klammeform	177	9
+56867	lovsynge	lovsungi	adj <perf-part> fem ub eint <trans1> klammeform	177	10
+56867	lovsynge	lovsungne	adj <perf-part> bu eint <trans1> klammeform	177	11
+56867	lovsynge	lovsungne	adj <perf-part> fl <trans1> klammeform	177	12
+56867	lovsynge	lovsyngande	adj <pres-part> <trans1> klammeform	177	13
+56867	lovsynge	lovsyng	verb imp <trans1> klammeform	177	14
+56867	lovsynge	lovsynge	verb inf <trans1> klammeform	178	1
+56867	lovsynge	lovsynga	verb inf <trans1> klammeform	178	2
+56867	lovsynge	lovsyng	verb pres <trans1> klammeform	178	3
+56867	lovsynge	lovsynger	verb pres klammeform <trans1> klammeform	178	4
+56867	lovsynge	lovsyngast	verb inf pres st-form <trans1> klammeform	178	5
+56867	lovsynge	lovsong	verb pret <trans1> klammeform	178	6
+56867	lovsynge	lovsunge	verb perf-part <trans1> klammeform	178	7
+56867	lovsynge	lovsunge	adj <perf-part> nøyt ub eint <trans1> klammeform	178	8
+56867	lovsynge	lovsungen	adj <perf-part> m/f ub eint <trans1> klammeform	178	9
+56867	lovsynge	lovsungi	adj <perf-part> fem ub eint <trans1> klammeform	178	10
+56867	lovsynge	lovsungne	adj <perf-part> bu eint <trans1> klammeform	178	11
+56867	lovsynge	lovsungne	adj <perf-part> fl <trans1> klammeform	178	12
+56867	lovsynge	lovsyngande	adj <pres-part> <trans1> klammeform	178	13
+56867	lovsynge	lovsyng	verb imp <trans1> klammeform	178	14
 56868	lovsyngje	lovsyngje	verb inf <trans1> normert	255	1
 56868	lovsyngje	lovsyngja	verb inf <trans1> normert	255	2
 56868	lovsyngje	lovsyng	verb pres <trans1> normert	255	3
