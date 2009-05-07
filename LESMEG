@@ -10,8 +10,11 @@ fullformsordlistene, støtte for «bash completion»,
 samt program for å henta ned og gjera klar 
 ordlistefilene.
 
-Skriv «make install» (typisk som rotbrukar) for 
-å installera programma og ordlistene.
+Skriv «make» for å klargjera ordlistefilene, og
+så «make install» (typisk som rotbrukar) for å
+installera programma og ordlistene. Skriv eventuelt
+«make install PREFIX=adresse» for å installera i mappa
+«adresse» i staden for i «/usr/local»
 
 Hovudprogrammet heiter «ordbanken». Viss du berre 
 vil slå opp i ordlistene, er dette det einaste 

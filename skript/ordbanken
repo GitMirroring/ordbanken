@@ -32,11 +32,15 @@ then
 fi
 
 # Versjonsnummer og copyright-år.
-versjon='2009-05-01'
+versjon='2009-05-07'
 copyar='2008, 2009'
 
 # Namn og adresse for feilrapportar.
 adresse='Karl Ove Hufthammer <karl@huftis.org>'
+
+# Sjekk om verktøyet «look» finst.
+LOOK_PROG=$(command -v look)
+LOOK_FINST=$?
 
 # Vis informasjon om korleis skriptet skal brukast.
 bruk() {
@@ -215,7 +219,7 @@ if [ $klammer = 1 ]
 then
   klammer="#ingafiltrering#"
 else
-  klammer=" klammeform"
+  klammer="	klammeform"
 fi
 
 # Eventuell utbytingstekst som legg til klammeparentes rundt klammeformer.
@@ -234,7 +238,7 @@ case $sprak in
 esac
 
 # Ordbankfilene ligg i SVN.
-ordbok=$mappe/fullform_$isprak.txt
+ordbok=$mappe/fullform_$isprak.dat
 
 # Sjølve utveljinga.
 # Forklaring på kommandoane nedanfor:
@@ -253,24 +257,23 @@ ordbok=$mappe/fullform_$isprak.txt
 #  sed: Fjern talkoden på starten av linja.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
-#  tr: Slå saman etterfølgjande tabulatorar til éin.
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»),
 #        og så etter ordklasse (på ein lur måte).
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 #  sed: Fjern teksten «normert» på slutten av linjene.
 #  sed: Gjer om to etterfølgjande «klammeform»-kodar til éin.
 #  sed: Legg eventuelt til klammeparentes rundt klammeformene.
-resultat=$(awk '{ if ( $2 == '\"$ord\"') {print $0}}' $ordbok \
-| grep -v '^\*' \
-| fgrep -v "$klammer" | fgrep -v "unormert" \
-| sed -r 'h;s/^([^	]+	[^	]+	[^	]+	)(.*)/\2/;s/ /	/g;G;s/(.*)\n([^	]+	[^	]+	[^	]+	)(.*)/\2\1/' \
-| sed -r 's/<[^>]*[0-9][^>]*>+/	/g' \
-| sed -r 's/	[0-9]+[^	]*/	/g' \
-| sed -r 's/^[0-9]+//' \
+if [ $LOOK_FINST == 0 ]
+then
+  oppslag="$(LC_ALL=C $LOOK_PROG "$ord " $ordbok)$(LC_ALL=C $LOOK_PROG "$ord	" $ordbok)"
+else
+  oppslag="$(awk '{ if ( $1 == '\"$ord\"') {print $0}}' $ordbok)"
+fi
+resultat=$(echo "$oppslag" \
+| fgrep -v "$klammer" \
 | grep "\W<\?$2" | grep "\W<\?$3" | grep "\W<\?$4" \
 | grep "\W<\?$5" | grep "\W<\?$6" | grep "\W<\?$7" \
-| tr -s '\t' \
-| sort -k2,2 -k4,4 -k5,5 -k7,7 -k6,6 -s "-t	" \
+| sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
 | uniq \
 | sed 's/\bnormert\b	$//' \
 | sed 's/	klammeform	klammeform\b/	klammeform/' \
@@ -283,7 +286,7 @@ then
 html=$(echo "$resultat" \
 | sed -r \
 's/</\&lt;/;'\
-'s/^/    <tr>/;'\
+'s/^([^	<]+)/    <tr><td>\1<\/td>/;'\
 's/	$/<\/tr>/;'\
 's/	([^	<]+)/<td>\1<\/td>/g;')
 

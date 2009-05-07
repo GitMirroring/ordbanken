@@ -29,26 +29,28 @@ BUILT_IN_PREFIX=/usr
 # Kor datafilene skal installerast:
 DATA_PREFIX=$(PREFIX)/share/ordbanken/
 
-# Namna på dei ulike tekstfilene:
-TXT_FILES=$(wildcard *.txt)
+# Namna på ordlistefilene:
+OPT_FILES=$(wildcard *.dat)
+DICT_FILES=$(wildcard fullform_*.txt)
+DICT_TO_OPT=$(DICT_FILES:fullform_%.txt=fullform_%.dat)
+
+# Namna på dei ulike tekstfilene som skal installerast:
+INST_FILES=dataformat.txt fullform_bm.dat fullform_nn.dat gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt
 
 
-# «make» utan argument gjev informasjon om installering.
-all:
+# «make» utan argument klargjer ordlistefilene.
+all: $(OPT_FILES) $(DICT_TO_OPT)
+
+# Klagjer ordlistefilene.
+fullform_%.dat : fullform_%.txt
 	@echo
-	@echo "Ordbanken treng ikkje kompilerast. Køyr"
-	@echo "  make install"
-	@echo "(som rotbrukar) for å installera."
+	@echo "Klargjer ordlistefilene."
 	@echo
-	@echo "Køyr eventuelt"
-	@echo "  make install PREFIX=adresse"
-	@echo "for å installera til ein annan stad"
-	@echo "enn «/usr/local»."
-	@echo
+	@./skript/optimer $<
 
 
 # Installer ordbankskripta og fullformsordlistene:
-install:
+install: all
 	@echo
 	@echo "Installerer Ordbanken til mappa «$(PREFIX)»."
 	@echo
@@ -57,7 +59,7 @@ install:
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/ordbanken > $(PREFIX)/bin/ordbanken
 	@chmod 755 $(PREFIX)/bin/ordbanken
 	@mkdir -p $(DATA_PREFIX)
-	@for fil in $(TXT_FILES); \
+	@for fil in $(INST_FILES); \
 	do\
 	  echo $$fil' -> '"$(DATA_PREFIX)$$fil" ; \
 	  cp -f $$fil "$(DATA_PREFIX)$$fil" ; \
@@ -71,8 +73,8 @@ install:
 
 clean:
 	@echo
-	@echo "Ordbanken har ingen kompilerte filer, så"
-	@echo "det er unødvendig å reinska opp."
+	@echo "Slettar alle .dat-filene (klargjorde ordlistefiler)."
+	@rm -f *.dat
 	@echo
 
 releaseclean: clean

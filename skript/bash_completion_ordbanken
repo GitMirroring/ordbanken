@@ -65,10 +65,17 @@ _ordbanken_hent_ord()
 
   # Sjekk at ordlistefila finst (språkkoden er rett)
   # og at me ikkje søkjer gjennom heile (tom søkjetekst).
-  fil="$ordbanken_mappe/fullform_$sprak.txt"
+  fil="$ordbanken_mappe/fullform_$sprak.dat"
   if [ -r "$fil" ] && [ -n "$cur" ]
   then
-    LC_ALL=C grep "^[0-9]\+	$cur" $fil | cut -f2 "-d	"
+    LOOK_PROG=$(command -v look) # Sjekk om programmet «look» finst.
+    LOOK_FINST=$?
+    if [ $LOOK_FINST == 0 ] # Bruk «look» om programmet finst, «grep» elles.
+    then
+      LC_ALL=C $LOOK_PROG "$cur" $fil | cut -f2 "-d	"
+    else
+      LC_ALL=C grep ^$cur $fil | cut -f2 "-d	"
+    fi
   fi
 }
 
@@ -85,7 +92,7 @@ _ordbanken_hent_klassar()
   #   ord=${COMP_WORDS[COMP_CWORD-1]} # Grunnordet me skal finna kodane til.
 
   # Sjekk at ordlistefila finst (språkkoden er rett).
-  fil="$ordbanken_mappe/fullform_$sprak.txt"
+  fil="$ordbanken_mappe/fullform_$sprak.dat"
   if [ -r "$fil" ] && [ -n "$prev" ]
   then
     LC_ALL=C awk '{ if ( $2 == '\"$prev\"') {print $0}}' $fil \
