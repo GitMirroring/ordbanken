@@ -61,7 +61,7 @@ _ordbanken_hent_ord()
   sprak=$(_ordbanken_finn_sprak)
 
   # Mappa der ordbankfilene ligg.
-  local ordbanken_mappe="/usr/share/ordbanken"
+  local ordbanken_mappe="/usr/local/share/ordbanken"
 
   # Sjekk at ordlistefila finst (språkkoden er rett)
   # og at me ikkje søkjer gjennom heile (tom søkjetekst).
@@ -87,7 +87,7 @@ _ordbanken_hent_klassar()
   sprak=$(_ordbanken_finn_sprak)
 
   # Mappa der ordbankfilene ligg.
-  local ordbanken_mappe="/usr/share/ordbanken"
+  local ordbanken_mappe="/usr/local/share/ordbanken"
 
   #   ord=${COMP_WORDS[COMP_CWORD-1]} # Grunnordet me skal finna kodane til.
 
