@@ -24,7 +24,7 @@
 PREFIX=/usr/local
 
 # Mappeadressa brukt i skripta frå før:
-BUILT_IN_PREFIX=/usr
+BUILT_IN_PREFIX=/usr/local
 
 # Kor datafilene skal installerast:
 DATA_PREFIX=$(PREFIX)/share/ordbanken/
