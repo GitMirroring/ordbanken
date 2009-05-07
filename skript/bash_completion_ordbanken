@@ -95,13 +95,11 @@ _ordbanken_hent_klassar()
   fil="$ordbanken_mappe/fullform_$sprak.dat"
   if [ -r "$fil" ] && [ -n "$prev" ]
   then
-    LC_ALL=C awk '{ if ( $2 == '\"$prev\"') {print $0}}' $fil \
+    LC_ALL=C awk '{ if ( $1 == '\"$prev\"') {print $0}}' $fil \
     | grep -v '^\*' \
-    | fgrep -v 'unormert' \
-    | cut -f4 -d"	" \
-    | sed -r 's/<[^>]*>//g;s/ /\n/g' \
+    | cut -f3- -d"	" \
+    | sed -r 's/<[^>]*>//g;s/	/\n/g' \
     | sed -r 's/[0-9\*][^ ]*//g' \
-    | fgrep -v 'normert'\
     | sort \
     | uniq 
   fi
