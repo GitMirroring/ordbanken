@@ -20,8 +20,12 @@
 #     You should have received a copy of the GNU General Public License
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
+# Definer understig
+DESTDIR=""
+
+
 # Kor skal ting installerast:
-PREFIX=/usr/local
+PREFIX=${DESTDIR}/usr/local
 
 # Mappeadressa brukt i skripta frå før:
 BUILT_IN_PREFIX=/usr/local
@@ -64,10 +68,10 @@ install: all
 	  echo $$fil' -> '"$(DATA_PREFIX)$$fil" ; \
 	  cp -f $$fil "$(DATA_PREFIX)$$fil" ; \
 	done
-	@mkdir -p /etc/bash_completion.d
-	@echo 'skript/bash_completion_ordbanken -> /etc/bash_completion.d/ordbanken'
-	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > /etc/bash_completion.d/ordbanken
-	@chmod 755 /etc/bash_completion.d/ordbanken
+	@mkdir -p ${DESTDIR}/etc/bash_completion.d
+	@echo 'skript/bash_completion_ordbanken -> ${DESTDIR}/etc/bash_completion.d/ordbanken'
+	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken
+	@chmod 755 ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo
 
 
@@ -91,7 +95,7 @@ uninstall:
 	@echo "Fjernar programfila $(PREFIX)/bin/ordbanken"
 	@rm -f $(PREFIX)/bin/ordbanken
 	@echo "Fjernar autofullføringsskriptet /etc/bash_completion.d/ordbanken"
-	@rm -f /etc/bash_completion.d/ordbanken
+	@rm -f ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo "Fjernar datafilene i $(DATA_PREFIX)"
 	@rm -rf $(DATA_PREFIX)
 	@echo
