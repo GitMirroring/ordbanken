@@ -275,10 +275,10 @@ resultat=$(echo "$oppslag" \
 | grep "\W<\?$2" | grep "\W<\?$3" | grep "\W<\?$4" \
 | grep "\W<\?$5" | grep "\W<\?$6" | grep "\W<\?$7" \
 | sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
-| uniq \
 | sed 's/\bnormert\b	$//' \
 | sed 's/	klammeform	klammeform\b/	klammeform/' \
-| sed -r '/.*	.*	.*	klammeform/s/^(	[^	]+	)([^	]+)/\1'"$partekst"'/g')
+| uniq \
+| sed -r '/.*	.*	.*klammeform/s/^([^	]+	)([^	]+)/\1'"$partekst"'/g'
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
