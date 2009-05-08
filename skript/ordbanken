@@ -263,7 +263,7 @@ ordbok=$mappe/fullform_$isprak.dat
 #  sed: Fjern teksten «normert» på slutten av linjene.
 #  sed: Gjer om to etterfølgjande «klammeform»-kodar til éin.
 #  sed: Legg eventuelt til klammeparentes rundt klammeformene.
-if [ $LOOK_FINST == 0 ]
+if [ $LOOK_FINST -eq 0 ]
 then
   oppslag="$(LC_ALL=C $LOOK_PROG "$ord " $ordbok)
 $(LC_ALL=C $LOOK_PROG "$ord	" $ordbok)"
