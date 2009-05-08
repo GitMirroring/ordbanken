@@ -32,7 +32,7 @@ then
 fi
 
 # Versjonsnummer og copyright-år.
-versjon='2009-05-07'
+versjon='2009-05-08'
 copyar='2008, 2009'
 
 # Namn og adresse for feilrapportar.
@@ -271,7 +271,7 @@ else
   oppslag="$(awk '{ if ( $1 == '\"$ord\"') {print $0}}' $ordbok)"
 fi
 resultat=$(echo "$oppslag" \
-| fgrep -v "$klammer" \
+| grep -F "$klammer" \
 | grep "\W<\?$2" | grep "\W<\?$3" | grep "\W<\?$4" \
 | grep "\W<\?$5" | grep "\W<\?$6" | grep "\W<\?$7" \
 | sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
