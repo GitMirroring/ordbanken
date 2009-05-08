@@ -244,7 +244,7 @@ ordbok=$mappe/fullform_$isprak.dat
 # Forklaring på kommandoane nedanfor:
 #  awk: Trekk ut oppføringar med rett grunnord.
 #  grep: Filtrer vekk kommentarar (linjer som startar med «*»).
-#  fgrep: Filtrer unormerte ord og eventuelt òg klammeformer.
+#  grep: Filtrer unormerte ord og eventuelt òg klammeformer.
 #  sed: Gjer om mellomrom i siste del av linja (der kodane er) til tabulatorar.
 #       (Korfor den kompliserte sed-kommandoen? Fordi kodane i utgangspunktet er
 #       skilde med mellomrom i staden for med tabulatorar. Dette ville ikkje vore
@@ -259,9 +259,9 @@ ordbok=$mappe/fullform_$isprak.dat
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»),
 #        og så etter ordklasse (på ein lur måte).
-#  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 #  sed: Fjern teksten «normert» på slutten av linjene.
 #  sed: Gjer om to etterfølgjande «klammeform»-kodar til éin.
+#  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 #  sed: Legg eventuelt til klammeparentes rundt klammeformene.
 if [ $LOOK_FINST -eq 0 ]
 then
@@ -271,36 +271,36 @@ else
   oppslag="$(awk '{ if ( $1 == '\"$ord\"') {print $0}}' $ordbok)"
 fi
 resultat=$(echo "$oppslag" \
-| grep -F "$klammer" \
+| grep -Fv "$klammer" \
 | grep "\W<\?$2" | grep "\W<\?$3" | grep "\W<\?$4" \
 | grep "\W<\?$5" | grep "\W<\?$6" | grep "\W<\?$7" \
 | sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
 | sed 's/\bnormert\b	$//' \
 | sed 's/	klammeform	klammeform\b/	klammeform/' \
 | uniq \
-| sed -r '/.*	.*	.*klammeform/s/^([^	]+	)([^	]+)/\1'"$partekst"'/g'
+| sed '/.*	.*	.*klammeform/s/^\([^	]\+	\)\([^	]\+\)/\1'"$partekst"'/g')
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
 then
 # Lag tabell av resultatet.
 html=$(echo "$resultat" \
-| sed -r \
+| sed \
 's/</\&lt;/;'\
-'s/^([^	<]+)/    <tr><td>\1<\/td>/;'\
+'s/^\([^	<]\+\)/    <tr><td>\1<\/td>/;'\
 's/	$/<\/tr>/;'\
-'s/	([^	<]+)/<td>\1<\/td>/g;')
+'s/	\([^	<]\+\)/<td>\1<\/td>/g;')
 
 # Legg til klassar for seinare fargelegging. Grunnen til
 # dei litt kompliserte uttrykka er at for eksempel ordet
 # «fem» ikkje skal reknast som eit hokjønnsord.
-html=$(echo "$html" | sed -r \
-'/(<td>.*){3,}<td>mask<\/td>/s/<tr/<tr class="mask"/;'\
-'/(<td>.*){3,}<td>fem<\/td>/s/<tr/<tr class="fem"/;'\
-'/(<td>.*){3,}<td>m\/f<\/td>/s/<tr/<tr class="mf"/;'\
-'/(<td>.*){3,}<td>nøyt<\/td>/s/<tr/<tr class="noyt"/;'\
-'/(<td>.*){3,}<td>klammeform<\/td>/{
-s/<tr class="([^"]+)"/<tr class="klamme \1"/;
+html=$(echo "$html" | sed \
+'/\(<td>.*\)\{3,\}<td>mask<\/td>/s/<tr/<tr class="mask"/;'\
+'/\(<td>.*\)\{3,\}<td>fem<\/td>/s/<tr/<tr class="fem"/;'\
+'/\(<td>.*\)\{3,\}<td>m\/f<\/td>/s/<tr/<tr class="mf"/;'\
+'/\(<td>.*\)\{3,\}<td>nøyt<\/td>/s/<tr/<tr class="noyt"/;'\
+'/\(<td>.*\)\{3,\}<td>klammeform<\/td>/{
+s/<tr class="\([^"]\+\)"/<tr class="klamme \1"/;
 s/<tr>/<tr class="klamme">/;}')
 
 # HTML-koden før og etter tabellen..
@@ -357,16 +357,16 @@ resultat=$(echo "$resultat" | column -t -s"	") # Formater som ein fin tabell.
 if [ $fargekod = 1 ]
 then
 resultat=$(echo "$resultat" \
-| sed -r 's/(   *[^ ]+.*  .*)\b(mask)\b(.*)/\1[1;34m\2[0m\3/g' \
-| sed -r 's/(   *[^ ]+.*  .*)\b(fem)\b(.*)/\1[1;35m\2[0m\3/g' \
-| sed -r 's/(   *[^ ]+.*  .*)\b(m\/f)\b(.*)/\1[1;32m\2[0m\3/g' \
-| sed -r 's/(   *[^ ]+.*  .*)\b(nøyt)\b(.*)/\1[1;33m\2[0m\3/g' \
-| sed -r 's/(   *[^ ]+.*  .*)\b(klammeform)\b(.*)/\1[0;31m\2[0m\3/g')
+| sed 's/\(   *[^ ]\+.*  .*\)\b\(mask\)\b\(.*\)/\1[1;34m\2[0m\3/g' \
+| sed 's/\(   *[^ ]\+.*  .*\)\b\(fem\)\b\(.*\)/\1[1;35m\2[0m\3/g' \
+| sed 's/\(   *[^ ]\+.*  .*\)\b\(m\/f\)\b\(.*\)/\1[1;32m\2[0m\3/g' \
+| sed 's/\(   *[^ ]\+.*  .*\)\b\(nøyt\)\b\(.*\)/\1[1;33m\2[0m\3/g' \
+| sed 's/\(   *[^ ]\+.*  .*\)\b\(klammeform\)\b\(.*\)/\1[0;31m\2[0m\3/g')
 fi
 
 # Skriv til slutt ut resultat, med klammeformene først..
-klresultat=$(echo "$resultat" | fgrep ']')
-iklresultat=$(echo "$resultat" | fgrep -v ']')
+klresultat=$(echo "$resultat" | grep -F ']')
+iklresultat=$(echo "$resultat" | grep -Fv ']')
 resultat=$(echo "$klresultat"; echo "$iklresultat")
 echo "$resultat" | grep -v ^$
 fi
