@@ -72,9 +72,9 @@ _ordbanken_hent_ord()
     LOOK_FINST=$?
     if [ $LOOK_FINST == 0 ] # Bruk «look» om programmet finst, «grep» elles.
     then
-      LC_ALL=C $LOOK_PROG "$cur" $fil | cut -f2 "-d	"
+      LC_ALL=C $LOOK_PROG "$cur" $fil | cut -f1 | uniq
     else
-      LC_ALL=C grep ^$cur $fil | cut -f2 "-d	"
+      LC_ALL=C grep ^$cur $fil | cut -f1 | uniq
     fi
   fi
 }
