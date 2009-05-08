@@ -43,5 +43,5 @@ grep -v '^\*' $fil \
 | sed 's/<[^>]*[0-9][^>]*>\+/	/g' \
 | sed 's/	[0-9]\+[A-Z]\?	.*/	/g' \
 | sed 's/^[0-9]\+	\+//' \
-| tr -s '\t'
+| tr -s '\t' \
 | LC_ALL=C sort > "${fil%.txt}.dat"
