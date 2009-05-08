@@ -265,7 +265,8 @@ ordbok=$mappe/fullform_$isprak.dat
 #  sed: Legg eventuelt til klammeparentes rundt klammeformene.
 if [ $LOOK_FINST == 0 ]
 then
-  oppslag="$(LC_ALL=C $LOOK_PROG "$ord " $ordbok)$(LC_ALL=C $LOOK_PROG "$ord	" $ordbok)"
+  oppslag="$(LC_ALL=C $LOOK_PROG "$ord " $ordbok)
+$(LC_ALL=C $LOOK_PROG "$ord	" $ordbok)"
 else
   oppslag="$(awk '{ if ( $1 == '\"$ord\"') {print $0}}' $ordbok)"
 fi
