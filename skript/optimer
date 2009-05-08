@@ -38,10 +38,10 @@ echo $fil
 #  tr: Slå saman etterfølgjande tabulatorar til éin.
 #  sort: Sorter fila (slik at oppslag med «look» går raskare).
 grep -v '^\*' $fil \
-| fgrep -v "unormert" \
-| sed -r 'h;s/^([^	]+	[^	]+	[^	]+	)(.*)/\2/;s/ /	/g;G;s/(.*)\n([^	]+	[^	]+	[^	]+	)(.*)/\2\1/' \
-| sed -r 's/<[^>]*[0-9][^>]*>+/	/g' \
-| sed -r 's/	[0-9]+[^	]*/	/g' \
-| sed -r 's/^[0-9]+\s+//' \
-| tr -s '\t' \
+| grep -Fv "unormert" \
+| sed 'h;s/^\([^	]\+	[^	]\+	[^	]\+	\)\(.*\)/\2/;s/ /	/g;G;s/\(.*\)\n\([^	]\+	[^	]\+	[^	]\+	\)\(.*\)/\2\1/' \
+| sed 's/<[^>]*[0-9][^>]*>\+/	/g' \
+| sed 's/	[0-9]\+[A-Z]\?	.*/	/g' \
+| sed 's/^[0-9]\+	\+//' \
+| tr -s '\t'
 | LC_ALL=C sort > "${fil%.txt}.dat"
