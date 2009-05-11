@@ -20,9 +20,8 @@
 #     You should have received a copy of the GNU General Public License
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-# Definer understig
+# Toppmappe for installering (tom som standard):
 DESTDIR=""
-
 
 # Kor skal ting installerast:
 PREFIX=${DESTDIR}/usr/local
