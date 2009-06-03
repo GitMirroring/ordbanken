@@ -70,7 +70,7 @@ _ordbanken_hent_ord()
   then
     LOOK_PROG=$(command -v look) # Sjekk om programmet «look» finst.
     LOOK_FINST=$?
-    if [ $LOOK_FINST == 0 ] # Bruk «look» om programmet finst, «grep» elles.
+    if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «grep» elles.
     then
       LC_ALL=C $LOOK_PROG "$cur" $fil | cut -f1 | uniq
     else
@@ -85,17 +85,25 @@ _ordbanken_hent_klassar()
 {
   # Må først finna ut kva språk me har.
   sprak=$(_ordbanken_finn_sprak)
+  
+  LOOK_PROG=$(command -v look) # Sjekk om programmet «look» finst.
+  LOOK_FINST=$?
 
   # Mappa der ordbankfilene ligg.
   local ordbanken_mappe="/usr/local/share/ordbanken"
-
-  #   ord=${COMP_WORDS[COMP_CWORD-1]} # Grunnordet me skal finna kodane til.
 
   # Sjekk at ordlistefila finst (språkkoden er rett).
   fil="$ordbanken_mappe/fullform_$sprak.dat"
   if [ -r "$fil" ] && [ -n "$prev" ]
   then
-    LC_ALL=C awk '{ if ( $1 == '\"$prev\"') {print $0}}' $fil \
+    if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «awk» elles.
+    then
+      oppslag="$(LC_ALL=C $LOOK_PROG "$prev " $fil)
+$(LC_ALL=C $LOOK_PROG "$prev	" $fil)"
+    else
+      oppslag="$(LC_ALL=C awk '{ if ( $1 == '\"$prev\"') {print $0}}' $fil)"
+    fi
+    echo "$oppslag" \
     | grep -v '^\*' \
     | cut -f3- -d"	" \
     | sed -r 's/<[^>]*>//g;s/	/\n/g' \
