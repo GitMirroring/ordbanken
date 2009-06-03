@@ -215,11 +215,14 @@ then
 fi
 
 # Eventuelt filter for utfiltrering av klammeformer.
+# Klammeformkoden kjem alltid heilt på slutten, eller
+# har ein kode som startar på «<» etter seg (eksempel:
+# orda «forgjeve» og «blåse»).
 if [ $klammer = 1 ]
 then
   klammer="#ingafiltrering#"
 else
-  klammer="klammeform$"
+  klammer="klammeform\(	<.*\)\?$"
 fi
 
 # Eventuell utbytingstekst som legg til klammeparentes rundt klammeformer.
