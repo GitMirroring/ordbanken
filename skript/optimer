@@ -35,6 +35,7 @@ echo $fil
 #  sed: Fjern kodar (på forma <kode1>) som inneheld tal (interne/uforståelige kodar).
 #  sed: Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
 #  sed: Fjern talkoden på starten av linja.
+#  sed: Fjern teksten «normert» og tabulatorteikn og mellomrom på slutten av linja.
 #  tr: Slå saman etterfølgjande tabulatorar til éin.
 #  sort: Sorter fila (slik at oppslag med «look» går raskare).
 grep -v '^\*' $fil \
@@ -43,5 +44,6 @@ grep -v '^\*' $fil \
 | sed 's/<[^>]*[0-9][^>]*>\+/	/g' \
 | sed 's/	[0-9]\+[A-Z]\?	.*/	/g' \
 | sed 's/^[0-9]\+	\+//' \
+| sed 's/[	 ]\+\(normert\)\?[	 ]*$//' \
 | tr -s '\t' \
 | LC_ALL=C sort > "${fil%.txt}.dat"

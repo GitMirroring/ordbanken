@@ -259,7 +259,6 @@ ordbok=$mappe/fullform_$isprak.dat
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»),
 #        og så etter ordklasse (på ein lur måte).
-#  sed: Fjern teksten «normert» på slutten av linjene.
 #  sed: Gjer om to etterfølgjande «klammeform»-kodar til éin.
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 #  sed: Legg eventuelt til klammeparentes rundt klammeformene.
@@ -275,7 +274,6 @@ resultat=$(echo "$oppslag" \
 | grep "\W<\?$2" | grep "\W<\?$3" | grep "\W<\?$4" \
 | grep "\W<\?$5" | grep "\W<\?$6" | grep "\W<\?$7" \
 | sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
-| sed 's/\bnormert\b	$//' \
 | sed 's/	klammeform	klammeform\b/	klammeform/' \
 | uniq \
 | sed '/.*	.*	.*klammeform/s/^\([^	]\+	\)\([^	]\+\)/\1'"$partekst"'/g')
@@ -288,7 +286,7 @@ html=$(echo "$resultat" \
 | sed \
 's/</\&lt;/;'\
 's/^\([^	<]\+\)/    <tr><td>\1<\/td>/;'\
-'s/	$/<\/tr>/;'\
+'s/$/<\/tr>/;'\
 's/	\([^	<]\+\)/<td>\1<\/td>/g;')
 
 # Legg til klassar for seinare fargelegging. Grunnen til
