@@ -455214,6 +455214,30 @@
 60176	mellomgonge	mellomgongor	subst fem appell fl ub klammeform normert	905	5
 60176	mellomgonge	mellomgongene	subst fem appell fl bu normert	905	6
 60176	mellomgonge	mellomgongone	subst fem appell fl bu klammeform normert	905	7
+60177	mellomhavsfarar	mellomhavsfarar	subst mask appell eint ub normert	700	1
+60177	mellomhavsfarar	mellomhavsfararen	subst mask appell eint bu normert	700	2
+60177	mellomhavsfarar	mellomhavsfararar	subst mask appell fl ub normert	700	3
+60177	mellomhavsfarar	mellomhavsfararane	subst mask appell fl bu normert	700	4
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell eint ub normert	800	1
+60178	mellomhavsklima	mellomhavsklimaet	subst nøyt appell eint bu normert	800	2
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell fl ub normert	800	3
+60178	mellomhavsklima	mellomhavsklimaa	subst nøyt appell fl bu normert	800	4
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell eint ub klammeform	810	1
+60178	mellomhavsklima	mellomhavsklimaet	subst nøyt appell eint bu klammeform	810	2
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell fl ub klammeform	810	3
+60178	mellomhavsklima	mellomhavsklimai	subst nøyt appell fl bu klammeform	810	4
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell eint ub normert	841	1
+60178	mellomhavsklima	mellomhavsklimaet	subst nøyt appell eint bu normert	841	2
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell fl ub normert	841	3
+60178	mellomhavsklima	mellomhavsklima	subst nøyt appell fl bu normert	841	4
+60179	mellomhavsland	mellomhavsland	subst nøyt appell eint ub normert	800	1
+60179	mellomhavsland	mellomhavslandet	subst nøyt appell eint bu normert	800	2
+60179	mellomhavsland	mellomhavsland	subst nøyt appell fl ub normert	800	3
+60179	mellomhavsland	mellomhavslanda	subst nøyt appell fl bu normert	800	4
+60179	mellomhavsland	mellomhavsland	subst nøyt appell eint ub klammeform	810	1
+60179	mellomhavsland	mellomhavslandet	subst nøyt appell eint bu klammeform	810	2
+60179	mellomhavsland	mellomhavsland	subst nøyt appell fl ub klammeform	810	3
+60179	mellomhavsland	mellomhavslandi	subst nøyt appell fl bu klammeform	810	4
 60180	mellomheat	mellomheat	subst nøyt appell eint ub normert	800	1
 60180	mellomheat	mellomheatet	subst nøyt appell eint bu normert	800	2
 60180	mellomheat	mellomheat	subst nøyt appell fl ub normert	800	3
@@ -458688,6 +458712,26 @@
 60708	midtgard	midtgarden	subst mask appell eint bu normert	700	2
 60708	midtgard	midtgardar	subst mask appell fl ub normert	700	3
 60708	midtgard	midtgardane	subst mask appell fl bu normert	700	4
+60709	midhavsklima	midhavsklima	subst nøyt appell eint ub normert	800	1
+60709	midhavsklima	midhavsklimaet	subst nøyt appell eint bu normert	800	2
+60709	midhavsklima	midhavsklima	subst nøyt appell fl ub normert	800	3
+60709	midhavsklima	midhavsklimaa	subst nøyt appell fl bu normert	800	4
+60709	midhavsklima	midhavsklima	subst nøyt appell eint ub klammeform	810	1
+60709	midhavsklima	midhavsklimaet	subst nøyt appell eint bu klammeform	810	2
+60709	midhavsklima	midhavsklima	subst nøyt appell fl ub klammeform	810	3
+60709	midhavsklima	midhavsklimai	subst nøyt appell fl bu klammeform	810	4
+60709	midhavsklima	midhavsklima	subst nøyt appell eint ub normert	841	1
+60709	midhavsklima	midhavsklimaet	subst nøyt appell eint bu normert	841	2
+60709	midhavsklima	midhavsklima	subst nøyt appell fl ub normert	841	3
+60709	midhavsklima	midhavsklima	subst nøyt appell fl bu normert	841	4
+60710	midhavsland	midhavsland	subst nøyt appell eint ub normert	800	1
+60710	midhavsland	midhavslandet	subst nøyt appell eint bu normert	800	2
+60710	midhavsland	midhavsland	subst nøyt appell fl ub normert	800	3
+60710	midhavsland	midhavslanda	subst nøyt appell fl bu normert	800	4
+60710	midhavsland	midhavsland	subst nøyt appell eint ub klammeform	810	1
+60710	midhavsland	midhavslandet	subst nøyt appell eint bu klammeform	810	2
+60710	midhavsland	midhavsland	subst nøyt appell fl ub klammeform	810	3
+60710	midhavsland	midhavslandi	subst nøyt appell fl bu klammeform	810	4
 60711	midi	midi	adj pos m/f ub eint normert	533	1
 60711	midi	midi	adj pos fl normert	533	2
 60711	midi	midi	adj pos bu eint normert	533	3
@@ -590203,13 +590247,13 @@
 78122	scenevand	scenevande	adj pos fl normert	609	2
 78122	scenevand	scenevande	adj pos bu eint normert	609	3
 78122	scenevand	scenevant	adj pos nøyt ub eint normert	609	4
-78123	scenevant	scenevant	adj pos m/f ub eint normert	510	1
-78123	scenevant	scenevante	adj pos fl normert	510	2
-78123	scenevant	scenevante	adj pos bu eint normert	510	3
-78123	scenevant	scenevant	adj pos nøyt ub eint normert	510	4
-78123	scenevant	scenevantare	adj komp normert	510	5
-78123	scenevant	scenevantast	adj sup ub normert	510	6
-78123	scenevant	scenevantaste	adj sup bu normert	510	7
+78123	scenevant	scenevant	adj pos m/f ub eint klammeform	510	1
+78123	scenevant	scenevante	adj pos fl klammeform	510	2
+78123	scenevant	scenevante	adj pos bu eint klammeform	510	3
+78123	scenevant	scenevant	adj pos nøyt ub eint klammeform	510	4
+78123	scenevant	scenevantare	adj komp klammeform	510	5
+78123	scenevant	scenevantast	adj sup ub klammeform	510	6
+78123	scenevant	scenevantaste	adj sup bu klammeform	510	7
 78124	scenisk	scenisk	adj pos m/f ub eint normert	510	1
 78124	scenisk	sceniske	adj pos fl normert	510	2
 78124	scenisk	sceniske	adj pos bu eint normert	510	3
@@ -648054,6 +648098,22 @@
 85480	slekte	slekt	verb imp <trans12/på> normert	001	14
 85480	slekte	slekte	verb imp <trans12/på> normert	001	15
 85480	slekte	slekta	verb imp <trans12/på> normert	001	16
+85481	slektled	slektled	subst mask appell eint ub klammeform	700	1
+85481	slektled	slektleden	subst mask appell eint bu klammeform	700	2
+85481	slektled	slektledar	subst mask appell fl ub klammeform	700	3
+85481	slektled	slektledane	subst mask appell fl bu klammeform	700	4
+85481	slektled	slektled	subst mask appell eint ub normert	705	1
+85481	slektled	slektleden	subst mask appell eint bu normert	705	2
+85481	slektled	slektleder	subst mask appell fl ub normert	705	3
+85481	slektled	slektledene	subst mask appell fl bu normert	705	4
+85482	slektledd	slektledd	subst nøyt appell eint ub normert	800	1
+85482	slektledd	slektleddet	subst nøyt appell eint bu normert	800	2
+85482	slektledd	slektledd	subst nøyt appell fl ub normert	800	3
+85482	slektledd	slektledda	subst nøyt appell fl bu normert	800	4
+85482	slektledd	slektledd	subst nøyt appell eint ub klammeform	810	1
+85482	slektledd	slektleddet	subst nøyt appell eint bu klammeform	810	2
+85482	slektledd	slektledd	subst nøyt appell fl ub klammeform	810	3
+85482	slektledd	slektleddi	subst nøyt appell fl bu klammeform	810	4
 85483	slektning	slektning	subst mask appell eint ub normert	700	1
 85483	slektning	slektningen	subst mask appell eint bu normert	700	2
 85483	slektning	slektningar	subst mask appell fl ub normert	700	3
@@ -670721,6 +670781,13 @@
 88201	speledåse	speledåsen	subst mask appell eint bu normert	702	2
 88201	speledåse	speledåsar	subst mask appell fl ub normert	702	3
 88201	speledåse	speledåsane	subst mask appell fl bu normert	702	4
+88201	speledåse	speledåse	subst fem appell eint ub unormert	905	1
+88201	speledåse	speledåsa	subst fem appell eint ub klammeform unormert	905	2
+88201	speledåse	speledåsa	subst fem appell eint bu unormert	905	3
+88201	speledåse	speledåser	subst fem appell fl ub unormert	905	4
+88201	speledåse	speledåsor	subst fem appell fl ub klammeform unormert	905	5
+88201	speledåse	speledåsene	subst fem appell fl bu unormert	905	6
+88201	speledåse	speledåsone	subst fem appell fl bu klammeform unormert	905	7
 88202	spelefelt	spelefelt	subst nøyt appell eint ub normert	800	1
 88202	spelefelt	spelefeltet	subst nøyt appell eint bu normert	800	2
 88202	spelefelt	spelefelt	subst nøyt appell fl ub normert	800	3
@@ -690746,34 +690813,34 @@
 90784	strekke	strokne	adj <perf-part> fl <refl4> <trans1> <part1/opp> <part1/ut> <part4/til> <adv8> normert	219	12
 90784	strekke	strekkande	adj <pres-part> <refl4> <trans1> <part1/opp> <part1/ut> <part4/til> <adv8> normert	219	13
 90784	strekke	strekk	verb imp <refl4> <trans1> <part1/opp> <part1/ut> <part4/til> <adv8> normert	219	14
-90785	strekke	strekke	verb inf normert	218	1
-90785	strekke	strekka	verb inf normert	218	2
-90785	strekke	strekk	verb pres normert	218	3
-90785	strekke	strekker	verb pres klammeform normert	218	4
-90785	strekke	strekkast	verb inf pres st-form normert	218	5
-90785	strekke	strakk	verb pret normert	218	6
-90785	strekke	strokki	verb perf-part normert	218	7
-90785	strekke	strokki	adj <perf-part> nøyt ub eint normert	218	8
-90785	strekke	strokken	adj <perf-part> m/f ub eint normert	218	9
-90785	strekke	strokki	adj <perf-part> fem ub eint normert	218	10
-90785	strekke	strokne	adj <perf-part> bu eint normert	218	11
-90785	strekke	strokne	adj <perf-part> fl normert	218	12
-90785	strekke	strekkande	adj <pres-part> normert	218	13
-90785	strekke	strekk	verb imp normert	218	14
-90785	strekke	strekke	verb inf normert	219	1
-90785	strekke	strekka	verb inf normert	219	2
-90785	strekke	strekk	verb pres normert	219	3
-90785	strekke	strekker	verb pres klammeform normert	219	4
-90785	strekke	strekkast	verb inf pres st-form normert	219	5
-90785	strekke	strakk	verb pret normert	219	6
-90785	strekke	strokke	verb perf-part normert	219	7
-90785	strekke	strokke	adj <perf-part> nøyt ub eint normert	219	8
-90785	strekke	strokken	adj <perf-part> m/f ub eint normert	219	9
-90785	strekke	strokki	adj <perf-part> fem ub eint normert	219	10
-90785	strekke	strokne	adj <perf-part> bu eint normert	219	11
-90785	strekke	strokne	adj <perf-part> fl normert	219	12
-90785	strekke	strekkande	adj <pres-part> normert	219	13
-90785	strekke	strekk	verb imp normert	219	14
+90785	strekke	strekke	verb inf klammeform	218	1
+90785	strekke	strekka	verb inf klammeform	218	2
+90785	strekke	strekk	verb pres klammeform	218	3
+90785	strekke	strekker	verb pres klammeform klammeform	218	4
+90785	strekke	strekkast	verb inf pres st-form klammeform	218	5
+90785	strekke	strakk	verb pret klammeform	218	6
+90785	strekke	strokki	verb perf-part klammeform	218	7
+90785	strekke	strokki	adj <perf-part> nøyt ub eint klammeform	218	8
+90785	strekke	strokken	adj <perf-part> m/f ub eint klammeform	218	9
+90785	strekke	strokki	adj <perf-part> fem ub eint klammeform	218	10
+90785	strekke	strokne	adj <perf-part> bu eint klammeform	218	11
+90785	strekke	strokne	adj <perf-part> fl klammeform	218	12
+90785	strekke	strekkande	adj <pres-part> klammeform	218	13
+90785	strekke	strekk	verb imp klammeform	218	14
+90785	strekke	strekke	verb inf klammeform	219	1
+90785	strekke	strekka	verb inf klammeform	219	2
+90785	strekke	strekk	verb pres klammeform	219	3
+90785	strekke	strekker	verb pres klammeform klammeform	219	4
+90785	strekke	strekkast	verb inf pres st-form klammeform	219	5
+90785	strekke	strakk	verb pret klammeform	219	6
+90785	strekke	strokke	verb perf-part klammeform	219	7
+90785	strekke	strokke	adj <perf-part> nøyt ub eint klammeform	219	8
+90785	strekke	strokken	adj <perf-part> m/f ub eint klammeform	219	9
+90785	strekke	strokki	adj <perf-part> fem ub eint klammeform	219	10
+90785	strekke	strokne	adj <perf-part> bu eint klammeform	219	11
+90785	strekke	strokne	adj <perf-part> fl klammeform	219	12
+90785	strekke	strekkande	adj <pres-part> klammeform	219	13
+90785	strekke	strekk	verb imp klammeform	219	14
 90786	strekkfastleik	strekkfastleik	subst mask appell eint ub normert	700	1
 90786	strekkfastleik	strekkfastleiken	subst mask appell eint bu normert	700	2
 90786	strekkfastleik	strekkfastleikar	subst mask appell fl ub normert	700	3
@@ -731265,10 +731332,10 @@
 95857	terylenebukse	terylenebuksor	subst fem appell fl ub klammeform normert	905	5
 95857	terylenebukse	terylenebuksene	subst fem appell fl bu normert	905	6
 95857	terylenebukse	terylenebuksone	subst fem appell fl bu klammeform normert	905	7
-95858	tesaurus	tesaurus	subst mask appell eint ub unormert	700	1
-95858	tesaurus	tesaurusen	subst mask appell eint bu unormert	700	2
-95858	tesaurus	tesaurusar	subst mask appell fl ub unormert	700	3
-95858	tesaurus	tesaurusane	subst mask appell fl bu unormert	700	4
+95858	tesaurus	tesaurus	subst mask appell eint ub normert	700	1
+95858	tesaurus	tesaurusen	subst mask appell eint bu normert	700	2
+95858	tesaurus	tesaurusar	subst mask appell fl ub normert	700	3
+95858	tesaurus	tesaurusane	subst mask appell fl bu normert	700	4
 95858	tesaurus	tesaurus	subst mask appell eint ub normert	746	1
 95858	tesaurus	tesaurusen	subst mask appell eint bu normert	746	2
 95858	tesaurus	tesaurar	subst mask appell fl ub normert	746	3
@@ -865783,13 +865850,13 @@
 113319	yrkeskarriere	yrkeskarrieren	subst mask appell eint bu normert	702	2
 113319	yrkeskarriere	yrkeskarrierar	subst mask appell fl ub normert	702	3
 113319	yrkeskarriere	yrkeskarrierane	subst mask appell fl bu normert	702	4
-113319	yrkeskarriere	yrkeskarriere	subst fem appell eint ub normert	905	1
-113319	yrkeskarriere	yrkeskarriera	subst fem appell eint ub klammeform normert	905	2
-113319	yrkeskarriere	yrkeskarriera	subst fem appell eint bu normert	905	3
-113319	yrkeskarriere	yrkeskarrierer	subst fem appell fl ub normert	905	4
-113319	yrkeskarriere	yrkeskarrieror	subst fem appell fl ub klammeform normert	905	5
-113319	yrkeskarriere	yrkeskarrierene	subst fem appell fl bu normert	905	6
-113319	yrkeskarriere	yrkeskarrierone	subst fem appell fl bu klammeform normert	905	7
+113319	yrkeskarriere	yrkeskarriere	subst fem appell eint ub unormert	905	1
+113319	yrkeskarriere	yrkeskarriera	subst fem appell eint ub klammeform unormert	905	2
+113319	yrkeskarriere	yrkeskarriera	subst fem appell eint bu unormert	905	3
+113319	yrkeskarriere	yrkeskarrierer	subst fem appell fl ub unormert	905	4
+113319	yrkeskarriere	yrkeskarrieror	subst fem appell fl ub klammeform unormert	905	5
+113319	yrkeskarriere	yrkeskarrierene	subst fem appell fl bu unormert	905	6
+113319	yrkeskarriere	yrkeskarrierone	subst fem appell fl bu klammeform unormert	905	7
 113320	yrkeskrigar	yrkeskrigar	subst mask appell eint ub normert	700	1
 113320	yrkeskrigar	yrkeskrigaren	subst mask appell eint bu normert	700	2
 113320	yrkeskrigar	yrkeskrigarar	subst mask appell fl ub normert	700	3
@@ -884759,28 +884826,28 @@
 117412	fy faen	fy faen	interj normert	690	0
 117413	neidå	neidå	interj normert	690	0
 117414	jadå	jadå	interj normert	690	0
-117415	gylden	gylden	adj pos mask ub eint klammeform	66M	1
-117415	gylden	gyldi	adj pos fem ub eint klammeform	66M	2
-117415	gylden	gyldent	adj pos nøyt ub eint klammeform	66M	3
-117415	gylden	gyldne	adj pos bu eint klammeform	66M	4
-117415	gylden	gyldne	adj pos fl klammeform	66M	5
-117415	gylden	gyldnare	adj komp klammeform	66M	6
-117415	gylden	gyldnast	adj sup ub klammeform	66M	7
-117415	gylden	gyldnaste	adj sup bu klammeform	66M	8
-117415	gylden	gylden	adj pos m/f ub eint normert	572	1
-117415	gylden	gyldne	adj pos fl normert	572	2
-117415	gylden	gyldne	adj pos bu eint normert	572	3
-117415	gylden	gylde	adj pos nøyt ub eint normert	572	4
-117415	gylden	gyldnare	adj komp normert	572	5
-117415	gylden	gyldnast	adj sup ub normert	572	6
-117415	gylden	gyldnaste	adj sup bu normert	572	7
-117415	gylden	gylden	adj pos m/f ub eint normert	573	1
-117415	gylden	gyldne	adj pos fl normert	573	2
-117415	gylden	gyldne	adj pos bu eint normert	573	3
-117415	gylden	gyldi	adj pos nøyt ub eint normert	573	4
-117415	gylden	gyldnare	adj komp normert	573	5
-117415	gylden	gyldnast	adj sup ub normert	573	6
-117415	gylden	gyldnaste	adj sup bu normert	573	7
+117415	gylden	gylden	adj pos mask ub eint unormert	66M	1
+117415	gylden	gyldi	adj pos fem ub eint unormert	66M	2
+117415	gylden	gyldent	adj pos nøyt ub eint unormert	66M	3
+117415	gylden	gyldne	adj pos bu eint unormert	66M	4
+117415	gylden	gyldne	adj pos fl unormert	66M	5
+117415	gylden	gyldnare	adj komp unormert	66M	6
+117415	gylden	gyldnast	adj sup ub unormert	66M	7
+117415	gylden	gyldnaste	adj sup bu unormert	66M	8
+117415	gylden	gylden	adj pos m/f ub eint unormert	572	1
+117415	gylden	gyldne	adj pos fl unormert	572	2
+117415	gylden	gyldne	adj pos bu eint unormert	572	3
+117415	gylden	gylde	adj pos nøyt ub eint unormert	572	4
+117415	gylden	gyldnare	adj komp unormert	572	5
+117415	gylden	gyldnast	adj sup ub unormert	572	6
+117415	gylden	gyldnaste	adj sup bu unormert	572	7
+117415	gylden	gylden	adj pos m/f ub eint unormert	573	1
+117415	gylden	gyldne	adj pos fl unormert	573	2
+117415	gylden	gyldne	adj pos bu eint unormert	573	3
+117415	gylden	gyldi	adj pos nøyt ub eint unormert	573	4
+117415	gylden	gyldnare	adj komp unormert	573	5
+117415	gylden	gyldnast	adj sup ub unormert	573	6
+117415	gylden	gyldnaste	adj sup bu unormert	573	7
 117416	audition	audition	subst mask appell eint ub normert	700	1
 117416	audition	auditionen	subst mask appell eint bu normert	700	2
 117416	audition	auditionar	subst mask appell fl ub normert	700	3
@@ -890357,9 +890424,9 @@
 122700	YS	YS	subst prop normert	997	0
 122701	Ystad	Ystad	subst prop normert	997	0
 122702	Yukon	Yukon	subst prop normert	997	0
-122703	Zaïre	Zaïre	subst prop normert	997	0
+122703	Zaïre	Zaïre	subst prop unormert	997	0
 122704	Zagreb	Zagreb	subst prop normert	997	0
-122705	Zaire	Zaire	subst prop normert	997	0
+122705	Zaire	Zaire	subst prop unormert	997	0
 122706	Zakopane	Zakopane	subst prop normert	997	0
 122707	Zambia	Zambia	subst prop normert	997	0
 122708	Zanzibar	Zanzibar	subst prop normert	997	0
@@ -892114,10 +892181,10 @@
 123094	krevjast	kravdest	verb pret <st-verb> normert	447	4
 123094	krevjast	kravst	verb perf-part <st-verb> normert	447	5
 123095	nestan	nestan	adv normert	680	0
-123096	krets	krets	subst mask appell eint ub normert	700	1
-123096	krets	kretsen	subst mask appell eint bu normert	700	2
-123096	krets	kretsar	subst mask appell fl ub normert	700	3
-123096	krets	kretsane	subst mask appell fl bu normert	700	4
+123096	krets	krets	subst mask appell eint ub unormert	700	1
+123096	krets	kretsen	subst mask appell eint bu unormert	700	2
+123096	krets	kretsar	subst mask appell fl ub unormert	700	3
+123096	krets	kretsane	subst mask appell fl bu unormert	700	4
 123097	foreløpig	foreløpig	adj pos m/f ub eint normert	510	1
 123097	foreløpig	foreløpige	adj pos fl normert	510	2
 123097	foreløpig	foreløpige	adj pos bu eint normert	510	3
@@ -895225,14 +895292,14 @@
 123364	avklare	avklarte	adj <perf-part> fl normert	037	12
 123364	avklare	avklarande	adj <pres-part> normert	037	13
 123364	avklare	avklar	verb imp normert	037	14
-123365	internett	internett	subst nøyt appell eint ub normert	800	1
-123365	internett	internettet	subst nøyt appell eint bu normert	800	2
-123365	internett	internett	subst nøyt appell fl ub normert	800	3
-123365	internett	internetta	subst nøyt appell fl bu normert	800	4
-123365	internett	internett	subst nøyt appell eint ub klammeform	810	1
-123365	internett	internettet	subst nøyt appell eint bu klammeform	810	2
-123365	internett	internett	subst nøyt appell fl ub klammeform	810	3
-123365	internett	internetti	subst nøyt appell fl bu klammeform	810	4
+123365	internett	internett	subst nøyt appell eint ub unormert	800	1
+123365	internett	internettet	subst nøyt appell eint bu unormert	800	2
+123365	internett	internett	subst nøyt appell fl ub unormert	800	3
+123365	internett	internetta	subst nøyt appell fl bu unormert	800	4
+123365	internett	internett	subst nøyt appell eint ub unormert	810	1
+123365	internett	internettet	subst nøyt appell eint bu unormert	810	2
+123365	internett	internett	subst nøyt appell fl ub unormert	810	3
+123365	internett	internetti	subst nøyt appell fl bu unormert	810	4
 123366	DVD	DVD	subst mask appell eint ub normert	700	1
 123366	DVD	DVDen	subst mask appell eint bu normert	700	2
 123366	DVD	DVDar	subst mask appell fl ub normert	700	3
