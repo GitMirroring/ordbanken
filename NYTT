@@ -1,0 +1,35 @@
+STØRRE ENDRINGAR I ORDBANKEN
+════════════════════════════
+
+(Sjå SVN-loggen for fullstendig
+oversikt over alle endringane.)
+
+Versjon 2009-06-07
+──────────────────
+
+– Alle skripta (med det naturlege unntaket «bash_completion»)
+  er no fullstendig POSIX-kompatible, og skal derfor òg fungera
+  perfekt i alle andre POSIX-kompatible skal, ikkje berre i BASH.
+  Det same gjeld bruk av hjelpeverktøya (som «grep» og «sed»).
+
+– Brukar no verktøyet «look» (del av «util-linux-ng»-pakken) for
+  over 10 gongar så raske ordbokoppslag. Viss dette programmet
+  ikkje er installert (lite truleg), fell me tilbake på den
+  gamle, trege metoden.
+
+– Brukar optimerte/kompilerte ordlistefiler. Dei installerte
+  filene er no rundt 35 % mindre, og går derfor litt raskare
+  å slå opp i (sjølv om ein brukar «gamlemåten»). Det negative
+  er at det tar ganske lang tid å generera dei filene.
+
+– Støtte for DESTDIR-variabelen ved installering. Takk til
+  Ketil Kvifte <ketil@kvifte.org> for dette.
+
+– Retta veldig mange småfeil (nokon som kom av optimerings-
+  endringane over). Sjå SVN-loggen for fullstendig oversikt.
+
+– Oppdatert fullformsordlistene til 2009-06-07-utgåva frå
+  Norsk ordbank.
+
+– La til oversikt over større endringar (denne fila!).
+
