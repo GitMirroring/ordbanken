@@ -32,7 +32,7 @@ then
 fi
 
 # Versjonsnummer og copyright-år.
-versjon='2009-05-08'
+versjon='2009-06-07'
 copyar='2008, 2009'
 
 # Namn og adresse for feilrapportar.
