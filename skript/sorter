@@ -25,6 +25,8 @@ nnp_fil=../paradigme_nn.txt
 nbp_fil=../paradigme_bm.txt
 opphav_fil=../opphavsrett.txt
 
+svn revert $opphav_fil
+
 export LC_ALL=C # For å unngå feilaktig sortering av «aa».
 
 # Mellombelse filer for å helda dei sorterte ordlistene
