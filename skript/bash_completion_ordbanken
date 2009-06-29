@@ -142,7 +142,7 @@ _ordbanken()
   if [[ "$cur" == -* ]]; then
     COMPREPLY=( $( compgen -W '-s --sprak -snn -snb -e --eksempel -f --fargekod\
     -F --ikkje-fargekod -k --klammer -K --ikkje-klammer -p\
-    --parentes -P --ikkje-parentes --tekst --html -h --hjelp -v --versjon'\
+    --parentes -P --ikkje-parentes -r --regulært-uttrykk --tekst --html -h --hjelp -v --versjon'\
     -- $cur ) )
   else
     # Sjå om brukaren alt har valt språk,

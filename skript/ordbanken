@@ -24,6 +24,7 @@ fargekod=1  # Fargelegg resultatet.
 klammer=1   # Vis òg klammeformer.
 parentes=1  # Legg klammeparentes rundt klammeformene.
 html=0      # Vis tekst og ikkje HTML.
+regular=0   # Ikkje bruk regulære uttrykk.
 
 sprak=$SPRAK_ORDBANKEN
 if [ -z "$sprak" ] # Nynorsk som standardspråk viss ikkje noko anna er valt.
@@ -59,6 +60,7 @@ echo \
   -K, --ikkje-klammer	Vis ikkje klammeformer.
   -p, --parentes	Vis klammeparentesar rundt klammeformer (standard).
   -P, --ikkje-parentes	Ikkje vis klammeparentesar rundt klammeformer.
+  -r, --regulært-uttrykk	Oppslagsteksten er eit regulært uttrykk.
       --tekst	Vis resultatet som rein tekst (standard).
       --html	Vis resultatet som HTML.
   -h, --hjelp	Vis denne hjelpeteksten.
@@ -119,6 +121,30 @@ Same som over, berre mindre å skriva:
 Lagra resultatet som HTML i fila «annan.html»:
   ordbanken --html annan > annan.html
 
+
+Programmet støttar òg regulære uttrykk, med
+kommandolinjevala «--regulært-uttrykk»/«-r».
+Slik uttrykk er veldig kraftige, men gjer òg
+søket mykje tregare. Her er nokre eksempel
+på bruk:
+
+Orda «hei», «heim» og «heit»:
+  ordbanken --regulært-uttrykk "^hei[mt]?$"
+
+Ord som startar på «dr» og sluttar på «ev»:
+  ordbanken -r "^dr.*ev$"
+
+Ord som sluttar på «rama», men ikkje på «drama:
+  ordbanken -r [^d]rama$
+
+Ord der første bokstav er «k», neste er «r»
+eller «u», tredje siste er «o» og siste er «d»:
+./ordbanken -r ^k[ru]...o.d$
+
+Bokmålsord med minst 5 etterfølgjande vokalar
+ordbanken -snb -r [aeiouyæøå]{5}
+
+
 Om ikkje anna er valt, vert nynorsk brukt som
 standardspråk, men du kan òg definera standard-
 språket i miljøvariabelen SPRAK_ORDBANKEN.
@@ -126,6 +152,7 @@ språket i miljøvariabelen SPRAK_ORDBANKEN.
 Legg for eksempel
   export SPRAK_ORDBANKEN=nb
 til i fila ~/.bashrc for å bruka bokmål som standard.
+
 
 Programmet støttar òg autofullføring via bash
 completion. Viss du har installert og slått
@@ -170,8 +197,8 @@ ein kan bruka for nynorskordet «hoppe».)'
 }
 
 # Hent kommandolinjevala.
-val=$(getopt -n "$0" --options="s:ehvkKfFpP" \
-      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,klammer,ikkje-klammer,parentes,ikkje-parentes,tekst,html" -- "$@")
+val=$(getopt -n "$0" --options="s:ehvkKfFpPr" \
+      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,klammer,ikkje-klammer,parentes,ikkje-parentes,regulært-uttrykk,tekst,html" -- "$@")
 ret=$?
 
 eval set -- "$val"
@@ -195,6 +222,7 @@ while true; do
     -K | --ikkje-klammer ) klammer=0 ;;
     -p | --parentes ) parentes=1 ;;
     -P | --ikkje-parentes ) parentes=0 ;;
+    -r | --regulært-uttrykk ) regular=1 ;;
     -s | --sprak ) shift; sprak=$1 ;;
     --tekst ) html=0;;
     --html ) html=1 ;;
@@ -244,8 +272,15 @@ esac
 # Ordbankfilene ligg i SVN.
 ordbok=$mappe/fullform_$isprak.dat
 
-# Sjølve utveljinga. Bruk «look» om det finst, og «grep» elles.
-if [ $LOOK_FINST -eq 0 ]
+# Sjølve utveljinga.
+#
+# Viss me har eit regulært uttrykk, bruk «awk» (som er mykje
+# tregare enn «look», som me kan bruka elles.
+if [ $regular = 1 ]
+then
+  oppslag="$(awk --posix '{ if ( $1 ~ '/$ord/') {print $0}}' $ordbok)"
+elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
+                           # bruk «look» om det finst, og «awk» elles.
 then
 # Tillat både tabulatorteikn og mellomrom som ordskiljar;
 # derfor to oppslag for «look»-kommandoen». Nyttig ved
