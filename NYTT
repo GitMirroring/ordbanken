@@ -4,6 +4,14 @@ STØRRE ENDRINGAR I ORDBANKEN
 (Sjå SVN-loggen for fullstendig
 oversikt over alle endringane.)
 
+Versjon XXXX-YY-ZZ
+──────────────────
+
+– Legg til namneromdeklarasjon ved XHTML-generering, for å få
+  eit gyldig XHTML-dokument. Takk til Kristoffer Egil Bonarjee
+  <kristoffer.egil@bonarjee.in> for tips.
+
+
 Versjon 2009-06-07
 ──────────────────
 
