@@ -218,11 +218,12 @@ fi
 # Klammeformkoden kjem alltid heilt på slutten, eller
 # har ein kode som startar på «<» etter seg (eksempel:
 # orda «forgjeve» og «blåse»).
+klammekode="klammeform\(	<.*\)\?$" # Identifikator for klammeformlinjer.
 if [ $klammer = 1 ]
 then
   klammer="#ingafiltrering#"
 else
-  klammer="klammeform\(	<.*\)\?$"
+  klammer="$klammekode"
 fi
 
 # Eventuell utbytingstekst som legg til klammeparentes rundt klammeformer.
@@ -281,6 +282,10 @@ resultat=$(echo "$oppslag" \
 | uniq \
 | sed '/.*	.*	.*klammeform/s/^\([^	]\+	\)\([^	]\+\)/\1'"$partekst"'/g')
 
+klresultat=$(echo "$resultat" | grep "$klammekode")     # Vis klammeformene først …
+iklresultat=$(echo "$resultat" | grep -v "$klammekode") # … og so resten.
+resultat=$(echo "$klresultat"; echo "$iklresultat")
+
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
 then
@@ -338,8 +343,7 @@ if [ -n "$resultat" ] # Ikkje legg til tabell om han er tom.
 then
 echo '  <table>'
 linjefiks='s/<td/\n      <td/g;s/<\/tr>/\n    <\/tr>/' # sed-kode for linjeskift.
-echo "$html" | grep 'class="klamme' | sed "$linjefiks"    # Vis klammeformene først ...
-echo "$html" | grep -v 'class="klamme' | sed "$linjefiks" # ... og so resten.
+echo "$html" | sed "$linjefiks"                        # Oppføringane.
 echo '  </table>'
 fi
 echo \
@@ -365,9 +369,6 @@ resultat=$(echo "$resultat" \
 | sed 's/\(   *[^ ]\+.*  .*\)\b\(klammeform\)\b\(.*\)/\1[0;31m\2[0m\3/g')
 fi
 
-# Skriv til slutt ut resultat, med klammeformene først..
-klresultat=$(echo "$resultat" | grep -F ']')
-iklresultat=$(echo "$resultat" | grep -Fv ']')
-resultat=$(echo "$klresultat"; echo "$iklresultat")
+# Skriv til slutt ut resultat.
 echo "$resultat" | grep -v ^$
 fi

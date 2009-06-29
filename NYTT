@@ -11,6 +11,12 @@ Versjon XXXX-YY-ZZ
   eit gyldig XHTML-dokument. Takk til Kristoffer Egil Bonarjee
   <kristoffer.egil@bonarjee.in> for tips.
 
+– Klammeformoppføringar vart ikkje plasserte på toppen viss
+  vising av klammeteikna «[» og «]» var slått av (valet «-P»
+  eller «--ikkje-parentes»). Dette er fiksa, og koden for
+  klammeformplasseringa er sameina, i staden for å ha éin
+  for tekstvisinga og ein tilsvarande for XHTML-visinga.
+
 
 Versjon 2009-06-07
 ──────────────────
