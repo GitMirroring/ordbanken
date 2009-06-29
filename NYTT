@@ -17,6 +17,14 @@ Versjon XXXX-YY-ZZ
   klammeformplasseringa er sameina, i staden for å ha éin
   for tekstvisinga og ein tilsvarande for XHTML-visinga.
 
+– Endra måten klammeformene vert plasserte på toppen, slik
+  at dei vert lagde på toppen *innanfor* kvart oppslagsord.
+  Sidan programmet før berre kunne slå opp enkeltord, hadde
+  dette i utgangspunktet berre ein effekt på uttrykk sette
+  saman av fleire ord, eksempelvis «i glømme». Ved oppslag
+  på «i», kjem «i glømme» no mellom «i gjære» og «i gløyma»,
+  i staden for på toppen av lista, som det gjorde før.
+
 
 Versjon 2009-06-07
 ──────────────────

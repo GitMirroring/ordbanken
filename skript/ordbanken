@@ -244,47 +244,46 @@ esac
 # Ordbankfilene ligg i SVN.
 ordbok=$mappe/fullform_$isprak.dat
 
-# Sjølve utveljinga.
-# Forklaring på kommandoane nedanfor:
-#  awk: Trekk ut oppføringar med rett grunnord.
-#  grep: Filtrer vekk kommentarar (linjer som startar med «*»).
-#  grep: Filtrer unormerte ord og eventuelt òg klammeformer.
-#  sed: Gjer om mellomrom i siste del av linja (der kodane er) til tabulatorar.
-#       (Korfor den kompliserte sed-kommandoen? Fordi kodane i utgangspunktet er
-#       skilde med mellomrom i staden for med tabulatorar. Dette ville ikkje vore
-#       noko problem om alle oppføringar besto av eitt ord, då «column» som
-#       standard handterer mellomrom og tabulatorar likt, men ordbanken har
-#       oppføringar som «på kryss og tvers», og då ville alle orda få kvar si
-#       kolonne (bruk «på» som oppslagsord for å sjå oppføringa).
-#  sed: Fjern kodar (på forma <kode1>) som inneheld tal (interne/uforståelige kodar).
-#  sed: Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
-#  sed: Fjern talkoden på starten av linja.
-#  grep: Filtrer oppføringar etter dei opptil seks kriteria.
-#  grep: Filtrer oppføringar etter dei opptil seks kriteria.
-#  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»),
-#        og så etter ordklasse (på ein lur måte).
-#  sed: Gjer om to etterfølgjande «klammeform»-kodar til éin.
-#  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
-#  sed: Legg eventuelt til klammeparentes rundt klammeformene.
+# Sjølve utveljinga. Bruk «look» om det finst, og «grep» elles.
 if [ $LOOK_FINST -eq 0 ]
 then
+# Tillat både tabulatorteikn og mellomrom som ordskiljar;
+# derfor to oppslag for «look»-kommandoen». Nyttig ved
+# uttrykk med fleire ord, som «på kryss og tvers»
+# (oppslagsordet «på»).
   oppslag="$(LC_ALL=C $LOOK_PROG "$ord " $ordbok)
 $(LC_ALL=C $LOOK_PROG "$ord	" $ordbok)"
 else
+# Men «awk» tolkar som standard både tabulator og mellomrom
+# som feltskiljeteikn, så her treng me berre eitt oppslag.
   oppslag="$(awk '{ if ( $1 == '\"$ord\"') {print $0}}' $ordbok)"
 fi
+
+# Forklaring på kommandoane nedanfor:
+#  grep: Filtrer eventuelt vekk klammeformer.
+#  grep: Filtrer oppføringar etter dei opptil seks kriteria.
+#  grep: Filtrer oppføringar etter dei opptil seks kriteria.
+#  sed:  Legg til 0 på starten av linjer med klammeformer, og
+#        1 på dei utan. Vert brukt til å sortera klammeformene
+#        til toppen (innanfor kvart oppslagsord).
+#  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
+#        og ved regulære uttrykk), så etter om det er klammeform
+#        eller ikkje, og til slutt etter ordklassar (på ein lur måte).
+#  cut:  Fjern klammeformmarkøren 0 eller 1 på starten av linjene.
+#  sed:  Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
+#  sed:  Gjer om to etterfølgjande «klammeform»-kodar til éin.
+#  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
+#  sed:  Legg eventuelt til klammeparentes rundt klammeformene.
 resultat=$(echo "$oppslag" \
 | grep -v "$klammer" \
 | grep "\W<\?$2" | grep "\W<\?$3" | grep "\W<\?$4" \
 | grep "\W<\?$5" | grep "\W<\?$6" | grep "\W<\?$7" \
-| sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
+| sed -e "/$klammekode/s/^/0	/" -e "/$klammekode/!s/^/1	/" \
+| sort -k2,2 -k1,1 -k4,4 -k5,5 -k7,7 -k8,8 -k9,9 -k6,6 -s "-t	" \
+| cut -f2- \
 | sed 's/	klammeform	klammeform\b/	klammeform/' \
 | uniq \
 | sed '/.*	.*	.*klammeform/s/^\([^	]\+	\)\([^	]\+\)/\1'"$partekst"'/g')
-
-klresultat=$(echo "$resultat" | grep "$klammekode")     # Vis klammeformene først …
-iklresultat=$(echo "$resultat" | grep -v "$klammekode") # … og so resten.
-resultat=$(echo "$klresultat"; echo "$iklresultat")
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
@@ -309,7 +308,7 @@ html=$(echo "$html" | sed \
 s/<tr class="\([^"]\+\)"/<tr class="klamme \1"/;
 s/<tr>/<tr class="klamme">/;}')
 
-# HTML-koden før og etter tabellen..
+# HTML-koden før og etter tabellen.
 html=$(
 echo \
 '<?xml version="1.0" encoding="UTF-8"?>
