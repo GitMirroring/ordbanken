@@ -141,7 +141,7 @@ Ord der første bokstav er «k», neste er «r»
 eller «u», tredje siste er «o» og siste er «d»:
   ./ordbanken -r ^k[ru]...o.d$
 
-Bokmålsord med minst 5 etterfølgjande vokalar
+Bokmålsord med minst 5 etterfølgjande vokalar:
   ordbanken -snb -r [aeiouyæøå]{5}
 
 
