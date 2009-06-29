@@ -278,7 +278,7 @@ ordbok=$mappe/fullform_$isprak.dat
 # tregare enn «look», som me kan bruka elles.
 if [ $regular = 1 ]
 then
-  oppslag="$(awk --posix '{ if ( $1 ~ '/$ord/') {print $0}}' $ordbok)"
+  oppslag="$(awk -W posix '{ if ( $1 ~ '/$ord/') {print $0}}' $ordbok)"
 elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
                            # bruk «look» om det finst, og «awk» elles.
 then
