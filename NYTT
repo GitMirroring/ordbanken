@@ -28,6 +28,10 @@ Versjon XXXX-YY-ZZ
 – Lagt til støtte for regulære uttrykk. Sjå eksempelteksten
   for mange fine eksempel.
 
+– Lagt til støtte for jokerteikna brukte i Nynorskordboka
+  og Bokmålsordboka på nett («%» og «_»), basert på kode frå
+  Kristoffer Egil Bonarjee <kristoffer.egil@bonarjee.in>.
+
 
 Versjon 2009-06-07
 ──────────────────

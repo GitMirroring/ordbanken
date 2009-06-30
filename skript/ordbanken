@@ -122,13 +122,26 @@ Lagra resultatet som HTML i fila «annan.html»:
   ordbanken --html annan > annan.html
 
 
+Me kan òg bruka jokerteikn viss me berre kjenner
+til delar av ordet (for eksempel ved kryssordløysing).
+Jokerteikna er dei same som for Nynorskordboka og
+Bokmålsordboka på nett, «%» for null eller fleire
+vilkårlege bokstavar, og «_» for éin vilkårleg
+bokstav. Her er eit enkelt eksempel, som blant
+anna finn ordet «kryssord»:
+
+Vis alle (grunn)orda som startar på «kr», etterfølgd
+av éin vilkårleg bokstav, så bokstavane «ss», så
+eventuelt nokre vilkårlege bokstavar, og til slutt
+ein «d»:
+  ordbanken kr_ss%d
+
 Programmet støttar òg regulære uttrykk, med
 kommandolinjevala «--regulært-uttrykk»/«-r».
-Slik uttrykk er veldig kraftige, men gjer òg
-søket mykje tregare. Her er nokre eksempel
-på bruk:
+Desse er mykje kraftigare enn enkle jokerteikn,
+men kan vera noko vanskelegare å læra seg.
 
-Orda «hei», «heim» og «heit»:
+Orda «hei», «heim» og «heit» (men ikkje «heis»):
   ordbanken --regulært-uttrykk "^hei[mt]?$"
 
 Ord som startar på «dr» og sluttar på «ev»:
@@ -271,6 +284,27 @@ esac
 
 # Ordbankfilene ligg i SVN.
 ordbok=$mappe/fullform_$isprak.dat
+
+
+# Støtte for jokerteikn.
+# Skriv feilmelding viss det er brukt feil jokerteikn.
+if [ $regular = 0 ] && (echo "$ord" | grep -q '[*?]')
+then
+  echo "Du har brukt feil jokerteikn. Bruk:"
+  echo "  % for null eller fleire vilkårlege teikn."
+  echo "  _ for eitt vilkårleg teikn."
+  exit 1
+fi
+
+# Skriv om eventuelle uttrykk med jokerteikn til eit regulært uttrykk.
+if [ $regular = 0 ]
+then
+  if (echo "$ord" | grep -q '[%_]')
+  then
+    ord="^$(echo "$ord" | sed -e 's/%/.*/g' -e 's/_/./g')$" # Byt ut «%» og «_» med høvesvis «.*» og «.».
+    regular=1                                               # Tolk så uttrykket som eit regulært uttrykk.
+  fi
+fi
 
 # Sjølve utveljinga.
 #
