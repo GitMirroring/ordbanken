@@ -32,6 +32,11 @@ Versjon XXXX-YY-ZZ
   og Bokmålsordboka på nett («%» og «_»), basert på kode frå
   Kristoffer Egil Bonarjee <kristoffer.egil@bonarjee.in>.
 
+– Ikkje fargelegg kodane viss utdata vert send i eit røyr
+  (for eksempel til programmet «less»), men mindre fargelegging
+  er eksplisitt slått på. Basert på kode frå  Kristoffer Egil
+  Bonarjee <kristoffer.egil@bonarjee.in>.
+
 
 Versjon 2009-06-07
 ──────────────────

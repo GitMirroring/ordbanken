@@ -20,11 +20,13 @@
 
 # Nokre nødvendige variablar, samt standardverdiar.
 mappe="/usr/local/share/ordbanken"
-fargekod=1  # Fargelegg resultatet.
-klammer=1   # Vis òg klammeformer.
-parentes=1  # Legg klammeparentes rundt klammeformene.
-html=0      # Vis tekst og ikkje HTML.
-regular=0   # Ikkje bruk regulære uttrykk.
+fargekod=1   # Fargelegg resultatet.
+fargetvang=0 # Men ikkje fargelegg dersom utdata går til eit
+             # røyr (med mindre brukaren tvingar det gjennom).
+klammer=1    # Vis òg klammeformer.
+parentes=1   # Legg klammeparentes rundt klammeformene.
+html=0       # Vis tekst og ikkje HTML.
+regular=0    # Ikkje bruk regulære uttrykk.
 
 sprak=$SPRAK_ORDBANKEN
 if [ -z "$sprak" ] # Nynorsk som standardspråk viss ikkje noko anna er valt.
@@ -233,7 +235,7 @@ while true; do
     -h | --hjelp )  bruk; exit 0 ;;
     -v | --versjon )  versjon; exit 0 ;;
     -e | --eksempel )  eksempel; exit 0 ;;
-    -f | --fargekod) fargekod=1;;
+    -f | --fargekod) fargekod=1; fargetvang=1 ;;
     -F | --ikkje-fargekod ) fargekod=0 ;;
     -k | --klammer ) klammer=1;;
     -K | --ikkje-klammer ) klammer=0 ;;
@@ -431,6 +433,17 @@ resultat=$(echo "$resultat" | column -t -s"	") # Formater som ein fin tabell.
 # Eventuell fargekoding. Igjen litt komplisert for å unngå
 # at for eksempel grunnordet «fem» (og tilhøyrande bøying)
 # skal markerast som hokjønn.
+
+# Sjekk om utdata vert send i eit røyr. Viss ja, berre vis
+# fargar viss det er eksplisitt bedt om det.
+if [ ! -t 1 ]
+then
+  if [ $fargetvang = 0 ]
+  then
+    fargekod=0;
+  fi
+fi
+
 if [ $fargekod = 1 ]
 then
 resultat=$(echo "$resultat" \
