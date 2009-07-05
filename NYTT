@@ -4,12 +4,21 @@ STØRRE ENDRINGAR I ORDBANKEN
 (Sjå SVN-loggen for fullstendig
 oversikt over alle endringane.)
 
-Versjon XXXX-YY-ZZ
+Versjon 2009-07-05
 ──────────────────
 
-– Legg til namneromdeklarasjon ved XHTML-generering, for å få
-  eit gyldig XHTML-dokument. Takk til Kristoffer Egil Bonarjee
-  <kristoffer.egil@bonarjee.in> for tips.
+– Lagt til støtte for regulære uttrykk. Sjå eksempelteksten
+  for mange fine eksempel.
+
+– Lagt til støtte for jokerteikna brukte i Nynorskordboka
+  og Bokmålsordboka på nett («%» og «_») ved å automatisk
+  gjera dei om til regulære uttrykk. Basert på kode frå
+  Kristoffer Egil Bonarjee <kristoffer.egil@bonarjee.in>.
+
+– Ikkje fargelegg kodane viss utdata vert send i eit røyr
+  (for eksempel til programmet «less»), men mindre fargelegging
+  er eksplisitt slått på. Basert på kode frå  Kristoffer Egil
+  Bonarjee <kristoffer.egil@bonarjee.in>.
 
 – Klammeformoppføringar vart ikkje plasserte på toppen viss
   vising av klammeteikna «[» og «]» var slått av (valet «-P»
@@ -21,21 +30,16 @@ Versjon XXXX-YY-ZZ
   at dei vert lagde på toppen *innanfor* kvart oppslagsord.
   Sidan programmet før berre kunne slå opp enkeltord, hadde
   dette i utgangspunktet berre ein effekt på uttrykk sette
-  saman av fleire ord, eksempelvis «i glømme». Ved oppslag
-  på «i», kjem «i glømme» no mellom «i gjære» og «i gløyma»,
-  i staden for på toppen av lista, som det gjorde før.
+  saman av fleire ord, som «i glømme». Ved oppslag på «i»,
+  kjem «i glømme» no mellom «i gjære» og «i gløyma»,  i
+  staden for på toppen av lista, som det gjorde før.
 
-– Lagt til støtte for regulære uttrykk. Sjå eksempelteksten
-  for mange fine eksempel.
+– Legg til namneromdeklarasjon ved XHTML-generering, for å få
+  eit gyldig XHTML-dokument. Takk til Kristoffer Egil Bonarjee
+  <kristoffer.egil@bonarjee.in> for tips.
 
-– Lagt til støtte for jokerteikna brukte i Nynorskordboka
-  og Bokmålsordboka på nett («%» og «_»), basert på kode frå
-  Kristoffer Egil Bonarjee <kristoffer.egil@bonarjee.in>.
-
-– Ikkje fargelegg kodane viss utdata vert send i eit røyr
-  (for eksempel til programmet «less»), men mindre fargelegging
-  er eksplisitt slått på. Basert på kode frå  Kristoffer Egil
-  Bonarjee <kristoffer.egil@bonarjee.in>.
+– Oppdatert fullformsordlistene til 2009-07-05-utgåva frå
+  Norsk ordbank.
 
 
 Versjon 2009-06-07
