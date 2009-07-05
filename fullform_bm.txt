@@ -3108,11 +3108,6 @@
 632	P	P-en	subst mask appell ent be normert	701	2
 632	P	P-er	subst mask appell fl ub normert	701	3
 632	P	P-ene	subst mask appell fl be normert	701	4
-633	PC	PC'en	subst mask appell ent be normert	000	0
-633	PC	PC-en	subst mask appell ent be normert	000	0
-633	PC	PC	subst mask appell ent ub normert	000	0
-633	PC	PC'ene	subst mask appell fl be normert	000	0
-633	PC	PC'er	subst mask appell fl ub normert	000	0
 633	PC	PC	subst mask appell ent ub normert	701	1
 633	PC	PC-en	subst mask appell ent be normert	701	2
 633	PC	PC-er	subst mask appell fl ub normert	701	3
@@ -3540,7 +3535,7 @@
 738	UFO	UFOen	subst mask appell ent be normert	700	2
 738	UFO	UFOer	subst mask appell fl ub normert	700	3
 738	UFO	UFOene	subst mask appell fl be normert	700	4
-739	V	V'en	subst mask appell ent be normert	000	0
+739	V	V'en	subst mask appell ent be unormert	000	0
 739	V	V	subst mask appell ent ub normert	701	1
 739	V	V-en	subst mask appell ent be normert	701	2
 739	V	V-er	subst mask appell fl ub normert	701	3
@@ -330241,7 +330236,7 @@
 42806	løyving	løyvinga	subst fem appell ent be normert	900	2
 42806	løyving	løyvinger	subst fem appell fl ub normert	900	3
 42806	løyving	løyvingene	subst fem appell fl be normert	900	4
-42807	m	m'en	subst mask appell ent be normert	000	0
+42807	m	m'en	subst mask appell ent be unormert	000	0
 42807	m	m	subst mask appell ent ub normert	701	1
 42807	m	m-en	subst mask appell ent be normert	701	2
 42807	m	m-er	subst mask appell fl ub normert	701	3
@@ -419789,7 +419784,7 @@
 54232	quo vadis	quo vadis	interj normert	694	0
 54233	quod erat demonstrandum	quod erat demonstrandum	interj normert	694	0
 54234	quodlibet	quodlibet	subst nøyt appell ubøy normert	890	0
-54235	r	r'en	subst mask appell ent be normert	000	0
+54235	r	r'en	subst mask appell ent be unormert	000	0
 54235	r	r	subst mask appell ent ub normert	701	1
 54235	r	r-en	subst mask appell ent be normert	701	2
 54235	r	r-er	subst mask appell fl ub normert	701	3

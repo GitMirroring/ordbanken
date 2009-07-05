@@ -7194,7 +7194,7 @@
 913	subst fem appell	på_ER utskyt_E_02 plur_0 bplur_--ENE	fullst	erter -	3	fl ub	erter
 913	subst fem appell	på_ER utskyt_E_02 plur_0 bplur_--ENE	fullst	erter -	4	fl bu	ertene
 914	subst fem appell	plur_0/ER bplur_A/ENE	fullst	slalåmski -	1	eint ub	
-914	subst fem appell	plur_0/ER bplur_A/ENE	fullst	slalåmski -	2	eint bu	a
+914	subst fem appell	plur_0/ER bplur_A/ENE	fullst	slalåmski -	2	eint bu	i
 914	subst fem appell	plur_0/ER bplur_A/ENE	fullst	slalåmski -	3	fl ub	
 914	subst fem appell	plur_0/ER bplur_A/ENE	fullst	slalåmski -	4	fl bu	i
 915	subst fem appell	plur_AR bplur_ANE	fullst	dys -	1	eint ub	
