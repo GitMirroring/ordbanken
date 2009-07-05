@@ -147,7 +147,7 @@ kommandolinjevala «--regulært-uttrykk»/«-r».
 Desse er mykje kraftigare enn enkle jokerteikn,
 men kan vera noko vanskelegare å læra seg.
 
-Orda «hei», «heim» og «heit» (men ikkje «heis»):
+Dei tre orda «hei», «heim» og «heit»:
   ordbanken --regulært-uttrykk "^hei[mt]?$"
 
 Ord som startar på «dr» og sluttar på «ev»:
@@ -158,7 +158,7 @@ Ord som sluttar på «rama», men ikkje på «drama:
 
 Ord der første bokstav er «k», neste er «r»
 eller «u», tredje siste er «o» og siste er «d»:
-  ./ordbanken -r ^k[ru]...o.d$
+  ordbanken -r ^k[ru]...o.d$
 
 Bokmålsord med minst 5 etterfølgjande vokalar:
   ordbanken -snb -r [aeiouyæøå]{5}
