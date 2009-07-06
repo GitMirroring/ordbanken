@@ -199,14 +199,15 @@ ordbanken --sprak n
 og bokstaven «n» vart lagd til.)
 
 $ ordbanken -[tab]
--e                --ikkje-fargekod  --parentes
---eksempel        --ikkje-klammer   -s
--F                --ikkje-parentes  -snb
--f                -K                -snn
---fargekod        -k                --sprak
--h                --klammer         --tekst
---hjelp           -P                -v
---html            -p                --versjon
+-e                  --ikkje-klammer     --regulært-uttrykk
+--eksempel          --ikkje-parentes    -s
+-F                  -K                  -snb
+-f                  -k                  -snn
+--fargekod          --klammer           --sprak
+-h                  -P                  --tekst
+--hjelp             -p                  -v
+--html              --parentes          --versjon
+--ikkje-fargekod    -r
 (Liste over alle moglege argument vart vist.)
 
 $ ordbanken --sprak nn ym[tab]
