@@ -133,6 +133,10 @@ Same som over, berre mindre å skriva:
 Lagra resultatet som HTML i fila «annan.html»:
   ordbanken --html annan > annan.html
 
+Viss oppføringa startar med ein bindestrek, må
+me bruka «--» for å skilja argument og oppslagsord:
+  ordbanken -f -- -aktig
+
 
 Me kan òg bruka jokerteikn viss me berre kjenner
 til delar av ordet (for eksempel ved kryssordløysing).
