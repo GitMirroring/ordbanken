@@ -45,6 +45,12 @@ adresse='Karl Ove Hufthammer <karl@huftis.org>'
 LOOK_PROG=$(command -v look)
 LOOK_FINST=$?
 
+# Tving awk og dei andre programma til å
+# bruka POSIX-modus (awk treng det for at
+# for eksempel søket «[aeiouyæøå]{5}»
+# skal verka):
+export POSIXLY_CORRECT=1
+
 # Vis informasjon om korleis skriptet skal brukast.
 bruk() {
 echo -e 'Bruk: ordbanken [VAL] grunnord [KRITERIUM1] [KRITERIUM2] ...
@@ -318,7 +324,7 @@ fi
 # tregare enn «look», som me kan bruka elles.
 if [ $regular = 1 ]
 then
-  oppslag="$(awk -W posix '{ if ( $1 ~ '/$ord/') {print $0}}' $ordbok)"
+  oppslag="$(awk '{ if ( $1 ~ '/$ord/') {print $0}}' $ordbok)"
 elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
                            # bruk «look» om det finst, og «awk» elles.
 then
