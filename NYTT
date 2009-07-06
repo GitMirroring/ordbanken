@@ -11,6 +11,13 @@ Versjon XXXX-YY-ZZ
   (dei brukte regulære uttrykk med «\?» og «\+» i staden
   for «\{0,1\}» og «\{1,\}»).
 
+– Oppslag på «ord» som startar med bindestrek (som «-aktig»)
+  verkar no, sjølv om «look» vert brukt. Før gav det ein
+  rar feilmelding med mindre «look» ikkje var installert,
+  eller ein brukte regulære uttrykk. Merk at ein må bruka
+  «--» for å skilja argument og operand (akkurat som med
+  alle andre POSIX-verktøy). Eksempel: ordbanken -- -aktig
+
 
 Versjon 2009-07-05
 ──────────────────
