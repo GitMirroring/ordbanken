@@ -4,6 +4,14 @@ STØRRE ENDRINGAR I ORDBANKEN
 (Sjå SVN-loggen for fullstendig
 oversikt over alle endringane.)
 
+Versjon XXXX-YY-ZZ
+──────────────────
+
+– Retta nokre kommandoar som ikkje var heilt POSIX-kompatible
+  (dei brukte regulære uttrykk med «\?» og «\+» i staden
+  for «\{0,1\}» og «\{1,\}»).
+
+
 Versjon 2009-07-05
 ──────────────────
 
