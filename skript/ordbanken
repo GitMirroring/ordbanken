@@ -332,8 +332,8 @@ then
 # derfor to oppslag for «look»-kommandoen». Nyttig ved
 # uttrykk med fleire ord, som «på kryss og tvers»
 # (oppslagsordet «på»).
-  oppslag="$(LC_ALL=C $LOOK_PROG "$ord " $ordbok)
-$(LC_ALL=C $LOOK_PROG "$ord	" $ordbok)"
+  oppslag="$(LC_ALL=C $LOOK_PROG -- "$ord " $ordbok)
+$(LC_ALL=C $LOOK_PROG -- "$ord	" $ordbok)"
 else
 # Men «awk» tolkar som standard både tabulator og mellomrom
 # som feltskiljeteikn, så her treng me berre eitt oppslag.
