@@ -171,7 +171,7 @@ eller «u», tredje siste er «o» og siste er «d»:
   ordbanken -r ^k[ru]...o.d$
 
 Bokmålsord med minst 5 etterfølgjande vokalar:
-  ordbanken -snb -r [aeiouyæøå]{5}
+  ordbanken -snb -r '[aeiouyæøå]{5}'
 
 
 Om ikkje anna er valt, vert nynorsk brukt som
