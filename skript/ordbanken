@@ -143,13 +143,12 @@ til delar av ordet (for eksempel ved kryssordløysing).
 Jokerteikna er dei same som for Nynorskordboka og
 Bokmålsordboka på nett, «%» for null eller fleire
 vilkårlege bokstavar, og «_» for éin vilkårleg
-bokstav. Her er eit enkelt eksempel, som blant
-anna finn ordet «kryssord»:
+bokstav.
 
 Vis alle (grunn)orda som startar på «kr», etterfølgd
 av éin vilkårleg bokstav, så bokstavane «ss», så
 eventuelt nokre vilkårlege bokstavar, og til slutt
-ein «d»:
+ein «d». Dette finn blant anna ordet «kryssord»:
   ordbanken kr_ss%d
 
 Programmet støttar òg regulære uttrykk, med
