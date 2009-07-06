@@ -162,7 +162,7 @@ Dei tre orda «hei», «heim» og «heit»:
 Ord som startar på «dr» og sluttar på «ev»:
   ordbanken -r "^dr.*ev$"
 
-Ord som sluttar på «rama», men ikkje på «drama:
+Ord som sluttar på «rama», men ikkje på «drama»:
   ordbanken -r [^d]rama$
 
 Ord der første bokstav er «k», neste er «r»
