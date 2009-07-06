@@ -45,7 +45,7 @@ INST_FILES=dataformat.txt fullform_bm.dat fullform_nn.dat gpl.txt opphavsrett.tx
 all: $(OPT_FILES) $(DICT_TO_OPT)
 
 # Klagjer ordlistefilene.
-fullform_%.dat : fullform_%.txt
+fullform_%.dat : fullform_%.txt skript/optimer
 	@echo
 	@echo "Klargjer ordlistefilene."
 	@echo
