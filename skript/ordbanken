@@ -426,8 +426,10 @@ echo \
 if [ -n "$resultat" ] # Ikkje legg til tabell om han er tom.
 then
 echo '  <table>'
-linjefiks='s/<td/\n      <td/g;s/<\/tr>/\n    <\/tr>/' # sed-kode for linjeskift.
-echo "$html" | sed "$linjefiks"                        # Oppføringane.
+
+echo "$html" | sed 's/<td/\
+      <td/g;s/<\/tr>/\
+      <\/tr>/' # Legg til linjeskift for fin formatering.
 echo '  </table>'
 fi
 echo \

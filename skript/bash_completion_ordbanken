@@ -106,7 +106,8 @@ $(LC_ALL=C $LOOK_PROG "$prev	" $fil)"
     echo "$oppslag" \
     | grep -v '^\*' \
     | cut -f3- -d"	" \
-    | sed 's/[<>]//g;s/	/\n/g' \
+    | sed 's/[<>]//g;s/	/\
+/g' \
     | sort \
     | uniq 
   fi
