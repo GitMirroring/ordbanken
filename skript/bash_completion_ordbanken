@@ -72,9 +72,9 @@ _ordbanken_hent_ord()
     LOOK_FINST=$?
     if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «grep» elles.
     then
-      LC_ALL=C $LOOK_PROG "$cur" $fil | cut -f1 | uniq
+      LC_ALL=C $LOOK_PROG -- "$cur" $fil | cut -f1 | uniq
     else
-      LC_ALL=C grep ^$cur $fil | cut -f1 | uniq
+      LC_ALL=C grep -- "^$cur" $fil | cut -f1 | uniq
     fi
   fi
 }
@@ -98,10 +98,9 @@ _ordbanken_hent_klassar()
   then
     if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «awk» elles.
     then
-      oppslag="$(LC_ALL=C $LOOK_PROG "$prev " $fil)
-$(LC_ALL=C $LOOK_PROG "$prev	" $fil)"
+      oppslag="$(LC_ALL=C $LOOK_PROG -- "$prev	" $fil)"
     else
-      oppslag="$(LC_ALL=C awk '{ if ( $1 == '\"$prev\"') {print $0}}' $fil)"
+      oppslag="$(LC_ALL=C awk -F'\t' '{ if ( $1 == '\""$prev"\"') {print $0}}' $fil)"
     fi
     echo "$oppslag" \
     | grep -v '^\*' \
@@ -116,34 +115,50 @@ $(LC_ALL=C $LOOK_PROG "$prev	" $fil)"
 # Hovudfunksjonen som autofullfører for oss.
 _ordbanken()
 {
-  local cur prev
+  local cur prev prevprev
 
   COMPREPLY=()
-  cur=${COMP_WORDS[COMP_CWORD]}
-  prev=${COMP_WORDS[COMP_CWORD-1]}
+  cur="${COMP_WORDS[COMP_CWORD]}"
+  prev="${COMP_WORDS[COMP_CWORD-1]}"
+
+  # Finn òg fram ordet før, om det finst.
+  if [ $COMP_CWORD -gt 1 ]
+  then
+    prevprev="${COMP_WORDS[COMP_CWORD-2]}"
+  fi
+
+  # Viss me er etter «--», er me på argumentsida
+  # og alle ord skal reknast som oppslagsord og
+  # ikkje som argument, sjølv om det startar med
+  # «-» (som «-aktig»). Returner derfor ordklassane
+  # til førre ord, altså ordet etter «--».
+  if [ "$prevprev" = "--" ]
+  then
+      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_klassar)" -- ) )
+  else # Elles kan me ha både argument og oppslagsord …
 
   # Tips om gyldige språkkodar eller ordkodar.
   while true; do
-    case $prev in
+    case "$prev" in
       --sprak | -s) # Tips om språkkodar.
-      COMPREPLY=( $( compgen -W 'nb nn' -- $cur ) )
+      COMPREPLY=( $( compgen -W 'nb nn' -- "$cur" ) )
       return 0
       ;;
       nn | nb ) break;; # Førre ord var ein språkkode.
       ordbanken) break;; # Me er berre på første ord.
       -*) break;; # Førre ord var eit val.
       *) # Førre ord var eit oppslagsord. Føreslå derfor ordkodar.
-      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_klassar)" -- $cur ) )
+      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_klassar)" -- ) )
       return 0;;
     esac
   done
 
   # Tips om gyldige argument som startar med «-».
-  if [[ "$cur" == -* ]]; then
-    COMPREPLY=( $( compgen -W '-s --sprak -snn -snb -e --eksempel -f --fargekod\
+  if [[ "$cur" == -* ]] && [ "$prev" != "--" ]; then
+    COMPREPLY=( $( compgen -W '--sprak -snn -snb -e --eksempel -f --fargekod\
     -F --ikkje-fargekod -k --klammer -K --ikkje-klammer -p\
     --parentes -P --ikkje-parentes -r --regulært-uttrykk --tekst --html -h --hjelp -v --versjon'\
-    -- $cur ) )
+    -- "$cur" ) )
   else
     # Sjå om brukaren alt har valt språk,
     # anten ved at han/ho har definert standardspråk …
@@ -153,7 +168,7 @@ _ordbanken()
     else # … eller ved å definera det på kommandolinja
       for (( i=0; i < ${#COMP_WORDS[@]}-1; i++ ))
       do
-        if [[ ${COMP_WORDS[i]} == @(--sprak|-s|-snn|-snb|--sprak=nn|--sprak=nb) ]]
+        if [[ "${COMP_WORDS[i]}" == @(--sprak|-s|-snn|-snb|--sprak=nn|--sprak=nb) ]]
         then
           local sprakvald="ja"
         fi
@@ -163,8 +178,9 @@ _ordbanken()
     then
       COMPREPLY="--sprak"
     else # … elles hent oversikt over ord som begynner med vald tekst.
-      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_ord)" -- $cur ) )
+      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_ord)" -- "$cur" ) )
     fi
+  fi
   fi
 }
 

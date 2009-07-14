@@ -222,7 +222,12 @@ appell      fl          m/f         pret        verb
 bu          imp         nøyt        st-form
 eint        inf         perf-part   subst
 (Liste over alle filtreringskriterium (ordklassar)
-ein kan bruka for nynorskordet «hoppe».)'
+ein kan bruka for nynorskordet «hoppe».)
+
+$ ordbanken -snn -- -aktig [tab]
+adj   eint  komp  nøyt  sup
+bu    fl    m/f   pos   ub
+(Det fungerer altså for suffiks òg.)'
 }
 
 # Hent kommandolinjevala.
