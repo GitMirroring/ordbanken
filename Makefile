@@ -68,7 +68,7 @@ install: all
 	  cp -f $$fil "$(DATA_PREFIX)$$fil" ; \
 	done
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
-	@echo 'skript/bash_completion_ordbanken -> ${DESTDIR}/etc/bash_completion.d/ordbanken'
+	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@chmod 755 ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo
