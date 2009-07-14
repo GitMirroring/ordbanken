@@ -17,7 +17,10 @@ Versjon XXXX-YY-ZZ
   eller ein brukte regulære uttrykk. Merk at ein må bruka
   «--» for å skilja argument og operand (akkurat som med
   alle andre POSIX-verktøy). Eksempel: ordbanken -- -aktig
-  Dette fungerer òg med autofullføring.
+
+  Autofullføring fungerer òg med slike «ord», både for auto-
+  fullføring av orda og tilhøyrande ordklassar. (Det hørest
+  enkelt ut, men det var langt frå trivielt å få til!)
 
 – Oppslag på eit grunnord som inngår som førsteord i uttrykk
   med fleire ord (typisk idiom) vil ikkje lenger gje desse
