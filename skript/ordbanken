@@ -111,10 +111,6 @@ Berre perfektum partisipp-former:
 Ordet «hoppe», men berre som substantiv:
   ordbanken hoppe subst
 
-Ordet «på», samt uttrykk (idiom) der førsteleddet
-er «på»:
-  ordbanken på
-
 Bøying av «å finnes» på bokmål:
   ordbanken --sprak=nb finnes
 
@@ -150,6 +146,10 @@ av éin vilkårleg bokstav, så bokstavane «ss», så
 eventuelt nokre vilkårlege bokstavar, og til slutt
 ein «d». Dette finn blant anna ordet «kryssord»:
   ordbanken kr_ss%d
+
+Ordet «på», samt uttrykk (idiom) der førsteleddet
+er «på»:
+  ordbanken 'på %'
 
 Programmet støttar òg regulære uttrykk, med
 kommandolinjevala «--regulært-uttrykk»/«-r».
@@ -328,7 +328,7 @@ fi
 # tregare enn «look», som me kan bruka elles.
 if [ $regular = 1 ]
 then
-  oppslag="$(awk '{ if ( $1 ~ '/$ord/') {print $0}}' $ordbok)"
+  oppslag="$(awk -F '\t' '{ if ( $1 ~ '/"$ord"/') {print $0}}' $ordbok)"
 elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
                            # bruk «look» om det finst, og «awk» elles.
 then
@@ -336,12 +336,11 @@ then
 # derfor to oppslag for «look»-kommandoen». Nyttig ved
 # uttrykk med fleire ord, som «på kryss og tvers»
 # (oppslagsordet «på»).
-  oppslag="$(LC_ALL=C $LOOK_PROG -- "$ord " $ordbok)
-$(LC_ALL=C $LOOK_PROG -- "$ord	" $ordbok)"
+  oppslag="$(LC_ALL=C $LOOK_PROG -- "$ord	" $ordbok)"
 else
 # Men «awk» tolkar som standard både tabulator og mellomrom
 # som feltskiljeteikn, så her treng me berre eitt oppslag.
-  oppslag="$(awk '{ if ( $1 == '\"$ord\"') {print $0}}' $ordbok)"
+  oppslag="$(awk -F '\t' '{ if ( $1 == '\""$ord"\"') {print $0}}' $ordbok)"
 fi
 
 # Forklaring på kommandoane nedanfor:

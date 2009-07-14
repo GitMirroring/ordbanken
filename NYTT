@@ -18,6 +18,19 @@ Versjon XXXX-YY-ZZ
   «--» for å skilja argument og operand (akkurat som med
   alle andre POSIX-verktøy). Eksempel: ordbanken -- -aktig
 
+– Oppslag på eit grunnord som inngår som førsteord i uttrykk
+  med fleire ord (typisk idiom) vil ikkje lenger gje desse
+  uttrykka som resultat. For eksempel vil «ordbanken i» berre
+  gje bøyinga av ordet «i», og ikkje uttrykka «i huttaheiti»
+  og «i så fall». Dette fører til fleire forbetringar. For det
+  første går søket raskare, for det andre går det an å
+  eksplisitt slå opp uttrykk med fleire ord, og for det tredje
+  går det an å å få ut oversikt over alle slike ord. Eksempel:
+
+  Oppslag på «i huttaheiti»: ordbanken 'i huttaheiti'
+  Oppslag på uttrykk som startar med «i»: ordbanken 'i %'
+  Oppslag på alle uttrykk med fleire ord: ordbanken -r ' '
+
 
 Versjon 2009-07-05
 ──────────────────
