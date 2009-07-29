@@ -103,3 +103,24 @@ Versjon 2009-06-07
 
 – La til oversikt over større endringar (denne fila!).
 
+
+Versjonane 2008-03-21 til 2009-04-22
+────────────────────────────────────
+
+Tidlegare versjonar av «ordbanken» var lagra i SVN-arkivet
+til Skulelinux, som held den aktuelle logginformasjonen.
+Fullformsordlistene har alltid lege under «i18n/ordbanken»:
+
+svn co svn://svn.skolelinux.org/skolelinux/trunk/i18n/ordbanken@63525
+svn log --verbose ordbanken
+
+Der låg òg skriptet frå 2009-01-11, men frå 2008-08-04 til 2009-01-10
+låg det under «i18n/skript», med namnet «ordbanken.sh»:
+
+svn co svn://svn.skolelinux.org/skolelinux/trunk/i18n/skript@63013
+svn log --verbose skript/ordbanken.sh
+
+Før dette (tilbake til 2008-03-21) eksisterte berre skriptet i
+meldingar på e-postlista «i18n-no@lister.ping.uio.no». Desse er
+arkiverte på blant anna Gmane:
+http://search.gmane.org/?query=ordbank*&group=gmane.comp.internationalization.norwegian&author=hufthammer&sort=revdate
