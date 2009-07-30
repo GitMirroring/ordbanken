@@ -149,7 +149,7 @@ ein «d». Dette finn blant anna ordet «kryssord»:
 
 Ordet «på», samt uttrykk (idiom) der førsteleddet
 er «på»:
-  ordbanken 'på %'
+  ordbanken '\''på %'\''
 
 Programmet støttar òg regulære uttrykk, med
 kommandolinjevala «--regulært-uttrykk»/«-r».

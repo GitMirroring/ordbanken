@@ -62,20 +62,34 @@ _ordbanken_hent_ord()
 
   # Mappa der ordbankfilene ligg.
   local ordbanken_mappe="/usr/local/share/ordbanken"
+  
+  # Oppslagsordet, der «ord» som "på tvers", 'på tvers'
+  # og på\ tvers er utvida/evaluert til «på tvers».
+  # Brukar «eval» til å få «kanonisk» form av ordet,
+  # der «'», «"», «\ » og liknande er tolka,
+  # men må triksa litt viss ordet ikkje inneheld
+  # eit avsluttane hermeteikn. (Det er sikkert ein
+  # lurare måte å gjera dette på.)
+  local oppslagsord=$(eval echo "$cur" 2>/dev/null || \
+                      eval echo "$cur'" 2>/dev/null || \
+                      eval echo "$cur\"" 2>/dev/null || "")
+  local forslag
 
   # Sjekk at ordlistefila finst (språkkoden er rett)
   # og at me ikkje søkjer gjennom heile (tom søkjetekst).
   fil="$ordbanken_mappe/fullform_$sprak.dat"
-  if [ -r "$fil" ] && [ -n "$cur" ]
+  if [ -r "$fil" ] && [ -n "$oppslagsord" ]
   then
     LOOK_PROG=$(command -v look) # Sjekk om programmet «look» finst.
     LOOK_FINST=$?
     if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «grep» elles.
     then
-      LC_ALL=C $LOOK_PROG -- "$cur" $fil | cut -f1 | uniq
+      forslag=$(LC_ALL=C $LOOK_PROG -- "$oppslagsord" $fil)
     else
-      LC_ALL=C grep -- "^$cur" $fil | cut -f1 | uniq
+      forslag=$(LC_ALL=C grep -- "^$oppslagsord" $fil)
     fi
+    echo "$forslag" | cut -f1 | uniq \
+    | sed -e "{" -e 's#\\#\\\\#g' -e "s#'#\\\'#g" -e 's#"#\\\"#g' -e "}"
   fi
 }
 
@@ -92,15 +106,21 @@ _ordbanken_hent_klassar()
   # Mappa der ordbankfilene ligg.
   local ordbanken_mappe="/usr/local/share/ordbanken"
 
+  # Oppslagsordet der «ord» som "på tvers", 'på tvers'
+  # og på\ tvers er utvida/evaluert til «på tvers».
+  local oppslagsord=$(eval echo "$prev" 2>/dev/null || 
+  eval echo "$prev'" 2>/dev/null ||
+  eval echo "$prev\"" 2>/dev/null || "")
+
   # Sjekk at ordlistefila finst (språkkoden er rett).
   fil="$ordbanken_mappe/fullform_$sprak.dat"
-  if [ -r "$fil" ] && [ -n "$prev" ]
+  if [ -r "$fil" ] && [ -n "$oppslagsord" ]
   then
     if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «awk» elles.
     then
-      oppslag="$(LC_ALL=C $LOOK_PROG -- "$prev	" $fil)"
+      oppslag="$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" $fil)"
     else
-      oppslag="$(LC_ALL=C awk -F'\t' '{ if ( $1 == '\""$prev"\"') {print $0}}' $fil)"
+      oppslag="$(LC_ALL=C awk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' $fil)"
     fi
     echo "$oppslag" \
     | grep -v '^\*' \
@@ -116,6 +136,9 @@ _ordbanken_hent_klassar()
 _ordbanken()
 {
   local cur prev prevprev
+
+  # Ikkje del på mellomrom, berre tabulator og linjeskift.
+  local IFS=$'\n'
 
   COMPREPLY=()
   cur="${COMP_WORDS[COMP_CWORD]}"
@@ -178,7 +201,35 @@ _ordbanken()
     then
       COMPREPLY="--sprak"
     else # … elles hent oversikt over ord som begynner med vald tekst.
-      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_ord)" -- "$cur" ) )
+      COMPREPLY=( $( compgen -W "$(_ordbanken_hent_ord)" -- ) )
+      # "cur" på slutten her er uødvendig, og fører til problem med
+      # hermeteikna ", ' og mellomrom.
+      # Løysing basert på http://stackoverflow.com/questions/1146098/properly-handling-spaces-and-quotes-in-bash-completion
+      local hermeteikn="'\''"
+      local i=0
+      for entry in ${COMPREPLY[*]}
+      do
+        if [[ "${cur:0:1}" == "'" ]]
+        then
+          # Starta med '. Skriv dei andre hermeteikna som '\''.
+          # [']bla'bla"bla\bla bla → [']bla'\''bla"bla\bla bla
+          COMPREPLY[$i]="${entry//\'/${hermeteikn}}"
+        elif [[ "${cur:0:1}" == "\"" ]]
+        then
+          # Starta med ". Skriv " som \" og \ som \\.
+          # ["]bla'bla"bla\bla bla → ["]bla'bla\"bla\\bla bla
+          entry="${entry//\\/\\\\}"
+          COMPREPLY[$i]="${entry//\"/\\\"}"
+        else
+          # Starta ikkje med hermeteikn. Skriv ", ' og \ som \", \' og \\.
+          # [ ]bla'bla"bla\bla bla → [ ]bla\'bla\"bla\\bla\ bla
+          entry="${entry//\\/\\\\}"
+          entry="${entry//\'/\'}"
+          entry="${entry//\"/\\\"}"
+          COMPREPLY[$i]="${entry// /\\ }"
+        fi
+        (( i++ ))
+      done
     fi
   fi
   fi

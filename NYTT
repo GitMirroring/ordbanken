@@ -31,9 +31,17 @@ Versjon XXXX-YY-ZZ
   eksplisitt slå opp uttrykk med fleire ord, og for det tredje
   går det an å å få ut oversikt over alle slike ord. Eksempel:
 
-  Oppslag på «i huttaheiti»: ordbanken 'i huttaheiti'
+  Oppslag på «i huttaheiti»: ordbanken "i huttaheiti"
   Oppslag på uttrykk som startar med «i»: ordbanken 'i %'
   Oppslag på alle uttrykk med fleire ord: ordbanken -r ' '
+
+  Autofullføring fungerer òg på slike uttrykk, anten
+  ved bruk av hermeteikna ", ' eller «verna» teikn. Eksempel
+  som finn uttrykket «rock and roll»:
+
+  ordbanken "rock a[tab]
+  ordbanken 'rock a[tab]
+  ordbanken rock\ a[tab]
 
 
 Versjon 2009-07-05
