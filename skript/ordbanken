@@ -322,8 +322,10 @@ if [ $regular = 0 ]
 then
   if (echo "$ord" | grep -q '[%_]')
   then
-    ord="^$(echo "$ord" | sed -e 's/%/.*/g' -e 's/_/./g')$" # Byt ut «%» og «_» med høvesvis «.*» og «.».
-    regular=1                                               # Tolk så uttrykket som eit regulært uttrykk.
+    ord="^$(echo "$ord" | sed -e 's/\./\\./g' \
+                              -e 's/%/.*/g' \
+                              -e 's/_/./g')$" # Byt ut «%», «_» og «.» med høvesvis «.*», «.» og «\.».
+    regular=1                                 # Tolk så uttrykket som eit regulært uttrykk.
   fi
 fi
 
