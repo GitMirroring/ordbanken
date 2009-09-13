@@ -68270,6 +68270,18 @@
 9288	botnhov	botnhoven	subst mask appell eint bu normert	700	2
 9288	botnhov	botnhovar	subst mask appell fl ub normert	700	3
 9288	botnhov	botnhovane	subst mask appell fl bu normert	700	4
+9288	botnhov	botnhov	subst mask appell eint ub klammeform	763	1
+9288	botnhov	botnhoven	subst mask appell eint bu klammeform	763	2
+9288	botnhov	botnhøver	subst mask appell fl ub klammeform	763	3
+9288	botnhov	botnhøvene	subst mask appell fl bu klammeform	763	4
+9288	botnhov	botnhov	subst fem appell eint ub klammeform	942	1
+9288	botnhov	botnhovi	subst fem appell eint bu klammeform	942	2
+9288	botnhov	botnhøver	subst fem appell fl ub klammeform	942	3
+9288	botnhov	botnhøvene	subst fem appell fl bu klammeform	942	4
+9288	botnhov	botnhov	subst fem appell eint ub klammeform	968	1
+9288	botnhov	botnhova	subst fem appell eint bu klammeform	968	2
+9288	botnhov	botnhøver	subst fem appell fl ub klammeform	968	3
+9288	botnhov	botnhøvene	subst fem appell fl bu klammeform	968	4
 9289	botnhøvd	botnhøvd	adj pos m/f ub eint normert	510	1
 9289	botnhøvd	botnhøvde	adj pos fl normert	510	2
 9289	botnhøvd	botnhøvde	adj pos bu eint normert	510	3
@@ -282252,6 +282264,18 @@
 36923	hestehov	hestehoven	subst mask appell eint bu normert	700	2
 36923	hestehov	hestehovar	subst mask appell fl ub normert	700	3
 36923	hestehov	hestehovane	subst mask appell fl bu normert	700	4
+36923	hestehov	hestehov	subst mask appell eint ub klammeform	763	1
+36923	hestehov	hestehoven	subst mask appell eint bu klammeform	763	2
+36923	hestehov	hestehøver	subst mask appell fl ub klammeform	763	3
+36923	hestehov	hestehøvene	subst mask appell fl bu klammeform	763	4
+36923	hestehov	hestehov	subst fem appell eint ub klammeform	942	1
+36923	hestehov	hestehovi	subst fem appell eint bu klammeform	942	2
+36923	hestehov	hestehøver	subst fem appell fl ub klammeform	942	3
+36923	hestehov	hestehøvene	subst fem appell fl bu klammeform	942	4
+36923	hestehov	hestehov	subst fem appell eint ub klammeform	968	1
+36923	hestehov	hestehova	subst fem appell eint bu klammeform	968	2
+36923	hestehov	hestehøver	subst fem appell fl ub klammeform	968	3
+36923	hestehov	hestehøvene	subst fem appell fl bu klammeform	968	4
 36924	hestehovud	hestehovud	subst nøyt appell eint ub normert	800	1
 36924	hestehovud	hestehovudet	subst nøyt appell eint bu normert	800	2
 36924	hestehovud	hestehovud	subst nøyt appell fl ub normert	800	3
@@ -329488,18 +329512,18 @@
 43291	jol	jolen	subst mask appell eint bu normert	700	2
 43291	jol	jolar	subst mask appell fl ub normert	700	3
 43291	jol	jolane	subst mask appell fl bu normert	700	4
-43292	jol	jol	subst fem appell eint ub normert	900	1
-43292	jol	jola	subst fem appell eint bu normert	900	2
-43292	jol	joler	subst fem appell fl ub normert	900	3
-43292	jol	jolene	subst fem appell fl bu normert	900	4
+43292	jol	jol	subst fem appell eint ub klammeform	900	1
+43292	jol	jola	subst fem appell eint bu klammeform	900	2
+43292	jol	joler	subst fem appell fl ub klammeform	900	3
+43292	jol	jolene	subst fem appell fl bu klammeform	900	4
 43292	jol	jol	subst fem appell eint ub klammeform	911	1
 43292	jol	joli	subst fem appell eint bu klammeform	911	2
 43292	jol	joler	subst fem appell fl ub klammeform	911	3
 43292	jol	jolene	subst fem appell fl bu klammeform	911	4
-43293	jolaftan	jolaftan	subst mask appell eint ub normert	722	1
-43293	jolaftan	jolaftanen	subst mask appell eint bu normert	722	2
-43293	jolaftan	jolaftnar	subst mask appell fl ub normert	722	3
-43293	jolaftan	jolaftnane	subst mask appell fl bu normert	722	4
+43293	jolaftan	jolaftan	subst mask appell eint ub klammeform	722	1
+43293	jolaftan	jolaftanen	subst mask appell eint bu klammeform	722	2
+43293	jolaftan	jolaftnar	subst mask appell fl ub klammeform	722	3
+43293	jolaftan	jolaftnane	subst mask appell fl bu klammeform	722	4
 43294	joleftan	joleftan	subst mask appell eint ub normert	722	1
 43294	joleftan	joleftanen	subst mask appell eint bu normert	722	2
 43294	joleftan	joleftnar	subst mask appell fl ub normert	722	3
@@ -911127,30 +911151,30 @@
 125798	skakkjørd	skakkjørde	adj pos fl normert	609	2
 125798	skakkjørd	skakkjørde	adj pos bu eint normert	609	3
 125798	skakkjørd	skakkjørt	adj pos nøyt ub eint normert	609	4
-125801	synleggjøre	synleggjøre	verb inf normert	131	1
-125801	synleggjøre	synleggjøra	verb inf normert	131	2
-125801	synleggjøre	synleggjør	verb pres normert	131	3
-125801	synleggjøre	synleggjørast	verb inf pres st-form normert	131	5
-125801	synleggjøre	synleggjorde	verb pret normert	131	6
-125801	synleggjøre	synleggjort	verb perf-part normert	131	7
-125801	synleggjøre	synleggjort	adj <perf-part> nøyt ub eint normert	131	8
-125801	synleggjøre	synleggjord	adj <perf-part> m/f ub eint normert	131	9
-125801	synleggjøre	synleggjorde	adj <perf-part> bu eint normert	131	11
-125801	synleggjøre	synleggjorde	adj <perf-part> fl normert	131	12
-125801	synleggjøre	synleggjørande	adj <pres-part> normert	131	13
-125801	synleggjøre	synleggjør	verb imp normert	131	14
-125802	synliggjøre	synliggjøre	verb inf normert	131	1
-125802	synliggjøre	synliggjøra	verb inf normert	131	2
-125802	synliggjøre	synliggjør	verb pres normert	131	3
-125802	synliggjøre	synliggjørast	verb inf pres st-form normert	131	5
-125802	synliggjøre	synliggjorde	verb pret normert	131	6
-125802	synliggjøre	synliggjort	verb perf-part normert	131	7
-125802	synliggjøre	synliggjort	adj <perf-part> nøyt ub eint normert	131	8
-125802	synliggjøre	synliggjord	adj <perf-part> m/f ub eint normert	131	9
-125802	synliggjøre	synliggjorde	adj <perf-part> bu eint normert	131	11
-125802	synliggjøre	synliggjorde	adj <perf-part> fl normert	131	12
-125802	synliggjøre	synliggjørande	adj <pres-part> normert	131	13
-125802	synliggjøre	synliggjør	verb imp normert	131	14
+125801	synleggjøre	synleggjøre	verb inf klammeform	131	1
+125801	synleggjøre	synleggjøra	verb inf klammeform	131	2
+125801	synleggjøre	synleggjør	verb pres klammeform	131	3
+125801	synleggjøre	synleggjørast	verb inf pres st-form klammeform	131	5
+125801	synleggjøre	synleggjorde	verb pret klammeform	131	6
+125801	synleggjøre	synleggjort	verb perf-part klammeform	131	7
+125801	synleggjøre	synleggjort	adj <perf-part> nøyt ub eint klammeform	131	8
+125801	synleggjøre	synleggjord	adj <perf-part> m/f ub eint klammeform	131	9
+125801	synleggjøre	synleggjorde	adj <perf-part> bu eint klammeform	131	11
+125801	synleggjøre	synleggjorde	adj <perf-part> fl klammeform	131	12
+125801	synleggjøre	synleggjørande	adj <pres-part> klammeform	131	13
+125801	synleggjøre	synleggjør	verb imp klammeform	131	14
+125802	synliggjøre	synliggjøre	verb inf klammeform	131	1
+125802	synliggjøre	synliggjøra	verb inf klammeform	131	2
+125802	synliggjøre	synliggjør	verb pres klammeform	131	3
+125802	synliggjøre	synliggjørast	verb inf pres st-form klammeform	131	5
+125802	synliggjøre	synliggjorde	verb pret klammeform	131	6
+125802	synliggjøre	synliggjort	verb perf-part klammeform	131	7
+125802	synliggjøre	synliggjort	adj <perf-part> nøyt ub eint klammeform	131	8
+125802	synliggjøre	synliggjord	adj <perf-part> m/f ub eint klammeform	131	9
+125802	synliggjøre	synliggjorde	adj <perf-part> bu eint klammeform	131	11
+125802	synliggjøre	synliggjorde	adj <perf-part> fl klammeform	131	12
+125802	synliggjøre	synliggjørande	adj <pres-part> klammeform	131	13
+125802	synliggjøre	synliggjør	verb imp klammeform	131	14
 125803	malìsiøs	malìsiøs	adj pos m/f ub eint normert	500	1
 125803	malìsiøs	malìsiøse	adj pos fl normert	500	2
 125803	malìsiøs	malìsiøse	adj pos bu eint normert	500	3
@@ -911158,13 +911182,13 @@
 125803	malìsiøs	malìsiøsare	adj komp normert	500	5
 125803	malìsiøs	malìsiøsast	adj sup ub normert	500	6
 125803	malìsiøs	malìsiøsaste	adj sup bu normert	500	7
-125804	sigrøn	sigrøn	adj pos m/f ub eint normert	500	1
-125804	sigrøn	sigrøne	adj pos fl normert	500	2
-125804	sigrøn	sigrøne	adj pos bu eint normert	500	3
-125804	sigrøn	sigrønt	adj pos nøyt ub eint normert	500	4
-125804	sigrøn	sigrønare	adj komp normert	500	5
-125804	sigrøn	sigrønast	adj sup ub normert	500	6
-125804	sigrøn	sigrønaste	adj sup bu normert	500	7
+125804	sigrinegrøn	sigrinegrøn	adj pos m/f ub eint normert	500	1
+125804	sigrinegrøn	sigrinegrøne	adj pos fl normert	500	2
+125804	sigrinegrøn	sigrinegrøne	adj pos bu eint normert	500	3
+125804	sigrinegrøn	sigrinegrønt	adj pos nøyt ub eint normert	500	4
+125804	sigrinegrøn	sigrinegrønare	adj komp normert	500	5
+125804	sigrinegrøn	sigrinegrønast	adj sup ub normert	500	6
+125804	sigrinegrøn	sigrinegrønaste	adj sup bu normert	500	7
 125805	tonedøv	tonedøv	adj pos m/f ub eint normert	500	1
 125805	tonedøv	tonedøve	adj pos fl normert	500	2
 125805	tonedøv	tonedøve	adj pos bu eint normert	500	3
@@ -911172,13 +911196,13 @@
 125805	tonedøv	tonedøvare	adj komp normert	500	5
 125805	tonedøv	tonedøvast	adj sup ub normert	500	6
 125805	tonedøv	tonedøvaste	adj sup bu normert	500	7
-125806	Ovrik	Ovrik	adj pos m/f ub eint normert	500	1
-125806	Ovrik	Ovrike	adj pos fl normert	500	2
-125806	Ovrik	Ovrike	adj pos bu eint normert	500	3
-125806	Ovrik	Ovrikt	adj pos nøyt ub eint normert	500	4
-125806	Ovrik	Ovrikare	adj komp normert	500	5
-125806	Ovrik	Ovrikast	adj sup ub normert	500	6
-125806	Ovrik	Ovrikaste	adj sup bu normert	500	7
+125806	ovrik	ovrik	adj pos m/f ub eint normert	500	1
+125806	ovrik	ovrike	adj pos fl normert	500	2
+125806	ovrik	ovrike	adj pos bu eint normert	500	3
+125806	ovrik	ovrikt	adj pos nøyt ub eint normert	500	4
+125806	ovrik	ovrikare	adj komp normert	500	5
+125806	ovrik	ovrikast	adj sup ub normert	500	6
+125806	ovrik	ovrikaste	adj sup bu normert	500	7
 125807	upop	upop	adj pos m/f ub eint normert	500	1
 125807	upop	upope	adj pos fl normert	500	2
 125807	upop	upope	adj pos bu eint normert	500	3
@@ -911193,41 +911217,41 @@
 125808	utlærd	utlærdare	adj komp normert	510	5
 125808	utlærd	utlærdast	adj sup ub normert	510	6
 125808	utlærd	utlærdaste	adj sup bu normert	510	7
-125809	daudmyldt	daudmyldt	adj pos m/f ub eint normert	510	1
-125809	daudmyldt	daudmyldte	adj pos fl normert	510	2
-125809	daudmyldt	daudmyldte	adj pos bu eint normert	510	3
-125809	daudmyldt	daudmyldt	adj pos nøyt ub eint normert	510	4
-125809	daudmyldt	daudmyldtare	adj komp normert	510	5
-125809	daudmyldt	daudmyldtast	adj sup ub normert	510	6
-125809	daudmyldt	daudmyldtaste	adj sup bu normert	510	7
-125810	eingjengt	eingjengt	adj pos m/f ub eint normert	510	1
-125810	eingjengt	eingjengte	adj pos fl normert	510	2
-125810	eingjengt	eingjengte	adj pos bu eint normert	510	3
-125810	eingjengt	eingjengt	adj pos nøyt ub eint normert	510	4
-125810	eingjengt	eingjengtare	adj komp normert	510	5
-125810	eingjengt	eingjengtast	adj sup ub normert	510	6
-125810	eingjengt	eingjengtaste	adj sup bu normert	510	7
-125811	ugjenkallelig	ugjenkallelig	adj pos m/f ub eint normert	510	1
-125811	ugjenkallelig	ugjenkallelige	adj pos fl normert	510	2
-125811	ugjenkallelig	ugjenkallelige	adj pos bu eint normert	510	3
-125811	ugjenkallelig	ugjenkallelig	adj pos nøyt ub eint normert	510	4
-125811	ugjenkallelig	ugjenkalleligare	adj komp normert	510	5
-125811	ugjenkallelig	ugjenkalleligast	adj sup ub normert	510	6
-125811	ugjenkallelig	ugjenkalleligaste	adj sup bu normert	510	7
-125812	allmennspråklig	allmennspråklig	adj pos m/f ub eint normert	510	1
-125812	allmennspråklig	allmennspråklige	adj pos fl normert	510	2
-125812	allmennspråklig	allmennspråklige	adj pos bu eint normert	510	3
-125812	allmennspråklig	allmennspråklig	adj pos nøyt ub eint normert	510	4
-125812	allmennspråklig	allmennspråkligare	adj komp normert	510	5
-125812	allmennspråklig	allmennspråkligast	adj sup ub normert	510	6
-125812	allmennspråklig	allmennspråkligaste	adj sup bu normert	510	7
-125813	antakelig	antakelig	adj pos m/f ub eint normert	510	1
-125813	antakelig	antakelige	adj pos fl normert	510	2
-125813	antakelig	antakelige	adj pos bu eint normert	510	3
-125813	antakelig	antakelig	adj pos nøyt ub eint normert	510	4
-125813	antakelig	antakeligare	adj komp normert	510	5
-125813	antakelig	antakeligast	adj sup ub normert	510	6
-125813	antakelig	antakeligaste	adj sup bu normert	510	7
+125809	daudmyldt	daudmyldt	adj pos m/f ub eint klammeform	510	1
+125809	daudmyldt	daudmyldte	adj pos fl klammeform	510	2
+125809	daudmyldt	daudmyldte	adj pos bu eint klammeform	510	3
+125809	daudmyldt	daudmyldt	adj pos nøyt ub eint klammeform	510	4
+125809	daudmyldt	daudmyldtare	adj komp klammeform	510	5
+125809	daudmyldt	daudmyldtast	adj sup ub klammeform	510	6
+125809	daudmyldt	daudmyldtaste	adj sup bu klammeform	510	7
+125810	eingjengt	eingjengt	adj pos m/f ub eint klammeform	510	1
+125810	eingjengt	eingjengte	adj pos fl klammeform	510	2
+125810	eingjengt	eingjengte	adj pos bu eint klammeform	510	3
+125810	eingjengt	eingjengt	adj pos nøyt ub eint klammeform	510	4
+125810	eingjengt	eingjengtare	adj komp klammeform	510	5
+125810	eingjengt	eingjengtast	adj sup ub klammeform	510	6
+125810	eingjengt	eingjengtaste	adj sup bu klammeform	510	7
+125811	ugjenkallelig	ugjenkallelig	adj pos m/f ub eint klammeform	510	1
+125811	ugjenkallelig	ugjenkallelige	adj pos fl klammeform	510	2
+125811	ugjenkallelig	ugjenkallelige	adj pos bu eint klammeform	510	3
+125811	ugjenkallelig	ugjenkallelig	adj pos nøyt ub eint klammeform	510	4
+125811	ugjenkallelig	ugjenkalleligare	adj komp klammeform	510	5
+125811	ugjenkallelig	ugjenkalleligast	adj sup ub klammeform	510	6
+125811	ugjenkallelig	ugjenkalleligaste	adj sup bu klammeform	510	7
+125812	allmennspråklig	allmennspråklig	adj pos m/f ub eint klammeform	510	1
+125812	allmennspråklig	allmennspråklige	adj pos fl klammeform	510	2
+125812	allmennspråklig	allmennspråklige	adj pos bu eint klammeform	510	3
+125812	allmennspråklig	allmennspråklig	adj pos nøyt ub eint klammeform	510	4
+125812	allmennspråklig	allmennspråkligare	adj komp klammeform	510	5
+125812	allmennspråklig	allmennspråkligast	adj sup ub klammeform	510	6
+125812	allmennspråklig	allmennspråkligaste	adj sup bu klammeform	510	7
+125813	antakelig	antakelig	adj pos m/f ub eint klammeform	510	1
+125813	antakelig	antakelige	adj pos fl klammeform	510	2
+125813	antakelig	antakelige	adj pos bu eint klammeform	510	3
+125813	antakelig	antakelig	adj pos nøyt ub eint klammeform	510	4
+125813	antakelig	antakeligare	adj komp klammeform	510	5
+125813	antakelig	antakeligast	adj sup ub klammeform	510	6
+125813	antakelig	antakeligaste	adj sup bu klammeform	510	7
 125814	apokalyptisk	apokalyptisk	adj pos m/f ub eint normert	510	1
 125814	apokalyptisk	apokalyptiske	adj pos fl normert	510	2
 125814	apokalyptisk	apokalyptiske	adj pos bu eint normert	510	3
@@ -911235,41 +911259,41 @@
 125814	apokalyptisk	apokalyptiskare	adj komp normert	510	5
 125814	apokalyptisk	apokalyptiskast	adj sup ub normert	510	6
 125814	apokalyptisk	apokalyptiskaste	adj sup bu normert	510	7
-125815	bedrøvelig	bedrøvelig	adj pos m/f ub eint normert	510	1
-125815	bedrøvelig	bedrøvelige	adj pos fl normert	510	2
-125815	bedrøvelig	bedrøvelige	adj pos bu eint normert	510	3
-125815	bedrøvelig	bedrøvelig	adj pos nøyt ub eint normert	510	4
-125815	bedrøvelig	bedrøveligare	adj komp normert	510	5
-125815	bedrøvelig	bedrøveligast	adj sup ub normert	510	6
-125815	bedrøvelig	bedrøveligaste	adj sup bu normert	510	7
-125816	beklagelig	beklagelig	adj pos m/f ub eint normert	510	1
-125816	beklagelig	beklagelige	adj pos fl normert	510	2
-125816	beklagelig	beklagelige	adj pos bu eint normert	510	3
-125816	beklagelig	beklagelig	adj pos nøyt ub eint normert	510	4
-125816	beklagelig	beklageligare	adj komp normert	510	5
-125816	beklagelig	beklageligast	adj sup ub normert	510	6
-125816	beklagelig	beklageligaste	adj sup bu normert	510	7
-125817	berelig	berelig	adj pos m/f ub eint normert	510	1
-125817	berelig	berelige	adj pos fl normert	510	2
-125817	berelig	berelige	adj pos bu eint normert	510	3
-125817	berelig	berelig	adj pos nøyt ub eint normert	510	4
-125817	berelig	bereligare	adj komp normert	510	5
-125817	berelig	bereligast	adj sup ub normert	510	6
-125817	berelig	bereligaste	adj sup bu normert	510	7
-125818	betraktelig	betraktelig	adj pos m/f ub eint normert	510	1
-125818	betraktelig	betraktelige	adj pos fl normert	510	2
-125818	betraktelig	betraktelige	adj pos bu eint normert	510	3
-125818	betraktelig	betraktelig	adj pos nøyt ub eint normert	510	4
-125818	betraktelig	betrakteligare	adj komp normert	510	5
-125818	betraktelig	betrakteligast	adj sup ub normert	510	6
-125818	betraktelig	betrakteligaste	adj sup bu normert	510	7
-125819	betydelig	betydelig	adj pos m/f ub eint normert	510	1
-125819	betydelig	betydelige	adj pos fl normert	510	2
-125819	betydelig	betydelige	adj pos bu eint normert	510	3
-125819	betydelig	betydelig	adj pos nøyt ub eint normert	510	4
-125819	betydelig	betydeligare	adj komp normert	510	5
-125819	betydelig	betydeligast	adj sup ub normert	510	6
-125819	betydelig	betydeligaste	adj sup bu normert	510	7
+125815	bedrøvelig	bedrøvelig	adj pos m/f ub eint klammeform	510	1
+125815	bedrøvelig	bedrøvelige	adj pos fl klammeform	510	2
+125815	bedrøvelig	bedrøvelige	adj pos bu eint klammeform	510	3
+125815	bedrøvelig	bedrøvelig	adj pos nøyt ub eint klammeform	510	4
+125815	bedrøvelig	bedrøveligare	adj komp klammeform	510	5
+125815	bedrøvelig	bedrøveligast	adj sup ub klammeform	510	6
+125815	bedrøvelig	bedrøveligaste	adj sup bu klammeform	510	7
+125816	beklagelig	beklagelig	adj pos m/f ub eint klammeform	510	1
+125816	beklagelig	beklagelige	adj pos fl klammeform	510	2
+125816	beklagelig	beklagelige	adj pos bu eint klammeform	510	3
+125816	beklagelig	beklagelig	adj pos nøyt ub eint klammeform	510	4
+125816	beklagelig	beklageligare	adj komp klammeform	510	5
+125816	beklagelig	beklageligast	adj sup ub klammeform	510	6
+125816	beklagelig	beklageligaste	adj sup bu klammeform	510	7
+125817	berelig	berelig	adj pos m/f ub eint klammeform	510	1
+125817	berelig	berelige	adj pos fl klammeform	510	2
+125817	berelig	berelige	adj pos bu eint klammeform	510	3
+125817	berelig	berelig	adj pos nøyt ub eint klammeform	510	4
+125817	berelig	bereligare	adj komp klammeform	510	5
+125817	berelig	bereligast	adj sup ub klammeform	510	6
+125817	berelig	bereligaste	adj sup bu klammeform	510	7
+125818	betraktelig	betraktelig	adj pos m/f ub eint klammeform	510	1
+125818	betraktelig	betraktelige	adj pos fl klammeform	510	2
+125818	betraktelig	betraktelige	adj pos bu eint klammeform	510	3
+125818	betraktelig	betraktelig	adj pos nøyt ub eint klammeform	510	4
+125818	betraktelig	betrakteligare	adj komp klammeform	510	5
+125818	betraktelig	betrakteligast	adj sup ub klammeform	510	6
+125818	betraktelig	betrakteligaste	adj sup bu klammeform	510	7
+125819	betydelig	betydelig	adj pos m/f ub eint klammeform	510	1
+125819	betydelig	betydelige	adj pos fl klammeform	510	2
+125819	betydelig	betydelige	adj pos bu eint klammeform	510	3
+125819	betydelig	betydelig	adj pos nøyt ub eint klammeform	510	4
+125819	betydelig	betydeligare	adj komp klammeform	510	5
+125819	betydelig	betydeligast	adj sup ub klammeform	510	6
+125819	betydelig	betydeligaste	adj sup bu klammeform	510	7
 125820	blubbut	blubbut	adj pos m/f ub eint normert	510	1
 125820	blubbut	blubbute	adj pos fl normert	510	2
 125820	blubbut	blubbute	adj pos bu eint normert	510	3
@@ -911284,27 +911308,27 @@
 125821	brazzavillekongolesisk	brazzavillekongolesiskare	adj komp normert	510	5
 125821	brazzavillekongolesisk	brazzavillekongolesiskast	adj sup ub normert	510	6
 125821	brazzavillekongolesisk	brazzavillekongolesiskaste	adj sup bu normert	510	7
-125822	dødskjedelig	dødskjedelig	adj pos m/f ub eint normert	510	1
-125822	dødskjedelig	dødskjedelige	adj pos fl normert	510	2
-125822	dødskjedelig	dødskjedelige	adj pos bu eint normert	510	3
-125822	dødskjedelig	dødskjedelig	adj pos nøyt ub eint normert	510	4
-125822	dødskjedelig	dødskjedeligare	adj komp normert	510	5
-125822	dødskjedelig	dødskjedeligast	adj sup ub normert	510	6
-125822	dødskjedelig	dødskjedeligaste	adj sup bu normert	510	7
-125823	evinnelig	evinnelig	adj pos m/f ub eint normert	510	1
-125823	evinnelig	evinnelige	adj pos fl normert	510	2
-125823	evinnelig	evinnelige	adj pos bu eint normert	510	3
-125823	evinnelig	evinnelig	adj pos nøyt ub eint normert	510	4
-125823	evinnelig	evinneligare	adj komp normert	510	5
-125823	evinnelig	evinneligast	adj sup ub normert	510	6
-125823	evinnelig	evinneligaste	adj sup bu normert	510	7
-125824	fornøyelig	fornøyelig	adj pos m/f ub eint normert	510	1
-125824	fornøyelig	fornøyelige	adj pos fl normert	510	2
-125824	fornøyelig	fornøyelige	adj pos bu eint normert	510	3
-125824	fornøyelig	fornøyelig	adj pos nøyt ub eint normert	510	4
-125824	fornøyelig	fornøyeligare	adj komp normert	510	5
-125824	fornøyelig	fornøyeligast	adj sup ub normert	510	6
-125824	fornøyelig	fornøyeligaste	adj sup bu normert	510	7
+125822	dødskjedelig	dødskjedelig	adj pos m/f ub eint klammeform	510	1
+125822	dødskjedelig	dødskjedelige	adj pos fl klammeform	510	2
+125822	dødskjedelig	dødskjedelige	adj pos bu eint klammeform	510	3
+125822	dødskjedelig	dødskjedelig	adj pos nøyt ub eint klammeform	510	4
+125822	dødskjedelig	dødskjedeligare	adj komp klammeform	510	5
+125822	dødskjedelig	dødskjedeligast	adj sup ub klammeform	510	6
+125822	dødskjedelig	dødskjedeligaste	adj sup bu klammeform	510	7
+125823	evinnelig	evinnelig	adj pos m/f ub eint klammeform	510	1
+125823	evinnelig	evinnelige	adj pos fl klammeform	510	2
+125823	evinnelig	evinnelige	adj pos bu eint klammeform	510	3
+125823	evinnelig	evinnelig	adj pos nøyt ub eint klammeform	510	4
+125823	evinnelig	evinneligare	adj komp klammeform	510	5
+125823	evinnelig	evinneligast	adj sup ub klammeform	510	6
+125823	evinnelig	evinneligaste	adj sup bu klammeform	510	7
+125824	fornøyelig	fornøyelig	adj pos m/f ub eint klammeform	510	1
+125824	fornøyelig	fornøyelige	adj pos fl klammeform	510	2
+125824	fornøyelig	fornøyelige	adj pos bu eint klammeform	510	3
+125824	fornøyelig	fornøyelig	adj pos nøyt ub eint klammeform	510	4
+125824	fornøyelig	fornøyeligare	adj komp klammeform	510	5
+125824	fornøyelig	fornøyeligast	adj sup ub klammeform	510	6
+125824	fornøyelig	fornøyeligaste	adj sup bu klammeform	510	7
 125825	føreseieleg	føreseieleg	adj pos m/f ub eint normert	510	1
 125825	føreseieleg	føreseielege	adj pos fl normert	510	2
 125825	føreseieleg	føreseielege	adj pos bu eint normert	510	3
@@ -911312,20 +911336,20 @@
 125825	føreseieleg	føreseielegare	adj komp normert	510	5
 125825	føreseieleg	føreseielegast	adj sup ub normert	510	6
 125825	føreseieleg	føreseielegaste	adj sup bu normert	510	7
-125826	føreseielig	føreseielig	adj pos m/f ub eint normert	510	1
-125826	føreseielig	føreseielige	adj pos fl normert	510	2
-125826	føreseielig	føreseielige	adj pos bu eint normert	510	3
-125826	føreseielig	føreseielig	adj pos nøyt ub eint normert	510	4
-125826	føreseielig	føreseieligare	adj komp normert	510	5
-125826	føreseielig	føreseieligast	adj sup ub normert	510	6
-125826	føreseielig	føreseieligaste	adj sup bu normert	510	7
-125827	gebrekkelig	gebrekkelig	adj pos m/f ub eint normert	510	1
-125827	gebrekkelig	gebrekkelige	adj pos fl normert	510	2
-125827	gebrekkelig	gebrekkelige	adj pos bu eint normert	510	3
-125827	gebrekkelig	gebrekkelig	adj pos nøyt ub eint normert	510	4
-125827	gebrekkelig	gebrekkeligare	adj komp normert	510	5
-125827	gebrekkelig	gebrekkeligast	adj sup ub normert	510	6
-125827	gebrekkelig	gebrekkeligaste	adj sup bu normert	510	7
+125826	føreseielig	føreseielig	adj pos m/f ub eint klammeform	510	1
+125826	føreseielig	føreseielige	adj pos fl klammeform	510	2
+125826	føreseielig	føreseielige	adj pos bu eint klammeform	510	3
+125826	føreseielig	føreseielig	adj pos nøyt ub eint klammeform	510	4
+125826	føreseielig	føreseieligare	adj komp klammeform	510	5
+125826	føreseielig	føreseieligast	adj sup ub klammeform	510	6
+125826	føreseielig	føreseieligaste	adj sup bu klammeform	510	7
+125827	gebrekkelig	gebrekkelig	adj pos m/f ub eint klammeform	510	1
+125827	gebrekkelig	gebrekkelige	adj pos fl klammeform	510	2
+125827	gebrekkelig	gebrekkelige	adj pos bu eint klammeform	510	3
+125827	gebrekkelig	gebrekkelig	adj pos nøyt ub eint klammeform	510	4
+125827	gebrekkelig	gebrekkeligare	adj komp klammeform	510	5
+125827	gebrekkelig	gebrekkeligast	adj sup ub klammeform	510	6
+125827	gebrekkelig	gebrekkeligaste	adj sup bu klammeform	510	7
 125828	grapsut	grapsut	adj pos m/f ub eint normert	510	1
 125828	grapsut	grapsute	adj pos fl normert	510	2
 125828	grapsut	grapsute	adj pos bu eint normert	510	3
@@ -911333,13 +911357,13 @@
 125828	grapsut	grapsutare	adj komp normert	510	5
 125828	grapsut	grapsutast	adj sup ub normert	510	6
 125828	grapsut	grapsutaste	adj sup bu normert	510	7
-125829	greletut	greletut	adj pos m/f ub eint normert	510	1
-125829	greletut	greletute	adj pos fl normert	510	2
-125829	greletut	greletute	adj pos bu eint normert	510	3
-125829	greletut	greletut	adj pos nøyt ub eint normert	510	4
-125829	greletut	greletutare	adj komp normert	510	5
-125829	greletut	greletutast	adj sup ub normert	510	6
-125829	greletut	greletutaste	adj sup bu normert	510	7
+125829	grelut	grelut	adj pos m/f ub eint normert	510	1
+125829	grelut	grelute	adj pos fl normert	510	2
+125829	grelut	grelute	adj pos bu eint normert	510	3
+125829	grelut	grelut	adj pos nøyt ub eint normert	510	4
+125829	grelut	grelutare	adj komp normert	510	5
+125829	grelut	grelutast	adj sup ub normert	510	6
+125829	grelut	grelutaste	adj sup bu normert	510	7
 125830	innelåst	innelåst	adj pos m/f ub eint normert	510	1
 125830	innelåst	innelåste	adj pos fl normert	510	2
 125830	innelåst	innelåste	adj pos bu eint normert	510	3
@@ -911361,27 +911385,20 @@
 125832	kalmukkisk	kalmukkiskare	adj komp normert	510	5
 125832	kalmukkisk	kalmukkiskast	adj sup ub normert	510	6
 125832	kalmukkisk	kalmukkiskaste	adj sup bu normert	510	7
-125833	kampuchansk	kampuchansk	adj pos m/f ub eint normert	510	1
-125833	kampuchansk	kampuchanske	adj pos fl normert	510	2
-125833	kampuchansk	kampuchanske	adj pos bu eint normert	510	3
-125833	kampuchansk	kampuchansk	adj pos nøyt ub eint normert	510	4
-125833	kampuchansk	kampuchanskare	adj komp normert	510	5
-125833	kampuchansk	kampuchanskast	adj sup ub normert	510	6
-125833	kampuchansk	kampuchanskaste	adj sup bu normert	510	7
-125834	kjedelig	kjedelig	adj pos m/f ub eint normert	510	1
-125834	kjedelig	kjedelige	adj pos fl normert	510	2
-125834	kjedelig	kjedelige	adj pos bu eint normert	510	3
-125834	kjedelig	kjedelig	adj pos nøyt ub eint normert	510	4
-125834	kjedelig	kjedeligare	adj komp normert	510	5
-125834	kjedelig	kjedeligast	adj sup ub normert	510	6
-125834	kjedelig	kjedeligaste	adj sup bu normert	510	7
-125835	mellomstatlig	mellomstatlig	adj pos m/f ub eint normert	510	1
-125835	mellomstatlig	mellomstatlige	adj pos fl normert	510	2
-125835	mellomstatlig	mellomstatlige	adj pos bu eint normert	510	3
-125835	mellomstatlig	mellomstatlig	adj pos nøyt ub eint normert	510	4
-125835	mellomstatlig	mellomstatligare	adj komp normert	510	5
-125835	mellomstatlig	mellomstatligast	adj sup ub normert	510	6
-125835	mellomstatlig	mellomstatligaste	adj sup bu normert	510	7
+125834	kjedelig	kjedelig	adj pos m/f ub eint klammeform	510	1
+125834	kjedelig	kjedelige	adj pos fl klammeform	510	2
+125834	kjedelig	kjedelige	adj pos bu eint klammeform	510	3
+125834	kjedelig	kjedelig	adj pos nøyt ub eint klammeform	510	4
+125834	kjedelig	kjedeligare	adj komp klammeform	510	5
+125834	kjedelig	kjedeligast	adj sup ub klammeform	510	6
+125834	kjedelig	kjedeligaste	adj sup bu klammeform	510	7
+125835	mellomstatlig	mellomstatlig	adj pos m/f ub eint klammeform	510	1
+125835	mellomstatlig	mellomstatlige	adj pos fl klammeform	510	2
+125835	mellomstatlig	mellomstatlige	adj pos bu eint klammeform	510	3
+125835	mellomstatlig	mellomstatlig	adj pos nøyt ub eint klammeform	510	4
+125835	mellomstatlig	mellomstatligare	adj komp klammeform	510	5
+125835	mellomstatlig	mellomstatligast	adj sup ub klammeform	510	6
+125835	mellomstatlig	mellomstatligaste	adj sup bu klammeform	510	7
 125836	nerdut	nerdut	adj pos m/f ub eint normert	510	1
 125836	nerdut	nerdute	adj pos fl normert	510	2
 125836	nerdut	nerdute	adj pos bu eint normert	510	3
@@ -911389,13 +911406,13 @@
 125836	nerdut	nerdutare	adj komp normert	510	5
 125836	nerdut	nerdutast	adj sup ub normert	510	6
 125836	nerdut	nerdutaste	adj sup bu normert	510	7
-125837	nyttelig	nyttelig	adj pos m/f ub eint normert	510	1
-125837	nyttelig	nyttelige	adj pos fl normert	510	2
-125837	nyttelig	nyttelige	adj pos bu eint normert	510	3
-125837	nyttelig	nyttelig	adj pos nøyt ub eint normert	510	4
-125837	nyttelig	nytteligare	adj komp normert	510	5
-125837	nyttelig	nytteligast	adj sup ub normert	510	6
-125837	nyttelig	nytteligaste	adj sup bu normert	510	7
+125837	nyttelig	nyttelig	adj pos m/f ub eint klammeform	510	1
+125837	nyttelig	nyttelige	adj pos fl klammeform	510	2
+125837	nyttelig	nyttelige	adj pos bu eint klammeform	510	3
+125837	nyttelig	nyttelig	adj pos nøyt ub eint klammeform	510	4
+125837	nyttelig	nytteligare	adj komp klammeform	510	5
+125837	nyttelig	nytteligast	adj sup ub klammeform	510	6
+125837	nyttelig	nytteligaste	adj sup bu klammeform	510	7
 125838	openhjartug	openhjartug	adj pos m/f ub eint normert	510	1
 125838	openhjartug	openhjartuge	adj pos fl normert	510	2
 125838	openhjartug	openhjartuge	adj pos bu eint normert	510	3
@@ -911403,20 +911420,20 @@
 125838	openhjartug	openhjartugare	adj komp normert	510	5
 125838	openhjartug	openhjartugast	adj sup ub normert	510	6
 125838	openhjartug	openhjartugaste	adj sup bu normert	510	7
-125839	openhjertig	openhjertig	adj pos m/f ub eint normert	510	1
-125839	openhjertig	openhjertige	adj pos fl normert	510	2
-125839	openhjertig	openhjertige	adj pos bu eint normert	510	3
-125839	openhjertig	openhjertig	adj pos nøyt ub eint normert	510	4
-125839	openhjertig	openhjertigare	adj komp normert	510	5
-125839	openhjertig	openhjertigast	adj sup ub normert	510	6
-125839	openhjertig	openhjertigaste	adj sup bu normert	510	7
-125840	openhjertug	openhjertug	adj pos m/f ub eint normert	510	1
-125840	openhjertug	openhjertuge	adj pos fl normert	510	2
-125840	openhjertug	openhjertuge	adj pos bu eint normert	510	3
-125840	openhjertug	openhjertug	adj pos nøyt ub eint normert	510	4
-125840	openhjertug	openhjertugare	adj komp normert	510	5
-125840	openhjertug	openhjertugast	adj sup ub normert	510	6
-125840	openhjertug	openhjertugaste	adj sup bu normert	510	7
+125839	openhjertig	openhjertig	adj pos m/f ub eint klammeform	510	1
+125839	openhjertig	openhjertige	adj pos fl klammeform	510	2
+125839	openhjertig	openhjertige	adj pos bu eint klammeform	510	3
+125839	openhjertig	openhjertig	adj pos nøyt ub eint klammeform	510	4
+125839	openhjertig	openhjertigare	adj komp klammeform	510	5
+125839	openhjertig	openhjertigast	adj sup ub klammeform	510	6
+125839	openhjertig	openhjertigaste	adj sup bu klammeform	510	7
+125840	openhjertug	openhjertug	adj pos m/f ub eint klammeform	510	1
+125840	openhjertug	openhjertuge	adj pos fl klammeform	510	2
+125840	openhjertug	openhjertuge	adj pos bu eint klammeform	510	3
+125840	openhjertug	openhjertug	adj pos nøyt ub eint klammeform	510	4
+125840	openhjertug	openhjertugare	adj komp klammeform	510	5
+125840	openhjertug	openhjertugast	adj sup ub klammeform	510	6
+125840	openhjertug	openhjertugaste	adj sup bu klammeform	510	7
 125841	pinglut	pinglut	adj pos m/f ub eint normert	510	1
 125841	pinglut	pinglute	adj pos fl normert	510	2
 125841	pinglut	pinglute	adj pos bu eint normert	510	3
@@ -911445,20 +911462,20 @@
 125844	rølput	rølputare	adj komp normert	510	5
 125844	rølput	rølputast	adj sup ub normert	510	6
 125844	rølput	rølputaste	adj sup bu normert	510	7
-125845	takknemlig	takknemlig	adj pos m/f ub eint normert	510	1
-125845	takknemlig	takknemlige	adj pos fl normert	510	2
-125845	takknemlig	takknemlige	adj pos bu eint normert	510	3
-125845	takknemlig	takknemlig	adj pos nøyt ub eint normert	510	4
-125845	takknemlig	takknemligare	adj komp normert	510	5
-125845	takknemlig	takknemligast	adj sup ub normert	510	6
-125845	takknemlig	takknemligaste	adj sup bu normert	510	7
-125846	temmelig	temmelig	adj pos m/f ub eint normert	510	1
-125846	temmelig	temmelige	adj pos fl normert	510	2
-125846	temmelig	temmelige	adj pos bu eint normert	510	3
-125846	temmelig	temmelig	adj pos nøyt ub eint normert	510	4
-125846	temmelig	temmeligare	adj komp normert	510	5
-125846	temmelig	temmeligast	adj sup ub normert	510	6
-125846	temmelig	temmeligaste	adj sup bu normert	510	7
+125845	takknemlig	takknemlig	adj pos m/f ub eint klammeform	510	1
+125845	takknemlig	takknemlige	adj pos fl klammeform	510	2
+125845	takknemlig	takknemlige	adj pos bu eint klammeform	510	3
+125845	takknemlig	takknemlig	adj pos nøyt ub eint klammeform	510	4
+125845	takknemlig	takknemligare	adj komp klammeform	510	5
+125845	takknemlig	takknemligast	adj sup ub klammeform	510	6
+125845	takknemlig	takknemligaste	adj sup bu klammeform	510	7
+125846	temmelig	temmelig	adj pos m/f ub eint klammeform	510	1
+125846	temmelig	temmelige	adj pos fl klammeform	510	2
+125846	temmelig	temmelige	adj pos bu eint klammeform	510	3
+125846	temmelig	temmelig	adj pos nøyt ub eint klammeform	510	4
+125846	temmelig	temmeligare	adj komp klammeform	510	5
+125846	temmelig	temmeligast	adj sup ub klammeform	510	6
+125846	temmelig	temmeligaste	adj sup bu klammeform	510	7
 125847	trøblut	trøblut	adj pos m/f ub eint normert	510	1
 125847	trøblut	trøblute	adj pos fl normert	510	2
 125847	trøblut	trøblute	adj pos bu eint normert	510	3
@@ -911466,48 +911483,48 @@
 125847	trøblut	trøblutare	adj komp normert	510	5
 125847	trøblut	trøblutast	adj sup ub normert	510	6
 125847	trøblut	trøblutaste	adj sup bu normert	510	7
-125848	ubestikkelig	ubestikkelig	adj pos m/f ub eint normert	510	1
-125848	ubestikkelig	ubestikkelige	adj pos fl normert	510	2
-125848	ubestikkelig	ubestikkelige	adj pos bu eint normert	510	3
-125848	ubestikkelig	ubestikkelig	adj pos nøyt ub eint normert	510	4
-125848	ubestikkelig	ubestikkeligare	adj komp normert	510	5
-125848	ubestikkelig	ubestikkeligast	adj sup ub normert	510	6
-125848	ubestikkelig	ubestikkeligaste	adj sup bu normert	510	7
-125849	ufeilbarlig	ufeilbarlig	adj pos m/f ub eint normert	510	1
-125849	ufeilbarlig	ufeilbarlige	adj pos fl normert	510	2
-125849	ufeilbarlig	ufeilbarlige	adj pos bu eint normert	510	3
-125849	ufeilbarlig	ufeilbarlig	adj pos nøyt ub eint normert	510	4
-125849	ufeilbarlig	ufeilbarligare	adj komp normert	510	5
-125849	ufeilbarlig	ufeilbarligast	adj sup ub normert	510	6
-125849	ufeilbarlig	ufeilbarligaste	adj sup bu normert	510	7
-125850	uforglømmeleg	uforglømmeleg	adj pos m/f ub eint normert	510	1
-125850	uforglømmeleg	uforglømmelege	adj pos fl normert	510	2
-125850	uforglømmeleg	uforglømmelege	adj pos bu eint normert	510	3
-125850	uforglømmeleg	uforglømmeleg	adj pos nøyt ub eint normert	510	4
-125850	uforglømmeleg	uforglømmelegare	adj komp normert	510	5
-125850	uforglømmeleg	uforglømmelegast	adj sup ub normert	510	6
-125850	uforglømmeleg	uforglømmelegaste	adj sup bu normert	510	7
-125851	uforgløymelig	uforgløymelig	adj pos m/f ub eint normert	510	1
-125851	uforgløymelig	uforgløymelige	adj pos fl normert	510	2
-125851	uforgløymelig	uforgløymelige	adj pos bu eint normert	510	3
-125851	uforgløymelig	uforgløymelig	adj pos nøyt ub eint normert	510	4
-125851	uforgløymelig	uforgløymeligare	adj komp normert	510	5
-125851	uforgløymelig	uforgløymeligast	adj sup ub normert	510	6
-125851	uforgløymelig	uforgløymeligaste	adj sup bu normert	510	7
-125852	ømfintlig	ømfintlig	adj pos m/f ub eint normert	510	1
-125852	ømfintlig	ømfintlige	adj pos fl normert	510	2
-125852	ømfintlig	ømfintlige	adj pos bu eint normert	510	3
-125852	ømfintlig	ømfintlig	adj pos nøyt ub eint normert	510	4
-125852	ømfintlig	ømfintligare	adj komp normert	510	5
-125852	ømfintlig	ømfintligast	adj sup ub normert	510	6
-125852	ømfintlig	ømfintligaste	adj sup bu normert	510	7
-125853	ålmennspråklig	ålmennspråklig	adj pos m/f ub eint normert	510	1
-125853	ålmennspråklig	ålmennspråklige	adj pos fl normert	510	2
-125853	ålmennspråklig	ålmennspråklige	adj pos bu eint normert	510	3
-125853	ålmennspråklig	ålmennspråklig	adj pos nøyt ub eint normert	510	4
-125853	ålmennspråklig	ålmennspråkligare	adj komp normert	510	5
-125853	ålmennspråklig	ålmennspråkligast	adj sup ub normert	510	6
-125853	ålmennspråklig	ålmennspråkligaste	adj sup bu normert	510	7
+125848	ubestikkelig	ubestikkelig	adj pos m/f ub eint klammeform	510	1
+125848	ubestikkelig	ubestikkelige	adj pos fl klammeform	510	2
+125848	ubestikkelig	ubestikkelige	adj pos bu eint klammeform	510	3
+125848	ubestikkelig	ubestikkelig	adj pos nøyt ub eint klammeform	510	4
+125848	ubestikkelig	ubestikkeligare	adj komp klammeform	510	5
+125848	ubestikkelig	ubestikkeligast	adj sup ub klammeform	510	6
+125848	ubestikkelig	ubestikkeligaste	adj sup bu klammeform	510	7
+125849	ufeilbarlig	ufeilbarlig	adj pos m/f ub eint klammeform	510	1
+125849	ufeilbarlig	ufeilbarlige	adj pos fl klammeform	510	2
+125849	ufeilbarlig	ufeilbarlige	adj pos bu eint klammeform	510	3
+125849	ufeilbarlig	ufeilbarlig	adj pos nøyt ub eint klammeform	510	4
+125849	ufeilbarlig	ufeilbarligare	adj komp klammeform	510	5
+125849	ufeilbarlig	ufeilbarligast	adj sup ub klammeform	510	6
+125849	ufeilbarlig	ufeilbarligaste	adj sup bu klammeform	510	7
+125850	uforglømmeleg	uforglømmeleg	adj pos m/f ub eint klammeform	510	1
+125850	uforglømmeleg	uforglømmelege	adj pos fl klammeform	510	2
+125850	uforglømmeleg	uforglømmelege	adj pos bu eint klammeform	510	3
+125850	uforglømmeleg	uforglømmeleg	adj pos nøyt ub eint klammeform	510	4
+125850	uforglømmeleg	uforglømmelegare	adj komp klammeform	510	5
+125850	uforglømmeleg	uforglømmelegast	adj sup ub klammeform	510	6
+125850	uforglømmeleg	uforglømmelegaste	adj sup bu klammeform	510	7
+125851	uforgløymelig	uforgløymelig	adj pos m/f ub eint klammeform	510	1
+125851	uforgløymelig	uforgløymelige	adj pos fl klammeform	510	2
+125851	uforgløymelig	uforgløymelige	adj pos bu eint klammeform	510	3
+125851	uforgløymelig	uforgløymelig	adj pos nøyt ub eint klammeform	510	4
+125851	uforgløymelig	uforgløymeligare	adj komp klammeform	510	5
+125851	uforgløymelig	uforgløymeligast	adj sup ub klammeform	510	6
+125851	uforgløymelig	uforgløymeligaste	adj sup bu klammeform	510	7
+125852	ømfintlig	ømfintlig	adj pos m/f ub eint klammeform	510	1
+125852	ømfintlig	ømfintlige	adj pos fl klammeform	510	2
+125852	ømfintlig	ømfintlige	adj pos bu eint klammeform	510	3
+125852	ømfintlig	ømfintlig	adj pos nøyt ub eint klammeform	510	4
+125852	ømfintlig	ømfintligare	adj komp klammeform	510	5
+125852	ømfintlig	ømfintligast	adj sup ub klammeform	510	6
+125852	ømfintlig	ømfintligaste	adj sup bu klammeform	510	7
+125853	ålmennspråklig	ålmennspråklig	adj pos m/f ub eint klammeform	510	1
+125853	ålmennspråklig	ålmennspråklige	adj pos fl klammeform	510	2
+125853	ålmennspråklig	ålmennspråklige	adj pos bu eint klammeform	510	3
+125853	ålmennspråklig	ålmennspråklig	adj pos nøyt ub eint klammeform	510	4
+125853	ålmennspråklig	ålmennspråkligare	adj komp klammeform	510	5
+125853	ålmennspråklig	ålmennspråkligast	adj sup ub klammeform	510	6
+125853	ålmennspråklig	ålmennspråkligaste	adj sup bu klammeform	510	7
 125854	eigenrådug	eigenrådug	adj pos m/f ub eint normert	510	1
 125854	eigenrådug	eigenråduge	adj pos fl normert	510	2
 125854	eigenrådug	eigenråduge	adj pos bu eint normert	510	3
@@ -911515,41 +911532,41 @@
 125854	eigenrådug	eigenrådugare	adj komp normert	510	5
 125854	eigenrådug	eigenrådugast	adj sup ub normert	510	6
 125854	eigenrådug	eigenrådugaste	adj sup bu normert	510	7
-125855	eldfengt	eldfengt	adj pos m/f ub eint normert	510	1
-125855	eldfengt	eldfengte	adj pos fl normert	510	2
-125855	eldfengt	eldfengte	adj pos bu eint normert	510	3
-125855	eldfengt	eldfengt	adj pos nøyt ub eint normert	510	4
-125855	eldfengt	eldfengtare	adj komp normert	510	5
-125855	eldfengt	eldfengtast	adj sup ub normert	510	6
-125855	eldfengt	eldfengtaste	adj sup bu normert	510	7
-125856	ettergjort	ettergjort	adj pos m/f ub eint normert	510	1
-125856	ettergjort	ettergjorte	adj pos fl normert	510	2
-125856	ettergjort	ettergjorte	adj pos bu eint normert	510	3
-125856	ettergjort	ettergjort	adj pos nøyt ub eint normert	510	4
-125856	ettergjort	ettergjortare	adj komp normert	510	5
-125856	ettergjort	ettergjortast	adj sup ub normert	510	6
-125856	ettergjort	ettergjortaste	adj sup bu normert	510	7
-125857	feberfengt	feberfengt	adj pos m/f ub eint normert	510	1
-125857	feberfengt	feberfengte	adj pos fl normert	510	2
-125857	feberfengt	feberfengte	adj pos bu eint normert	510	3
-125857	feberfengt	feberfengt	adj pos nøyt ub eint normert	510	4
-125857	feberfengt	feberfengtare	adj komp normert	510	5
-125857	feberfengt	feberfengtast	adj sup ub normert	510	6
-125857	feberfengt	feberfengtaste	adj sup bu normert	510	7
-125858	forskremt	forskremt	adj pos m/f ub eint normert	510	1
-125858	forskremt	forskremte	adj pos fl normert	510	2
-125858	forskremt	forskremte	adj pos bu eint normert	510	3
-125858	forskremt	forskremt	adj pos nøyt ub eint normert	510	4
-125858	forskremt	forskremtare	adj komp normert	510	5
-125858	forskremt	forskremtast	adj sup ub normert	510	6
-125858	forskremt	forskremtaste	adj sup bu normert	510	7
-125859	framgjengt	framgjengt	adj pos m/f ub eint normert	510	1
-125859	framgjengt	framgjengte	adj pos fl normert	510	2
-125859	framgjengt	framgjengte	adj pos bu eint normert	510	3
-125859	framgjengt	framgjengt	adj pos nøyt ub eint normert	510	4
-125859	framgjengt	framgjengtare	adj komp normert	510	5
-125859	framgjengt	framgjengtast	adj sup ub normert	510	6
-125859	framgjengt	framgjengtaste	adj sup bu normert	510	7
+125855	eldfengt	eldfengt	adj pos m/f ub eint klammeform	510	1
+125855	eldfengt	eldfengte	adj pos fl klammeform	510	2
+125855	eldfengt	eldfengte	adj pos bu eint klammeform	510	3
+125855	eldfengt	eldfengt	adj pos nøyt ub eint klammeform	510	4
+125855	eldfengt	eldfengtare	adj komp klammeform	510	5
+125855	eldfengt	eldfengtast	adj sup ub klammeform	510	6
+125855	eldfengt	eldfengtaste	adj sup bu klammeform	510	7
+125856	ettergjort	ettergjort	adj pos m/f ub eint klammeform	510	1
+125856	ettergjort	ettergjorte	adj pos fl klammeform	510	2
+125856	ettergjort	ettergjorte	adj pos bu eint klammeform	510	3
+125856	ettergjort	ettergjort	adj pos nøyt ub eint klammeform	510	4
+125856	ettergjort	ettergjortare	adj komp klammeform	510	5
+125856	ettergjort	ettergjortast	adj sup ub klammeform	510	6
+125856	ettergjort	ettergjortaste	adj sup bu klammeform	510	7
+125857	feberfengt	feberfengt	adj pos m/f ub eint klammeform	510	1
+125857	feberfengt	feberfengte	adj pos fl klammeform	510	2
+125857	feberfengt	feberfengte	adj pos bu eint klammeform	510	3
+125857	feberfengt	feberfengt	adj pos nøyt ub eint klammeform	510	4
+125857	feberfengt	feberfengtare	adj komp klammeform	510	5
+125857	feberfengt	feberfengtast	adj sup ub klammeform	510	6
+125857	feberfengt	feberfengtaste	adj sup bu klammeform	510	7
+125858	forskremt	forskremt	adj pos m/f ub eint klammeform	510	1
+125858	forskremt	forskremte	adj pos fl klammeform	510	2
+125858	forskremt	forskremte	adj pos bu eint klammeform	510	3
+125858	forskremt	forskremt	adj pos nøyt ub eint klammeform	510	4
+125858	forskremt	forskremtare	adj komp klammeform	510	5
+125858	forskremt	forskremtast	adj sup ub klammeform	510	6
+125858	forskremt	forskremtaste	adj sup bu klammeform	510	7
+125859	framgjengt	framgjengt	adj pos m/f ub eint klammeform	510	1
+125859	framgjengt	framgjengte	adj pos fl klammeform	510	2
+125859	framgjengt	framgjengte	adj pos bu eint klammeform	510	3
+125859	framgjengt	framgjengt	adj pos nøyt ub eint klammeform	510	4
+125859	framgjengt	framgjengtare	adj komp klammeform	510	5
+125859	framgjengt	framgjengtast	adj sup ub klammeform	510	6
+125859	framgjengt	framgjengtaste	adj sup bu klammeform	510	7
 125860	full-lærd	full-lærd	adj pos m/f ub eint normert	510	1
 125860	full-lærd	full-lærde	adj pos fl normert	510	2
 125860	full-lærd	full-lærde	adj pos bu eint normert	510	3
@@ -911557,13 +911574,13 @@
 125860	full-lærd	full-lærdare	adj komp normert	510	5
 125860	full-lærd	full-lærdast	adj sup ub normert	510	6
 125860	full-lærd	full-lærdaste	adj sup bu normert	510	7
-125861	fullrøynt	fullrøynt	adj pos m/f ub eint normert	510	1
-125861	fullrøynt	fullrøynte	adj pos fl normert	510	2
-125861	fullrøynt	fullrøynte	adj pos bu eint normert	510	3
-125861	fullrøynt	fullrøynt	adj pos nøyt ub eint normert	510	4
-125861	fullrøynt	fullrøyntare	adj komp normert	510	5
-125861	fullrøynt	fullrøyntast	adj sup ub normert	510	6
-125861	fullrøynt	fullrøyntaste	adj sup bu normert	510	7
+125861	fullrøynt	fullrøynt	adj pos m/f ub eint klammeform	510	1
+125861	fullrøynt	fullrøynte	adj pos fl klammeform	510	2
+125861	fullrøynt	fullrøynte	adj pos bu eint klammeform	510	3
+125861	fullrøynt	fullrøynt	adj pos nøyt ub eint klammeform	510	4
+125861	fullrøynt	fullrøyntare	adj komp klammeform	510	5
+125861	fullrøynt	fullrøyntast	adj sup ub klammeform	510	6
+125861	fullrøynt	fullrøyntaste	adj sup bu klammeform	510	7
 125862	fullærd	fullærd	adj pos m/f ub eint normert	510	1
 125862	fullærd	fullærde	adj pos fl normert	510	2
 125862	fullærd	fullærde	adj pos bu eint normert	510	3
@@ -911578,13 +911595,13 @@
 125863	halvlærd	halvlærdare	adj komp normert	510	5
 125863	halvlærd	halvlærdast	adj sup ub normert	510	6
 125863	halvlærd	halvlærdaste	adj sup bu normert	510	7
-125864	kvasivitskapelig	kvasivitskapelig	adj pos m/f ub eint normert	510	1
-125864	kvasivitskapelig	kvasivitskapelige	adj pos fl normert	510	2
-125864	kvasivitskapelig	kvasivitskapelige	adj pos bu eint normert	510	3
-125864	kvasivitskapelig	kvasivitskapelig	adj pos nøyt ub eint normert	510	4
-125864	kvasivitskapelig	kvasivitskapeligare	adj komp normert	510	5
-125864	kvasivitskapelig	kvasivitskapeligast	adj sup ub normert	510	6
-125864	kvasivitskapelig	kvasivitskapeligaste	adj sup bu normert	510	7
+125864	kvasivitskapelig	kvasivitskapelig	adj pos m/f ub eint klammeform	510	1
+125864	kvasivitskapelig	kvasivitskapelige	adj pos fl klammeform	510	2
+125864	kvasivitskapelig	kvasivitskapelige	adj pos bu eint klammeform	510	3
+125864	kvasivitskapelig	kvasivitskapelig	adj pos nøyt ub eint klammeform	510	4
+125864	kvasivitskapelig	kvasivitskapeligare	adj komp klammeform	510	5
+125864	kvasivitskapelig	kvasivitskapeligast	adj sup ub klammeform	510	6
+125864	kvasivitskapelig	kvasivitskapeligaste	adj sup bu klammeform	510	7
 125865	lettlærd	lettlærd	adj pos m/f ub eint normert	510	1
 125865	lettlærd	lettlærde	adj pos fl normert	510	2
 125865	lettlærd	lettlærde	adj pos bu eint normert	510	3
@@ -911592,34 +911609,34 @@
 125865	lettlærd	lettlærdare	adj komp normert	510	5
 125865	lettlærd	lettlærdast	adj sup ub normert	510	6
 125865	lettlærd	lettlærdaste	adj sup bu normert	510	7
-125867	ovanemnt	ovanemnt	adj pos m/f ub eint normert	510	1
-125867	ovanemnt	ovanemnte	adj pos fl normert	510	2
-125867	ovanemnt	ovanemnte	adj pos bu eint normert	510	3
-125867	ovanemnt	ovanemnt	adj pos nøyt ub eint normert	510	4
-125867	ovanemnt	ovanemntare	adj komp normert	510	5
-125867	ovanemnt	ovanemntast	adj sup ub normert	510	6
-125867	ovanemnt	ovanemntaste	adj sup bu normert	510	7
-125868	ovannemnt	ovannemnt	adj pos m/f ub eint normert	510	1
-125868	ovannemnt	ovannemnte	adj pos fl normert	510	2
-125868	ovannemnt	ovannemnte	adj pos bu eint normert	510	3
-125868	ovannemnt	ovannemnt	adj pos nøyt ub eint normert	510	4
-125868	ovannemnt	ovannemntare	adj komp normert	510	5
-125868	ovannemnt	ovannemntast	adj sup ub normert	510	6
-125868	ovannemnt	ovannemntaste	adj sup bu normert	510	7
-125869	pestfengt	pestfengt	adj pos m/f ub eint normert	510	1
-125869	pestfengt	pestfengte	adj pos fl normert	510	2
-125869	pestfengt	pestfengte	adj pos bu eint normert	510	3
-125869	pestfengt	pestfengt	adj pos nøyt ub eint normert	510	4
-125869	pestfengt	pestfengtare	adj komp normert	510	5
-125869	pestfengt	pestfengtast	adj sup ub normert	510	6
-125869	pestfengt	pestfengtaste	adj sup bu normert	510	7
-125870	pinlig	pinlig	adj pos m/f ub eint normert	510	1
-125870	pinlig	pinlige	adj pos fl normert	510	2
-125870	pinlig	pinlige	adj pos bu eint normert	510	3
-125870	pinlig	pinlig	adj pos nøyt ub eint normert	510	4
-125870	pinlig	pinligare	adj komp normert	510	5
-125870	pinlig	pinligast	adj sup ub normert	510	6
-125870	pinlig	pinligaste	adj sup bu normert	510	7
+125867	ovanemnt	ovanemnt	adj pos m/f ub eint klammeform	510	1
+125867	ovanemnt	ovanemnte	adj pos fl klammeform	510	2
+125867	ovanemnt	ovanemnte	adj pos bu eint klammeform	510	3
+125867	ovanemnt	ovanemnt	adj pos nøyt ub eint klammeform	510	4
+125867	ovanemnt	ovanemntare	adj komp klammeform	510	5
+125867	ovanemnt	ovanemntast	adj sup ub klammeform	510	6
+125867	ovanemnt	ovanemntaste	adj sup bu klammeform	510	7
+125868	ovannemnt	ovannemnt	adj pos m/f ub eint klammeform	510	1
+125868	ovannemnt	ovannemnte	adj pos fl klammeform	510	2
+125868	ovannemnt	ovannemnte	adj pos bu eint klammeform	510	3
+125868	ovannemnt	ovannemnt	adj pos nøyt ub eint klammeform	510	4
+125868	ovannemnt	ovannemntare	adj komp klammeform	510	5
+125868	ovannemnt	ovannemntast	adj sup ub klammeform	510	6
+125868	ovannemnt	ovannemntaste	adj sup bu klammeform	510	7
+125869	pestfengt	pestfengt	adj pos m/f ub eint klammeform	510	1
+125869	pestfengt	pestfengte	adj pos fl klammeform	510	2
+125869	pestfengt	pestfengte	adj pos bu eint klammeform	510	3
+125869	pestfengt	pestfengt	adj pos nøyt ub eint klammeform	510	4
+125869	pestfengt	pestfengtare	adj komp klammeform	510	5
+125869	pestfengt	pestfengtast	adj sup ub klammeform	510	6
+125869	pestfengt	pestfengtaste	adj sup bu klammeform	510	7
+125870	pinlig	pinlig	adj pos m/f ub eint klammeform	510	1
+125870	pinlig	pinlige	adj pos fl klammeform	510	2
+125870	pinlig	pinlige	adj pos bu eint klammeform	510	3
+125870	pinlig	pinlig	adj pos nøyt ub eint klammeform	510	4
+125870	pinlig	pinligare	adj komp klammeform	510	5
+125870	pinlig	pinligast	adj sup ub klammeform	510	6
+125870	pinlig	pinligaste	adj sup bu klammeform	510	7
 125871	prestelærd	prestelærd	adj pos m/f ub eint normert	510	1
 125871	prestelærd	prestelærde	adj pos fl normert	510	2
 125871	prestelærd	prestelærde	adj pos bu eint normert	510	3
@@ -911648,34 +911665,34 @@
 125874	sjølvlærd	sjølvlærdare	adj komp normert	510	5
 125874	sjølvlærd	sjølvlærdast	adj sup ub normert	510	6
 125874	sjølvlærd	sjølvlærdaste	adj sup bu normert	510	7
-125875	skakk-køyrt	skakk-køyrt	adj pos m/f ub eint normert	510	1
-125875	skakk-køyrt	skakk-køyrte	adj pos fl normert	510	2
-125875	skakk-køyrt	skakk-køyrte	adj pos bu eint normert	510	3
-125875	skakk-køyrt	skakk-køyrt	adj pos nøyt ub eint normert	510	4
-125875	skakk-køyrt	skakk-køyrtare	adj komp normert	510	5
-125875	skakk-køyrt	skakk-køyrtast	adj sup ub normert	510	6
-125875	skakk-køyrt	skakk-køyrtaste	adj sup bu normert	510	7
-125876	skakkøyrt	skakkøyrt	adj pos m/f ub eint normert	510	1
-125876	skakkøyrt	skakkøyrte	adj pos fl normert	510	2
-125876	skakkøyrt	skakkøyrte	adj pos bu eint normert	510	3
-125876	skakkøyrt	skakkøyrt	adj pos nøyt ub eint normert	510	4
-125876	skakkøyrt	skakkøyrtare	adj komp normert	510	5
-125876	skakkøyrt	skakkøyrtast	adj sup ub normert	510	6
-125876	skakkøyrt	skakkøyrtaste	adj sup bu normert	510	7
-125877	tiandedeldelt	tiandedeldelt	adj pos m/f ub eint normert	510	1
-125877	tiandedeldelt	tiandedeldelte	adj pos fl normert	510	2
-125877	tiandedeldelt	tiandedeldelte	adj pos bu eint normert	510	3
-125877	tiandedeldelt	tiandedeldelt	adj pos nøyt ub eint normert	510	4
-125877	tiandedeldelt	tiandedeldeltare	adj komp normert	510	5
-125877	tiandedeldelt	tiandedeldeltast	adj sup ub normert	510	6
-125877	tiandedeldelt	tiandedeldeltaste	adj sup bu normert	510	7
-125878	tidgjengt	tidgjengt	adj pos m/f ub eint normert	510	1
-125878	tidgjengt	tidgjengte	adj pos fl normert	510	2
-125878	tidgjengt	tidgjengte	adj pos bu eint normert	510	3
-125878	tidgjengt	tidgjengt	adj pos nøyt ub eint normert	510	4
-125878	tidgjengt	tidgjengtare	adj komp normert	510	5
-125878	tidgjengt	tidgjengtast	adj sup ub normert	510	6
-125878	tidgjengt	tidgjengtaste	adj sup bu normert	510	7
+125875	skakk-køyrt	skakk-køyrt	adj pos m/f ub eint klammeform	510	1
+125875	skakk-køyrt	skakk-køyrte	adj pos fl klammeform	510	2
+125875	skakk-køyrt	skakk-køyrte	adj pos bu eint klammeform	510	3
+125875	skakk-køyrt	skakk-køyrt	adj pos nøyt ub eint klammeform	510	4
+125875	skakk-køyrt	skakk-køyrtare	adj komp klammeform	510	5
+125875	skakk-køyrt	skakk-køyrtast	adj sup ub klammeform	510	6
+125875	skakk-køyrt	skakk-køyrtaste	adj sup bu klammeform	510	7
+125876	skakkøyrt	skakkøyrt	adj pos m/f ub eint klammeform	510	1
+125876	skakkøyrt	skakkøyrte	adj pos fl klammeform	510	2
+125876	skakkøyrt	skakkøyrte	adj pos bu eint klammeform	510	3
+125876	skakkøyrt	skakkøyrt	adj pos nøyt ub eint klammeform	510	4
+125876	skakkøyrt	skakkøyrtare	adj komp klammeform	510	5
+125876	skakkøyrt	skakkøyrtast	adj sup ub klammeform	510	6
+125876	skakkøyrt	skakkøyrtaste	adj sup bu klammeform	510	7
+125877	tidelt	tidelt	adj pos m/f ub eint normert	510	1
+125877	tidelt	tidelte	adj pos fl normert	510	2
+125877	tidelt	tidelte	adj pos bu eint normert	510	3
+125877	tidelt	tidelt	adj pos nøyt ub eint normert	510	4
+125877	tidelt	tideltare	adj komp normert	510	5
+125877	tidelt	tideltast	adj sup ub normert	510	6
+125877	tidelt	tideltaste	adj sup bu normert	510	7
+125878	tidgjengt	tidgjengt	adj pos m/f ub eint klammeform	510	1
+125878	tidgjengt	tidgjengte	adj pos fl klammeform	510	2
+125878	tidgjengt	tidgjengte	adj pos bu eint klammeform	510	3
+125878	tidgjengt	tidgjengt	adj pos nøyt ub eint klammeform	510	4
+125878	tidgjengt	tidgjengtare	adj komp klammeform	510	5
+125878	tidgjengt	tidgjengtast	adj sup ub klammeform	510	6
+125878	tidgjengt	tidgjengtaste	adj sup bu klammeform	510	7
 125879	tidhøvelig	tidhøvelig	adj pos m/f ub eint normert	510	1
 125879	tidhøvelig	tidhøvelige	adj pos fl normert	510	2
 125879	tidhøvelig	tidhøvelige	adj pos bu eint normert	510	3
@@ -911697,13 +911714,13 @@
 125881	tiltøkleg	tiltøklegare	adj komp normert	510	5
 125881	tiltøkleg	tiltøklegast	adj sup ub normert	510	6
 125881	tiltøkleg	tiltøklegaste	adj sup bu normert	510	7
-125882	tivdobbelt	tivdobbelt	adj pos m/f ub eint normert	510	1
-125882	tivdobbelt	tivdobbelte	adj pos fl normert	510	2
-125882	tivdobbelt	tivdobbelte	adj pos bu eint normert	510	3
-125882	tivdobbelt	tivdobbelt	adj pos nøyt ub eint normert	510	4
-125882	tivdobbelt	tivdobbeltare	adj komp normert	510	5
-125882	tivdobbelt	tivdobbeltast	adj sup ub normert	510	6
-125882	tivdobbelt	tivdobbeltaste	adj sup bu normert	510	7
+125882	tvidobbelt	tvidobbelt	adj pos m/f ub eint normert	510	1
+125882	tvidobbelt	tvidobbelte	adj pos fl normert	510	2
+125882	tvidobbelt	tvidobbelte	adj pos bu eint normert	510	3
+125882	tvidobbelt	tvidobbelt	adj pos nøyt ub eint normert	510	4
+125882	tvidobbelt	tvidobbeltare	adj komp normert	510	5
+125882	tvidobbelt	tvidobbeltast	adj sup ub normert	510	6
+125882	tvidobbelt	tvidobbeltaste	adj sup bu normert	510	7
 125883	trengt	trengt	adj pos m/f ub eint normert	510	1
 125883	trengt	trengte	adj pos fl normert	510	2
 125883	trengt	trengte	adj pos bu eint normert	510	3
@@ -911984,13 +912001,36 @@
 125922	firfelta	firfeltaare	adj komp normert	533	5
 125922	firfelta	firfeltaast	adj sup ub normert	533	6
 125922	firfelta	firfeltaaste	adj sup bu normert	533	7
-125923	jettdriven	jettdriven	adj pos m/f ub eint normert	533	1
-125923	jettdriven	jettdriven	adj pos fl normert	533	2
-125923	jettdriven	jettdriven	adj pos bu eint normert	533	3
-125923	jettdriven	jettdriven	adj pos nøyt ub eint normert	533	4
-125923	jettdriven	jettdrivenare	adj komp normert	533	5
-125923	jettdriven	jettdrivenast	adj sup ub normert	533	6
-125923	jettdriven	jettdrivenaste	adj sup bu normert	533	7
+125923	jettdriven	jettdriven	adj pos mask ub eint klammeform	66S	1
+125923	jettdriven	jettdriven	adj pos mask ub eint klammeform	66T	1
+125923	jettdriven	jettdrivi	adj pos fem ub eint klammeform	66S	2
+125923	jettdriven	jettdrivi	adj pos fem ub eint klammeform	66T	2
+125923	jettdriven	jettdrive	adj pos nøyt ub eint klammeform	66S	3
+125923	jettdriven	jettdrivi	adj pos nøyt ub eint klammeform	66T	3
+125923	jettdriven	jettdrivne	adj pos bu eint klammeform	66S	4
+125923	jettdriven	jettdrivne	adj pos bu eint klammeform	66T	4
+125923	jettdriven	jettdrivne	adj pos fl klammeform	66S	5
+125923	jettdriven	jettdrivne	adj pos fl klammeform	66T	5
+125923	jettdriven	jettdrivnare	adj komp klammeform	66S	6
+125923	jettdriven	jettdrivnare	adj komp klammeform	66T	6
+125923	jettdriven	jettdrivnast	adj sup ub klammeform	66S	7
+125923	jettdriven	jettdrivnast	adj sup ub klammeform	66T	7
+125923	jettdriven	jettdrivnaste	adj sup bu klammeform	66S	8
+125923	jettdriven	jettdrivnaste	adj sup bu klammeform	66T	8
+125923	jettdriven	jettdriven	adj pos m/f ub eint normert	572	1
+125923	jettdriven	jettdrivne	adj pos fl normert	572	2
+125923	jettdriven	jettdrivne	adj pos bu eint normert	572	3
+125923	jettdriven	jettdrive	adj pos nøyt ub eint normert	572	4
+125923	jettdriven	jettdrivnare	adj komp normert	572	5
+125923	jettdriven	jettdrivnast	adj sup ub normert	572	6
+125923	jettdriven	jettdrivnaste	adj sup bu normert	572	7
+125923	jettdriven	jettdriven	adj pos m/f ub eint normert	573	1
+125923	jettdriven	jettdrivne	adj pos fl normert	573	2
+125923	jettdriven	jettdrivne	adj pos bu eint normert	573	3
+125923	jettdriven	jettdrivi	adj pos nøyt ub eint normert	573	4
+125923	jettdriven	jettdrivnare	adj komp normert	573	5
+125923	jettdriven	jettdrivnast	adj sup ub normert	573	6
+125923	jettdriven	jettdrivnaste	adj sup bu normert	573	7
 125924	milliontedels	milliontedels	adj pos m/f ub eint normert	533	1
 125924	milliontedels	milliontedels	adj pos fl normert	533	2
 125924	milliontedels	milliontedels	adj pos bu eint normert	533	3
@@ -911998,13 +912038,6 @@
 125924	milliontedels	milliontedelsare	adj komp normert	533	5
 125924	milliontedels	milliontedelsast	adj sup ub normert	533	6
 125924	milliontedels	milliontedelsaste	adj sup bu normert	533	7
-125925	einmennings	einmennings	adj pos m/f ub eint normert	533	1
-125925	einmennings	einmennings	adj pos fl normert	533	2
-125925	einmennings	einmennings	adj pos bu eint normert	533	3
-125925	einmennings	einmennings	adj pos nøyt ub eint normert	533	4
-125925	einmennings	einmenningsare	adj komp normert	533	5
-125925	einmennings	einmenningsast	adj sup ub normert	533	6
-125925	einmennings	einmenningsaste	adj sup bu normert	533	7
 125926	oppattgifta	oppattgifta	adj pos m/f ub eint normert	533	1
 125926	oppattgifta	oppattgifta	adj pos fl normert	533	2
 125926	oppattgifta	oppattgifta	adj pos bu eint normert	533	3
@@ -912058,13 +912091,13 @@
 125933	eigd	eigde	adj pos fl klammeform	609	2
 125933	eigd	eigde	adj pos bu eint klammeform	609	3
 125933	eigd	eigt	adj pos nøyt ub eint klammeform	609	4
-125934	forhåpentlig	forhåpentlig	adv normert	680	0
+125934	forhåpentlig	forhåpentlig	adv klammeform	680	0
 125935	forhåpentligvis	forhåpentligvis	adv normert	680	0
 125936	nedfor	nedfor	adv normert	680	0
 125937	rennende	rennende	adv normert	680	0
 125938	sanndrøymt	sanndrøymt	adv normert	680	0
 125939	sellende	sellende	adv normert	680	0
-125940	uvegerlig	uvegerlig	adv normert	680	0
+125940	uvegerlig	uvegerlig	adv klammeform	680	0
 125941	gjeterhund	gjeterhund	subst mask appell eint ub normert	700	1
 125941	gjeterhund	gjeterhunden	subst mask appell eint bu normert	700	2
 125941	gjeterhund	gjeterhundar	subst mask appell fl ub normert	700	3
@@ -912105,10 +912138,10 @@
 125950	bretur	breturen	subst mask appell eint bu normert	700	2
 125950	bretur	breturar	subst mask appell fl ub normert	700	3
 125950	bretur	breturane	subst mask appell fl bu normert	700	4
-125951	busettar	busettar	subst mask appell eint ub normert	700	1
-125951	busettar	busettaren	subst mask appell eint bu normert	700	2
-125951	busettar	busettarar	subst mask appell fl ub normert	700	3
-125951	busettar	busettarane	subst mask appell fl bu normert	700	4
+125951	busettar	busettar	subst mask appell eint ub klammeform	700	1
+125951	busettar	busettaren	subst mask appell eint bu klammeform	700	2
+125951	busettar	busettarar	subst mask appell fl ub klammeform	700	3
+125951	busettar	busettarane	subst mask appell fl bu klammeform	700	4
 125952	bygdepolitikk	bygdepolitikk	subst mask appell eint ub normert	700	1
 125952	bygdepolitikk	bygdepolitikken	subst mask appell eint bu normert	700	2
 125952	bygdepolitikk	bygdepolitikkar	subst mask appell fl ub normert	700	3
@@ -912125,10 +912158,7 @@
 125955	dakshund	dakshunden	subst mask appell eint bu normert	700	2
 125955	dakshund	dakshundar	subst mask appell fl ub normert	700	3
 125955	dakshund	dakshundane	subst mask appell fl bu normert	700	4
-125956	Dess	Dess	subst mask appell eint ub normert	700	1
-125956	Dess	Dessen	subst mask appell eint bu normert	700	2
-125956	Dess	Dessar	subst mask appell fl ub normert	700	3
-125956	Dess	Dessane	subst mask appell fl bu normert	700	4
+125956	Dess	Dess	subst mask appell normert	79A	0
 125957	dvd-spelar	dvd-spelar	subst mask appell eint ub normert	700	1
 125957	dvd-spelar	dvd-spelaren	subst mask appell eint bu normert	700	2
 125957	dvd-spelar	dvd-spelarar	subst mask appell fl ub normert	700	3
@@ -912137,10 +912167,10 @@
 125958	egroman	egromanen	subst mask appell eint bu normert	700	2
 125958	egroman	egromanar	subst mask appell fl ub normert	700	3
 125958	egroman	egromanane	subst mask appell fl bu normert	700	4
-125959	ekstremidrott	ekstremidrott	subst mask appell eint ub normert	700	1
-125959	ekstremidrott	ekstremidrotten	subst mask appell eint bu normert	700	2
-125959	ekstremidrott	ekstremidrottar	subst mask appell fl ub normert	700	3
-125959	ekstremidrott	ekstremidrottane	subst mask appell fl bu normert	700	4
+125959	ekstremidrott	ekstremidrott	subst mask appell eint ub klammeform	700	1
+125959	ekstremidrott	ekstremidrotten	subst mask appell eint bu klammeform	700	2
+125959	ekstremidrott	ekstremidrottar	subst mask appell fl ub klammeform	700	3
+125959	ekstremidrott	ekstremidrottane	subst mask appell fl bu klammeform	700	4
 125960	espri	espri	subst mask appell eint ub normert	700	1
 125960	espri	esprien	subst mask appell eint bu normert	700	2
 125960	espri	espriar	subst mask appell fl ub normert	700	3
@@ -912365,14 +912395,14 @@
 126015	brenselstank	brenselstanken	subst mask appell eint bu normert	700	2
 126015	brenselstank	brenselstankar	subst mask appell fl ub normert	700	3
 126015	brenselstank	brenselstankane	subst mask appell fl bu normert	700	4
-126016	eldblink	eldblink	subst mask appell eint ub normert	700	1
-126016	eldblink	eldblinken	subst mask appell eint bu normert	700	2
-126016	eldblink	eldblinkar	subst mask appell fl ub normert	700	3
-126016	eldblink	eldblinkane	subst mask appell fl bu normert	700	4
-126017	eldspåsettar	eldspåsettar	subst mask appell eint ub normert	700	1
-126017	eldspåsettar	eldspåsettaren	subst mask appell eint bu normert	700	2
-126017	eldspåsettar	eldspåsettarar	subst mask appell fl ub normert	700	3
-126017	eldspåsettar	eldspåsettarane	subst mask appell fl bu normert	700	4
+126016	eldblink	eldblink	subst mask appell eint ub klammeform	700	1
+126016	eldblink	eldblinken	subst mask appell eint bu klammeform	700	2
+126016	eldblink	eldblinkar	subst mask appell fl ub klammeform	700	3
+126016	eldblink	eldblinkane	subst mask appell fl bu klammeform	700	4
+126017	eldspåsettar	eldspåsettar	subst mask appell eint ub klammeform	700	1
+126017	eldspåsettar	eldspåsettaren	subst mask appell eint bu klammeform	700	2
+126017	eldspåsettar	eldspåsettarar	subst mask appell fl ub klammeform	700	3
+126017	eldspåsettar	eldspåsettarane	subst mask appell fl bu klammeform	700	4
 126018	erkefjols	erkefjols	subst mask appell eint ub normert	700	1
 126018	erkefjols	erkefjolsen	subst mask appell eint bu normert	700	2
 126018	erkefjols	erkefjolsar	subst mask appell fl ub normert	700	3
@@ -912417,14 +912447,14 @@
 126028	premierekveld	premierekvelden	subst mask appell eint bu normert	700	2
 126028	premierekveld	premierekveldar	subst mask appell fl ub normert	700	3
 126028	premierekveld	premierekveldane	subst mask appell fl bu normert	700	4
-126029	raunemol	raunemol	subst mask appell eint ub normert	700	1
-126029	raunemol	raunemolen	subst mask appell eint bu normert	700	2
-126029	raunemol	raunemolar	subst mask appell fl ub normert	700	3
-126029	raunemol	raunemolane	subst mask appell fl bu normert	700	4
-126030	raunemøll	raunemøll	subst mask appell eint ub normert	700	1
-126030	raunemøll	raunemøllen	subst mask appell eint bu normert	700	2
-126030	raunemøll	raunemøllar	subst mask appell fl ub normert	700	3
-126030	raunemøll	raunemøllane	subst mask appell fl bu normert	700	4
+126029	raunemol	raunemol	subst mask appell eint ub klammeform	700	1
+126029	raunemol	raunemolen	subst mask appell eint bu klammeform	700	2
+126029	raunemol	raunemolar	subst mask appell fl ub klammeform	700	3
+126029	raunemol	raunemolane	subst mask appell fl bu klammeform	700	4
+126030	raunemøll	raunemøll	subst mask appell eint ub klammeform	700	1
+126030	raunemøll	raunemøllen	subst mask appell eint bu klammeform	700	2
+126030	raunemøll	raunemøllar	subst mask appell fl ub klammeform	700	3
+126030	raunemøll	raunemøllane	subst mask appell fl bu klammeform	700	4
 126031	relativitetsteori	relativitetsteori	subst mask appell eint ub normert	700	1
 126031	relativitetsteori	relativitetsteorien	subst mask appell eint bu normert	700	2
 126031	relativitetsteori	relativitetsteoriar	subst mask appell fl ub normert	700	3
@@ -912453,6 +912483,18 @@
 126037	soleihov	soleihoven	subst mask appell eint bu normert	700	2
 126037	soleihov	soleihovar	subst mask appell fl ub normert	700	3
 126037	soleihov	soleihovane	subst mask appell fl bu normert	700	4
+126037	soleihov	soleihov	subst mask appell eint ub klammeform	763	1
+126037	soleihov	soleihoven	subst mask appell eint bu klammeform	763	2
+126037	soleihov	soleihøver	subst mask appell fl ub klammeform	763	3
+126037	soleihov	soleihøvene	subst mask appell fl bu klammeform	763	4
+126037	soleihov	soleihov	subst fem appell eint ub klammeform	942	1
+126037	soleihov	soleihovi	subst fem appell eint bu klammeform	942	2
+126037	soleihov	soleihøver	subst fem appell fl ub klammeform	942	3
+126037	soleihov	soleihøvene	subst fem appell fl bu klammeform	942	4
+126037	soleihov	soleihov	subst fem appell eint ub klammeform	968	1
+126037	soleihov	soleihova	subst fem appell eint bu klammeform	968	2
+126037	soleihov	soleihøver	subst fem appell fl ub klammeform	968	3
+126037	soleihov	soleihøvene	subst fem appell fl bu klammeform	968	4
 126038	søkemotor	søkemotor	subst mask appell eint ub normert	700	1
 126038	søkemotor	søkemotoren	subst mask appell eint bu normert	700	2
 126038	søkemotor	søkemotorar	subst mask appell fl ub normert	700	3
@@ -912513,6 +912555,14 @@
 126052	sulfittsellulose	sulfittsellulosen	subst mask appell eint bu normert	702	2
 126052	sulfittsellulose	sulfittsellulosar	subst mask appell fl ub normert	702	3
 126052	sulfittsellulose	sulfittsellulosane	subst mask appell fl bu normert	702	4
+126053	teodicé	teodicé	subst mask appell eint ub normert	700	1
+126053	teodicé	teodicéen	subst mask appell eint bu normert	700	2
+126053	teodicé	teodicéar	subst mask appell fl ub normert	700	3
+126053	teodicé	teodicéane	subst mask appell fl bu normert	700	4
+126053	teodicé	teodicé	subst mask appell eint ub normert	701	1
+126053	teodicé	teodiceen	subst mask appell eint bu normert	701	2
+126053	teodicé	teodicear	subst mask appell fl ub normert	701	3
+126053	teodicé	teodiceane	subst mask appell fl bu normert	701	4
 126054	triade	triade	subst mask appell eint ub normert	702	1
 126054	triade	triaden	subst mask appell eint bu normert	702	2
 126054	triade	triadar	subst mask appell fl ub normert	702	3
@@ -912529,6 +912579,13 @@
 126057	hivsmitte	hivsmitten	subst mask appell eint bu normert	702	2
 126057	hivsmitte	hivsmittar	subst mask appell fl ub normert	702	3
 126057	hivsmitte	hivsmittane	subst mask appell fl bu normert	702	4
+126057	hivsmitte	hivsmitte	subst fem appell eint ub unormert	905	1
+126057	hivsmitte	hivsmitta	subst fem appell eint ub klammeform unormert	905	2
+126057	hivsmitte	hivsmitta	subst fem appell eint bu unormert	905	3
+126057	hivsmitte	hivsmitter	subst fem appell fl ub unormert	905	4
+126057	hivsmitte	hivsmittor	subst fem appell fl ub klammeform unormert	905	5
+126057	hivsmitte	hivsmittene	subst fem appell fl bu unormert	905	6
+126057	hivsmitte	hivsmittone	subst fem appell fl bu klammeform unormert	905	7
 126058	kalvkippe	kalvkippe	subst mask appell eint ub normert	702	1
 126058	kalvkippe	kalvkippen	subst mask appell eint bu normert	702	2
 126058	kalvkippe	kalvkippar	subst mask appell fl ub normert	702	3
@@ -912721,6 +912778,10 @@
 126093	hjerneselle	hjernesellor	subst fem appell fl ub klammeform normert	905	5
 126093	hjerneselle	hjernesellene	subst fem appell fl bu normert	905	6
 126093	hjerneselle	hjernesellone	subst fem appell fl bu klammeform normert	905	7
+126094	hokjønnsselle	hokjønnsselle	subst mask appell eint ub unormert	702	1
+126094	hokjønnsselle	hokjønnssellen	subst mask appell eint bu unormert	702	2
+126094	hokjønnsselle	hokjønnssellar	subst mask appell fl ub unormert	702	3
+126094	hokjønnsselle	hokjønnssellane	subst mask appell fl bu unormert	702	4
 126094	hokjønnsselle	hokjønnsselle	subst fem appell eint ub normert	905	1
 126094	hokjønnsselle	hokjønnssella	subst fem appell eint ub klammeform normert	905	2
 126094	hokjønnsselle	hokjønnssella	subst fem appell eint bu normert	905	3
@@ -912728,6 +912789,10 @@
 126094	hokjønnsselle	hokjønnssellor	subst fem appell fl ub klammeform normert	905	5
 126094	hokjønnsselle	hokjønnssellene	subst fem appell fl bu normert	905	6
 126094	hokjønnsselle	hokjønnssellone	subst fem appell fl bu klammeform normert	905	7
+126095	hoselle	hoselle	subst mask appell eint ub unormert	702	1
+126095	hoselle	hosellen	subst mask appell eint bu unormert	702	2
+126095	hoselle	hosellar	subst mask appell fl ub unormert	702	3
+126095	hoselle	hosellane	subst mask appell fl bu unormert	702	4
 126095	hoselle	hoselle	subst fem appell eint ub normert	905	1
 126095	hoselle	hosella	subst fem appell eint ub klammeform normert	905	2
 126095	hoselle	hosella	subst fem appell eint bu normert	905	3
@@ -912735,6 +912800,10 @@
 126095	hoselle	hosellor	subst fem appell fl ub klammeform normert	905	5
 126095	hoselle	hosellene	subst fem appell fl bu normert	905	6
 126095	hoselle	hosellone	subst fem appell fl bu klammeform normert	905	7
+126097	internettadresse	internettadresse	subst mask appell eint ub unormert	702	1
+126097	internettadresse	internettadressen	subst mask appell eint bu unormert	702	2
+126097	internettadresse	internettadressar	subst mask appell fl ub unormert	702	3
+126097	internettadresse	internettadressane	subst mask appell fl bu unormert	702	4
 126097	internettadresse	internettadresse	subst fem appell eint ub normert	905	1
 126097	internettadresse	internettadressa	subst fem appell eint ub klammeform normert	905	2
 126097	internettadresse	internettadressa	subst fem appell eint bu normert	905	3
@@ -912742,6 +912811,10 @@
 126097	internettadresse	internettadressor	subst fem appell fl ub klammeform normert	905	5
 126097	internettadresse	internettadressene	subst fem appell fl bu normert	905	6
 126097	internettadresse	internettadressone	subst fem appell fl bu klammeform normert	905	7
+126098	jegerprøve	jegerprøve	subst mask appell eint ub normert	702	1
+126098	jegerprøve	jegerprøven	subst mask appell eint bu normert	702	2
+126098	jegerprøve	jegerprøvar	subst mask appell fl ub normert	702	3
+126098	jegerprøve	jegerprøvane	subst mask appell fl bu normert	702	4
 126098	jegerprøve	jegerprøve	subst fem appell eint ub normert	905	1
 126098	jegerprøve	jegerprøva	subst fem appell eint ub klammeform normert	905	2
 126098	jegerprøve	jegerprøva	subst fem appell eint bu normert	905	3
@@ -912749,13 +912822,13 @@
 126098	jegerprøve	jegerprøvor	subst fem appell fl ub klammeform normert	905	5
 126098	jegerprøve	jegerprøvene	subst fem appell fl bu normert	905	6
 126098	jegerprøve	jegerprøvone	subst fem appell fl bu klammeform normert	905	7
-126099	kinaplome	kinaplome	subst fem appell eint ub normert	905	1
-126099	kinaplome	kinaploma	subst fem appell eint ub klammeform normert	905	2
-126099	kinaplome	kinaploma	subst fem appell eint bu normert	905	3
-126099	kinaplome	kinaplomer	subst fem appell fl ub normert	905	4
-126099	kinaplome	kinaplomor	subst fem appell fl ub klammeform normert	905	5
-126099	kinaplome	kinaplomene	subst fem appell fl bu normert	905	6
-126099	kinaplome	kinaplomone	subst fem appell fl bu klammeform normert	905	7
+126099	kinaplome	kinaplome	subst fem appell eint ub klammeform	905	1
+126099	kinaplome	kinaploma	subst fem appell eint ub klammeform klammeform	905	2
+126099	kinaplome	kinaploma	subst fem appell eint bu klammeform	905	3
+126099	kinaplome	kinaplomer	subst fem appell fl ub klammeform	905	4
+126099	kinaplome	kinaplomor	subst fem appell fl ub klammeform klammeform	905	5
+126099	kinaplome	kinaplomene	subst fem appell fl bu klammeform	905	6
+126099	kinaplome	kinaplomone	subst fem appell fl bu klammeform klammeform	905	7
 126100	klappskøyte	klappskøyte	subst fem appell eint ub normert	905	1
 126100	klappskøyte	klappskøyta	subst fem appell eint ub klammeform normert	905	2
 126100	klappskøyte	klappskøyta	subst fem appell eint bu normert	905	3
@@ -912826,13 +912899,13 @@
 126109	fikservæske	fikservæskor	subst fem appell fl ub klammeform normert	905	5
 126109	fikservæske	fikservæskene	subst fem appell fl bu normert	905	6
 126109	fikservæske	fikservæskone	subst fem appell fl bu klammeform normert	905	7
-126110	hudflenge	hudflenge	subst fem appell eint ub normert	905	1
-126110	hudflenge	hudflenga	subst fem appell eint ub klammeform normert	905	2
-126110	hudflenge	hudflenga	subst fem appell eint bu normert	905	3
-126110	hudflenge	hudflenger	subst fem appell fl ub normert	905	4
-126110	hudflenge	hudflengor	subst fem appell fl ub klammeform normert	905	5
-126110	hudflenge	hudflengene	subst fem appell fl bu normert	905	6
-126110	hudflenge	hudflengone	subst fem appell fl bu klammeform normert	905	7
+126110	hudflenge	hudflenge	subst fem appell eint ub klammeform	905	1
+126110	hudflenge	hudflenga	subst fem appell eint ub klammeform klammeform	905	2
+126110	hudflenge	hudflenga	subst fem appell eint bu klammeform	905	3
+126110	hudflenge	hudflenger	subst fem appell fl ub klammeform	905	4
+126110	hudflenge	hudflengor	subst fem appell fl ub klammeform klammeform	905	5
+126110	hudflenge	hudflengene	subst fem appell fl bu klammeform	905	6
+126110	hudflenge	hudflengone	subst fem appell fl bu klammeform klammeform	905	7
 126111	høgrebølgje	høgrebølgje	subst fem appell eint ub normert	905	1
 126111	høgrebølgje	høgrebølgja	subst fem appell eint ub klammeform normert	905	2
 126111	høgrebølgje	høgrebølgja	subst fem appell eint bu normert	905	3
@@ -912847,20 +912920,20 @@
 126112	luss-side	luss-sidor	subst fem appell fl ub klammeform normert	905	5
 126112	luss-side	luss-sidene	subst fem appell fl bu normert	905	6
 126112	luss-side	luss-sidone	subst fem appell fl bu klammeform normert	905	7
-126113	nålelekke	nålelekke	subst fem appell eint ub normert	905	1
-126113	nålelekke	nålelekka	subst fem appell eint ub klammeform normert	905	2
-126113	nålelekke	nålelekka	subst fem appell eint bu normert	905	3
-126113	nålelekke	nålelekker	subst fem appell fl ub normert	905	4
-126113	nålelekke	nålelekkor	subst fem appell fl ub klammeform normert	905	5
-126113	nålelekke	nålelekkene	subst fem appell fl bu normert	905	6
-126113	nålelekke	nålelekkone	subst fem appell fl bu klammeform normert	905	7
-126114	nålelenke	nålelenke	subst fem appell eint ub normert	905	1
-126114	nålelenke	nålelenka	subst fem appell eint ub klammeform normert	905	2
-126114	nålelenke	nålelenka	subst fem appell eint bu normert	905	3
-126114	nålelenke	nålelenker	subst fem appell fl ub normert	905	4
-126114	nålelenke	nålelenkor	subst fem appell fl ub klammeform normert	905	5
-126114	nålelenke	nålelenkene	subst fem appell fl bu normert	905	6
-126114	nålelenke	nålelenkone	subst fem appell fl bu klammeform normert	905	7
+126113	nålelekke	nålelekke	subst fem appell eint ub klammeform	905	1
+126113	nålelekke	nålelekka	subst fem appell eint ub klammeform klammeform	905	2
+126113	nålelekke	nålelekka	subst fem appell eint bu klammeform	905	3
+126113	nålelekke	nålelekker	subst fem appell fl ub klammeform	905	4
+126113	nålelekke	nålelekkor	subst fem appell fl ub klammeform klammeform	905	5
+126113	nålelekke	nålelekkene	subst fem appell fl bu klammeform	905	6
+126113	nålelekke	nålelekkone	subst fem appell fl bu klammeform klammeform	905	7
+126114	nålelenke	nålelenke	subst fem appell eint ub klammeform	905	1
+126114	nålelenke	nålelenka	subst fem appell eint ub klammeform klammeform	905	2
+126114	nålelenke	nålelenka	subst fem appell eint bu klammeform	905	3
+126114	nålelenke	nålelenker	subst fem appell fl ub klammeform	905	4
+126114	nålelenke	nålelenkor	subst fem appell fl ub klammeform klammeform	905	5
+126114	nålelenke	nålelenkene	subst fem appell fl bu klammeform	905	6
+126114	nålelenke	nålelenkone	subst fem appell fl bu klammeform klammeform	905	7
 126115	sjampanjeflaske	sjampanjeflaske	subst fem appell eint ub normert	905	1
 126115	sjampanjeflaske	sjampanjeflaska	subst fem appell eint ub klammeform normert	905	2
 126115	sjampanjeflaske	sjampanjeflaska	subst fem appell eint bu normert	905	3
@@ -912882,13 +912955,13 @@
 126117	talerkenhylle	talerkenhyllor	subst fem appell fl ub klammeform normert	905	5
 126117	talerkenhylle	talerkenhyllene	subst fem appell fl bu normert	905	6
 126117	talerkenhylle	talerkenhyllone	subst fem appell fl bu klammeform normert	905	7
-126118	talerkenrekke	talerkenrekke	subst fem appell eint ub normert	905	1
-126118	talerkenrekke	talerkenrekka	subst fem appell eint ub klammeform normert	905	2
-126118	talerkenrekke	talerkenrekka	subst fem appell eint bu normert	905	3
-126118	talerkenrekke	talerkenrekker	subst fem appell fl ub normert	905	4
-126118	talerkenrekke	talerkenrekkor	subst fem appell fl ub klammeform normert	905	5
-126118	talerkenrekke	talerkenrekkene	subst fem appell fl bu normert	905	6
-126118	talerkenrekke	talerkenrekkone	subst fem appell fl bu klammeform normert	905	7
+126118	talerkenrekke	talerkenrekke	subst fem appell eint ub klammeform	905	1
+126118	talerkenrekke	talerkenrekka	subst fem appell eint ub klammeform klammeform	905	2
+126118	talerkenrekke	talerkenrekka	subst fem appell eint bu klammeform	905	3
+126118	talerkenrekke	talerkenrekker	subst fem appell fl ub klammeform	905	4
+126118	talerkenrekke	talerkenrekkor	subst fem appell fl ub klammeform klammeform	905	5
+126118	talerkenrekke	talerkenrekkene	subst fem appell fl bu klammeform	905	6
+126118	talerkenrekke	talerkenrekkone	subst fem appell fl bu klammeform klammeform	905	7
 126119	talerkenrekkje	talerkenrekkje	subst fem appell eint ub normert	905	1
 126119	talerkenrekkje	talerkenrekkja	subst fem appell eint ub klammeform normert	905	2
 126119	talerkenrekkje	talerkenrekkja	subst fem appell eint bu normert	905	3
@@ -912896,30 +912969,30 @@
 126119	talerkenrekkje	talerkenrekkjor	subst fem appell fl ub klammeform normert	905	5
 126119	talerkenrekkje	talerkenrekkjene	subst fem appell fl bu normert	905	6
 126119	talerkenrekkje	talerkenrekkjone	subst fem appell fl bu klammeform normert	905	7
-126120	vektlegge	vektlegge	verb inf normert	111	1
-126120	vektlegge	vektlegga	verb inf normert	111	2
-126120	vektlegge	vektlegg	verb pres normert	111	3
-126120	vektlegge	vektleggast	verb inf pres st-form normert	111	5
-126120	vektlegge	vektla	verb pret normert	111	6
-126120	vektlegge	vektlagt	verb perf-part normert	111	7
-126120	vektlegge	vektlagt	adj <perf-part> nøyt ub eint normert	111	8
-126120	vektlegge	vektlagd	adj <perf-part> m/f ub eint normert	111	9
-126120	vektlegge	vektlagde	adj <perf-part> bu eint normert	111	11
-126120	vektlegge	vektlagde	adj <perf-part> fl normert	111	12
-126120	vektlegge	vektleggande	adj <pres-part> normert	111	13
-126120	vektlegge	vektlegg	verb imp normert	111	14
-126120	vektlegge	vektlegge	verb inf normert	112	1
-126120	vektlegge	vektlegga	verb inf normert	112	2
-126120	vektlegge	vektlegg	verb pres normert	112	3
-126120	vektlegge	vektleggast	verb inf pres st-form normert	112	5
-126120	vektlegge	vektlagde	verb pret normert	112	6
-126120	vektlegge	vektlagt	verb perf-part normert	112	7
-126120	vektlegge	vektlagt	adj <perf-part> nøyt ub eint normert	112	8
-126120	vektlegge	vektlagd	adj <perf-part> m/f ub eint normert	112	9
-126120	vektlegge	vektlagde	adj <perf-part> bu eint normert	112	11
-126120	vektlegge	vektlagde	adj <perf-part> fl normert	112	12
-126120	vektlegge	vektleggande	adj <pres-part> normert	112	13
-126120	vektlegge	vektlegg	verb imp normert	112	14
+126120	vektlegge	vektlegge	verb inf klammeform	111	1
+126120	vektlegge	vektlegga	verb inf klammeform	111	2
+126120	vektlegge	vektlegg	verb pres klammeform	111	3
+126120	vektlegge	vektleggast	verb inf pres st-form klammeform	111	5
+126120	vektlegge	vektla	verb pret klammeform	111	6
+126120	vektlegge	vektlagt	verb perf-part klammeform	111	7
+126120	vektlegge	vektlagt	adj <perf-part> nøyt ub eint klammeform	111	8
+126120	vektlegge	vektlagd	adj <perf-part> m/f ub eint klammeform	111	9
+126120	vektlegge	vektlagde	adj <perf-part> bu eint klammeform	111	11
+126120	vektlegge	vektlagde	adj <perf-part> fl klammeform	111	12
+126120	vektlegge	vektleggande	adj <pres-part> klammeform	111	13
+126120	vektlegge	vektlegg	verb imp klammeform	111	14
+126120	vektlegge	vektlegge	verb inf klammeform	112	1
+126120	vektlegge	vektlegga	verb inf klammeform	112	2
+126120	vektlegge	vektlegg	verb pres klammeform	112	3
+126120	vektlegge	vektleggast	verb inf pres st-form klammeform	112	5
+126120	vektlegge	vektlagde	verb pret klammeform	112	6
+126120	vektlegge	vektlagt	verb perf-part klammeform	112	7
+126120	vektlegge	vektlagt	adj <perf-part> nøyt ub eint klammeform	112	8
+126120	vektlegge	vektlagd	adj <perf-part> m/f ub eint klammeform	112	9
+126120	vektlegge	vektlagde	adj <perf-part> bu eint klammeform	112	11
+126120	vektlegge	vektlagde	adj <perf-part> fl klammeform	112	12
+126120	vektlegge	vektleggande	adj <pres-part> klammeform	112	13
+126120	vektlegge	vektlegg	verb imp klammeform	112	14
 126121	oppgje	oppgje	verb inf normert	298	1
 126121	oppgje	oppgjev	verb pres normert	298	3
 126121	oppgje	oppgjever	verb pres klammeform normert	298	4
@@ -913030,6 +913103,34 @@
 126124	unndrage	unndregne	adj <perf-part> fl normert	343	12
 126124	unndrage	unndragande	adj <pres-part> normert	343	13
 126124	unndrage	unndrag	verb imp normert	343	14
+126125	bedrage	bedrage	verb inf normert	342	1
+126125	bedrage	bedraga	verb inf normert	342	2
+126125	bedrage	bedreg	verb pres normert	342	3
+126125	bedrage	bedreger	verb pres klammeform normert	342	4
+126125	bedrage	bedragast	verb inf pres st-form normert	342	5
+126125	bedrage	bedrog	verb pret normert	342	6
+126125	bedrage	bedregi	verb perf-part normert	342	7
+126125	bedrage	bedregi	adj <perf-part> nøyt ub eint normert	342	8
+126125	bedrage	bedregen	adj <perf-part> m/f ub eint normert	342	9
+126125	bedrage	bedregi	adj <perf-part> fem ub eint normert	342	10
+126125	bedrage	bedregne	adj <perf-part> bu eint normert	342	11
+126125	bedrage	bedregne	adj <perf-part> fl normert	342	12
+126125	bedrage	bedragande	adj <pres-part> normert	342	13
+126125	bedrage	bedrag	verb imp normert	342	14
+126125	bedrage	bedrage	verb inf normert	343	1
+126125	bedrage	bedraga	verb inf normert	343	2
+126125	bedrage	bedreg	verb pres normert	343	3
+126125	bedrage	bedreger	verb pres klammeform normert	343	4
+126125	bedrage	bedragast	verb inf pres st-form normert	343	5
+126125	bedrage	bedrog	verb pret normert	343	6
+126125	bedrage	bedrege	verb perf-part normert	343	7
+126125	bedrage	bedrege	adj <perf-part> nøyt ub eint normert	343	8
+126125	bedrage	bedregen	adj <perf-part> m/f ub eint normert	343	9
+126125	bedrage	bedregi	adj <perf-part> fem ub eint normert	343	10
+126125	bedrage	bedregne	adj <perf-part> bu eint normert	343	11
+126125	bedrage	bedregne	adj <perf-part> fl normert	343	12
+126125	bedrage	bedragande	adj <pres-part> normert	343	13
+126125	bedrage	bedrag	verb imp normert	343	14
 126126	nygge	nygge	verb inf normert	394	1
 126126	nygge	nygga	verb inf normert	394	2
 126126	nygge	nygg	verb pres normert	394	3
@@ -913065,13 +913166,6 @@
 126127	sigergitt	sigergittare	adj komp normert	510	5
 126127	sigergitt	sigergittast	adj sup ub normert	510	6
 126127	sigergitt	sigergittaste	adj sup bu normert	510	7
-126127	sigergitt	sigergitt	adj pos m/f ub eint normert	533	1
-126127	sigergitt	sigergitt	adj pos fl normert	533	2
-126127	sigergitt	sigergitt	adj pos bu eint normert	533	3
-126127	sigergitt	sigergitt	adj pos nøyt ub eint normert	533	4
-126127	sigergitt	sigergittare	adj komp normert	533	5
-126127	sigergitt	sigergittast	adj sup ub normert	533	6
-126127	sigergitt	sigergittaste	adj sup bu normert	533	7
 126128	skakk-kjørd	skakk-kjørd	adj pos m/f ub eint normert	510	1
 126128	skakk-kjørd	skakk-kjørde	adj pos fl normert	510	2
 126128	skakk-kjørd	skakk-kjørde	adj pos bu eint normert	510	3
@@ -913091,38 +913185,33 @@
 126129	koiné	koineen	subst mask appell eint bu normert	701	2
 126129	koiné	koinear	subst mask appell fl ub normert	701	3
 126129	koiné	koineane	subst mask appell fl bu normert	701	4
-126130	sure	sure	subst mask appell eint ub normert	700	1
-126130	sure	sureen	subst mask appell eint bu normert	700	2
-126130	sure	surear	subst mask appell fl ub normert	700	3
-126130	sure	sureane	subst mask appell fl bu normert	700	4
-126130	sure	sure	subst mask appell eint ub normert	703	1
-126130	sure	suren	subst mask appell eint bu normert	703	2
-126130	sure	surer	subst mask appell fl ub normert	703	3
-126130	sure	surene	subst mask appell fl bu normert	703	4
-126131	betalings-TV	betalings-TV	subst mask appell eint ub normert	700	1
-126131	betalings-TV	betalings-TVen	subst mask appell eint bu normert	700	2
-126131	betalings-TV	betalings-TVar	subst mask appell fl ub normert	700	3
-126131	betalings-TV	betalings-TVane	subst mask appell fl bu normert	700	4
+126130	sure	sure	subst mask appell eint ub normert	702	1
+126130	sure	suren	subst mask appell eint bu normert	702	2
+126130	sure	surar	subst mask appell fl ub normert	702	3
+126130	sure	surane	subst mask appell fl bu normert	702	4
+126130	sure	sure	subst fem appell eint ub unormert	905	1
+126130	sure	sura	subst fem appell eint ub klammeform unormert	905	2
+126130	sure	sura	subst fem appell eint bu unormert	905	3
+126130	sure	surer	subst fem appell fl ub unormert	905	4
+126130	sure	suror	subst fem appell fl ub klammeform unormert	905	5
+126130	sure	surene	subst fem appell fl bu unormert	905	6
+126130	sure	surone	subst fem appell fl bu klammeform unormert	905	7
 126131	betalings-TV	betalings-TV	subst mask appell eint ub normert	704	1
 126131	betalings-TV	betalings-TV-en	subst mask appell eint bu normert	704	2
 126131	betalings-TV	betalings-TV-ar	subst mask appell fl ub normert	704	3
 126131	betalings-TV	betalings-TV-ane	subst mask appell fl bu normert	704	4
-126132	satellitt-TV	satellitt-TV	subst mask appell eint ub normert	700	1
-126132	satellitt-TV	satellitt-TVen	subst mask appell eint bu normert	700	2
-126132	satellitt-TV	satellitt-TVar	subst mask appell fl ub normert	700	3
-126132	satellitt-TV	satellitt-TVane	subst mask appell fl bu normert	700	4
 126132	satellitt-TV	satellitt-TV	subst mask appell eint ub normert	704	1
 126132	satellitt-TV	satellitt-TV-en	subst mask appell eint bu normert	704	2
 126132	satellitt-TV	satellitt-TV-ar	subst mask appell fl ub normert	704	3
 126132	satellitt-TV	satellitt-TV-ane	subst mask appell fl bu normert	704	4
-126133	søkestreng	søkestreng	subst mask appell eint ub normert	700	1
-126133	søkestreng	søkestrengen	subst mask appell eint bu normert	700	2
-126133	søkestreng	søkestrengar	subst mask appell fl ub normert	700	3
-126133	søkestreng	søkestrengane	subst mask appell fl bu normert	700	4
-126133	søkestreng	søkestreng	subst mask appell eint ub normert	705	1
-126133	søkestreng	søkestrengen	subst mask appell eint bu normert	705	2
-126133	søkestreng	søkestrenger	subst mask appell fl ub normert	705	3
-126133	søkestreng	søkestrengene	subst mask appell fl bu normert	705	4
+126133	søkestreng	søkestreng	subst mask appell eint ub klammeform	700	1
+126133	søkestreng	søkestrengen	subst mask appell eint bu klammeform	700	2
+126133	søkestreng	søkestrengar	subst mask appell fl ub klammeform	700	3
+126133	søkestreng	søkestrengane	subst mask appell fl bu klammeform	700	4
+126133	søkestreng	søkestreng	subst mask appell eint ub klammeform	705	1
+126133	søkestreng	søkestrengen	subst mask appell eint bu klammeform	705	2
+126133	søkestreng	søkestrenger	subst mask appell fl ub klammeform	705	3
+126133	søkestreng	søkestrengene	subst mask appell fl bu klammeform	705	4
 126134	potekvist	potekvist	subst mask appell eint ub normert	700	1
 126134	potekvist	potekvisten	subst mask appell eint bu normert	700	2
 126134	potekvist	potekvistar	subst mask appell fl ub normert	700	3
@@ -913165,130 +913254,130 @@
 126138	nødnummer	nødnummeret	subst nøyt appell eint bu normert	800	2
 126138	nødnummer	nødnummer	subst nøyt appell fl ub normert	800	3
 126138	nødnummer	nødnummera	subst nøyt appell fl bu normert	800	4
-126138	nødnummer	nødnummer	subst nøyt appell eint ub normert	810	1
-126138	nødnummer	nødnummeret	subst nøyt appell eint bu normert	810	2
-126138	nødnummer	nødnummer	subst nøyt appell fl ub normert	810	3
-126138	nødnummer	nødnummeri	subst nøyt appell fl bu normert	810	4
+126138	nødnummer	nødnummer	subst nøyt appell eint ub klammeform	810	1
+126138	nødnummer	nødnummeret	subst nøyt appell eint bu klammeform	810	2
+126138	nødnummer	nødnummer	subst nøyt appell fl ub klammeform	810	3
+126138	nødnummer	nødnummeri	subst nøyt appell fl bu klammeform	810	4
 126139	bananskott	bananskott	subst nøyt appell eint ub normert	800	1
 126139	bananskott	bananskottet	subst nøyt appell eint bu normert	800	2
 126139	bananskott	bananskott	subst nøyt appell fl ub normert	800	3
 126139	bananskott	bananskotta	subst nøyt appell fl bu normert	800	4
-126139	bananskott	bananskott	subst nøyt appell eint ub normert	810	1
-126139	bananskott	bananskottet	subst nøyt appell eint bu normert	810	2
-126139	bananskott	bananskott	subst nøyt appell fl ub normert	810	3
-126139	bananskott	bananskotti	subst nøyt appell fl bu normert	810	4
-126140	frampek	frampek	subst nøyt appell eint ub normert	800	1
-126140	frampek	frampeket	subst nøyt appell eint bu normert	800	2
-126140	frampek	frampek	subst nøyt appell fl ub normert	800	3
-126140	frampek	frampeka	subst nøyt appell fl bu normert	800	4
-126140	frampek	frampek	subst nøyt appell eint ub normert	810	1
-126140	frampek	frampeket	subst nøyt appell eint bu normert	810	2
-126140	frampek	frampek	subst nøyt appell fl ub normert	810	3
-126140	frampek	frampeki	subst nøyt appell fl bu normert	810	4
+126139	bananskott	bananskott	subst nøyt appell eint ub klammeform	810	1
+126139	bananskott	bananskottet	subst nøyt appell eint bu klammeform	810	2
+126139	bananskott	bananskott	subst nøyt appell fl ub klammeform	810	3
+126139	bananskott	bananskotti	subst nøyt appell fl bu klammeform	810	4
+126140	frampek	frampek	subst nøyt appell eint ub klammeform	800	1
+126140	frampek	frampeket	subst nøyt appell eint bu klammeform	800	2
+126140	frampek	frampek	subst nøyt appell fl ub klammeform	800	3
+126140	frampek	frampeka	subst nøyt appell fl bu klammeform	800	4
+126140	frampek	frampek	subst nøyt appell eint ub klammeform	810	1
+126140	frampek	frampeket	subst nøyt appell eint bu klammeform	810	2
+126140	frampek	frampek	subst nøyt appell fl ub klammeform	810	3
+126140	frampek	frampeki	subst nøyt appell fl bu klammeform	810	4
 126141	fråvær	fråvær	subst nøyt appell eint ub normert	800	1
 126141	fråvær	fråværet	subst nøyt appell eint bu normert	800	2
 126141	fråvær	fråvær	subst nøyt appell fl ub normert	800	3
 126141	fråvær	fråværa	subst nøyt appell fl bu normert	800	4
-126141	fråvær	fråvær	subst nøyt appell eint ub normert	810	1
-126141	fråvær	fråværet	subst nøyt appell eint bu normert	810	2
-126141	fråvær	fråvær	subst nøyt appell fl ub normert	810	3
-126141	fråvær	fråværi	subst nøyt appell fl bu normert	810	4
+126141	fråvær	fråvær	subst nøyt appell eint ub klammeform	810	1
+126141	fråvær	fråværet	subst nøyt appell eint bu klammeform	810	2
+126141	fråvær	fråvær	subst nøyt appell fl ub klammeform	810	3
+126141	fråvær	fråværi	subst nøyt appell fl bu klammeform	810	4
 126142	glattkjøringskurs	glattkjøringskurs	subst nøyt appell eint ub normert	800	1
 126142	glattkjøringskurs	glattkjøringskurset	subst nøyt appell eint bu normert	800	2
 126142	glattkjøringskurs	glattkjøringskurs	subst nøyt appell fl ub normert	800	3
 126142	glattkjøringskurs	glattkjøringskursa	subst nøyt appell fl bu normert	800	4
-126142	glattkjøringskurs	glattkjøringskurs	subst nøyt appell eint ub normert	810	1
-126142	glattkjøringskurs	glattkjøringskurset	subst nøyt appell eint bu normert	810	2
-126142	glattkjøringskurs	glattkjøringskurs	subst nøyt appell fl ub normert	810	3
-126142	glattkjøringskurs	glattkjøringskursi	subst nøyt appell fl bu normert	810	4
+126142	glattkjøringskurs	glattkjøringskurs	subst nøyt appell eint ub klammeform	810	1
+126142	glattkjøringskurs	glattkjøringskurset	subst nøyt appell eint bu klammeform	810	2
+126142	glattkjøringskurs	glattkjøringskurs	subst nøyt appell fl ub klammeform	810	3
+126142	glattkjøringskurs	glattkjøringskursi	subst nøyt appell fl bu klammeform	810	4
 126143	glattkøyringskurs	glattkøyringskurs	subst nøyt appell eint ub normert	800	1
 126143	glattkøyringskurs	glattkøyringskurset	subst nøyt appell eint bu normert	800	2
 126143	glattkøyringskurs	glattkøyringskurs	subst nøyt appell fl ub normert	800	3
 126143	glattkøyringskurs	glattkøyringskursa	subst nøyt appell fl bu normert	800	4
-126143	glattkøyringskurs	glattkøyringskurs	subst nøyt appell eint ub normert	810	1
-126143	glattkøyringskurs	glattkøyringskurset	subst nøyt appell eint bu normert	810	2
-126143	glattkøyringskurs	glattkøyringskurs	subst nøyt appell fl ub normert	810	3
-126143	glattkøyringskurs	glattkøyringskursi	subst nøyt appell fl bu normert	810	4
+126143	glattkøyringskurs	glattkøyringskurs	subst nøyt appell eint ub klammeform	810	1
+126143	glattkøyringskurs	glattkøyringskurset	subst nøyt appell eint bu klammeform	810	2
+126143	glattkøyringskurs	glattkøyringskurs	subst nøyt appell fl ub klammeform	810	3
+126143	glattkøyringskurs	glattkøyringskursi	subst nøyt appell fl bu klammeform	810	4
 126144	helsetilsyn	helsetilsyn	subst nøyt appell eint ub normert	800	1
 126144	helsetilsyn	helsetilsynet	subst nøyt appell eint bu normert	800	2
 126144	helsetilsyn	helsetilsyn	subst nøyt appell fl ub normert	800	3
 126144	helsetilsyn	helsetilsyna	subst nøyt appell fl bu normert	800	4
-126144	helsetilsyn	helsetilsyn	subst nøyt appell eint ub normert	810	1
-126144	helsetilsyn	helsetilsynet	subst nøyt appell eint bu normert	810	2
-126144	helsetilsyn	helsetilsyn	subst nøyt appell fl ub normert	810	3
-126144	helsetilsyn	helsetilsyni	subst nøyt appell fl bu normert	810	4
-126145	høgfartsnet	høgfartsnet	subst nøyt appell eint ub normert	800	1
-126145	høgfartsnet	høgfartsnetet	subst nøyt appell eint bu normert	800	2
-126145	høgfartsnet	høgfartsnet	subst nøyt appell fl ub normert	800	3
-126145	høgfartsnet	høgfartsneta	subst nøyt appell fl bu normert	800	4
-126145	høgfartsnet	høgfartsnet	subst nøyt appell eint ub normert	810	1
-126145	høgfartsnet	høgfartsnetet	subst nøyt appell eint bu normert	810	2
-126145	høgfartsnet	høgfartsnet	subst nøyt appell fl ub normert	810	3
-126145	høgfartsnet	høgfartsneti	subst nøyt appell fl bu normert	810	4
-126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell eint ub normert	800	1
-126146	høghastigheitsnet	høghastigheitsnetet	subst nøyt appell eint bu normert	800	2
-126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell fl ub normert	800	3
-126146	høghastigheitsnet	høghastigheitsneta	subst nøyt appell fl bu normert	800	4
-126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell eint ub normert	810	1
-126146	høghastigheitsnet	høghastigheitsnetet	subst nøyt appell eint bu normert	810	2
-126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell fl ub normert	810	3
-126146	høghastigheitsnet	høghastigheitsneti	subst nøyt appell fl bu normert	810	4
+126144	helsetilsyn	helsetilsyn	subst nøyt appell eint ub klammeform	810	1
+126144	helsetilsyn	helsetilsynet	subst nøyt appell eint bu klammeform	810	2
+126144	helsetilsyn	helsetilsyn	subst nøyt appell fl ub klammeform	810	3
+126144	helsetilsyn	helsetilsyni	subst nøyt appell fl bu klammeform	810	4
+126145	høgfartsnet	høgfartsnet	subst nøyt appell eint ub klammeform	800	1
+126145	høgfartsnet	høgfartsnetet	subst nøyt appell eint bu klammeform	800	2
+126145	høgfartsnet	høgfartsnet	subst nøyt appell fl ub klammeform	800	3
+126145	høgfartsnet	høgfartsneta	subst nøyt appell fl bu klammeform	800	4
+126145	høgfartsnet	høgfartsnet	subst nøyt appell eint ub klammeform	810	1
+126145	høgfartsnet	høgfartsnetet	subst nøyt appell eint bu klammeform	810	2
+126145	høgfartsnet	høgfartsnet	subst nøyt appell fl ub klammeform	810	3
+126145	høgfartsnet	høgfartsneti	subst nøyt appell fl bu klammeform	810	4
+126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell eint ub klammeform	800	1
+126146	høghastigheitsnet	høghastigheitsnetet	subst nøyt appell eint bu klammeform	800	2
+126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell fl ub klammeform	800	3
+126146	høghastigheitsnet	høghastigheitsneta	subst nøyt appell fl bu klammeform	800	4
+126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell eint ub klammeform	810	1
+126146	høghastigheitsnet	høghastigheitsnetet	subst nøyt appell eint bu klammeform	810	2
+126146	høghastigheitsnet	høghastigheitsnet	subst nøyt appell fl ub klammeform	810	3
+126146	høghastigheitsnet	høghastigheitsneti	subst nøyt appell fl bu klammeform	810	4
 126147	id-kort	id-kort	subst nøyt appell eint ub normert	800	1
 126147	id-kort	id-kortet	subst nøyt appell eint bu normert	800	2
 126147	id-kort	id-kort	subst nøyt appell fl ub normert	800	3
 126147	id-kort	id-korta	subst nøyt appell fl bu normert	800	4
-126147	id-kort	id-kort	subst nøyt appell eint ub normert	810	1
-126147	id-kort	id-kortet	subst nøyt appell eint bu normert	810	2
-126147	id-kort	id-kort	subst nøyt appell fl ub normert	810	3
-126147	id-kort	id-korti	subst nøyt appell fl bu normert	810	4
+126147	id-kort	id-kort	subst nøyt appell eint ub klammeform	810	1
+126147	id-kort	id-kortet	subst nøyt appell eint bu klammeform	810	2
+126147	id-kort	id-kort	subst nøyt appell fl ub klammeform	810	3
+126147	id-kort	id-korti	subst nøyt appell fl bu klammeform	810	4
 126148	ikt-samfunn	ikt-samfunn	subst nøyt appell eint ub normert	800	1
 126148	ikt-samfunn	ikt-samfunnet	subst nøyt appell eint bu normert	800	2
 126148	ikt-samfunn	ikt-samfunn	subst nøyt appell fl ub normert	800	3
 126148	ikt-samfunn	ikt-samfunna	subst nøyt appell fl bu normert	800	4
-126148	ikt-samfunn	ikt-samfunn	subst nøyt appell eint ub normert	810	1
-126148	ikt-samfunn	ikt-samfunnet	subst nøyt appell eint bu normert	810	2
-126148	ikt-samfunn	ikt-samfunn	subst nøyt appell fl ub normert	810	3
-126148	ikt-samfunn	ikt-samfunni	subst nøyt appell fl bu normert	810	4
-126149	intranet	intranet	subst nøyt appell eint ub normert	800	1
-126149	intranet	intranetet	subst nøyt appell eint bu normert	800	2
-126149	intranet	intranet	subst nøyt appell fl ub normert	800	3
-126149	intranet	intraneta	subst nøyt appell fl bu normert	800	4
-126149	intranet	intranet	subst nøyt appell eint ub normert	810	1
-126149	intranet	intranetet	subst nøyt appell eint bu normert	810	2
-126149	intranet	intranet	subst nøyt appell fl ub normert	810	3
-126149	intranet	intraneti	subst nøyt appell fl bu normert	810	4
+126148	ikt-samfunn	ikt-samfunn	subst nøyt appell eint ub klammeform	810	1
+126148	ikt-samfunn	ikt-samfunnet	subst nøyt appell eint bu klammeform	810	2
+126148	ikt-samfunn	ikt-samfunn	subst nøyt appell fl ub klammeform	810	3
+126148	ikt-samfunn	ikt-samfunni	subst nøyt appell fl bu klammeform	810	4
+126149	intranet	intranet	subst nøyt appell eint ub klammeform	800	1
+126149	intranet	intranetet	subst nøyt appell eint bu klammeform	800	2
+126149	intranet	intranet	subst nøyt appell fl ub klammeform	800	3
+126149	intranet	intraneta	subst nøyt appell fl bu klammeform	800	4
+126149	intranet	intranet	subst nøyt appell eint ub klammeform	810	1
+126149	intranet	intranetet	subst nøyt appell eint bu klammeform	810	2
+126149	intranet	intranet	subst nøyt appell fl ub klammeform	810	3
+126149	intranet	intraneti	subst nøyt appell fl bu klammeform	810	4
 126150	jettfly	jettfly	subst nøyt appell eint ub normert	800	1
 126150	jettfly	jettflyet	subst nøyt appell eint bu normert	800	2
 126150	jettfly	jettfly	subst nøyt appell fl ub normert	800	3
 126150	jettfly	jettflya	subst nøyt appell fl bu normert	800	4
-126150	jettfly	jettfly	subst nøyt appell eint ub normert	810	1
-126150	jettfly	jettflyet	subst nøyt appell eint bu normert	810	2
-126150	jettfly	jettfly	subst nøyt appell fl ub normert	810	3
-126150	jettfly	jettflyi	subst nøyt appell fl bu normert	810	4
+126150	jettfly	jettfly	subst nøyt appell eint ub klammeform	810	1
+126150	jettfly	jettflyet	subst nøyt appell eint bu klammeform	810	2
+126150	jettfly	jettfly	subst nøyt appell fl ub klammeform	810	3
+126150	jettfly	jettflyi	subst nøyt appell fl bu klammeform	810	4
 126151	jettsett	jettsett	subst nøyt appell eint ub normert	800	1
 126151	jettsett	jettsettet	subst nøyt appell eint bu normert	800	2
 126151	jettsett	jettsett	subst nøyt appell fl ub normert	800	3
 126151	jettsett	jettsetta	subst nøyt appell fl bu normert	800	4
-126151	jettsett	jettsett	subst nøyt appell eint ub normert	810	1
-126151	jettsett	jettsettet	subst nøyt appell eint bu normert	810	2
-126151	jettsett	jettsett	subst nøyt appell fl ub normert	810	3
-126151	jettsett	jettsetti	subst nøyt appell fl bu normert	810	4
+126151	jettsett	jettsett	subst nøyt appell eint ub klammeform	810	1
+126151	jettsett	jettsettet	subst nøyt appell eint bu klammeform	810	2
+126151	jettsett	jettsett	subst nøyt appell fl ub klammeform	810	3
+126151	jettsett	jettsetti	subst nøyt appell fl bu klammeform	810	4
 126152	kaldtvatn	kaldtvatn	subst nøyt appell eint ub normert	800	1
 126152	kaldtvatn	kaldtvatnet	subst nøyt appell eint bu normert	800	2
 126152	kaldtvatn	kaldtvatn	subst nøyt appell fl ub normert	800	3
 126152	kaldtvatn	kaldtvatna	subst nøyt appell fl bu normert	800	4
-126152	kaldtvatn	kaldtvatn	subst nøyt appell eint ub normert	810	1
-126152	kaldtvatn	kaldtvatnet	subst nøyt appell eint bu normert	810	2
-126152	kaldtvatn	kaldtvatn	subst nøyt appell fl ub normert	810	3
-126152	kaldtvatn	kaldtvatni	subst nøyt appell fl bu normert	810	4
+126152	kaldtvatn	kaldtvatn	subst nøyt appell eint ub klammeform	810	1
+126152	kaldtvatn	kaldtvatnet	subst nøyt appell eint bu klammeform	810	2
+126152	kaldtvatn	kaldtvatn	subst nøyt appell fl ub klammeform	810	3
+126152	kaldtvatn	kaldtvatni	subst nøyt appell fl bu klammeform	810	4
 126153	kararbeid	kararbeid	subst nøyt appell eint ub normert	800	1
 126153	kararbeid	kararbeidet	subst nøyt appell eint bu normert	800	2
 126153	kararbeid	kararbeid	subst nøyt appell fl ub normert	800	3
 126153	kararbeid	kararbeida	subst nøyt appell fl bu normert	800	4
-126153	kararbeid	kararbeid	subst nøyt appell eint ub normert	810	1
-126153	kararbeid	kararbeidet	subst nøyt appell eint bu normert	810	2
-126153	kararbeid	kararbeid	subst nøyt appell fl ub normert	810	3
-126153	kararbeid	kararbeidi	subst nøyt appell fl bu normert	810	4
+126153	kararbeid	kararbeid	subst nøyt appell eint ub klammeform	810	1
+126153	kararbeid	kararbeidet	subst nøyt appell eint bu klammeform	810	2
+126153	kararbeid	kararbeid	subst nøyt appell fl ub klammeform	810	3
+126153	kararbeid	kararbeidi	subst nøyt appell fl bu klammeform	810	4
 126154	karbord	karbord	subst nøyt appell eint ub normert	800	1
 126154	karbord	karbordet	subst nøyt appell eint bu normert	800	2
 126154	karbord	karbord	subst nøyt appell fl ub normert	800	3
@@ -913313,10 +913402,10 @@
 126156	kosttilskott	kosttilskottet	subst nøyt appell eint bu klammeform	810	2
 126156	kosttilskott	kosttilskott	subst nøyt appell fl ub klammeform	810	3
 126156	kosttilskott	kosttilskotti	subst nøyt appell fl bu klammeform	810	4
-126157	krengetog	krengetog	subst nøyt appell eint ub normert	800	1
-126157	krengetog	krengetoget	subst nøyt appell eint bu normert	800	2
-126157	krengetog	krengetog	subst nøyt appell fl ub normert	800	3
-126157	krengetog	krengetoga	subst nøyt appell fl bu normert	800	4
+126157	krengetog	krengetog	subst nøyt appell eint ub klammeform	800	1
+126157	krengetog	krengetoget	subst nøyt appell eint bu klammeform	800	2
+126157	krengetog	krengetog	subst nøyt appell fl ub klammeform	800	3
+126157	krengetog	krengetoga	subst nøyt appell fl bu klammeform	800	4
 126157	krengetog	krengetog	subst nøyt appell eint ub klammeform	810	1
 126157	krengetog	krengetoget	subst nøyt appell eint bu klammeform	810	2
 126157	krengetog	krengetog	subst nøyt appell fl ub klammeform	810	3
@@ -913337,14 +913426,14 @@
 126159	kryddermål	kryddermålet	subst nøyt appell eint bu klammeform	810	2
 126159	kryddermål	kryddermål	subst nøyt appell fl ub klammeform	810	3
 126159	kryddermål	kryddermåli	subst nøyt appell fl bu klammeform	810	4
-126160	likningsverde	likningsverde	subst nøyt appell eint ub normert	800	1
-126160	likningsverde	likningsverdeet	subst nøyt appell eint bu normert	800	2
-126160	likningsverde	likningsverde	subst nøyt appell fl ub normert	800	3
-126160	likningsverde	likningsverdea	subst nøyt appell fl bu normert	800	4
-126160	likningsverde	likningsverde	subst nøyt appell eint ub klammeform	810	1
-126160	likningsverde	likningsverdeet	subst nøyt appell eint bu klammeform	810	2
-126160	likningsverde	likningsverde	subst nøyt appell fl ub klammeform	810	3
-126160	likningsverde	likningsverdei	subst nøyt appell fl bu klammeform	810	4
+126160	likningsverde	likningsverde	subst nøyt appell eint ub normert	802	1
+126160	likningsverde	likningsverdet	subst nøyt appell eint bu normert	802	2
+126160	likningsverde	likningsverde	subst nøyt appell fl ub normert	802	3
+126160	likningsverde	likningsverda	subst nøyt appell fl bu normert	802	4
+126160	likningsverde	likningsverde	subst nøyt appell eint ub klammeform	811	1
+126160	likningsverde	likningsverdet	subst nøyt appell eint bu klammeform	811	2
+126160	likningsverde	likningsverde	subst nøyt appell fl ub klammeform	811	3
+126160	likningsverde	likningsverdi	subst nøyt appell fl bu klammeform	811	4
 126161	lòs	lòs	subst nøyt appell eint ub normert	800	1
 126161	lòs	lòset	subst nøyt appell eint bu normert	800	2
 126161	lòs	lòs	subst nøyt appell fl ub normert	800	3
@@ -913409,10 +913498,10 @@
 126168	skuleval	skulevalet	subst nøyt appell eint bu klammeform	810	2
 126168	skuleval	skuleval	subst nøyt appell fl ub klammeform	810	3
 126168	skuleval	skulevali	subst nøyt appell fl bu klammeform	810	4
-126169	søkeord	søkeord	subst nøyt appell eint ub normert	800	1
-126169	søkeord	søkeordet	subst nøyt appell eint bu normert	800	2
-126169	søkeord	søkeord	subst nøyt appell fl ub normert	800	3
-126169	søkeord	søkeorda	subst nøyt appell fl bu normert	800	4
+126169	søkeord	søkeord	subst nøyt appell eint ub klammeform	800	1
+126169	søkeord	søkeordet	subst nøyt appell eint bu klammeform	800	2
+126169	søkeord	søkeord	subst nøyt appell fl ub klammeform	800	3
+126169	søkeord	søkeorda	subst nøyt appell fl bu klammeform	800	4
 126169	søkeord	søkeord	subst nøyt appell eint ub klammeform	810	1
 126169	søkeord	søkeordet	subst nøyt appell eint bu klammeform	810	2
 126169	søkeord	søkeord	subst nøyt appell fl ub klammeform	810	3
@@ -913457,18 +913546,18 @@
 126174	vell-lag	vell-laget	subst nøyt appell eint bu klammeform	810	2
 126174	vell-lag	vell-lag	subst nøyt appell fl ub klammeform	810	3
 126174	vell-lag	vell-lagi	subst nøyt appell fl bu klammeform	810	4
-126175	æresdråp	æresdråp	subst nøyt appell eint ub normert	800	1
-126175	æresdråp	æresdråpet	subst nøyt appell eint bu normert	800	2
-126175	æresdråp	æresdråp	subst nøyt appell fl ub normert	800	3
-126175	æresdråp	æresdråpa	subst nøyt appell fl bu normert	800	4
+126175	æresdråp	æresdråp	subst nøyt appell eint ub klammeform	800	1
+126175	æresdråp	æresdråpet	subst nøyt appell eint bu klammeform	800	2
+126175	æresdråp	æresdråp	subst nøyt appell fl ub klammeform	800	3
+126175	æresdråp	æresdråpa	subst nøyt appell fl bu klammeform	800	4
 126175	æresdråp	æresdråp	subst nøyt appell eint ub klammeform	810	1
 126175	æresdråp	æresdråpet	subst nøyt appell eint bu klammeform	810	2
 126175	æresdråp	æresdråp	subst nøyt appell fl ub klammeform	810	3
 126175	æresdråp	æresdråpi	subst nøyt appell fl bu klammeform	810	4
-126176	ålmennaksjeselskap	ålmennaksjeselskap	subst nøyt appell eint ub normert	800	1
-126176	ålmennaksjeselskap	ålmennaksjeselskapet	subst nøyt appell eint bu normert	800	2
-126176	ålmennaksjeselskap	ålmennaksjeselskap	subst nøyt appell fl ub normert	800	3
-126176	ålmennaksjeselskap	ålmennaksjeselskapa	subst nøyt appell fl bu normert	800	4
+126176	ålmennaksjeselskap	ålmennaksjeselskap	subst nøyt appell eint ub klammeform	800	1
+126176	ålmennaksjeselskap	ålmennaksjeselskapet	subst nøyt appell eint bu klammeform	800	2
+126176	ålmennaksjeselskap	ålmennaksjeselskap	subst nøyt appell fl ub klammeform	800	3
+126176	ålmennaksjeselskap	ålmennaksjeselskapa	subst nøyt appell fl bu klammeform	800	4
 126176	ålmennaksjeselskap	ålmennaksjeselskap	subst nøyt appell eint ub klammeform	810	1
 126176	ålmennaksjeselskap	ålmennaksjeselskapet	subst nøyt appell eint bu klammeform	810	2
 126176	ålmennaksjeselskap	ålmennaksjeselskap	subst nøyt appell fl ub klammeform	810	3
@@ -913641,10 +913730,10 @@
 126197	kunstmusé	kunstmuseet	subst nøyt appell eint bu klammeform	812	2
 126197	kunstmusé	kunstmusé	subst nøyt appell fl ub klammeform	812	3
 126197	kunstmusé	kunstmusei	subst nøyt appell fl bu klammeform	812	4
-126198	akvarellmalarstykke	akvarellmalarstykke	subst nøyt appell eint ub normert	802	1
-126198	akvarellmalarstykke	akvarellmalarstykket	subst nøyt appell eint bu normert	802	2
-126198	akvarellmalarstykke	akvarellmalarstykke	subst nøyt appell fl ub normert	802	3
-126198	akvarellmalarstykke	akvarellmalarstykka	subst nøyt appell fl bu normert	802	4
+126198	akvarellmalarstykke	akvarellmalarstykke	subst nøyt appell eint ub klammeform	802	1
+126198	akvarellmalarstykke	akvarellmalarstykket	subst nøyt appell eint bu klammeform	802	2
+126198	akvarellmalarstykke	akvarellmalarstykke	subst nøyt appell fl ub klammeform	802	3
+126198	akvarellmalarstykke	akvarellmalarstykka	subst nøyt appell fl bu klammeform	802	4
 126198	akvarellmalarstykke	akvarellmalarstykke	subst nøyt appell eint ub klammeform	811	1
 126198	akvarellmalarstykke	akvarellmalarstykket	subst nøyt appell eint bu klammeform	811	2
 126198	akvarellmalarstykke	akvarellmalarstykke	subst nøyt appell fl ub klammeform	811	3
@@ -913761,10 +913850,10 @@
 126212	åtøyre	åtøyret	subst nøyt appell eint bu klammeform	811	2
 126212	åtøyre	åtøyre	subst nøyt appell fl ub klammeform	811	3
 126212	åtøyre	åtøyri	subst nøyt appell fl bu klammeform	811	4
-126213	alminneligheit	alminneligheit	subst fem appell eint ub normert	900	1
-126213	alminneligheit	alminneligheita	subst fem appell eint bu normert	900	2
-126213	alminneligheit	alminneligheiter	subst fem appell fl ub normert	900	3
-126213	alminneligheit	alminneligheitene	subst fem appell fl bu normert	900	4
+126213	alminneligheit	alminneligheit	subst fem appell eint ub klammeform	900	1
+126213	alminneligheit	alminneligheita	subst fem appell eint bu klammeform	900	2
+126213	alminneligheit	alminneligheiter	subst fem appell fl ub klammeform	900	3
+126213	alminneligheit	alminneligheitene	subst fem appell fl bu klammeform	900	4
 126213	alminneligheit	alminneligheit	subst fem appell eint ub klammeform	911	1
 126213	alminneligheit	alminneligheiti	subst fem appell eint bu klammeform	911	2
 126213	alminneligheit	alminneligheiter	subst fem appell fl ub klammeform	911	3
@@ -913969,26 +914058,26 @@
 126238	verkeligheit	verkeligheiti	subst fem appell eint bu klammeform	911	2
 126238	verkeligheit	verkeligheiter	subst fem appell fl ub klammeform	911	3
 126238	verkeligheit	verkeligheitene	subst fem appell fl bu klammeform	911	4
-126239	vilkårligheit	vilkårligheit	subst fem appell eint ub normert	900	1
-126239	vilkårligheit	vilkårligheita	subst fem appell eint bu normert	900	2
-126239	vilkårligheit	vilkårligheiter	subst fem appell fl ub normert	900	3
-126239	vilkårligheit	vilkårligheitene	subst fem appell fl bu normert	900	4
+126239	vilkårligheit	vilkårligheit	subst fem appell eint ub klammeform	900	1
+126239	vilkårligheit	vilkårligheita	subst fem appell eint bu klammeform	900	2
+126239	vilkårligheit	vilkårligheiter	subst fem appell fl ub klammeform	900	3
+126239	vilkårligheit	vilkårligheitene	subst fem appell fl bu klammeform	900	4
 126239	vilkårligheit	vilkårligheit	subst fem appell eint ub klammeform	911	1
 126239	vilkårligheit	vilkårligheiti	subst fem appell eint bu klammeform	911	2
 126239	vilkårligheit	vilkårligheiter	subst fem appell fl ub klammeform	911	3
 126239	vilkårligheit	vilkårligheitene	subst fem appell fl bu klammeform	911	4
-126240	ytterligheit	ytterligheit	subst fem appell eint ub normert	900	1
-126240	ytterligheit	ytterligheita	subst fem appell eint bu normert	900	2
-126240	ytterligheit	ytterligheiter	subst fem appell fl ub normert	900	3
-126240	ytterligheit	ytterligheitene	subst fem appell fl bu normert	900	4
+126240	ytterligheit	ytterligheit	subst fem appell eint ub klammeform	900	1
+126240	ytterligheit	ytterligheita	subst fem appell eint bu klammeform	900	2
+126240	ytterligheit	ytterligheiter	subst fem appell fl ub klammeform	900	3
+126240	ytterligheit	ytterligheitene	subst fem appell fl bu klammeform	900	4
 126240	ytterligheit	ytterligheit	subst fem appell eint ub klammeform	911	1
 126240	ytterligheit	ytterligheiti	subst fem appell eint bu klammeform	911	2
 126240	ytterligheit	ytterligheiter	subst fem appell fl ub klammeform	911	3
 126240	ytterligheit	ytterligheitene	subst fem appell fl bu klammeform	911	4
-126241	ømfintligheit	ømfintligheit	subst fem appell eint ub normert	900	1
-126241	ømfintligheit	ømfintligheita	subst fem appell eint bu normert	900	2
-126241	ømfintligheit	ømfintligheiter	subst fem appell fl ub normert	900	3
-126241	ømfintligheit	ømfintligheitene	subst fem appell fl bu normert	900	4
+126241	ømfintligheit	ømfintligheit	subst fem appell eint ub klammeform	900	1
+126241	ømfintligheit	ømfintligheita	subst fem appell eint bu klammeform	900	2
+126241	ømfintligheit	ømfintligheiter	subst fem appell fl ub klammeform	900	3
+126241	ømfintligheit	ømfintligheitene	subst fem appell fl bu klammeform	900	4
 126241	ømfintligheit	ømfintligheit	subst fem appell eint ub klammeform	911	1
 126241	ømfintligheit	ømfintligheiti	subst fem appell eint bu klammeform	911	2
 126241	ømfintligheit	ømfintligheiter	subst fem appell fl ub klammeform	911	3
@@ -914137,10 +914226,10 @@
 126259	betydning	betydningi	subst fem appell eint bu klammeform	912	2
 126259	betydning	betydningar	subst fem appell fl ub klammeform	912	3
 126259	betydning	betydningane	subst fem appell fl bu klammeform	912	4
-126260	fortsetting	fortsetting	subst fem appell eint ub normert	908	1
-126260	fortsetting	fortsettinga	subst fem appell eint bu normert	908	2
-126260	fortsetting	fortsettingar	subst fem appell fl ub normert	908	3
-126260	fortsetting	fortsettingane	subst fem appell fl bu normert	908	4
+126260	fortsetting	fortsetting	subst fem appell eint ub klammeform	908	1
+126260	fortsetting	fortsettinga	subst fem appell eint bu klammeform	908	2
+126260	fortsetting	fortsettingar	subst fem appell fl ub klammeform	908	3
+126260	fortsetting	fortsettingane	subst fem appell fl bu klammeform	908	4
 126260	fortsetting	fortsetting	subst fem appell eint ub klammeform	912	1
 126260	fortsetting	fortsettingi	subst fem appell eint bu klammeform	912	2
 126260	fortsetting	fortsettingar	subst fem appell fl ub klammeform	912	3
@@ -914201,10 +914290,10 @@
 126267	prøverøryrsbefrukting	prøverøryrsbefruktingi	subst fem appell eint bu klammeform	912	2
 126267	prøverøryrsbefrukting	prøverøryrsbefruktingar	subst fem appell fl ub klammeform	912	3
 126267	prøverøryrsbefrukting	prøverøryrsbefruktingane	subst fem appell fl bu klammeform	912	4
-126268	senetilvisning	senetilvisning	subst fem appell eint ub normert	908	1
-126268	senetilvisning	senetilvisninga	subst fem appell eint bu normert	908	2
-126268	senetilvisning	senetilvisningar	subst fem appell fl ub normert	908	3
-126268	senetilvisning	senetilvisningane	subst fem appell fl bu normert	908	4
+126268	senetilvisning	senetilvisning	subst fem appell eint ub klammeform	908	1
+126268	senetilvisning	senetilvisninga	subst fem appell eint bu klammeform	908	2
+126268	senetilvisning	senetilvisningar	subst fem appell fl ub klammeform	908	3
+126268	senetilvisning	senetilvisningane	subst fem appell fl bu klammeform	908	4
 126268	senetilvisning	senetilvisning	subst fem appell eint ub klammeform	912	1
 126268	senetilvisning	senetilvisningi	subst fem appell eint bu klammeform	912	2
 126268	senetilvisning	senetilvisningar	subst fem appell fl ub klammeform	912	3
@@ -914273,10 +914362,10 @@
 126276	vermelding	vermeldingi	subst fem appell eint bu klammeform	912	2
 126276	vermelding	vermeldingar	subst fem appell fl ub klammeform	912	3
 126276	vermelding	vermeldingane	subst fem appell fl bu klammeform	912	4
-126277	æresoppreisning	æresoppreisning	subst fem appell eint ub normert	908	1
-126277	æresoppreisning	æresoppreisninga	subst fem appell eint bu normert	908	2
-126277	æresoppreisning	æresoppreisningar	subst fem appell fl ub normert	908	3
-126277	æresoppreisning	æresoppreisningane	subst fem appell fl bu normert	908	4
+126277	æresoppreisning	æresoppreisning	subst fem appell eint ub klammeform	908	1
+126277	æresoppreisning	æresoppreisninga	subst fem appell eint bu klammeform	908	2
+126277	æresoppreisning	æresoppreisningar	subst fem appell fl ub klammeform	908	3
+126277	æresoppreisning	æresoppreisningane	subst fem appell fl bu klammeform	908	4
 126277	æresoppreisning	æresoppreisning	subst fem appell eint ub klammeform	912	1
 126277	æresoppreisning	æresoppreisningi	subst fem appell eint bu klammeform	912	2
 126277	æresoppreisning	æresoppreisningar	subst fem appell fl ub klammeform	912	3
@@ -914305,10 +914394,10 @@
 126280	klyssfôring	klyssfôringi	subst fem appell eint bu klammeform	912	2
 126280	klyssfôring	klyssfôringar	subst fem appell fl ub klammeform	912	3
 126280	klyssfôring	klyssfôringane	subst fem appell fl bu klammeform	912	4
-126281	kolosforgiftning	kolosforgiftning	subst fem appell eint ub normert	908	1
-126281	kolosforgiftning	kolosforgiftninga	subst fem appell eint bu normert	908	2
-126281	kolosforgiftning	kolosforgiftningar	subst fem appell fl ub normert	908	3
-126281	kolosforgiftning	kolosforgiftningane	subst fem appell fl bu normert	908	4
+126281	kolosforgiftning	kolosforgiftning	subst fem appell eint ub klammeform	908	1
+126281	kolosforgiftning	kolosforgiftninga	subst fem appell eint bu klammeform	908	2
+126281	kolosforgiftning	kolosforgiftningar	subst fem appell fl ub klammeform	908	3
+126281	kolosforgiftning	kolosforgiftningane	subst fem appell fl bu klammeform	908	4
 126281	kolosforgiftning	kolosforgiftning	subst fem appell eint ub klammeform	912	1
 126281	kolosforgiftning	kolosforgiftningi	subst fem appell eint bu klammeform	912	2
 126281	kolosforgiftning	kolosforgiftningar	subst fem appell fl ub klammeform	912	3
@@ -914321,10 +914410,10 @@
 126282	komposittkapitél	komposittkapitéli	subst fem appell eint bu klammeform	912	2
 126282	komposittkapitél	komposittkapitélar	subst fem appell fl ub klammeform	912	3
 126282	komposittkapitél	komposittkapitélane	subst fem appell fl bu klammeform	912	4
-126283	kringsetting	kringsetting	subst fem appell eint ub normert	908	1
-126283	kringsetting	kringsettinga	subst fem appell eint bu normert	908	2
-126283	kringsetting	kringsettingar	subst fem appell fl ub normert	908	3
-126283	kringsetting	kringsettingane	subst fem appell fl bu normert	908	4
+126283	kringsetting	kringsetting	subst fem appell eint ub klammeform	908	1
+126283	kringsetting	kringsettinga	subst fem appell eint bu klammeform	908	2
+126283	kringsetting	kringsettingar	subst fem appell fl ub klammeform	908	3
+126283	kringsetting	kringsettingane	subst fem appell fl bu klammeform	908	4
 126283	kringsetting	kringsetting	subst fem appell eint ub klammeform	912	1
 126283	kringsetting	kringsettingi	subst fem appell eint bu klammeform	912	2
 126283	kringsetting	kringsettingar	subst fem appell fl ub klammeform	912	3
