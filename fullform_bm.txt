@@ -394146,10 +394146,10 @@
 51230	parser	parseren	subst mask appell ent be normert	712	2
 51230	parser	parsere	subst mask appell fl ub normert	712	3
 51230	parser	parserne	subst mask appell fl be normert	712	4
-51231	parsisme	parsisme	subst mask appell ent ub normert	712	1
-51231	parsisme	parsismeen	subst mask appell ent be normert	712	2
-51231	parsisme	parsismee	subst mask appell fl ub normert	712	3
-51231	parsisme	parsismene	subst mask appell fl be normert	712	4
+51231	parsisme	parsisme	subst mask appell ent ub normert	702	1
+51231	parsisme	parsismen	subst mask appell ent be normert	702	2
+51231	parsisme	parsismer	subst mask appell fl ub normert	702	3
+51231	parsisme	parsismene	subst mask appell fl be normert	702	4
 51232	part	part	subst mask appell ent ub normert	700	1
 51232	part	parten	subst mask appell ent be normert	700	2
 51232	part	parter	subst mask appell fl ub normert	700	3

@@ -885763,7 +885763,14 @@
 117983	Alverstraumen	Alverstraumen	subst mask prop normert	79B	0
 117984	Alversund	Alversund	subst prop normert	997	0
 117985	Alvestad	Alvestad	subst prop normert	997	0
-117986	amalgamfylling	amalgamfylling	subst fem prop normert	99B	0
+117986	amalgamfylling	amalgamfylling	subst fem appell eint ub normert	908	1
+117986	amalgamfylling	amalgamfyllinga	subst fem appell eint bu normert	908	2
+117986	amalgamfylling	amalgamfyllingar	subst fem appell fl ub normert	908	3
+117986	amalgamfylling	amalgamfyllingane	subst fem appell fl bu normert	908	4
+117986	amalgamfylling	amalgamfylling	subst fem appell eint ub klammeform	912	1
+117986	amalgamfylling	amalgamfyllingi	subst fem appell eint bu klammeform	912	2
+117986	amalgamfylling	amalgamfyllingar	subst fem appell fl ub klammeform	912	3
+117986	amalgamfylling	amalgamfyllingane	subst fem appell fl bu klammeform	912	4
 117987	Amanda	Amanda	subst fem prop normert	99B	0
 117988	Amandaprisen	Amandaprisen	subst mask prop normert	79B	0
 117989	Amazonas	Amazonas	subst prop normert	997	0
