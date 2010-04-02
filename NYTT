@@ -4,6 +4,24 @@ STØRRE ENDRINGAR I ORDBANKEN
 (Sjå SVN-loggen for fullstendig
 oversikt over alle endringane.)
 
+Versjon ÅÅÅÅ-MM-DD
+──────────────────
+
+– Det er no mogleg å endra namnet på programfila,
+  eller laga eit alias til ho, utan at autofullføringa
+  tolkar programnamnet som eit ord å gje forslag til.
+  Det kan for eksempel vera greitt å leggja til
+
+  alias ord=ordbanken
+  complete -F _ordbanken ord
+
+  i oppstartsfila «~/.bashrc», slik at det vert mindre 
+  å skriva kvar gong ein vil slå opp eit ord.
+
+– Autofullføring av «-»- og «--»-argument fungerer no 
+  skikkeleg igjen.
+
+
 Versjon 2009-08-10
 ──────────────────
 
@@ -12,7 +30,7 @@ Versjon 2009-08-10
   for «\{0,1\}» og «\{1,\}»).
 
 – Oppslag på «ord» som startar med bindestrek (som «-aktig»)
-  verkar no, sjølv om «look» vert brukt. Før gav det ein
+  verkar no, sjølv om «look» vert brukt. Før gav det ei
   rar feilmelding med mindre «look» ikkje var installert,
   eller ein brukte regulære uttrykk. Merk at ein må bruka
   «--» for å skilja argument og operand (akkurat som med

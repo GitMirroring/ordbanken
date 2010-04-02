@@ -138,7 +138,7 @@ _ordbanken()
   local cur prev prevprev
 
   # Ikkje del på mellomrom, berre tabulator og linjeskift.
-  local IFS=$'\n'
+  local IFS=$(printf '\n\t')
 
   COMPREPLY=()
   cur="${COMP_WORDS[COMP_CWORD]}"
@@ -160,11 +160,20 @@ _ordbanken()
       COMPREPLY=( $( compgen -W "$(_ordbanken_hent_klassar)" -- ) )
   else # Elles kan me ha både argument og oppslagsord …
 
+  # Viss me berre på første ord (programnamnet),
+  # er det ingenting å fullføra. Sørg for at dette
+  # fungerer sjølv om brukaren har endra namnet
+  # på programfila, eller har laga eit alias til ho.
+  if [ $COMP_CWORD -eq 1 ]
+  then
+    prev="ordbanken"
+  fi
+
   # Tips om gyldige språkkodar eller ordkodar.
   while true; do
     case "$prev" in
       --sprak | -s) # Tips om språkkodar.
-      COMPREPLY=( $( compgen -W 'nb nn' -- "$cur" ) )
+      COMPREPLY=( $( compgen -W 'nb	nn' -- "$cur" ) )
       return 0
       ;;
       nn | nb ) break;; # Førre ord var ein språkkode.
@@ -178,9 +187,10 @@ _ordbanken()
 
   # Tips om gyldige argument som startar med «-».
   if [[ "$cur" == -* ]] && [ "$prev" != "--" ]; then
-    COMPREPLY=( $( compgen -W '--sprak -snn -snb -e --eksempel -f --fargekod\
-    -F --ikkje-fargekod -k --klammer -K --ikkje-klammer -p\
-    --parentes -P --ikkje-parentes -r --regulært-uttrykk --tekst --html -h --hjelp -v --versjon'\
+    COMPREPLY=( $( compgen -W '--sprak	-snn	-snb	-e	--eksempel	-f	--fargekod	\
+    -F	--ikkje-fargekod	-k	--klammer	-K	--ikkje-klammer	-p	\
+    --parentes	-P	--ikkje-parentes	-r	--regulært-uttrykk	--tekst	--html	\
+    -h	--hjelp	-v	--versjon'\
     -- "$cur" ) )
   else
     # Sjå om brukaren alt har valt språk,
