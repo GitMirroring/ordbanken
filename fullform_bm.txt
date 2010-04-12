@@ -2,15 +2,16 @@
 *                                                                      *
 * This file is part of an export from Norsk ordbank.                   *
 *                                                                      *
-* Norsk ordbank is a database of Norwegian words, developed            *
-* and maintained by the University of Oslo.                            *
+* Norsk ordbank is a database of Norwegian words, developed and        *
+* maintained by the Department of Linguistics and Scandinavian Studies *
+* at University of Oslo, and by the Language Council of Norway.        *
 *                                                                      *
 * You may contact Norsk ordbank (in Norwegian) at ordbanken@iln.uio.no *
 *                                                                      *
 * The contents of the database and this export is subject              *
 * to copyright.                                                        *
 *                                                                      *
-* Copyright © 2006, 2007, 2008, 2009 The University of Oslo            *
+* Copyright © 2006, 2007, 2008, 2009, 2010 The University of Oslo      *
 *                                                                      *
 * You may freely use, redistribute and/or modify these data            *
 * under the terms of the GNU General Public License as published by    *
@@ -30,7 +31,8 @@
 * Denne fila er en del av en eksport av data fra Norsk ordbank.        *
 *                                                                      *
 * Norsk ordbank er en database over norske ord, utviklet og            *
-* vedlikeholdt av Universitetet i Oslo.                                *
+* vedlikeholdt av Institutt for lingvistiske og nordiske studier       *
+* ved Universitetet i Oslo og Språkrådet.                              *
 *                                                                      *
 * Ordbanken kan kontaktes på e-post: ordbanken@iln.uio.no              *
 *                                                                      *
@@ -61191,6 +61193,10 @@
 8057	bokskalv	bokskalven	subst mask appell ent be normert	700	2
 8057	bokskalv	bokskalver	subst mask appell fl ub normert	700	3
 8057	bokskalv	bokskalvene	subst mask appell fl be normert	700	4
+8058	bokskalvsko	bokskalvsko	subst mask appell ent ub normert	704	1
+8058	bokskalvsko	bokskalvskoen	subst mask appell ent be normert	704	2
+8058	bokskalvsko	bokskalvsko	subst mask appell fl ub normert	704	3
+8058	bokskalvsko	bokskalvskoa	subst mask appell fl be normert	704	4
 8058	bokskalvsko	bokskalvsko	subst mask appell ent ub normert	715	1
 8058	bokskalvsko	bokskalvskoen	subst mask appell ent be normert	715	2
 8058	bokskalvsko	bokskalvsko	subst mask appell fl ub normert	715	3
@@ -73038,6 +73044,10 @@
 9634	bunadsskjorte	bunadsskjorta	subst fem appell ent be normert	902	2
 9634	bunadsskjorte	bunadsskjorter	subst fem appell fl ub normert	902	3
 9634	bunadsskjorte	bunadsskjortene	subst fem appell fl be normert	902	4
+9635	bunadssko	bunadssko	subst mask appell ent ub normert	704	1
+9635	bunadssko	bunadsskoen	subst mask appell ent be normert	704	2
+9635	bunadssko	bunadssko	subst mask appell fl ub normert	704	3
+9635	bunadssko	bunadsskoa	subst mask appell fl be normert	704	4
 9635	bunadssko	bunadssko	subst mask appell ent ub normert	715	1
 9635	bunadssko	bunadsskoen	subst mask appell ent be normert	715	2
 9635	bunadssko	bunadssko	subst mask appell fl ub normert	715	3
@@ -92991,6 +93001,10 @@
 12447	dopplereffekt	dopplereffekten	subst mask appell ent be normert	700	2
 12447	dopplereffekt	dopplereffekter	subst mask appell fl ub normert	700	3
 12447	dopplereffekt	dopplereffektene	subst mask appell fl be normert	700	4
+12448	doppsko	doppsko	subst mask appell ent ub normert	704	1
+12448	doppsko	doppskoen	subst mask appell ent be normert	704	2
+12448	doppsko	doppsko	subst mask appell fl ub normert	704	3
+12448	doppsko	doppskoa	subst mask appell fl be normert	704	4
 12448	doppsko	doppsko	subst mask appell ent ub normert	715	1
 12448	doppsko	doppskoen	subst mask appell ent be normert	715	2
 12448	doppsko	doppsko	subst mask appell fl ub normert	715	3
@@ -126846,6 +126860,10 @@
 16985	filtrerpapir	filtrerpapiret	subst nøyt appell ent be normert	811	2
 16985	filtrerpapir	filtrerpapirer	subst nøyt appell fl ub normert	811	3
 16985	filtrerpapir	filtrerpapirene	subst nøyt appell fl be normert	811	4
+16986	filtsko	filtsko	subst mask appell ent ub normert	704	1
+16986	filtsko	filtskoen	subst mask appell ent be normert	704	2
+16986	filtsko	filtsko	subst mask appell fl ub normert	704	3
+16986	filtsko	filtskoa	subst mask appell fl be normert	704	4
 16986	filtsko	filtsko	subst mask appell ent ub normert	715	1
 16986	filtsko	filtskoen	subst mask appell ent be normert	715	2
 16986	filtsko	filtsko	subst mask appell fl ub normert	715	3
@@ -133945,6 +133963,10 @@
 17856	fletting	flettinga	subst fem appell ent be normert	900	2
 17856	fletting	flettinger	subst fem appell fl ub normert	900	3
 17856	fletting	flettingene	subst fem appell fl be normert	900	4
+17857	flettsko	flettsko	subst mask appell ent ub normert	704	1
+17857	flettsko	flettskoen	subst mask appell ent be normert	704	2
+17857	flettsko	flettsko	subst mask appell fl ub normert	704	3
+17857	flettsko	flettskoa	subst mask appell fl be normert	704	4
 17857	flettsko	flettsko	subst mask appell ent ub normert	715	1
 17857	flettsko	flettskoen	subst mask appell ent be normert	715	2
 17857	flettsko	flettsko	subst mask appell fl ub normert	715	3
@@ -254240,10 +254262,10 @@
 33349	kadens	kadensen	subst mask appell ent be normert	700	2
 33349	kadens	kadenser	subst mask appell fl ub normert	700	3
 33349	kadens	kadensene	subst mask appell fl be normert	700	4
-33350	kader	kader	subst mask appell ent ub normert	700	1
-33350	kader	kaderen	subst mask appell ent be normert	700	2
-33350	kader	kaderer	subst mask appell fl ub normert	700	3
-33350	kader	kaderene	subst mask appell fl be normert	700	4
+33350	kader	kader	subst mask appell ent ub normert	712	1
+33350	kader	kaderen	subst mask appell ent be normert	712	2
+33350	kader	kadere	subst mask appell fl ub normert	712	3
+33350	kader	kaderne	subst mask appell fl be normert	712	4
 33350	kader	kader	subst mask appell ent ub normert	720	1
 33350	kader	kaderen	subst mask appell ent be normert	720	2
 33350	kader	kadrer	subst mask appell fl ub normert	720	3
@@ -272010,6 +272032,39 @@
 35514	klin	klinet	subst nøyt appell ent be normert	810	2
 35514	klin	klin	subst nøyt appell fl ub normert	810	3
 35514	klin	klinene	subst nøyt appell fl be normert	810	4
+35515	kline	kline	verb inf <intrans1> <intrans4> <adv6> unormert	001	1
+35515	kline	kliner	verb pres <intrans1> <intrans4> <adv6> unormert	001	2
+35515	kline	klines	verb inf pres pass <intrans1> <intrans4> <adv6> unormert	001	3
+35515	kline	klina	verb pret <intrans1> <intrans4> <adv6> unormert	001	4
+35515	kline	klina	verb perf-part <intrans1> <intrans4> <adv6> unormert	001	5
+35515	kline	klina	adj <perf-part> nøyt ub ent <intrans1> <intrans4> <adv6> unormert	001	6
+35515	kline	klina	adj <perf-part> m/f ub ent <intrans1> <intrans4> <adv6> unormert	001	7
+35515	kline	klina	adj <perf-part> be ent <intrans1> <intrans4> <adv6> unormert	001	8
+35515	kline	klina	adj <perf-part> fl <intrans1> <intrans4> <adv6> unormert	001	9
+35515	kline	klinende	adj <pres-part> <intrans1> <intrans4> <adv6> unormert	001	10
+35515	kline	klin	verb imp <intrans1> <intrans4> <adv6> unormert	001	11
+35515	kline	kline	verb inf <intrans1> <intrans4> <adv6> unormert	010	1
+35515	kline	kliner	verb pres <intrans1> <intrans4> <adv6> unormert	010	2
+35515	kline	klines	verb inf pres pass <intrans1> <intrans4> <adv6> unormert	010	3
+35515	kline	klinet	verb pret <intrans1> <intrans4> <adv6> unormert	010	4
+35515	kline	klinet	verb perf-part <intrans1> <intrans4> <adv6> unormert	010	5
+35515	kline	klinet	adj <perf-part> nøyt ub ent <intrans1> <intrans4> <adv6> unormert	010	6
+35515	kline	klinet	adj <perf-part> m/f ub ent <intrans1> <intrans4> <adv6> unormert	010	7
+35515	kline	klinete	adj <perf-part> be ent <intrans1> <intrans4> <adv6> unormert	010	8
+35515	kline	klinete	adj <perf-part> fl <intrans1> <intrans4> <adv6> unormert	010	9
+35515	kline	klinende	adj <pres-part> <intrans1> <intrans4> <adv6> unormert	010	10
+35515	kline	klin	verb imp <intrans1> <intrans4> <adv6> unormert	010	11
+35515	kline	kline	verb inf <intrans1> <intrans4> <adv6> unormert	011	1
+35515	kline	kliner	verb pres <intrans1> <intrans4> <adv6> unormert	011	2
+35515	kline	klines	verb inf pres pass <intrans1> <intrans4> <adv6> unormert	011	3
+35515	kline	klinet	verb pret <intrans1> <intrans4> <adv6> unormert	011	4
+35515	kline	klinet	verb perf-part <intrans1> <intrans4> <adv6> unormert	011	5
+35515	kline	klinet	adj <perf-part> nøyt ub ent <intrans1> <intrans4> <adv6> unormert	011	6
+35515	kline	klinet	adj <perf-part> m/f ub ent <intrans1> <intrans4> <adv6> unormert	011	7
+35515	kline	klinede	adj <perf-part> be ent <intrans1> <intrans4> <adv6> unormert	011	8
+35515	kline	klinede	adj <perf-part> fl <intrans1> <intrans4> <adv6> unormert	011	9
+35515	kline	klinende	adj <pres-part> <intrans1> <intrans4> <adv6> unormert	011	10
+35515	kline	klin	verb imp <intrans1> <intrans4> <adv6> unormert	011	11
 35515	kline	kline	verb inf <intrans1> <intrans4> <adv6> normert	020	1
 35515	kline	kliner	verb pres <intrans1> <intrans4> <adv6> normert	020	2
 35515	kline	klines	verb inf pres pass <intrans1> <intrans4> <adv6> normert	020	3
@@ -642882,6 +642937,10 @@
 82190	bakteriefri	bakteriefriere	adj komp normert	502	5
 82190	bakteriefri	bakteriefriest	adj sup ub normert	502	6
 82190	bakteriefri	bakteriefrieste	adj sup be normert	502	7
+82191	ballsko	ballsko	subst mask appell ent ub normert	704	1
+82191	ballsko	ballskoen	subst mask appell ent be normert	704	2
+82191	ballsko	ballsko	subst mask appell fl ub normert	704	3
+82191	ballsko	ballskoa	subst mask appell fl be normert	704	4
 82191	ballsko	ballsko	subst mask appell ent ub normert	715	1
 82191	ballsko	ballskoen	subst mask appell ent be normert	715	2
 82191	ballsko	ballsko	subst mask appell fl ub normert	715	3
@@ -642922,6 +642981,10 @@
 82210	barnefar	barnefaren	subst mask appell ent be normert	762	2
 82210	barnefar	barnefedre	subst mask appell fl ub normert	762	3
 82210	barnefar	barnefedrene	subst mask appell fl be normert	762	4
+82211	barnesko	barnesko	subst mask appell ent ub normert	704	1
+82211	barnesko	barneskoen	subst mask appell ent be normert	704	2
+82211	barnesko	barnesko	subst mask appell fl ub normert	704	3
+82211	barnesko	barneskoa	subst mask appell fl be normert	704	4
 82211	barnesko	barnesko	subst mask appell ent ub normert	715	1
 82211	barnesko	barneskoen	subst mask appell ent be normert	715	2
 82211	barnesko	barnesko	subst mask appell fl ub normert	715	3
@@ -670603,6 +670666,10 @@
 87357	Aurland	Aurland	subst prop normert	996	0
 87358	Aurlandselva	Aurlandselva	subst fem prop normert	995	0
 87359	Aurlandsfjorden	Aurlandsfjorden	subst mask prop normert	795	0
+87360	aurlandssko	aurlandssko	subst mask appell ent ub normert	704	1
+87360	aurlandssko	aurlandsskoen	subst mask appell ent be normert	704	2
+87360	aurlandssko	aurlandssko	subst mask appell fl ub normert	704	3
+87360	aurlandssko	aurlandsskoa	subst mask appell fl be normert	704	4
 87360	aurlandssko	aurlandssko	subst mask appell ent ub normert	715	1
 87360	aurlandssko	aurlandsskoen	subst mask appell ent be normert	715	2
 87360	aurlandssko	aurlandssko	subst mask appell fl ub normert	715	3
@@ -678300,6 +678367,10 @@
 88446	ballepresse	ballepressa	subst fem appell ent be normert	902	2
 88446	ballepresse	ballepresser	subst fem appell fl ub normert	902	3
 88446	ballepresse	ballepressene	subst fem appell fl be normert	902	4
+88447	ballerinasko	ballerinasko	subst mask appell ent ub normert	704	1
+88447	ballerinasko	ballerinaskoen	subst mask appell ent be normert	704	2
+88447	ballerinasko	ballerinasko	subst mask appell fl ub normert	704	3
+88447	ballerinasko	ballerinaskoa	subst mask appell fl be normert	704	4
 88447	ballerinasko	ballerinasko	subst mask appell ent ub normert	715	1
 88447	ballerinasko	ballerinaskoen	subst mask appell ent be normert	715	2
 88447	ballerinasko	ballerinasko	subst mask appell fl ub normert	715	3
@@ -682403,6 +682474,10 @@
 89036	batteriprodusent	batteriprodusenten	subst mask appell ent be normert	700	2
 89036	batteriprodusent	batteriprodusenter	subst mask appell fl ub normert	700	3
 89036	batteriprodusent	batteriprodusentene	subst mask appell fl be normert	700	4
+89037	batterisko	batterisko	subst mask appell ent ub normert	704	1
+89037	batterisko	batteriskoen	subst mask appell ent be normert	704	2
+89037	batterisko	batterisko	subst mask appell fl ub normert	704	3
+89037	batterisko	batteriskoa	subst mask appell fl be normert	704	4
 89037	batterisko	batterisko	subst mask appell ent ub normert	715	1
 89037	batterisko	batteriskoen	subst mask appell ent be normert	715	2
 89037	batterisko	batterisko	subst mask appell fl ub normert	715	3
@@ -702326,6 +702401,10 @@
 91882	bremseskive	bremseskiva	subst fem appell ent be normert	902	2
 91882	bremseskive	bremseskiver	subst fem appell fl ub normert	902	3
 91882	bremseskive	bremseskivene	subst fem appell fl be normert	902	4
+91883	bremsesko	bremsesko	subst mask appell ent ub normert	704	1
+91883	bremsesko	bremseskoen	subst mask appell ent be normert	704	2
+91883	bremsesko	bremsesko	subst mask appell fl ub normert	704	3
+91883	bremsesko	bremseskoa	subst mask appell fl be normert	704	4
 91883	bremsesko	bremsesko	subst mask appell ent ub normert	715	1
 91883	bremsesko	bremseskoen	subst mask appell ent be normert	715	2
 91883	bremsesko	bremsesko	subst mask appell fl ub normert	715	3
@@ -703754,6 +703833,10 @@
 92072	bruderov	bruderovet	subst nøyt appell ent be normert	810	2
 92072	bruderov	bruderov	subst nøyt appell fl ub normert	810	3
 92072	bruderov	bruderovene	subst nøyt appell fl be normert	810	4
+92073	brudesko	brudesko	subst mask appell ent ub normert	704	1
+92073	brudesko	brudeskoen	subst mask appell ent be normert	704	2
+92073	brudesko	brudesko	subst mask appell fl ub normert	704	3
+92073	brudesko	brudeskoa	subst mask appell fl be normert	704	4
 92073	brudesko	brudesko	subst mask appell ent ub normert	715	1
 92073	brudesko	brudeskoen	subst mask appell ent be normert	715	2
 92073	brudesko	brudesko	subst mask appell fl ub normert	715	3
@@ -711830,6 +711913,10 @@
 93289	dameserie	dameserien	subst mask appell ent be normert	702	2
 93289	dameserie	dameserier	subst mask appell fl ub normert	702	3
 93289	dameserie	dameseriene	subst mask appell fl be normert	702	4
+93290	damesko	damesko	subst mask appell ent ub normert	704	1
+93290	damesko	dameskoen	subst mask appell ent be normert	704	2
+93290	damesko	damesko	subst mask appell fl ub normert	704	3
+93290	damesko	dameskoa	subst mask appell fl be normert	704	4
 93290	damesko	damesko	subst mask appell ent ub normert	715	1
 93290	damesko	dameskoen	subst mask appell ent be normert	715	2
 93290	damesko	damesko	subst mask appell fl ub normert	715	3
@@ -712187,6 +712274,10 @@
 93344	danserytme	danserytmen	subst mask appell ent be normert	702	2
 93344	danserytme	danserytmer	subst mask appell fl ub normert	702	3
 93344	danserytme	danserytmene	subst mask appell fl be normert	702	4
+93345	dansesko	dansesko	subst mask appell ent ub normert	704	1
+93345	dansesko	danseskoen	subst mask appell ent be normert	704	2
+93345	dansesko	dansesko	subst mask appell fl ub normert	704	3
+93345	dansesko	danseskoa	subst mask appell fl be normert	704	4
 93345	dansesko	dansesko	subst mask appell ent ub normert	715	1
 93345	dansesko	danseskoen	subst mask appell ent be normert	715	2
 93345	dansesko	dansesko	subst mask appell fl ub normert	715	3
@@ -744835,6 +744926,10 @@
 97994	Finnmarks-kommune	Finnmarks-kommuner	subst mask appell fl ub normert	702	3
 97994	Finnmarks-kommune	Finnmarks-kommunene	subst mask appell fl be normert	702	4
 97995	Finnmarksvidda	Finnmarksvidda	subst fem prop normert	995	0
+97996	finnsko	finnsko	subst mask appell ent ub normert	704	1
+97996	finnsko	finnskoen	subst mask appell ent be normert	704	2
+97996	finnsko	finnsko	subst mask appell fl ub normert	704	3
+97996	finnsko	finnskoa	subst mask appell fl be normert	704	4
 97996	finnsko	finnsko	subst mask appell ent ub normert	715	1
 97996	finnsko	finnskoen	subst mask appell ent be normert	715	2
 97996	finnsko	finnsko	subst mask appell fl ub normert	715	3
@@ -764789,6 +764884,10 @@
 100711	fotballshorts	fotballshortsen	subst mask appell ent be normert	715	2
 100711	fotballshorts	fotballshorts	subst mask appell fl ub normert	715	3
 100711	fotballshorts	fotballshortsene	subst mask appell fl be normert	715	4
+100712	fotballsko	fotballsko	subst mask appell ent ub normert	704	1
+100712	fotballsko	fotballskoen	subst mask appell ent be normert	704	2
+100712	fotballsko	fotballsko	subst mask appell fl ub normert	704	3
+100712	fotballsko	fotballskoa	subst mask appell fl be normert	704	4
 100712	fotballsko	fotballsko	subst mask appell ent ub normert	715	1
 100712	fotballsko	fotballskoen	subst mask appell ent be normert	715	2
 100712	fotballsko	fotballsko	subst mask appell fl ub normert	715	3
@@ -764964,6 +765063,10 @@
 100735	fotfølging	fotfølginga	subst fem appell ent be normert	900	2
 100735	fotfølging	fotfølginger	subst fem appell fl ub normert	900	3
 100735	fotfølging	fotfølgingene	subst fem appell fl be normert	900	4
+100736	fotformsko	fotformsko	subst mask appell ent ub normert	704	1
+100736	fotformsko	fotformskoen	subst mask appell ent be normert	704	2
+100736	fotformsko	fotformsko	subst mask appell fl ub normert	704	3
+100736	fotformsko	fotformskoa	subst mask appell fl be normert	704	4
 100736	fotformsko	fotformsko	subst mask appell ent ub normert	715	1
 100736	fotformsko	fotformskoen	subst mask appell ent be normert	715	2
 100736	fotformsko	fotformsko	subst mask appell fl ub normert	715	3
@@ -1164392,6 +1164495,10 @@
 157087	A4-side	A4-siden	subst mask appell ent be normert	702	2
 157087	A4-side	A4-sider	subst mask appell fl ub normert	702	3
 157087	A4-side	A4-sidene	subst mask appell fl be normert	702	4
+157087	A4-side	A4-side	subst fem appell ent ub normert	902	1
+157087	A4-side	A4-sida	subst fem appell ent be normert	902	2
+157087	A4-side	A4-sider	subst fem appell fl ub normert	902	3
+157087	A4-side	A4-sidene	subst fem appell fl be normert	902	4
 157088	abiotisk	abiotisk	adj pos m/f ub ent normert	504	1
 157088	abiotisk	abiotiske	adj pos fl normert	504	2
 157088	abiotisk	abiotiske	adj pos be ent normert	504	3
@@ -1164441,10 +1164548,14 @@
 157095	advokere	advokerte	adj <perf-part> fl normert	020	9
 157095	advokere	advokerende	adj <pres-part> normert	020	10
 157095	advokere	advoker	verb imp normert	020	11
-157096	aforistiker	aforistiker	subst mask appell ent ub normert	700	1
-157096	aforistiker	aforistikeren	subst mask appell ent be normert	700	2
-157096	aforistiker	aforistikerer	subst mask appell fl ub normert	700	3
-157096	aforistiker	aforistikerene	subst mask appell fl be normert	700	4
+157096	aforistiker	aforistiker	subst mask appell ent ub unormert	711	1
+157096	aforistiker	aforistikeren	subst mask appell ent be unormert	711	2
+157096	aforistiker	aforistikerer	subst mask appell fl ub unormert	711	3
+157096	aforistiker	aforistikerne	subst mask appell fl be unormert	711	4
+157096	aforistiker	aforistiker	subst mask appell ent ub normert	712	1
+157096	aforistiker	aforistikeren	subst mask appell ent be normert	712	2
+157096	aforistiker	aforistikere	subst mask appell fl ub normert	712	3
+157096	aforistiker	aforistikerne	subst mask appell fl be normert	712	4
 157097	afrodisiakum	afrodisiakum	subst nøyt appell ent ub normert	850	1
 157097	afrodisiakum	afrodisiakumet	subst nøyt appell ent be normert	850	2
 157097	afrodisiakum	afrodisiaka	subst nøyt appell fl ub normert	850	3
@@ -1164516,6 +1164627,10 @@
 157105	akkumulatorselle	akkumulatorsellen	subst mask appell ent be normert	702	2
 157105	akkumulatorselle	akkumulatorseller	subst mask appell fl ub normert	702	3
 157105	akkumulatorselle	akkumulatorsellene	subst mask appell fl be normert	702	4
+157105	akkumulatorselle	akkumulatorselle	subst fem appell ent ub unormert	902	1
+157105	akkumulatorselle	akkumulatorsella	subst fem appell ent be unormert	902	2
+157105	akkumulatorselle	akkumulatorseller	subst fem appell fl ub unormert	902	3
+157105	akkumulatorselle	akkumulatorsellene	subst fem appell fl be unormert	902	4
 157106	akribi	akribi	subst mask appell ent ub normert	700	1
 157106	akribi	akribien	subst mask appell ent be normert	700	2
 157106	akribi	akribier	subst mask appell fl ub normert	700	3
@@ -1164529,14 +1164644,14 @@
 157107	akrostisk	akrostiskeste	adj sup be normert	504	7
 157108	aksessoarer	aksessoarer	subst appell fl ub normert	787	3
 157108	aksessoarer	aksessoarene	subst appell fl be normert	787	4
-157109	aksjebok	aksjebok	subst mask appell ent ub normert	700	1
-157109	aksjebok	aksjeboken	subst mask appell ent be normert	700	2
-157109	aksjebok	aksjeboker	subst mask appell fl ub normert	700	3
-157109	aksjebok	aksjebokene	subst mask appell fl be normert	700	4
-157109	aksjebok	aksjebok	subst fem appell ent ub normert	900	1
-157109	aksjebok	aksjeboka	subst fem appell ent be normert	900	2
-157109	aksjebok	aksjeboker	subst fem appell fl ub normert	900	3
-157109	aksjebok	aksjebokene	subst fem appell fl be normert	900	4
+157109	aksjebok	aksjebok	subst mask appell ent ub normert	769	1
+157109	aksjebok	aksjeboken	subst mask appell ent be normert	769	2
+157109	aksjebok	aksjebøker	subst mask appell fl ub normert	769	3
+157109	aksjebok	aksjebøkene	subst mask appell fl be normert	769	4
+157109	aksjebok	aksjebok	subst fem appell ent ub normert	952	1
+157109	aksjebok	aksjeboka	subst fem appell ent be normert	952	2
+157109	aksjebok	aksjebøker	subst fem appell fl ub normert	952	3
+157109	aksjebok	aksjebøkene	subst fem appell fl be normert	952	4
 157110	aksjonsforsking	aksjonsforsking	subst mask appell ent ub normert	700	1
 157110	aksjonsforsking	aksjonsforskingen	subst mask appell ent be normert	700	2
 157110	aksjonsforsking	aksjonsforskinger	subst mask appell fl ub normert	700	3
@@ -1164728,10 +1164843,14 @@
 157138	androfobi	androfobien	subst mask appell ent be normert	700	2
 157138	androfobi	androfobier	subst mask appell fl ub normert	700	3
 157138	androfobi	androfobiene	subst mask appell fl be normert	700	4
-157139	anemiker	anemiker	subst mask appell ent ub normert	700	1
-157139	anemiker	anemikeren	subst mask appell ent be normert	700	2
-157139	anemiker	anemikerer	subst mask appell fl ub normert	700	3
-157139	anemiker	anemikerene	subst mask appell fl be normert	700	4
+157139	anemiker	anemiker	subst mask appell ent ub unormert	711	1
+157139	anemiker	anemikeren	subst mask appell ent be unormert	711	2
+157139	anemiker	anemikerer	subst mask appell fl ub unormert	711	3
+157139	anemiker	anemikerne	subst mask appell fl be unormert	711	4
+157139	anemiker	anemiker	subst mask appell ent ub normert	712	1
+157139	anemiker	anemikeren	subst mask appell ent be normert	712	2
+157139	anemiker	anemikere	subst mask appell fl ub normert	712	3
+157139	anemiker	anemikerne	subst mask appell fl be normert	712	4
 157140	anglosaksisk	anglosaksisk	adj pos m/f ub ent normert	504	1
 157140	anglosaksisk	anglosaksiske	adj pos fl normert	504	2
 157140	anglosaksisk	anglosaksiske	adj pos be ent normert	504	3
@@ -1164743,6 +1164862,10 @@
 157141	angrepille	angrepillen	subst mask appell ent be normert	702	2
 157141	angrepille	angrepiller	subst mask appell fl ub normert	702	3
 157141	angrepille	angrepillene	subst mask appell fl be normert	702	4
+157141	angrepille	angrepille	subst fem appell ent ub unormert	902	1
+157141	angrepille	angrepilla	subst fem appell ent be unormert	902	2
+157141	angrepille	angrepiller	subst fem appell fl ub unormert	902	3
+157141	angrepille	angrepillene	subst fem appell fl be unormert	902	4
 157142	angretast	angretast	subst mask appell ent ub normert	700	1
 157142	angretast	angretasten	subst mask appell ent be normert	700	2
 157142	angretast	angretaster	subst mask appell fl ub normert	700	3
@@ -1164937,18 +1165060,14 @@
 157165	aspartam	aspartamere	adj komp normert	504	5
 157165	aspartam	aspartamest	adj sup ub normert	504	6
 157165	aspartam	aspartameste	adj sup be normert	504	7
-157166	asterie	asterie	subst nøyt appell ent ub normert	800	1
-157166	asterie	asterieet	subst nøyt appell ent be normert	800	2
-157166	asterie	asterie	subst nøyt appell fl ub normert	800	3
-157166	asterie	asteriea	subst nøyt appell fl be normert	800	4
-157166	asterie	asterie	subst nøyt appell ent ub normert	810	1
-157166	asterie	asterieet	subst nøyt appell ent be normert	810	2
-157166	asterie	asterie	subst nøyt appell fl ub normert	810	3
-157166	asterie	asterieene	subst nøyt appell fl be normert	810	4
-157167	asylant	asylant	subst mask appell ent ub normert	702	1
-157167	asylant	asylantn	subst mask appell ent be normert	702	2
-157167	asylant	asylantr	subst mask appell fl ub normert	702	3
-157167	asylant	asylantne	subst mask appell fl be normert	702	4
+157166	asterie	asterie	subst mask appell ent ub normert	702	1
+157166	asterie	asterien	subst mask appell ent be normert	702	2
+157166	asterie	asterier	subst mask appell fl ub normert	702	3
+157166	asterie	asteriene	subst mask appell fl be normert	702	4
+157167	asylant	asylant	subst mask appell ent ub normert	700	1
+157167	asylant	asylanten	subst mask appell ent be normert	700	2
+157167	asylant	asylanter	subst mask appell fl ub normert	700	3
+157167	asylant	asylantene	subst mask appell fl be normert	700	4
 157168	atopisk	atopisk	adj pos m/f ub ent normert	504	1
 157168	atopisk	atopiske	adj pos fl normert	504	2
 157168	atopisk	atopiske	adj pos be ent normert	504	3
@@ -1164999,10 +1165118,6 @@
 157174	austegd	austegden	subst mask appell ent be normert	700	2
 157174	austegd	austegder	subst mask appell fl ub normert	700	3
 157174	austegd	austegdene	subst mask appell fl be normert	700	4
-157174	austegd	austegd	subst mask appell ent ub normert	702	1
-157174	austegd	austegdn	subst mask appell ent be normert	702	2
-157174	austegd	austegdr	subst mask appell fl ub normert	702	3
-157174	austegd	austegdne	subst mask appell fl be normert	702	4
 157175	austegde	austegde	subst mask appell ent ub normert	700	1
 157175	austegde	austegdeen	subst mask appell ent be normert	700	2
 157175	austegde	austegdeer	subst mask appell fl ub normert	700	3
@@ -1165154,10 +1165269,14 @@
 157195	balaklava	balaklavaen	subst mask appell ent be normert	700	2
 157195	balaklava	balaklavaer	subst mask appell fl ub normert	700	3
 157195	balaklava	balaklavaene	subst mask appell fl be normert	700	4
-157196	balkaner	balkaner	subst mask appell ent ub normert	700	1
-157196	balkaner	balkaneren	subst mask appell ent be normert	700	2
-157196	balkaner	balkanerer	subst mask appell fl ub normert	700	3
-157196	balkaner	balkanerene	subst mask appell fl be normert	700	4
+157196	balkaner	balkaner	subst mask appell ent ub unormert	711	1
+157196	balkaner	balkaneren	subst mask appell ent be unormert	711	2
+157196	balkaner	balkanerer	subst mask appell fl ub unormert	711	3
+157196	balkaner	balkanerne	subst mask appell fl be unormert	711	4
+157196	balkaner	balkaner	subst mask appell ent ub normert	712	1
+157196	balkaner	balkaneren	subst mask appell ent be normert	712	2
+157196	balkaner	balkanere	subst mask appell fl ub normert	712	3
+157196	balkaner	balkanerne	subst mask appell fl be normert	712	4
 157197	bananskott	bananskott	subst nøyt appell ent ub normert	800	1
 157197	bananskott	bananskottet	subst nøyt appell ent be normert	800	2
 157197	bananskott	bananskott	subst nøyt appell fl ub normert	800	3
@@ -1165239,10 +1165358,6 @@
 157208	basketballsko	basketballskoen	subst mask appell ent be normert	715	2
 157208	basketballsko	basketballsko	subst mask appell fl ub normert	715	3
 157208	basketballsko	basketballskoene	subst mask appell fl be normert	715	4
-157208	basketballsko	basketballsko	subst mask appell ent ub normert	754	1
-157208	basketballsko	basketballskoen	subst mask appell ent be normert	754	2
-157208	basketballsko	basketballskor	subst mask appell fl ub normert	754	3
-157208	basketballsko	basketballskorne	subst mask appell fl be normert	754	4
 157209	beagle	beagle	subst mask appell ent ub normert	702	1
 157209	beagle	beaglen	subst mask appell ent be normert	702	2
 157209	beagle	beagler	subst mask appell fl ub normert	702	3
@@ -1165260,14 +1165375,8 @@
 157213	beinveges	beinveges	adv normert	695	0
 157214	beinvegs	beinvegs	adv normert	695	0
 157215	beinveis	beinveis	adv normert	695	0
-157216	Bekhterevs sjukdom	Bekhterevs sjukdom	subst mask appell ent ub normert	725	1
-157216	Bekhterevs sjukdom	Bekhterevs sjukdommen	subst mask appell ent be normert	725	2
-157216	Bekhterevs sjukdom	Bekhterevs sjukdommer	subst mask appell fl ub normert	725	3
-157216	Bekhterevs sjukdom	Bekhterevs sjukdommene	subst mask appell fl be normert	725	4
-157217	Bekhterevs sykdom	Bekhterevs sykdom	subst mask appell ent ub normert	725	1
-157217	Bekhterevs sykdom	Bekhterevs sykdommen	subst mask appell ent be normert	725	2
-157217	Bekhterevs sykdom	Bekhterevs sykdommer	subst mask appell fl ub normert	725	3
-157217	Bekhterevs sykdom	Bekhterevs sykdommene	subst mask appell fl be normert	725	4
+157216	Bekhterevs sjukdom	Bekhterevs sjukdom	subst mask appell ubøy normert	790	0
+157217	Bekhterevs sykdom	Bekhterevs sykdom	subst mask appell ubøy normert	790	0
 157218	benskjørhet	benskjørhet	subst mask appell ent ub normert	700	1
 157218	benskjørhet	benskjørheten	subst mask appell ent be normert	700	2
 157218	benskjørhet	benskjørheter	subst mask appell fl ub normert	700	3
@@ -1165431,6 +1165540,10 @@
 157241	bisene	bisenen	subst mask appell ent be normert	702	2
 157241	bisene	bisener	subst mask appell fl ub normert	702	3
 157241	bisene	bisenene	subst mask appell fl be normert	702	4
+157241	bisene	bisene	subst fem appell ent ub unormert	902	1
+157241	bisene	bisena	subst fem appell ent be unormert	902	2
+157241	bisene	bisener	subst fem appell fl ub unormert	902	3
+157241	bisene	bisenene	subst fem appell fl be unormert	902	4
 157242	blatant	blatant	adj pos m/f ub ent normert	504	1
 157242	blatant	blatante	adj pos fl normert	504	2
 157242	blatant	blatante	adj pos be ent normert	504	3
@@ -1165442,6 +1165555,10 @@
 157243	blindside	blindsiden	subst mask appell ent be normert	702	2
 157243	blindside	blindsider	subst mask appell fl ub normert	702	3
 157243	blindside	blindsidene	subst mask appell fl be normert	702	4
+157243	blindside	blindside	subst fem appell ent ub normert	902	1
+157243	blindside	blindsida	subst fem appell ent be normert	902	2
+157243	blindside	blindsider	subst fem appell fl ub normert	902	3
+157243	blindside	blindsidene	subst fem appell fl be normert	902	4
 157244	blodselle	blodselle	subst mask appell ent ub normert	702	1
 157244	blodselle	blodsellen	subst mask appell ent be normert	702	2
 157244	blodselle	blodseller	subst mask appell fl ub normert	702	3
@@ -1165851,22 +1165968,30 @@
 157301	cd-plate	cd-plata	subst fem appell ent be normert	902	2
 157301	cd-plate	cd-plater	subst fem appell fl ub normert	902	3
 157301	cd-plate	cd-platene	subst fem appell fl be normert	902	4
-157302	CD-ROM	CD-ROM	subst mask appell ent ub normert	700	1
-157302	CD-ROM	CD-ROMen	subst mask appell ent be normert	700	2
-157302	CD-ROM	CD-ROMer	subst mask appell fl ub normert	700	3
-157302	CD-ROM	CD-ROMene	subst mask appell fl be normert	700	4
+157302	CD-ROM	CD-ROM	subst mask appell ent ub normert	701	1
+157302	CD-ROM	CD-ROM-en	subst mask appell ent be normert	701	2
+157302	CD-ROM	CD-ROM-er	subst mask appell fl ub normert	701	3
+157302	CD-ROM	CD-ROM-ene	subst mask appell fl be normert	701	4
 157303	cd-rom	cd-rom	subst mask appell ent ub normert	700	1
 157303	cd-rom	cd-romen	subst mask appell ent be normert	700	2
 157303	cd-rom	cd-romer	subst mask appell fl ub normert	700	3
 157303	cd-rom	cd-romene	subst mask appell fl be normert	700	4
-157304	cd-speller	cd-speller	subst mask appell ent ub normert	700	1
-157304	cd-speller	cd-spelleren	subst mask appell ent be normert	700	2
-157304	cd-speller	cd-spellerer	subst mask appell fl ub normert	700	3
-157304	cd-speller	cd-spellerene	subst mask appell fl be normert	700	4
-157305	cd-spiller	cd-spiller	subst mask appell ent ub normert	700	1
-157305	cd-spiller	cd-spilleren	subst mask appell ent be normert	700	2
-157305	cd-spiller	cd-spillerer	subst mask appell fl ub normert	700	3
-157305	cd-spiller	cd-spillerene	subst mask appell fl be normert	700	4
+157304	cd-speller	cd-speller	subst mask appell ent ub unormert	711	1
+157304	cd-speller	cd-spelleren	subst mask appell ent be unormert	711	2
+157304	cd-speller	cd-spellerer	subst mask appell fl ub unormert	711	3
+157304	cd-speller	cd-spellerne	subst mask appell fl be unormert	711	4
+157304	cd-speller	cd-speller	subst mask appell ent ub normert	712	1
+157304	cd-speller	cd-spelleren	subst mask appell ent be normert	712	2
+157304	cd-speller	cd-spellere	subst mask appell fl ub normert	712	3
+157304	cd-speller	cd-spellerne	subst mask appell fl be normert	712	4
+157305	cd-spiller	cd-spiller	subst mask appell ent ub unormert	711	1
+157305	cd-spiller	cd-spilleren	subst mask appell ent be unormert	711	2
+157305	cd-spiller	cd-spillerer	subst mask appell fl ub unormert	711	3
+157305	cd-spiller	cd-spillerne	subst mask appell fl be unormert	711	4
+157305	cd-spiller	cd-spiller	subst mask appell ent ub normert	712	1
+157305	cd-spiller	cd-spilleren	subst mask appell ent be normert	712	2
+157305	cd-spiller	cd-spillere	subst mask appell fl ub normert	712	3
+157305	cd-spiller	cd-spillerne	subst mask appell fl be normert	712	4
 157306	censor	censor	subst mask appell ent ub normert	700	1
 157306	censor	censoren	subst mask appell ent be normert	700	2
 157306	censor	censorer	subst mask appell fl ub normert	700	3
@@ -1165924,6 +1166049,10 @@
 157311	croone	croonede	adj <perf-part> fl normert	011	9
 157311	croone	croonende	adj <pres-part> normert	011	10
 157311	croone	croon	verb imp normert	011	11
+157312	crooner	crooner	subst mask appell ent ub unormert	711	1
+157312	crooner	crooneren	subst mask appell ent be unormert	711	2
+157312	crooner	croonerer	subst mask appell fl ub unormert	711	3
+157312	crooner	croonerne	subst mask appell fl be unormert	711	4
 157312	crooner	crooner	subst mask appell ent ub normert	712	1
 157312	crooner	crooneren	subst mask appell ent be normert	712	2
 157312	crooner	croonere	subst mask appell fl ub normert	712	3
@@ -1165965,10 +1166094,14 @@
 157317	cyberpunk	cyberpunker	subst mask appell fl ub normert	700	3
 157317	cyberpunk	cyberpunkene	subst mask appell fl be normert	700	4
 157318	cyberspace	cyberspace	subst nøyt appell ubøy normert	890	0
-157319	dagbokforfatter	dagbokforfatter	subst mask appell ent ub normert	700	1
-157319	dagbokforfatter	dagbokforfatteren	subst mask appell ent be normert	700	2
-157319	dagbokforfatter	dagbokforfatterer	subst mask appell fl ub normert	700	3
-157319	dagbokforfatter	dagbokforfatterene	subst mask appell fl be normert	700	4
+157319	dagbokforfatter	dagbokforfatter	subst mask appell ent ub unormert	711	1
+157319	dagbokforfatter	dagbokforfatteren	subst mask appell ent be unormert	711	2
+157319	dagbokforfatter	dagbokforfatterer	subst mask appell fl ub unormert	711	3
+157319	dagbokforfatter	dagbokforfatterne	subst mask appell fl be unormert	711	4
+157319	dagbokforfatter	dagbokforfatter	subst mask appell ent ub normert	712	1
+157319	dagbokforfatter	dagbokforfatteren	subst mask appell ent be normert	712	2
+157319	dagbokforfatter	dagbokforfattere	subst mask appell fl ub normert	712	3
+157319	dagbokforfatter	dagbokforfatterne	subst mask appell fl be normert	712	4
 157320	dagbokopptegnelse	dagbokopptegnelse	subst mask appell ent ub normert	702	1
 157320	dagbokopptegnelse	dagbokopptegnelsen	subst mask appell ent be normert	702	2
 157320	dagbokopptegnelse	dagbokopptegnelser	subst mask appell fl ub normert	702	3
@@ -1166358,6 +1166491,10 @@
 157370	dodre	dodren	subst mask appell ent be normert	702	2
 157370	dodre	dodrer	subst mask appell fl ub normert	702	3
 157370	dodre	dodrene	subst mask appell fl be normert	702	4
+157370	dodre	dodre	subst fem appell ent ub unormert	902	1
+157370	dodre	dodra	subst fem appell ent be unormert	902	2
+157370	dodre	dodrer	subst fem appell fl ub unormert	902	3
+157370	dodre	dodrene	subst fem appell fl be unormert	902	4
 157371	dokumentar	dokumentar	subst mask appell ent ub normert	700	1
 157371	dokumentar	dokumentaren	subst mask appell ent be normert	700	2
 157371	dokumentar	dokumentarer	subst mask appell fl ub normert	700	3
@@ -1166417,6 +1166554,10 @@
 157378	dreiesene	dreiesenen	subst mask appell ent be normert	702	2
 157378	dreiesene	dreiesener	subst mask appell fl ub normert	702	3
 157378	dreiesene	dreiesenene	subst mask appell fl be normert	702	4
+157378	dreiesene	dreiesene	subst fem appell ent ub unormert	902	1
+157378	dreiesene	dreiesena	subst fem appell ent be unormert	902	2
+157378	dreiesene	dreiesener	subst fem appell fl ub unormert	902	3
+157378	dreiesene	dreiesenene	subst fem appell fl be unormert	902	4
 157379	dråk	dråk	subst nøyt appell ent ub normert	800	1
 157379	dråk	dråket	subst nøyt appell ent be normert	800	2
 157379	dråk	dråk	subst nøyt appell fl ub normert	800	3
@@ -1166867,10 +1167008,14 @@
 157442	ensyklopedist	ensyklopedisten	subst mask appell ent be normert	700	2
 157442	ensyklopedist	ensyklopedister	subst mask appell fl ub normert	700	3
 157442	ensyklopedist	ensyklopedistene	subst mask appell fl be normert	700	4
-157443	enterteiner	enterteiner	subst mask appell ent ub normert	700	1
-157443	enterteiner	enterteineren	subst mask appell ent be normert	700	2
-157443	enterteiner	enterteinerer	subst mask appell fl ub normert	700	3
-157443	enterteiner	enterteinerene	subst mask appell fl be normert	700	4
+157443	enterteiner	enterteiner	subst mask appell ent ub unormert	711	1
+157443	enterteiner	enterteineren	subst mask appell ent be unormert	711	2
+157443	enterteiner	enterteinerer	subst mask appell fl ub unormert	711	3
+157443	enterteiner	enterteinerne	subst mask appell fl be unormert	711	4
+157443	enterteiner	enterteiner	subst mask appell ent ub normert	712	1
+157443	enterteiner	enterteineren	subst mask appell ent be normert	712	2
+157443	enterteiner	enterteinere	subst mask appell fl ub normert	712	3
+157443	enterteiner	enterteinerne	subst mask appell fl be normert	712	4
 157445	entreprenørskap	entreprenørskap	subst nøyt appell ent ub normert	800	1
 157445	entreprenørskap	entreprenørskapet	subst nøyt appell ent be normert	800	2
 157445	entreprenørskap	entreprenørskap	subst nøyt appell fl ub normert	800	3
@@ -1168659,14 +1168804,22 @@
 157671	heimebesøk	heimebesøket	subst nøyt appell ent be normert	810	2
 157671	heimebesøk	heimebesøk	subst nøyt appell fl ub normert	810	3
 157671	heimebesøk	heimebesøkene	subst nøyt appell fl be normert	810	4
-157672	heimepleier	heimepleier	subst mask appell ent ub normert	700	1
-157672	heimepleier	heimepleieren	subst mask appell ent be normert	700	2
-157672	heimepleier	heimepleierer	subst mask appell fl ub normert	700	3
-157672	heimepleier	heimepleierene	subst mask appell fl be normert	700	4
+157672	heimepleier	heimepleier	subst mask appell ent ub unormert	711	1
+157672	heimepleier	heimepleieren	subst mask appell ent be unormert	711	2
+157672	heimepleier	heimepleierer	subst mask appell fl ub unormert	711	3
+157672	heimepleier	heimepleierne	subst mask appell fl be unormert	711	4
+157672	heimepleier	heimepleier	subst mask appell ent ub normert	712	1
+157672	heimepleier	heimepleieren	subst mask appell ent be normert	712	2
+157672	heimepleier	heimepleiere	subst mask appell fl ub normert	712	3
+157672	heimepleier	heimepleierne	subst mask appell fl be normert	712	4
 157673	heimeside	heimeside	subst mask appell ent ub normert	702	1
 157673	heimeside	heimesiden	subst mask appell ent be normert	702	2
 157673	heimeside	heimesider	subst mask appell fl ub normert	702	3
 157673	heimeside	heimesidene	subst mask appell fl be normert	702	4
+157673	heimeside	heimeside	subst fem appell ent ub normert	902	1
+157673	heimeside	heimesida	subst fem appell ent be normert	902	2
+157673	heimeside	heimesider	subst fem appell fl ub normert	902	3
+157673	heimeside	heimesidene	subst fem appell fl be normert	902	4
 157674	heimkommue	heimkommue	subst mask appell ent ub normert	702	1
 157674	heimkommue	heimkommuen	subst mask appell ent be normert	702	2
 157674	heimkommue	heimkommuer	subst mask appell fl ub normert	702	3
@@ -1168754,10 +1168907,14 @@
 157684	hjembesøk	hjembesøket	subst nøyt appell ent be normert	810	2
 157684	hjembesøk	hjembesøk	subst nøyt appell fl ub normert	810	3
 157684	hjembesøk	hjembesøkene	subst nøyt appell fl be normert	810	4
-157685	hjemmepleier	hjemmepleier	subst mask appell ent ub normert	700	1
-157685	hjemmepleier	hjemmepleieren	subst mask appell ent be normert	700	2
-157685	hjemmepleier	hjemmepleierer	subst mask appell fl ub normert	700	3
-157685	hjemmepleier	hjemmepleierene	subst mask appell fl be normert	700	4
+157685	hjemmepleier	hjemmepleier	subst mask appell ent ub unormert	711	1
+157685	hjemmepleier	hjemmepleieren	subst mask appell ent be unormert	711	2
+157685	hjemmepleier	hjemmepleierer	subst mask appell fl ub unormert	711	3
+157685	hjemmepleier	hjemmepleierne	subst mask appell fl be unormert	711	4
+157685	hjemmepleier	hjemmepleier	subst mask appell ent ub normert	712	1
+157685	hjemmepleier	hjemmepleieren	subst mask appell ent be normert	712	2
+157685	hjemmepleier	hjemmepleiere	subst mask appell fl ub normert	712	3
+157685	hjemmepleier	hjemmepleierne	subst mask appell fl be normert	712	4
 157686	hjemmeside	hjemmeside	subst mask appell ent ub normert	702	1
 157686	hjemmeside	hjemmesiden	subst mask appell ent be normert	702	2
 157686	hjemmeside	hjemmesider	subst mask appell fl ub normert	702	3
@@ -1168873,6 +1169030,10 @@
 157706	hovedsene	hovedsenen	subst mask appell ent be normert	702	2
 157706	hovedsene	hovedsener	subst mask appell fl ub normert	702	3
 157706	hovedsene	hovedsenene	subst mask appell fl be normert	702	4
+157706	hovedsene	hovedsene	subst fem appell ent ub unormert	902	1
+157706	hovedsene	hovedsena	subst fem appell ent be unormert	902	2
+157706	hovedsene	hovedsener	subst fem appell fl ub unormert	902	3
+157706	hovedsene	hovedsenene	subst fem appell fl be unormert	902	4
 157707	hryvnja	hryvnja	subst mask appell ent ub normert	700	1
 157707	hryvnja	hryvnjaen	subst mask appell ent be normert	700	2
 157707	hryvnja	hryvnjaer	subst mask appell fl ub normert	700	3
@@ -1169577,10 +1169738,14 @@
 157795	jettfly	jettflyet	subst nøyt appell ent be normert	810	2
 157795	jettfly	jettfly	subst nøyt appell fl ub normert	810	3
 157795	jettfly	jettflyene	subst nøyt appell fl be normert	810	4
-157796	jettjager	jettjager	subst mask appell ent ub normert	700	1
-157796	jettjager	jettjageren	subst mask appell ent be normert	700	2
-157796	jettjager	jettjagerer	subst mask appell fl ub normert	700	3
-157796	jettjager	jettjagerene	subst mask appell fl be normert	700	4
+157796	jettjager	jettjager	subst mask appell ent ub unormert	711	1
+157796	jettjager	jettjageren	subst mask appell ent be unormert	711	2
+157796	jettjager	jettjagerer	subst mask appell fl ub unormert	711	3
+157796	jettjager	jettjagerne	subst mask appell fl be unormert	711	4
+157796	jettjager	jettjager	subst mask appell ent ub normert	712	1
+157796	jettjager	jettjageren	subst mask appell ent be normert	712	2
+157796	jettjager	jettjagere	subst mask appell fl ub normert	712	3
+157796	jettjager	jettjagerne	subst mask appell fl be normert	712	4
 157797	jettmaskin	jettmaskin	subst mask appell ent ub normert	700	1
 157797	jettmaskin	jettmaskinen	subst mask appell ent be normert	700	2
 157797	jettmaskin	jettmaskiner	subst mask appell fl ub normert	700	3
@@ -1169666,10 +1169831,14 @@
 157811	kalkunfilm	kalkunfilmen	subst mask appell ent be normert	700	2
 157811	kalkunfilm	kalkunfilmer	subst mask appell fl ub normert	700	3
 157811	kalkunfilm	kalkunfilmene	subst mask appell fl be normert	700	4
-157812	kamikazeflyger	kamikazeflyger	subst mask appell ent ub normert	700	1
-157812	kamikazeflyger	kamikazeflygeren	subst mask appell ent be normert	700	2
-157812	kamikazeflyger	kamikazeflygerer	subst mask appell fl ub normert	700	3
-157812	kamikazeflyger	kamikazeflygerene	subst mask appell fl be normert	700	4
+157812	kamikazeflyger	kamikazeflyger	subst mask appell ent ub unormert	711	1
+157812	kamikazeflyger	kamikazeflygeren	subst mask appell ent be unormert	711	2
+157812	kamikazeflyger	kamikazeflygerer	subst mask appell fl ub unormert	711	3
+157812	kamikazeflyger	kamikazeflygerne	subst mask appell fl be unormert	711	4
+157812	kamikazeflyger	kamikazeflyger	subst mask appell ent ub normert	712	1
+157812	kamikazeflyger	kamikazeflygeren	subst mask appell ent be normert	712	2
+157812	kamikazeflyger	kamikazeflygere	subst mask appell fl ub normert	712	3
+157812	kamikazeflyger	kamikazeflygerne	subst mask appell fl be normert	712	4
 157813	kamtsjatkakrabbe	kamtsjatkakrabbe	subst mask appell ent ub normert	702	1
 157813	kamtsjatkakrabbe	kamtsjatkakrabben	subst mask appell ent be normert	702	2
 157813	kamtsjatkakrabbe	kamtsjatkakrabber	subst mask appell fl ub normert	702	3
@@ -1169682,10 +1169851,14 @@
 157814	kannabis	kannabisen	subst mask appell ent be normert	700	2
 157814	kannabis	kannabiser	subst mask appell fl ub normert	700	3
 157814	kannabis	kannabisene	subst mask appell fl be normert	700	4
-157815	kanoner	kanoner	subst mask appell ent ub normert	700	1
-157815	kanoner	kanoneren	subst mask appell ent be normert	700	2
-157815	kanoner	kanonerer	subst mask appell fl ub normert	700	3
-157815	kanoner	kanonerene	subst mask appell fl be normert	700	4
+157815	kanoner	kanoner	subst mask appell ent ub unormert	711	1
+157815	kanoner	kanoneren	subst mask appell ent be unormert	711	2
+157815	kanoner	kanonerer	subst mask appell fl ub unormert	711	3
+157815	kanoner	kanonerne	subst mask appell fl be unormert	711	4
+157815	kanoner	kanoner	subst mask appell ent ub normert	712	1
+157815	kanoner	kanoneren	subst mask appell ent be normert	712	2
+157815	kanoner	kanonere	subst mask appell fl ub normert	712	3
+157815	kanoner	kanonerne	subst mask appell fl be normert	712	4
 157816	kapasitans	kapasitans	subst mask appell ent ub normert	700	1
 157816	kapasitans	kapasitansen	subst mask appell ent be normert	700	2
 157816	kapasitans	kapasitanser	subst mask appell fl ub normert	700	3
@@ -1170197,6 +1170370,10 @@
 157882	kreftselle	kreftsellen	subst mask appell ent be normert	702	2
 157882	kreftselle	kreftseller	subst mask appell fl ub normert	702	3
 157882	kreftselle	kreftsellene	subst mask appell fl be normert	702	4
+157882	kreftselle	kreftselle	subst fem appell ent ub normert	902	1
+157882	kreftselle	kreftsella	subst fem appell ent be normert	902	2
+157882	kreftselle	kreftseller	subst fem appell fl ub normert	902	3
+157882	kreftselle	kreftsellene	subst fem appell fl be normert	902	4
 157883	krengetog	krengetog	subst nøyt appell ent ub normert	800	1
 157883	krengetog	krengetoget	subst nøyt appell ent be normert	800	2
 157883	krengetog	krengetog	subst nøyt appell fl ub normert	800	3
@@ -1170257,10 +1170434,14 @@
 157893	krøllalfa	krøllalfaen	subst mask appell ent be normert	700	2
 157893	krøllalfa	krøllalfaer	subst mask appell fl ub normert	700	3
 157893	krøllalfa	krøllalfaene	subst mask appell fl be normert	700	4
-157894	kullbrennner	kullbrennner	subst mask appell ent ub normert	700	1
-157894	kullbrennner	kullbrennneren	subst mask appell ent be normert	700	2
-157894	kullbrennner	kullbrennnerer	subst mask appell fl ub normert	700	3
-157894	kullbrennner	kullbrennnerene	subst mask appell fl be normert	700	4
+157894	kullbrennner	kullbrennner	subst mask appell ent ub unormert	711	1
+157894	kullbrennner	kullbrennneren	subst mask appell ent be unormert	711	2
+157894	kullbrennner	kullbrennnerer	subst mask appell fl ub unormert	711	3
+157894	kullbrennner	kullbrennnerne	subst mask appell fl be unormert	711	4
+157894	kullbrennner	kullbrennner	subst mask appell ent ub normert	712	1
+157894	kullbrennner	kullbrennneren	subst mask appell ent be normert	712	2
+157894	kullbrennner	kullbrennnere	subst mask appell fl ub normert	712	3
+157894	kullbrennner	kullbrennnerne	subst mask appell fl be normert	712	4
 157895	kulørtvask	kulørtvask	subst mask appell ent ub normert	700	1
 157895	kulørtvask	kulørtvasken	subst mask appell ent be normert	700	2
 157895	kulørtvask	kulørtvasker	subst mask appell fl ub normert	700	3
@@ -1170969,10 +1171150,10 @@
 158014	mussyke	mussyken	subst mask appell ent be normert	702	2
 158014	mussyke	mussyker	subst mask appell fl ub normert	702	3
 158014	mussyke	mussykene	subst mask appell fl be normert	702	4
-158014	mussyke	mussyke	subst fem appell ent ub unormert	902	1
-158014	mussyke	mussyka	subst fem appell ent be unormert	902	2
-158014	mussyke	mussyker	subst fem appell fl ub unormert	902	3
-158014	mussyke	mussykene	subst fem appell fl be unormert	902	4
+158014	mussyke	mussyke	subst fem appell ent ub normert	902	1
+158014	mussyke	mussyka	subst fem appell ent be normert	902	2
+158014	mussyke	mussyker	subst fem appell fl ub normert	902	3
+158014	mussyke	mussykene	subst fem appell fl be normert	902	4
 158015	møkka	møkka	adv normert	695	0
 158016	møteulykke	møteulykke	subst mask appell ent ub normert	702	1
 158016	møteulykke	møteulykken	subst mask appell ent be normert	702	2
@@ -1171002,6 +1171183,10 @@
 158020	nakensene	nakensenen	subst mask appell ent be normert	702	2
 158020	nakensene	nakensener	subst mask appell fl ub normert	702	3
 158020	nakensene	nakensenene	subst mask appell fl be normert	702	4
+158020	nakensene	nakensene	subst fem appell ent ub unormert	902	1
+158020	nakensene	nakensena	subst fem appell ent be unormert	902	2
+158020	nakensene	nakensener	subst fem appell fl ub unormert	902	3
+158020	nakensene	nakensenene	subst fem appell fl be unormert	902	4
 158021	nanoteknologi	nanoteknologi	subst mask appell ent ub normert	700	1
 158021	nanoteknologi	nanoteknologien	subst mask appell ent be normert	700	2
 158021	nanoteknologi	nanoteknologier	subst mask appell fl ub normert	700	3
@@ -1171452,14 +1171637,14 @@
 158086	omforenet	omforenetere	adj komp normert	534	5
 158086	omforenet	omforenetest	adj sup ub normert	534	6
 158086	omforenet	omforeneteste	adj sup be normert	534	7
-158087	omsorgsyrke	omsorgsyrke	subst mask appell ent ub normert	702	1
-158087	omsorgsyrke	omsorgsyrken	subst mask appell ent be normert	702	2
-158087	omsorgsyrke	omsorgsyrker	subst mask appell fl ub normert	702	3
-158087	omsorgsyrke	omsorgsyrkene	subst mask appell fl be normert	702	4
-158087	omsorgsyrke	omsorgsyrke	subst fem appell ent ub normert	902	1
-158087	omsorgsyrke	omsorgsyrka	subst fem appell ent be normert	902	2
-158087	omsorgsyrke	omsorgsyrker	subst fem appell fl ub normert	902	3
-158087	omsorgsyrke	omsorgsyrkene	subst fem appell fl be normert	902	4
+158087	omsorgsyrke	omsorgsyrke	subst nøyt appell ent ub normert	802	1
+158087	omsorgsyrke	omsorgsyrket	subst nøyt appell ent be normert	802	2
+158087	omsorgsyrke	omsorgsyrker	subst nøyt appell fl ub normert	802	3
+158087	omsorgsyrke	omsorgsyrka	subst nøyt appell fl be normert	802	4
+158087	omsorgsyrke	omsorgsyrke	subst nøyt appell ent ub normert	812	1
+158087	omsorgsyrke	omsorgsyrket	subst nøyt appell ent be normert	812	2
+158087	omsorgsyrke	omsorgsyrker	subst nøyt appell fl ub normert	812	3
+158087	omsorgsyrke	omsorgsyrkene	subst nøyt appell fl be normert	812	4
 158088	omsøkt	omsøkt	adj pos m/f ub ent normert	504	1
 158088	omsøkt	omsøkte	adj pos fl normert	504	2
 158088	omsøkt	omsøkte	adj pos be ent normert	504	3
@@ -1172339,10 +1172524,18 @@
 158216	rastaflette	rastafletten	subst mask appell ent be normert	702	2
 158216	rastaflette	rastafletter	subst mask appell fl ub normert	702	3
 158216	rastaflette	rastaflettene	subst mask appell fl be normert	702	4
+158216	rastaflette	rastaflette	subst fem appell ent ub normert	902	1
+158216	rastaflette	rastafletta	subst fem appell ent be normert	902	2
+158216	rastaflette	rastafletter	subst fem appell fl ub normert	902	3
+158216	rastaflette	rastaflettene	subst fem appell fl be normert	902	4
 158217	rastafrisyre	rastafrisyre	subst mask appell ent ub normert	702	1
 158217	rastafrisyre	rastafrisyren	subst mask appell ent be normert	702	2
 158217	rastafrisyre	rastafrisyrer	subst mask appell fl ub normert	702	3
 158217	rastafrisyre	rastafrisyrene	subst mask appell fl be normert	702	4
+158217	rastafrisyre	rastafrisyre	subst fem appell ent ub unormert	902	1
+158217	rastafrisyre	rastafrisyra	subst fem appell ent be unormert	902	2
+158217	rastafrisyre	rastafrisyrer	subst fem appell fl ub unormert	902	3
+158217	rastafrisyre	rastafrisyrene	subst fem appell fl be unormert	902	4
 158218	ravgæren	ravgæren	adj pos m/f ub ent normert	560	1
 158218	ravgæren	ravgærne	adj pos fl normert	560	2
 158218	ravgæren	ravgærne	adj pos be ent normert	560	3
@@ -1173211,6 +1173404,10 @@
 158324	sendeflate	sendeflaten	subst mask appell ent be normert	702	2
 158324	sendeflate	sendeflater	subst mask appell fl ub normert	702	3
 158324	sendeflate	sendeflatene	subst mask appell fl be normert	702	4
+158324	sendeflate	sendeflate	subst fem appell ent ub normert	902	1
+158324	sendeflate	sendeflata	subst fem appell ent be normert	902	2
+158324	sendeflate	sendeflater	subst fem appell fl ub normert	902	3
+158324	sendeflate	sendeflatene	subst fem appell fl be normert	902	4
 158325	seneri	seneri	subst nøyt appell ent ub normert	800	1
 158325	seneri	seneriet	subst nøyt appell ent be normert	800	2
 158325	seneri	seneri	subst nøyt appell fl ub normert	800	3
@@ -1173768,6 +1173965,10 @@
 158396	slagsene	slagsenen	subst mask appell ent be normert	702	2
 158396	slagsene	slagsener	subst mask appell fl ub normert	702	3
 158396	slagsene	slagsenene	subst mask appell fl be normert	702	4
+158396	slagsene	slagsene	subst fem appell ent ub unormert	902	1
+158396	slagsene	slagsena	subst fem appell ent be unormert	902	2
+158396	slagsene	slagsener	subst fem appell fl ub unormert	902	3
+158396	slagsene	slagsenene	subst fem appell fl be unormert	902	4
 158397	slående	slående	adj pos m/f ub ent normert	513	1
 158397	slående	slående	adj pos fl normert	513	2
 158397	slående	slående	adj pos be ent normert	513	3
@@ -1173856,10 +1174057,14 @@
 158410	snipefamilie	snipefamilien	subst mask appell ent be normert	702	2
 158410	snipefamilie	snipefamilier	subst mask appell fl ub normert	702	3
 158410	snipefamilie	snipefamiliene	subst mask appell fl be normert	702	4
-158411	snøbrettkjører	snøbrettkjører	subst mask appell ent ub normert	700	1
-158411	snøbrettkjører	snøbrettkjøreren	subst mask appell ent be normert	700	2
-158411	snøbrettkjører	snøbrettkjørerer	subst mask appell fl ub normert	700	3
-158411	snøbrettkjører	snøbrettkjørerene	subst mask appell fl be normert	700	4
+158411	snøbrettkjører	snøbrettkjører	subst mask appell ent ub unormert	711	1
+158411	snøbrettkjører	snøbrettkjøreren	subst mask appell ent be unormert	711	2
+158411	snøbrettkjører	snøbrettkjørerer	subst mask appell fl ub unormert	711	3
+158411	snøbrettkjører	snøbrettkjørerne	subst mask appell fl be unormert	711	4
+158411	snøbrettkjører	snøbrettkjører	subst mask appell ent ub normert	712	1
+158411	snøbrettkjører	snøbrettkjøreren	subst mask appell ent be normert	712	2
+158411	snøbrettkjører	snøbrettkjørere	subst mask appell fl ub normert	712	3
+158411	snøbrettkjører	snøbrettkjørerne	subst mask appell fl be normert	712	4
 158412	solanin	solanin	subst nøyt appell ent ub normert	800	1
 158412	solanin	solaninet	subst nøyt appell ent be normert	800	2
 158412	solanin	solanin	subst nøyt appell fl ub normert	800	3
@@ -1173876,7 +1174081,6 @@
 158413	solhøgde	solhøgda	subst fem appell ent be normert	902	2
 158413	solhøgde	solhøgder	subst fem appell fl ub normert	902	3
 158413	solhøgde	solhøgdene	subst fem appell fl be normert	902	4
-158413	solhøgde	solhøgde	subst appell ubøy normert	999	0
 158414	solhøyde	solhøyde	subst mask appell ent ub normert	702	1
 158414	solhøyde	solhøyden	subst mask appell ent be normert	702	2
 158414	solhøyde	solhøyder	subst mask appell fl ub normert	702	3
@@ -1173885,6 +1174089,10 @@
 158415	solselle	solsellen	subst mask appell ent be normert	702	2
 158415	solselle	solseller	subst mask appell fl ub normert	702	3
 158415	solselle	solsellene	subst mask appell fl be normert	702	4
+158415	solselle	solselle	subst fem appell ent ub normert	902	1
+158415	solselle	solsella	subst fem appell ent be normert	902	2
+158415	solselle	solseller	subst fem appell fl ub normert	902	3
+158415	solselle	solsellene	subst fem appell fl be normert	902	4
 158416	solsellepanel	solsellepanel	subst nøyt appell ent ub normert	800	1
 158416	solsellepanel	solsellepanelet	subst nøyt appell ent be normert	800	2
 158416	solsellepanel	solsellepanel	subst nøyt appell fl ub normert	800	3
@@ -1174523,10 +1174731,14 @@
 158499	syvmilsstøvler	syvmilsstøvleren	subst mask appell ent be normert	720	2
 158499	syvmilsstøvler	syvmilsstøvlrer	subst mask appell fl ub normert	720	3
 158499	syvmilsstøvler	syvmilsstøvlrene	subst mask appell fl be normert	720	4
-158500	syvsover	syvsover	subst mask appell ent ub normert	700	1
-158500	syvsover	syvsoveren	subst mask appell ent be normert	700	2
-158500	syvsover	syvsoverer	subst mask appell fl ub normert	700	3
-158500	syvsover	syvsoverene	subst mask appell fl be normert	700	4
+158500	syvsover	syvsover	subst mask appell ent ub unormert	711	1
+158500	syvsover	syvsoveren	subst mask appell ent be unormert	711	2
+158500	syvsover	syvsoverer	subst mask appell fl ub unormert	711	3
+158500	syvsover	syvsoverne	subst mask appell fl be unormert	711	4
+158500	syvsover	syvsover	subst mask appell ent ub normert	712	1
+158500	syvsover	syvsoveren	subst mask appell ent be normert	712	2
+158500	syvsover	syvsovere	subst mask appell fl ub normert	712	3
+158500	syvsover	syvsoverne	subst mask appell fl be normert	712	4
 158501	syvsoverdag	syvsoverdag	subst mask appell ent ub normert	700	1
 158501	syvsoverdag	syvsoverdagen	subst mask appell ent be normert	700	2
 158501	syvsoverdag	syvsoverdager	subst mask appell fl ub normert	700	3
@@ -1175148,10 +1175360,14 @@
 158600	traumatisere	traumatiserte	adj <perf-part> fl normert	020	9
 158600	traumatisere	traumatiserende	adj <pres-part> normert	020	10
 158600	traumatisere	traumatiser	verb imp normert	020	11
-158601	trebånner	trebånner	subst mask appell ent ub normert	700	1
-158601	trebånner	trebånneren	subst mask appell ent be normert	700	2
-158601	trebånner	trebånnerer	subst mask appell fl ub normert	700	3
-158601	trebånner	trebånnerene	subst mask appell fl be normert	700	4
+158601	trebånner	trebånner	subst mask appell ent ub unormert	711	1
+158601	trebånner	trebånneren	subst mask appell ent be unormert	711	2
+158601	trebånner	trebånnerer	subst mask appell fl ub unormert	711	3
+158601	trebånner	trebånnerne	subst mask appell fl be unormert	711	4
+158601	trebånner	trebånner	subst mask appell ent ub normert	712	1
+158601	trebånner	trebånneren	subst mask appell ent be normert	712	2
+158601	trebånner	trebånnere	subst mask appell fl ub normert	712	3
+158601	trebånner	trebånnerne	subst mask appell fl be normert	712	4
 158602	tredels	tredels	adj pos m/f ub ent normert	513	1
 158602	tredels	tredels	adj pos fl normert	513	2
 158602	tredels	tredels	adj pos be ent normert	513	3
@@ -1176200,6 +1176416,7 @@
 158729	åttiendedel	åttiendedelen	subst mask appell ent be normert	700	2
 158729	åttiendedel	åttiendedeler	subst mask appell fl ub normert	700	3
 158729	åttiendedel	åttiendedelene	subst mask appell fl be normert	700	4
+158732	BNI	BNI	subst mask appell ubøy normert	790	0
 158733	omskåren	omskåren	adj pos m/f ub ent normert	540	1
 158733	omskåren	omskårne	adj pos fl normert	540	2
 158733	omskåren	omskårne	adj pos be ent normert	540	3
@@ -1176749,14 +1176966,22 @@
 158803	stenfrukt	stenfrukta	subst fem appell ent be normert	900	2
 158803	stenfrukt	stenfrukter	subst fem appell fl ub normert	900	3
 158803	stenfrukt	stenfruktene	subst fem appell fl be normert	900	4
-158804	svigersøster	svigersøster	subst mask appell ent ub normert	700	1
-158804	svigersøster	svigersøsteren	subst mask appell ent be normert	700	2
-158804	svigersøster	svigersøsterer	subst mask appell fl ub normert	700	3
-158804	svigersøster	svigersøsterene	subst mask appell fl be normert	700	4
-158804	svigersøster	svigersøster	subst fem appell ent ub normert	900	1
-158804	svigersøster	svigersøstera	subst fem appell ent be normert	900	2
-158804	svigersøster	svigersøsterer	subst fem appell fl ub normert	900	3
-158804	svigersøster	svigersøsterene	subst fem appell fl be normert	900	4
+158804	svigersøster	svigersøster	subst mask appell ent ub normert	717	1
+158804	svigersøster	svigersøsteren	subst mask appell ent be normert	717	2
+158804	svigersøster	svigersøstrer	subst mask appell fl ub normert	717	3
+158804	svigersøster	svigersøstrene	subst mask appell fl be normert	717	4
+158804	svigersøster	svigersøster	subst mask appell ent ub normert	724	1
+158804	svigersøster	svigersøsteren	subst mask appell ent be normert	724	2
+158804	svigersøster	svigersøstre	subst mask appell fl ub normert	724	3
+158804	svigersøster	svigersøstrene	subst mask appell fl be normert	724	4
+158804	svigersøster	svigersøster	subst fem appell ent ub normert	944	1
+158804	svigersøster	svigersøstera	subst fem appell ent be normert	944	2
+158804	svigersøster	svigersøstre	subst fem appell fl ub normert	944	3
+158804	svigersøster	svigersøstrene	subst fem appell fl be normert	944	4
+158804	svigersøster	svigersøster	subst fem appell ent ub normert	945	1
+158804	svigersøster	svigersøstera	subst fem appell ent be normert	945	2
+158804	svigersøster	svigersøstrer	subst fem appell fl ub normert	945	3
+158804	svigersøster	svigersøstrene	subst fem appell fl be normert	945	4
 158805	tekstmelding	tekstmelding	subst mask appell ent ub normert	700	1
 158805	tekstmelding	tekstmeldingen	subst mask appell ent be normert	700	2
 158805	tekstmelding	tekstmeldinger	subst mask appell fl ub normert	700	3
@@ -1177201,10 +1177426,14 @@
 158893	apologetikk	apologetikken	subst mask appell ent be normert	700	2
 158893	apologetikk	apologetikker	subst mask appell fl ub normert	700	3
 158893	apologetikk	apologetikkene	subst mask appell fl be normert	700	4
-158894	berserker	berserker	subst mask appell ent ub normert	700	1
-158894	berserker	berserkeren	subst mask appell ent be normert	700	2
-158894	berserker	berserkerer	subst mask appell fl ub normert	700	3
-158894	berserker	berserkerene	subst mask appell fl be normert	700	4
+158894	berserker	berserker	subst mask appell ent ub unormert	711	1
+158894	berserker	berserkeren	subst mask appell ent be unormert	711	2
+158894	berserker	berserkerer	subst mask appell fl ub unormert	711	3
+158894	berserker	berserkerne	subst mask appell fl be unormert	711	4
+158894	berserker	berserker	subst mask appell ent ub normert	712	1
+158894	berserker	berserkeren	subst mask appell ent be normert	712	2
+158894	berserker	berserkere	subst mask appell fl ub normert	712	3
+158894	berserker	berserkerne	subst mask appell fl be normert	712	4
 158895	dualitet	dualitet	subst mask appell ent ub normert	700	1
 158895	dualitet	dualiteten	subst mask appell ent be normert	700	2
 158895	dualitet	dualiteter	subst mask appell fl ub normert	700	3
@@ -1177318,10 +1177547,18 @@
 158921	alsaser	alsaseren	subst mask appell ent be normert	712	2
 158921	alsaser	alsasere	subst mask appell fl ub normert	712	3
 158921	alsaser	alsaserne	subst mask appell fl be normert	712	4
+158922	asorer	asorer	subst mask appell ent ub unormert	711	1
+158922	asorer	asoreren	subst mask appell ent be unormert	711	2
+158922	asorer	asorerer	subst mask appell fl ub unormert	711	3
+158922	asorer	asorerne	subst mask appell fl be unormert	711	4
 158922	asorer	asorer	subst mask appell ent ub normert	712	1
 158922	asorer	asoreren	subst mask appell ent be normert	712	2
 158922	asorer	asorere	subst mask appell fl ub normert	712	3
 158922	asorer	asorerne	subst mask appell fl be normert	712	4
+158923	busetter	busetter	subst mask appell ent ub unormert	711	1
+158923	busetter	busetteren	subst mask appell ent be unormert	711	2
+158923	busetter	busetterer	subst mask appell fl ub unormert	711	3
+158923	busetter	busetterne	subst mask appell fl be unormert	711	4
 158923	busetter	busetter	subst mask appell ent ub normert	712	1
 158923	busetter	busetteren	subst mask appell ent be normert	712	2
 158923	busetter	busettere	subst mask appell fl ub normert	712	3
@@ -1177938,10 +1178175,14 @@
 158986	femtendels	femtendels	adj pos fl normert	513	2
 158986	femtendels	femtendels	adj pos be ent normert	513	3
 158986	femtendels	femtendels	adj pos nøyt ub ent normert	513	4
-158987	bosetter	bosetter	subst mask appell ent ub normert	700	1
-158987	bosetter	bosetteren	subst mask appell ent be normert	700	2
-158987	bosetter	bosetterer	subst mask appell fl ub normert	700	3
-158987	bosetter	bosetterene	subst mask appell fl be normert	700	4
+158987	bosetter	bosetter	subst mask appell ent ub normert	711	1
+158987	bosetter	bosetteren	subst mask appell ent be normert	711	2
+158987	bosetter	bosetterer	subst mask appell fl ub normert	711	3
+158987	bosetter	bosetterne	subst mask appell fl be normert	711	4
+158987	bosetter	bosetter	subst mask appell ent ub normert	712	1
+158987	bosetter	bosetteren	subst mask appell ent be normert	712	2
+158987	bosetter	bosettere	subst mask appell fl ub normert	712	3
+158987	bosetter	bosetterne	subst mask appell fl be normert	712	4
 158989	ambidekster	ambidekster	subst mask appell ent ub normert	712	1
 158989	ambidekster	ambideksteren	subst mask appell ent be normert	712	2
 158989	ambidekster	ambidekstere	subst mask appell fl ub normert	712	3
@@ -1179074,3 +1179315,190 @@
 159172	arabernese	arabernesa	subst fem appell ent be normert	902	2
 159172	arabernese	araberneser	subst fem appell fl ub normert	902	3
 159172	arabernese	arabernesene	subst fem appell fl be normert	902	4
+159174	gromlyd	gromlyd	subst mask appell ent ub normert	700	1
+159174	gromlyd	gromlyden	subst mask appell ent be normert	700	2
+159174	gromlyd	gromlyder	subst mask appell fl ub normert	700	3
+159174	gromlyd	gromlydene	subst mask appell fl be normert	700	4
+159174	gromlyd	gromlyd	subst mask appell ent ub normert	715	1
+159174	gromlyd	gromlyden	subst mask appell ent be normert	715	2
+159174	gromlyd	gromlyd	subst mask appell fl ub normert	715	3
+159174	gromlyd	gromlydene	subst mask appell fl be normert	715	4
+159175	svunnen	svunnen	adj pos m/f ub ent normert	546	1
+159175	svunnen	svunne	adj pos fl normert	546	2
+159175	svunnen	svunne	adj pos be ent normert	546	3
+159175	svunnen	svunnet	adj pos nøyt ub ent normert	546	4
+159175	svunnen	svunnere	adj komp normert	546	5
+159175	svunnen	svunnest	adj sup ub normert	546	6
+159175	svunnen	svunneste	adj sup be normert	546	7
+159176	nattedyp	nattedyp	subst nøyt appell ent ub normert	800	1
+159176	nattedyp	nattedypet	subst nøyt appell ent be normert	800	2
+159176	nattedyp	nattedyp	subst nøyt appell fl ub normert	800	3
+159176	nattedyp	nattedypa	subst nøyt appell fl be normert	800	4
+159176	nattedyp	nattedyp	subst nøyt appell ent ub normert	810	1
+159176	nattedyp	nattedypet	subst nøyt appell ent be normert	810	2
+159176	nattedyp	nattedyp	subst nøyt appell fl ub normert	810	3
+159176	nattedyp	nattedypene	subst nøyt appell fl be normert	810	4
+159177	bønnerop	bønnerop	subst nøyt appell ent ub normert	800	1
+159177	bønnerop	bønneropet	subst nøyt appell ent be normert	800	2
+159177	bønnerop	bønnerop	subst nøyt appell fl ub normert	800	3
+159177	bønnerop	bønneropa	subst nøyt appell fl be normert	800	4
+159177	bønnerop	bønnerop	subst nøyt appell ent ub normert	810	1
+159177	bønnerop	bønneropet	subst nøyt appell ent be normert	810	2
+159177	bønnerop	bønnerop	subst nøyt appell fl ub normert	810	3
+159177	bønnerop	bønneropene	subst nøyt appell fl be normert	810	4
+159178	rosengård	rosengård	subst mask appell ent ub normert	700	1
+159178	rosengård	rosengården	subst mask appell ent be normert	700	2
+159178	rosengård	rosengårder	subst mask appell fl ub normert	700	3
+159178	rosengård	rosengårdene	subst mask appell fl be normert	700	4
+159179	tankedyp	tankedyp	subst nøyt appell ent ub normert	800	1
+159179	tankedyp	tankedypet	subst nøyt appell ent be normert	800	2
+159179	tankedyp	tankedyp	subst nøyt appell fl ub normert	800	3
+159179	tankedyp	tankedypa	subst nøyt appell fl be normert	800	4
+159179	tankedyp	tankedyp	subst nøyt appell ent ub normert	810	1
+159179	tankedyp	tankedypet	subst nøyt appell ent be normert	810	2
+159179	tankedyp	tankedyp	subst nøyt appell fl ub normert	810	3
+159179	tankedyp	tankedypene	subst nøyt appell fl be normert	810	4
+159180	snydens	snydens	adv normert	695	0
+159181	tehage	tehage	subst mask appell ent ub normert	702	1
+159181	tehage	tehagen	subst mask appell ent be normert	702	2
+159181	tehage	tehager	subst mask appell fl ub normert	702	3
+159181	tehage	tehagene	subst mask appell fl be normert	702	4
+159182	blomsterduk	blomsterduk	subst mask appell ent ub normert	700	1
+159182	blomsterduk	blomsterduken	subst mask appell ent be normert	700	2
+159182	blomsterduk	blomsterduker	subst mask appell fl ub normert	700	3
+159182	blomsterduk	blomsterdukene	subst mask appell fl be normert	700	4
+159183	sengeende	sengeende	subst mask appell ent ub normert	702	1
+159183	sengeende	sengeenden	subst mask appell ent be normert	702	2
+159183	sengeende	sengeender	subst mask appell fl ub normert	702	3
+159183	sengeende	sengeendene	subst mask appell fl be normert	702	4
+159184	livsnett	livsnett	subst nøyt appell ent ub normert	800	1
+159184	livsnett	livsnettet	subst nøyt appell ent be normert	800	2
+159184	livsnett	livsnett	subst nøyt appell fl ub normert	800	3
+159184	livsnett	livsnetta	subst nøyt appell fl be normert	800	4
+159184	livsnett	livsnett	subst nøyt appell ent ub normert	810	1
+159184	livsnett	livsnettet	subst nøyt appell ent be normert	810	2
+159184	livsnett	livsnett	subst nøyt appell fl ub normert	810	3
+159184	livsnett	livsnettene	subst nøyt appell fl be normert	810	4
+159185	elskovsakt	elskovsakt	subst mask appell ent ub normert	700	1
+159185	elskovsakt	elskovsakten	subst mask appell ent be normert	700	2
+159185	elskovsakt	elskovsakter	subst mask appell fl ub normert	700	3
+159185	elskovsakt	elskovsaktene	subst mask appell fl be normert	700	4
+159186	elskovsstund	elskovsstund	subst mask appell ent ub normert	700	1
+159186	elskovsstund	elskovsstunden	subst mask appell ent be normert	700	2
+159186	elskovsstund	elskovsstunder	subst mask appell fl ub normert	700	3
+159186	elskovsstund	elskovsstundene	subst mask appell fl be normert	700	4
+159187	myrorkidé	myrorkidé	subst mask appell ent ub normert	700	1
+159187	myrorkidé	myrorkidéen	subst mask appell ent be normert	700	2
+159187	myrorkidé	myrorkidéer	subst mask appell fl ub normert	700	3
+159187	myrorkidé	myrorkidéene	subst mask appell fl be normert	700	4
+159187	myrorkidé	myrorkidé	subst mask appell ent ub normert	703	1
+159187	myrorkidé	myrorkideen	subst mask appell ent be normert	703	2
+159187	myrorkidé	myrorkideer	subst mask appell fl ub normert	703	3
+159187	myrorkidé	myrorkideene	subst mask appell fl be normert	703	4
+159188	myrorkide	myrorkide	subst mask appell ent ub normert	700	1
+159188	myrorkide	myrorkideen	subst mask appell ent be normert	700	2
+159188	myrorkide	myrorkideer	subst mask appell fl ub normert	700	3
+159188	myrorkide	myrorkideene	subst mask appell fl be normert	700	4
+159189	ostebørek	ostebørek	subst mask appell ent ub normert	700	1
+159189	ostebørek	ostebøreken	subst mask appell ent be normert	700	2
+159189	ostebørek	ostebøreker	subst mask appell fl ub normert	700	3
+159189	ostebørek	ostebørekene	subst mask appell fl be normert	700	4
+159190	rosahvit	rosahvit	adj pos m/f ub ent normert	500	1
+159190	rosahvit	rosahvite	adj pos fl normert	500	2
+159190	rosahvit	rosahvite	adj pos be ent normert	500	3
+159190	rosahvit	rosahvitt	adj pos nøyt ub ent normert	500	4
+159190	rosahvit	rosahvitere	adj komp normert	500	5
+159190	rosahvit	rosahvitest	adj sup ub normert	500	6
+159190	rosahvit	rosahviteste	adj sup be normert	500	7
+159191	Amazonas-elv	Amazonas-elv	subst mask appell ent ub normert	700	1
+159191	Amazonas-elv	Amazonas-elven	subst mask appell ent be normert	700	2
+159191	Amazonas-elv	Amazonas-elver	subst mask appell fl ub normert	700	3
+159191	Amazonas-elv	Amazonas-elvene	subst mask appell fl be normert	700	4
+159191	Amazonas-elv	Amazonas-elv	subst fem appell ent ub normert	900	1
+159191	Amazonas-elv	Amazonas-elva	subst fem appell ent be normert	900	2
+159191	Amazonas-elv	Amazonas-elver	subst fem appell fl ub normert	900	3
+159191	Amazonas-elv	Amazonas-elvene	subst fem appell fl be normert	900	4
+159192	sequoiatre	sequoiatre	subst nøyt appell ent ub normert	800	1
+159192	sequoiatre	sequoiatreet	subst nøyt appell ent be normert	800	2
+159192	sequoiatre	sequoiatre	subst nøyt appell fl ub normert	800	3
+159192	sequoiatre	sequoiatrea	subst nøyt appell fl be normert	800	4
+159192	sequoiatre	sequoiatre	subst nøyt appell ent ub normert	865	1
+159192	sequoiatre	sequoiatreet	subst nøyt appell ent be normert	865	2
+159192	sequoiatre	sequoiatrær	subst nøyt appell fl ub normert	865	3
+159192	sequoiatre	sequoiatrærne	subst nøyt appell fl be normert	865	4
+159193	apasjekriger	apasjekriger	subst mask appell ent ub unormert	711	1
+159193	apasjekriger	apasjekrigeren	subst mask appell ent be unormert	711	2
+159193	apasjekriger	apasjekrigerer	subst mask appell fl ub unormert	711	3
+159193	apasjekriger	apasjekrigerne	subst mask appell fl be unormert	711	4
+159193	apasjekriger	apasjekriger	subst mask appell ent ub normert	712	1
+159193	apasjekriger	apasjekrigeren	subst mask appell ent be normert	712	2
+159193	apasjekriger	apasjekrigere	subst mask appell fl ub normert	712	3
+159193	apasjekriger	apasjekrigerne	subst mask appell fl be normert	712	4
+159195	stammeliv	stammeliv	subst nøyt appell ent ub normert	800	1
+159195	stammeliv	stammelivet	subst nøyt appell ent be normert	800	2
+159195	stammeliv	stammeliv	subst nøyt appell fl ub normert	800	3
+159195	stammeliv	stammeliva	subst nøyt appell fl be normert	800	4
+159195	stammeliv	stammeliv	subst nøyt appell ent ub normert	810	1
+159195	stammeliv	stammelivet	subst nøyt appell ent be normert	810	2
+159195	stammeliv	stammeliv	subst nøyt appell fl ub normert	810	3
+159195	stammeliv	stammelivene	subst nøyt appell fl be normert	810	4
+159196	fjellsko	fjellsko	subst mask appell ent ub normert	704	1
+159196	fjellsko	fjellskoen	subst mask appell ent be normert	704	2
+159196	fjellsko	fjellsko	subst mask appell fl ub normert	704	3
+159196	fjellsko	fjellskoa	subst mask appell fl be normert	704	4
+159196	fjellsko	fjellsko	subst mask appell ent ub normert	715	1
+159196	fjellsko	fjellskoen	subst mask appell ent be normert	715	2
+159196	fjellsko	fjellsko	subst mask appell fl ub normert	715	3
+159196	fjellsko	fjellskoene	subst mask appell fl be normert	715	4
+159197	raki	raki	subst mask appell ent ub normert	700	1
+159197	raki	rakien	subst mask appell ent be normert	700	2
+159197	raki	rakier	subst mask appell fl ub normert	700	3
+159197	raki	rakiene	subst mask appell fl be normert	700	4
+159198	baklabb	baklabb	subst mask appell ent ub normert	700	1
+159198	baklabb	baklabben	subst mask appell ent be normert	700	2
+159198	baklabb	baklabber	subst mask appell fl ub normert	700	3
+159198	baklabb	baklabbene	subst mask appell fl be normert	700	4
+159199	pide	pide	subst mask appell ent ub normert	702	1
+159199	pide	piden	subst mask appell ent be normert	702	2
+159199	pide	pider	subst mask appell fl ub normert	702	3
+159199	pide	pidene	subst mask appell fl be normert	702	4
+159200	piderestaurant	piderestaurant	subst mask appell ent ub normert	700	1
+159200	piderestaurant	piderestauranten	subst mask appell ent be normert	700	2
+159200	piderestaurant	piderestauranter	subst mask appell fl ub normert	700	3
+159200	piderestaurant	piderestaurantene	subst mask appell fl be normert	700	4
+159201	feberdøs	feberdøs	subst mask appell ent ub normert	700	1
+159201	feberdøs	feberdøsen	subst mask appell ent be normert	700	2
+159201	feberdøs	feberdøser	subst mask appell fl ub normert	700	3
+159201	feberdøs	feberdøsene	subst mask appell fl be normert	700	4
+159202	liksomliv	liksomliv	subst nøyt appell ent ub normert	800	1
+159202	liksomliv	liksomlivet	subst nøyt appell ent be normert	800	2
+159202	liksomliv	liksomliv	subst nøyt appell fl ub normert	800	3
+159202	liksomliv	liksomliva	subst nøyt appell fl be normert	800	4
+159202	liksomliv	liksomliv	subst nøyt appell ent ub normert	810	1
+159202	liksomliv	liksomlivet	subst nøyt appell ent be normert	810	2
+159202	liksomliv	liksomliv	subst nøyt appell fl ub normert	810	3
+159202	liksomliv	liksomlivene	subst nøyt appell fl be normert	810	4
+159203	spyrest	spyrest	subst mask appell ent ub normert	700	1
+159203	spyrest	spyresten	subst mask appell ent be normert	700	2
+159203	spyrest	spyrester	subst mask appell fl ub normert	700	3
+159203	spyrest	spyrestene	subst mask appell fl be normert	700	4
+159204	indianerrop	indianerrop	subst nøyt appell ent ub normert	800	1
+159204	indianerrop	indianerropet	subst nøyt appell ent be normert	800	2
+159204	indianerrop	indianerrop	subst nøyt appell fl ub normert	800	3
+159204	indianerrop	indianerropa	subst nøyt appell fl be normert	800	4
+159204	indianerrop	indianerrop	subst nøyt appell ent ub normert	810	1
+159204	indianerrop	indianerropet	subst nøyt appell ent be normert	810	2
+159204	indianerrop	indianerrop	subst nøyt appell fl ub normert	810	3
+159204	indianerrop	indianerropene	subst nøyt appell fl be normert	810	4
+159205	bætsjler	bætsjler	subst mask appell ent ub unormert	711	1
+159205	bætsjler	bætsjleren	subst mask appell ent be unormert	711	2
+159205	bætsjler	bætsjlerer	subst mask appell fl ub unormert	711	3
+159205	bætsjler	bætsjlerne	subst mask appell fl be unormert	711	4
+159205	bætsjler	bætsjler	subst mask appell ent ub unormert	712	1
+159205	bætsjler	bætsjleren	subst mask appell ent be unormert	712	2
+159205	bætsjler	bætsjlere	subst mask appell fl ub unormert	712	3
+159205	bætsjler	bætsjlerne	subst mask appell fl be unormert	712	4
+159206	bætsjlergrad	bætsjlergrad	subst mask appell ent ub unormert	700	1
+159206	bætsjlergrad	bætsjlergraden	subst mask appell ent be unormert	700	2
+159206	bætsjlergrad	bætsjlergrader	subst mask appell fl ub unormert	700	3
+159206	bætsjlergrad	bætsjlergradene	subst mask appell fl be unormert	700	4
