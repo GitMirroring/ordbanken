@@ -612,7 +612,7 @@
 29A	verb				2	inf	-
 29A	verb				3	pres	gir
 29A	verb				4	inf st-form	givast
-29A	verb				5	pret	ga
+29A	verb				5	pret	gav
 29A	verb				6	perf-part	gitt
 29A	verb				7	adj <perf-part> nøyt ub eint	gitt
 29A	verb				8	adj <perf-part> m/f ub eint	gitt
@@ -627,7 +627,7 @@
 29AK1	verb		 som 29A, men med as-inf		2	inf	-
 29AK1	verb		 som 29A, men med as-inf		3	pres	gir
 29AK1	verb		 som 29A, men med as-inf		4	inf st-form	givas
-29AK1	verb		 som 29A, men med as-inf		5	pret	ga
+29AK1	verb		 som 29A, men med as-inf		5	pret	gav
 29AK1	verb		 som 29A, men med as-inf		6	perf-part	gitt
 29AK1	verb		 som 29A, men med as-inf		7	adj <perf-part> nøyt ub eint	gitt
 29AK1	verb		 som 29A, men med as-inf		8	adj <perf-part> m/f ub eint	gitt
@@ -642,7 +642,7 @@
 29B	verb				2	inf	-
 29B	verb				3	pres	gir
 29B	verb				4	inf st-form	givast
-29B	verb				5	pret	ga
+29B	verb				5	pret	gav
 29B	verb				6	perf-part	gitt
 29B	verb				7	adj <perf-part> nøyt ub eint	gitt
 29B	verb				8	adj <perf-part> m/f ub eint	gidd
@@ -657,7 +657,7 @@
 29BK1	verb		 som 29B, men med as-inf		2	inf	-
 29BK1	verb		 som 29B, men med as-inf		3	pres	gir
 29BK1	verb		 som 29B, men med as-inf		4	inf st-form	givas
-29BK1	verb		 som 29B, men med as-inf		5	pret	ga
+29BK1	verb		 som 29B, men med as-inf		5	pret	gav
 29BK1	verb		 som 29B, men med as-inf		6	perf-part	gitt
 29BK1	verb		 som 29B, men med as-inf		7	adj <perf-part> nøyt ub eint	gitt
 29BK1	verb		 som 29B, men med as-inf		8	adj <perf-part> m/f ub eint	gidd
