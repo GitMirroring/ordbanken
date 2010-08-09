@@ -143441,17 +143441,17 @@
 18839	forfryse	forfrosne	adj <perf-part> fl <refl5> <trans1> normert	226	9
 18839	forfryse	forfrysende	adj <pres-part> <refl5> <trans1> normert	226	10
 18839	forfryse	forfrys	verb imp <refl5> <trans1> normert	226	11
-18839	forfryse	forfryse	verb inf <refl5> <trans1> normert	228	1
-18839	forfryse	forfryser	verb pres <refl5> <trans1> normert	228	2
-18839	forfryse	forfryses	verb inf pres pass <refl5> <trans1> normert	228	3
-18839	forfryse	forfraus	verb pret <refl5> <trans1> normert	228	4
-18839	forfryse	forfrosset	verb perf-part <refl5> <trans1> normert	228	5
-18839	forfryse	forfrosset	adj <perf-part> nøyt ub ent <refl5> <trans1> normert	228	6
-18839	forfryse	forfrossen	adj <perf-part> m/f ub ent <refl5> <trans1> normert	228	7
-18839	forfryse	forfrosne	adj <perf-part> be ent <refl5> <trans1> normert	228	8
-18839	forfryse	forfrosne	adj <perf-part> fl <refl5> <trans1> normert	228	9
-18839	forfryse	forfrysende	adj <pres-part> <refl5> <trans1> normert	228	10
-18839	forfryse	forfrys	verb imp <refl5> <trans1> normert	228	11
+18839	forfryse	forfryse	verb inf <refl5> <trans1> normert	229	1
+18839	forfryse	forfryser	verb pres <refl5> <trans1> normert	229	2
+18839	forfryse	forfryses	verb inf pres pass <refl5> <trans1> normert	229	3
+18839	forfryse	forfrøs	verb pret <refl5> <trans1> normert	229	4
+18839	forfryse	forfrosset	verb perf-part <refl5> <trans1> normert	229	5
+18839	forfryse	forfrosset	adj <perf-part> nøyt ub ent <refl5> <trans1> normert	229	6
+18839	forfryse	forfrossen	adj <perf-part> m/f ub ent <refl5> <trans1> normert	229	7
+18839	forfryse	forfrosne	adj <perf-part> be ent <refl5> <trans1> normert	229	8
+18839	forfryse	forfrosne	adj <perf-part> fl <refl5> <trans1> normert	229	9
+18839	forfryse	forfrysende	adj <pres-part> <refl5> <trans1> normert	229	10
+18839	forfryse	forfrys	verb imp <refl5> <trans1> normert	229	11
 18840	forfrysning	forfrysning	subst mask appell ent ub normert	700	1
 18840	forfrysning	forfrysningen	subst mask appell ent be normert	700	2
 18840	forfrysning	forfrysninger	subst mask appell fl ub normert	700	3
@@ -154327,10 +154327,10 @@
 19873	fortidslevning	fortidslevningen	subst mask appell ent be normert	700	2
 19873	fortidslevning	fortidslevninger	subst mask appell fl ub normert	700	3
 19873	fortidslevning	fortidslevningene	subst mask appell fl be normert	700	4
-19873	fortidslevning	fortidslevning	subst fem appell ent ub normert	900	1
-19873	fortidslevning	fortidslevninga	subst fem appell ent be normert	900	2
-19873	fortidslevning	fortidslevninger	subst fem appell fl ub normert	900	3
-19873	fortidslevning	fortidslevningene	subst fem appell fl be normert	900	4
+19873	fortidslevning	fortidslevning	subst fem appell ent ub unormert	900	1
+19873	fortidslevning	fortidslevninga	subst fem appell ent be unormert	900	2
+19873	fortidslevning	fortidslevninger	subst fem appell fl ub unormert	900	3
+19873	fortidslevning	fortidslevningene	subst fem appell fl be unormert	900	4
 19874	fortidsminne	fortidsminne	subst nøyt appell ent ub normert	802	1
 19874	fortidsminne	fortidsminnet	subst nøyt appell ent be normert	802	2
 19874	fortidsminne	fortidsminner	subst nøyt appell fl ub normert	802	3
@@ -157361,10 +157361,18 @@
 20096	fostbrorskap	fostbrorskapet	subst nøyt appell ent be normert	800	2
 20096	fostbrorskap	fostbrorskap	subst nøyt appell fl ub normert	800	3
 20096	fostbrorskap	fostbrorskapa	subst nøyt appell fl be normert	800	4
+20096	fostbrorskap	fostbrorskap	subst nøyt appell ent ub normert	801	1
+20096	fostbrorskap	fostbrorskapet	subst nøyt appell ent be normert	801	2
+20096	fostbrorskap	fostbrorskaper	subst nøyt appell fl ub normert	801	3
+20096	fostbrorskap	fostbrorskapa	subst nøyt appell fl be normert	801	4
 20096	fostbrorskap	fostbrorskap	subst nøyt appell ent ub normert	810	1
 20096	fostbrorskap	fostbrorskapet	subst nøyt appell ent be normert	810	2
 20096	fostbrorskap	fostbrorskap	subst nøyt appell fl ub normert	810	3
 20096	fostbrorskap	fostbrorskapene	subst nøyt appell fl be normert	810	4
+20096	fostbrorskap	fostbrorskap	subst nøyt appell ent ub normert	811	1
+20096	fostbrorskap	fostbrorskapet	subst nøyt appell ent be normert	811	2
+20096	fostbrorskap	fostbrorskaper	subst nøyt appell fl ub normert	811	3
+20096	fostbrorskap	fostbrorskapene	subst nøyt appell fl be normert	811	4
 20097	foster	foster	subst nøyt appell ent ub normert	815	1
 20097	foster	fosteret	subst nøyt appell ent be normert	815	2
 20097	foster	foster	subst nøyt appell fl ub normert	815	3
@@ -178534,17 +178542,17 @@
 23046	gjenfinning	gjenfinninga	subst fem appell ent be normert	900	2
 23046	gjenfinning	gjenfinninger	subst fem appell fl ub normert	900	3
 23046	gjenfinning	gjenfinningene	subst fem appell fl be normert	900	4
-23047	gjenforene	gjenforene	verb inf <trans1> <ditrans5/med> normert	001	1
-23047	gjenforene	gjenforener	verb pres <trans1> <ditrans5/med> normert	001	2
-23047	gjenforene	gjenforenes	verb inf pres pass <trans1> <ditrans5/med> normert	001	3
-23047	gjenforene	gjenforena	verb pret <trans1> <ditrans5/med> normert	001	4
-23047	gjenforene	gjenforena	verb perf-part <trans1> <ditrans5/med> normert	001	5
-23047	gjenforene	gjenforena	adj <perf-part> nøyt ub ent <trans1> <ditrans5/med> normert	001	6
-23047	gjenforene	gjenforena	adj <perf-part> m/f ub ent <trans1> <ditrans5/med> normert	001	7
-23047	gjenforene	gjenforena	adj <perf-part> be ent <trans1> <ditrans5/med> normert	001	8
-23047	gjenforene	gjenforena	adj <perf-part> fl <trans1> <ditrans5/med> normert	001	9
-23047	gjenforene	gjenforenende	adj <pres-part> <trans1> <ditrans5/med> normert	001	10
-23047	gjenforene	gjenforen	verb imp <trans1> <ditrans5/med> normert	001	11
+23047	gjenforene	gjenforene	verb inf <trans1> <ditrans5/med> unormert	001	1
+23047	gjenforene	gjenforener	verb pres <trans1> <ditrans5/med> unormert	001	2
+23047	gjenforene	gjenforenes	verb inf pres pass <trans1> <ditrans5/med> unormert	001	3
+23047	gjenforene	gjenforena	verb pret <trans1> <ditrans5/med> unormert	001	4
+23047	gjenforene	gjenforena	verb perf-part <trans1> <ditrans5/med> unormert	001	5
+23047	gjenforene	gjenforena	adj <perf-part> nøyt ub ent <trans1> <ditrans5/med> unormert	001	6
+23047	gjenforene	gjenforena	adj <perf-part> m/f ub ent <trans1> <ditrans5/med> unormert	001	7
+23047	gjenforene	gjenforena	adj <perf-part> be ent <trans1> <ditrans5/med> unormert	001	8
+23047	gjenforene	gjenforena	adj <perf-part> fl <trans1> <ditrans5/med> unormert	001	9
+23047	gjenforene	gjenforenende	adj <pres-part> <trans1> <ditrans5/med> unormert	001	10
+23047	gjenforene	gjenforen	verb imp <trans1> <ditrans5/med> unormert	001	11
 23047	gjenforene	gjenforene	verb inf <trans1> <ditrans5/med> normert	010	1
 23047	gjenforene	gjenforener	verb pres <trans1> <ditrans5/med> normert	010	2
 23047	gjenforene	gjenforenes	verb inf pres pass <trans1> <ditrans5/med> normert	010	3
@@ -732977,6 +732985,10 @@
 96367	følgeskip	følgeskipet	subst nøyt appell ent be normert	810	2
 96367	følgeskip	følgeskip	subst nøyt appell fl ub normert	810	3
 96367	følgeskip	følgeskipene	subst nøyt appell fl be normert	810	4
+96369	følgjesetning	følgjesetning	subst mask appell ent ub normert	700	1
+96369	følgjesetning	følgjesetningen	subst mask appell ent be normert	700	2
+96369	følgjesetning	følgjesetninger	subst mask appell fl ub normert	700	3
+96369	følgjesetning	følgjesetningene	subst mask appell fl be normert	700	4
 96369	følgjesetning	følgjesetning	subst fem appell ent ub normert	900	1
 96369	følgjesetning	følgjesetninga	subst fem appell ent be normert	900	2
 96369	følgjesetning	følgjesetninger	subst fem appell fl ub normert	900	3

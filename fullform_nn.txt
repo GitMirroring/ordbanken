@@ -1112685,6 +1112685,10 @@
 123785	e-post	e-posten	subst mask appell eint bu normert	700	2
 123785	e-post	e-postar	subst mask appell fl ub normert	700	3
 123785	e-post	e-postane	subst mask appell fl bu normert	700	4
+123786	e-postadresse	e-postadresse	subst mask appell eint ub unormert	702	1
+123786	e-postadresse	e-postadressen	subst mask appell eint bu unormert	702	2
+123786	e-postadresse	e-postadressar	subst mask appell fl ub unormert	702	3
+123786	e-postadresse	e-postadressane	subst mask appell fl bu unormert	702	4
 123786	e-postadresse	e-postadressa	subst fem appell eint ub klammeform	905B	1
 123786	e-postadresse	e-postadresse	subst fem appell eint ub normert	905	1
 123786	e-postadresse	e-postadressa	subst fem appell eint bu klammeform	905B	2
@@ -1113048,33 +1113052,33 @@
 123838	breikdans	breikdansar	subst mask appell fl ub normert	700	3
 123838	breikdans	breikdansane	subst mask appell fl bu normert	700	4
 123839	breike	breike	verb inf klammeform	001K1	1
-123839	breike	breike	verb inf unormert	001	1
+123839	breike	breike	verb inf normert	001	1
 123839	breike	breika	verb inf klammeform	001K1	2
-123839	breike	breika	verb inf unormert	001	2
+123839	breike	breika	verb inf normert	001	2
 123839	breike	breikar	verb pres klammeform	001K1	3
-123839	breike	breikar	verb pres unormert	001	3
+123839	breike	breikar	verb pres normert	001	3
 123839	breike	breikas	verb inf st-form klammeform	001K1	4
-123839	breike	breikast	verb inf st-form unormert	001	4
+123839	breike	breikast	verb inf st-form normert	001	4
 123839	breike	breika	verb pret klammeform	001K1	5
-123839	breike	breika	verb pret unormert	001	5
+123839	breike	breika	verb pret normert	001	5
 123839	breike	breika	verb perf-part klammeform	001K1	6
-123839	breike	breika	verb perf-part unormert	001	6
+123839	breike	breika	verb perf-part normert	001	6
 123839	breike	breika	adj <perf-part> nøyt ub eint klammeform	001K1	7
-123839	breike	breika	adj <perf-part> nøyt ub eint unormert	001	7
+123839	breike	breika	adj <perf-part> nøyt ub eint normert	001	7
 123839	breike	breika	adj <perf-part> m/f ub eint klammeform	001K1	8
-123839	breike	breika	adj <perf-part> m/f ub eint unormert	001	8
+123839	breike	breika	adj <perf-part> m/f ub eint normert	001	8
 123839	breike	breika	adj <perf-part> bu eint klammeform	001K1	10
-123839	breike	breika	adj <perf-part> bu eint unormert	001	10
+123839	breike	breika	adj <perf-part> bu eint normert	001	10
 123839	breike	breika	adj <perf-part> fl klammeform	001K1	11
-123839	breike	breika	adj <perf-part> fl unormert	001	11
+123839	breike	breika	adj <perf-part> fl normert	001	11
 123839	breike	breikande	adj <pres-part> klammeform	001K1	12
-123839	breike	breikande	adj <pres-part> unormert	001	12
+123839	breike	breikande	adj <pres-part> normert	001	12
 123839	breike	breik	verb imp klammeform	001K1	13
-123839	breike	breik	verb imp unormert	001	13
+123839	breike	breik	verb imp normert	001	13
 123839	breike	breike	verb imp klammeform	001K1	14
-123839	breike	breike	verb imp unormert	001	14
+123839	breike	breike	verb imp normert	001	14
 123839	breike	breika	verb imp klammeform	001K1	15
-123839	breike	breika	verb imp unormert	001	15
+123839	breike	breika	verb imp normert	001	15
 123840	feide	feide	verb inf klammeform	001K1	1
 123840	feide	feide	verb inf normert	001	1
 123840	feide	feida	verb inf klammeform	001K1	2
@@ -1114214,6 +1114218,10 @@
 123951	sensitivisere	sensitiviserande	adj <pres-part> normert	037	12
 123951	sensitivisere	sensitiviser	verb imp klammeform	037K1	13
 123951	sensitivisere	sensitiviser	verb imp normert	037	13
+123952	sisterne	sisterne	subst mask appell eint ub unormert	702	1
+123952	sisterne	sisternen	subst mask appell eint bu unormert	702	2
+123952	sisterne	sisternar	subst mask appell fl ub unormert	702	3
+123952	sisterne	sisternane	subst mask appell fl bu unormert	702	4
 123952	sisterne	sisterna	subst fem appell eint ub klammeform	905B	1
 123952	sisterne	sisterne	subst fem appell eint ub normert	905	1
 123952	sisterne	sisterna	subst fem appell eint bu klammeform	905B	2
@@ -1114356,6 +1114364,14 @@
 123968	vitrine	vitrinen	subst mask appell eint bu normert	702	2
 123968	vitrine	vitrinar	subst mask appell fl ub normert	702	3
 123968	vitrine	vitrinane	subst mask appell fl bu normert	702	4
+123968	vitrine	vitrina	subst fem appell eint ub unormert	905B	1
+123968	vitrine	vitrine	subst fem appell eint ub unormert	905	1
+123968	vitrine	vitrina	subst fem appell eint bu unormert	905	2
+123968	vitrine	vitrina	subst fem appell eint bu unormert	905B	2
+123968	vitrine	vitriner	subst fem appell fl ub unormert	905	3
+123968	vitrine	vitrinor	subst fem appell fl ub unormert	905B	3
+123968	vitrine	vitrinene	subst fem appell fl bu unormert	905	4
+123968	vitrine	vitrinone	subst fem appell fl bu unormert	905B	4
 123969	transkribere	transkribere	verb inf klammeform	037K1	1
 123969	transkribere	transkribere	verb inf normert	037	1
 123969	transkribere	transkribera	verb inf klammeform	037K1	2
@@ -1114435,13 +1114451,13 @@
 123978	firgreint	firgreintare	adj komp normert	510	5
 123978	firgreint	firgreintast	adj sup ub normert	510	6
 123978	firgreint	firgreintaste	adj sup bu normert	510	7
-123979	firegreint	firegreint	adj pos m/f ub eint unormert	510	1
-123979	firegreint	firegreinte	adj pos fl unormert	510	2
-123979	firegreint	firegreinte	adj pos bu eint unormert	510	3
-123979	firegreint	firegreint	adj pos nøyt ub eint unormert	510	4
-123979	firegreint	firegreintare	adj komp unormert	510	5
-123979	firegreint	firegreintast	adj sup ub unormert	510	6
-123979	firegreint	firegreintaste	adj sup bu unormert	510	7
+123979	firegreint	firegreint	adj pos m/f ub eint normert	510	1
+123979	firegreint	firegreinte	adj pos fl normert	510	2
+123979	firegreint	firegreinte	adj pos bu eint normert	510	3
+123979	firegreint	firegreint	adj pos nøyt ub eint normert	510	4
+123979	firegreint	firegreintare	adj komp normert	510	5
+123979	firegreint	firegreintast	adj sup ub normert	510	6
+123979	firegreint	firegreintaste	adj sup bu normert	510	7
 123980	firhendt	firhendt	adj pos m/f ub eint normert	510	1
 123980	firhendt	firhendte	adj pos fl normert	510	2
 123980	firhendt	firhendte	adj pos bu eint normert	510	3
@@ -1114671,6 +1114687,10 @@
 124011	djevelutdriving	djevelutdrivingi	subst fem appell eint bu klammeform	912	2
 124011	djevelutdriving	djevelutdrivingar	subst fem appell fl ub klammeform	912	3
 124011	djevelutdriving	djevelutdrivingane	subst fem appell fl bu klammeform	912	4
+124012	islendingsaga	islendingsaga	subst mask appell eint ub klammeform	700	1
+124012	islendingsaga	islendingsagaen	subst mask appell eint bu klammeform	700	2
+124012	islendingsaga	islendingsagaar	subst mask appell fl ub klammeform	700	3
+124012	islendingsaga	islendingsagaane	subst mask appell fl bu klammeform	700	4
 124012	islendingsaga	islendingsaga	subst mask appell eint ub normert	705	1
 124012	islendingsaga	islendingsagaen	subst mask appell eint bu normert	705	2
 124012	islendingsaga	islendingsagaer	subst mask appell fl ub normert	705	3
@@ -1115189,22 +1115209,6 @@
 124091	hurtigsvarspremie	hurtigsvarspremien	subst mask appell eint bu normert	702	2
 124091	hurtigsvarspremie	hurtigsvarspremiar	subst mask appell fl ub normert	702	3
 124091	hurtigsvarspremie	hurtigsvarspremiane	subst mask appell fl bu normert	702	4
-124092	langsvaroppgave	langsvaroppgava	subst fem appell eint ub klammeform	905B	1
-124092	langsvaroppgave	langsvaroppgave	subst fem appell eint ub normert	905	1
-124092	langsvaroppgave	langsvaroppgava	subst fem appell eint bu klammeform	905B	2
-124092	langsvaroppgave	langsvaroppgava	subst fem appell eint bu normert	905	2
-124092	langsvaroppgave	langsvaroppgavor	subst fem appell fl ub klammeform	905B	3
-124092	langsvaroppgave	langsvaroppgaver	subst fem appell fl ub normert	905	3
-124092	langsvaroppgave	langsvaroppgavone	subst fem appell fl bu klammeform	905B	4
-124092	langsvaroppgave	langsvaroppgavene	subst fem appell fl bu normert	905	4
-124093	langsvarsoppgave	langsvarsoppgava	subst fem appell eint ub klammeform	905B	1
-124093	langsvarsoppgave	langsvarsoppgave	subst fem appell eint ub normert	905	1
-124093	langsvarsoppgave	langsvarsoppgava	subst fem appell eint bu klammeform	905B	2
-124093	langsvarsoppgave	langsvarsoppgava	subst fem appell eint bu normert	905	2
-124093	langsvarsoppgave	langsvarsoppgavor	subst fem appell fl ub klammeform	905B	3
-124093	langsvarsoppgave	langsvarsoppgaver	subst fem appell fl ub normert	905	3
-124093	langsvarsoppgave	langsvarsoppgavone	subst fem appell fl bu klammeform	905B	4
-124093	langsvarsoppgave	langsvarsoppgavene	subst fem appell fl bu normert	905	4
 124094	langsvaroppgåve	langsvaroppgåva	subst fem appell eint ub klammeform	905B	1
 124094	langsvaroppgåve	langsvaroppgåve	subst fem appell eint ub normert	905	1
 124094	langsvaroppgåve	langsvaroppgåva	subst fem appell eint bu klammeform	905B	2
@@ -1115487,6 +1115491,10 @@
 124143	up-to-date	up-to-dateare	adj komp normert	533	5
 124143	up-to-date	up-to-dateast	adj sup ub normert	533	6
 124143	up-to-date	up-to-dateaste	adj sup bu normert	533	7
+124144	walkietalkie	walkietalkie	subst mask appell eint ub normert	700	1
+124144	walkietalkie	walkietalkieen	subst mask appell eint bu normert	700	2
+124144	walkietalkie	walkietalkiear	subst mask appell fl ub normert	700	3
+124144	walkietalkie	walkietalkieane	subst mask appell fl bu normert	700	4
 124144	walkietalkie	walkietalkie	subst mask appell eint ub normert	702	1
 124144	walkietalkie	walkietalkien	subst mask appell eint bu normert	702	2
 124144	walkietalkie	walkietalkiar	subst mask appell fl ub normert	702	3
@@ -1115523,6 +1115531,10 @@
 124149	aids	aidsen	subst mask appell eint bu normert	700	2
 124149	aids	aidsar	subst mask appell fl ub normert	700	3
 124149	aids	aidsane	subst mask appell fl bu normert	700	4
+124150	axel	axel	subst mask appell eint ub normert	700	1
+124150	axel	axelen	subst mask appell eint bu normert	700	2
+124150	axel	axelar	subst mask appell fl ub normert	700	3
+124150	axel	axelane	subst mask appell fl bu normert	700	4
 124150	axel	axel	subst mask appell eint ub normert	720	1
 124150	axel	axelen	subst mask appell eint bu normert	720	2
 124150	axel	axlar	subst mask appell fl ub normert	720	3
