@@ -36,6 +36,8 @@ class Ordbanken(plasmascript.Applet):
 
     # Skrivefelt
     self.skrivefelt=Plasma.LineEdit(self.applet)
+    self.skrivefelt.nativeWidget().setClearButtonShown(True)
+    self.skrivefelt.nativeWidget().setClickMessage(u"Skriv inn ordet du vil sjå bøyinga til"); 
 
     # Køyr søket når brukaren trykker på «Enter»
     QObject.connect(self.skrivefelt, SIGNAL("returnPressed()"), self.nyTekst)
@@ -53,17 +55,17 @@ class Ordbanken(plasmascript.Applet):
 
     # Hent tekst frå skrivefelt, og gjer om til UTF-8-bytefølgjer
     tekst = unicode( self.skrivefelt.text().toUtf8(), "utf-8")
+    if tekst != "":
+      # Kommandolinjekomponentane å køyra (fleire i framtida?)
+      argument = ["ordbanken", "--html", "--", tekst]
 
-    # Kommandolinjekomponentane å køyra (fleire i framtida?)
-    argument = ["ordbanken", "--html", "--", tekst]
+      # Køyr ordbanken-programmet
+      ordbanken = Popen((argument), stdout=PIPE, stderr=PIPE)
+      returverdi = ordbanken.wait()
 
-    # Køyr ordbanken-programmet
-    ordbanken = Popen((argument), stdout=PIPE, stderr=PIPE)
-    returverdi = ordbanken.wait()
-
-    # Oppdater HTML-komponenten
-    HTML = unicode( ordbanken.stdout.read(), "utf-8" )
-    self.webView.setHtml(HTML)
+      # Oppdater HTML-komponenten
+      HTML = unicode( ordbanken.stdout.read(), "utf-8" )
+      self.webView.setHtml(HTML)
 
 # Lag ordbank-plasmoiden
 def CreateApplet(parent):
