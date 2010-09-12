@@ -71,6 +71,15 @@ install: all
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@chmod 755 ${DESTDIR}/etc/bash_completion.d/ordbanken
+	@mkdir -p $(PREFIX)/share/icons/hicolor
+	@chmod 755 $(PREFIX)/share/icons/hicolor
+	@for fil in icons/hicolor/*; \
+	do\
+	  echo $$fil' -> '"$(PREFIX)/share/$$fil" ; \
+	  cp -rf $$fil "$(PREFIX)/share/$$fil" ; \
+	done
+	@cd plasmoide && zip -r ../plasmoide.zip . -x \*.svn\*
+	@plasmapkg -g -u plasmoide.zip
 	@echo
 
 
@@ -78,6 +87,8 @@ clean:
 	@echo
 	@echo "Slettar alle .dat-filene (klargjorde ordlistefiler)."
 	@rm -f *.dat
+	@echo "Slettar plasmoide-pakken."
+	@rm -f plasmoide.zip
 	@echo
 
 releaseclean: clean
