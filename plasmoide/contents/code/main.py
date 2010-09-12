@@ -39,11 +39,19 @@ class Ordbanken(plasmascript.Applet):
     self.skrivefelt.nativeWidget().setClearButtonShown(True)
     self.skrivefelt.nativeWidget().setClickMessage(u"Skriv inn ordet du vil sjå bøyinga til"); 
 
+    ikon = Plasma.IconWidget(self.applet)
+    ikon.setIcon("ordbanken")
+    ikon.setPos(12,3)
+
+    vassLayout = QGraphicsLinearLayout(Qt.Horizontal)
+    vassLayout.addItem(ikon)
+    vassLayout.addItem(self.skrivefelt)
+
     # Køyr søket når brukaren trykker på «Enter»
     QObject.connect(self.skrivefelt, SIGNAL("returnPressed()"), self.nyTekst)
 
     # Legg til dei to elementa
-    self.layout.addItem(self.skrivefelt)
+    self.layout.addItem(vassLayout)
     self.layout.addItem(self.webView)
 
     # Teikn opp vindauget
