@@ -39,13 +39,21 @@ class Ordbanken(plasmascript.Applet):
     self.skrivefelt.nativeWidget().setClearButtonShown(True)
     self.skrivefelt.nativeWidget().setClickMessage(u"Skriv inn ordet du vil sjå bøyinga til"); 
 
+    # Ikon
     ikon = Plasma.IconWidget(self.applet)
     ikon.setIcon("ordbanken")
-    ikon.setPos(12,3)
 
+    # Avkryssingboks for klammeformer
+    self.klammer = Plasma.CheckBox(self.applet)
+    self.klammer.setText(u"Vis òg klammeformer")
+    self.klammer.setSizePolicy(QSizePolicy.Minimum, QSizePolicy.Minimum)
+    self.klammer.setChecked(True)
+
+    # Ei «rad» som inneheld toppelementa
     vassLayout = QGraphicsLinearLayout(Qt.Horizontal)
     vassLayout.addItem(ikon)
     vassLayout.addItem(self.skrivefelt)
+    vassLayout.addItem(self.klammer)
 
     # Køyr søket når brukaren trykker på «Enter»
     QObject.connect(self.skrivefelt, SIGNAL("returnPressed()"), self.nyTekst)
@@ -65,7 +73,15 @@ class Ordbanken(plasmascript.Applet):
     tekst = unicode( self.skrivefelt.text().toUtf8(), "utf-8")
     if tekst != "":
       # Kommandolinjekomponentane å køyra (fleire i framtida?)
-      argument = ["ordbanken", "--html", "--", tekst]
+      argument = ["ordbanken", "--html"]
+
+      # Vis òg klammeformer, om brukaren ønskjer
+      if not self.klammer.isChecked():
+        argument.append("--ikkje-klammer")
+
+      # Legg til søkeordet
+      argument.append("--")
+      argument += [elem for elem in tekst.split()]
 
       # Køyr ordbanken-programmet
       ordbanken = Popen((argument), stdout=PIPE, stderr=PIPE)
