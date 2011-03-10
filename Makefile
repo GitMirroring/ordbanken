@@ -30,7 +30,7 @@ PREFIX=${DESTDIR}/usr/local
 BUILT_IN_PREFIX=/usr/local
 
 # Kor datafilene skal installerast:
-DATA_PREFIX=$(PREFIX)/share/ordbanken/
+DATA_PREFIX=$(PREFIX)/share/ordbanken
 
 # Namna på ordlistefilene:
 OPT_FILES=$(wildcard *.dat)
@@ -42,15 +42,22 @@ INST_FILES=dataformat.txt fullform_bm.dat fullform_nn.dat gpl.txt opphavsrett.tx
 
 
 # «make» utan argument klargjer ordlistefilene.
-all: $(OPT_FILES) $(DICT_TO_OPT)
+all: $(OPT_FILES) $(DICT_TO_OPT) ordbanken.plasmoid
 
-# Klagjer ordlistefilene.
+# Klargjer ordlistefilene.
 fullform_%.dat : fullform_%.txt skript/optimer
 	@echo
 	@echo "Klargjer ordlistefilene."
 	@echo
 	@./skript/optimer $<
 
+# Klargjer plasmoiden.
+ordbanken.plasmoid : plasmoide/metadata.desktop plasmoide/contents/code/main.py
+	@echo
+	@echo "Klargjer plasmoide."
+	@echo
+	@rm -f ordbanken.plasmoid
+	@cd plasmoide && zip -q -r ../ordbanken.plasmoid . -x \*.svn\*
 
 # Installer ordbankskripta og fullformsordlistene:
 install: all
@@ -64,8 +71,8 @@ install: all
 	@mkdir -p $(DATA_PREFIX)
 	@for fil in $(INST_FILES); \
 	do\
-	  echo $$fil' -> '"$(DATA_PREFIX)$$fil" ; \
-	  cp -f $$fil "$(DATA_PREFIX)$$fil" ; \
+	  echo $$fil' -> '"$(DATA_PREFIX)/$$fil" ; \
+	  cp -f $$fil "$(DATA_PREFIX)/$$fil" ; \
 	done
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
@@ -78,8 +85,6 @@ install: all
 	  echo $$fil' -> '"$(PREFIX)/share/$$fil" ; \
 	  cp -rf $$fil "$(PREFIX)/share/$$fil" ; \
 	done
-	@cd plasmoide && zip -r ../plasmoide.zip . -x \*.svn\*
-	@plasmapkg -g -u plasmoide.zip
 	@echo
 
 
@@ -108,4 +113,6 @@ uninstall:
 	@rm -f ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo "Fjernar datafilene i $(DATA_PREFIX)"
 	@rm -rf $(DATA_PREFIX)
+	@echo "Fjernar ikona under $(PREFIX)/share/icons/hicolor"
+	@rm -rf $(PREFIX)/share/icons/hicolor/*/*/ordbanken.png
 	@echo
