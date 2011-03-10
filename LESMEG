@@ -21,7 +21,28 @@ vil slå opp i ordlistene, er dette det einaste
 programmet du treng bruka. Det har innebygd hjelp 
 med eksempel og tips.
 
+Viss du brukar KDE, kan du òg installera eit grafisk
+brukargrensesnitt, eit såkalla «skjermelement». Skriv
+«plasmapkg -i ordbanken.plasmoid» etter at du har 
+køyrt «make» for å installera det. Byt eventuelt ut
+«-i» med «-u» for å oppgradera, eller med «-r» for å
+fjerna elementet att. Etter installering er det
+tilgjengeleg saman med dei andre skjermelementa i
+KDE. Du finn det blant anna i vindauget som dukkar
+opp når du høgreklikkar på skrivebordet og vel «Legg
+til element».
+
 Eg vil regelmessig oppdatera ordlistefilene med dei
 nyaste frå Norsk ordbank.
 
-Karl Ove Hufthammer <karl@huftis.org>
+                 Karl Ove Hufthammer <karl@huftis.org>
+
+
+Heimeside for programmet, med ei kort innføring
+og mykje informasjon:
+http://huftis.org/artiklar/ordbanken/
+
+Prosjektside for programmet, der du blant anna
+kan melda frå om feil og melda deg på e-postlista:
+https://savannah.nongnu.org/projects/ordbanken/
+

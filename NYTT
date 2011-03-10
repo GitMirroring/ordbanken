@@ -4,6 +4,21 @@ STØRRE ENDRINGAR I ORDBANKEN
 (Sjå SVN-loggen for fullstendig
 oversikt over alle endringane.)
 
+Versjon 2011-03-10
+──────────────────
+
+– Lagt til eit grafisk brukargrensesnitt. Dette er
+  utvikla som eit skjermelement (ein «plasmoide») i KDE,
+  og er såleis berre tilgjengeleg for KDE-brukarar.
+  (Bidrag til alternative brukargrensesnitt for andre
+  plattformer er velkomne!) Sjå fila LESMEG for
+  oppdaterte installasjonsinstruksar.
+
+– Oppdatert fullformsordlistene til 2011-03-10-utgåva frå
+  Norsk ordbank. Men merk at det ikkje er nokon endringar
+  i desse sidan september 2010.
+
+
 Versjon 2010-05-11
 ──────────────────
 
