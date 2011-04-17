@@ -88,7 +88,7 @@ install: all
 	@echo
 
 
-clean:
+.PHONY clean:
 	@echo
 	@echo "Slettar alle .dat-filene (klargjorde ordlistefiler)."
 	@rm -f *.dat
@@ -96,8 +96,8 @@ clean:
 	@rm -f plasmoide.zip
 	@echo
 
-releaseclean: clean
-distclean: clean
+.PHONY releaseclean: clean
+.PHONY distclean: clean
 
 
 # Avinstaller ordbankskripta og fullformsordlistene.
