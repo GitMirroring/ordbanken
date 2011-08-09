@@ -80,10 +80,12 @@ install: all
 	@chmod 755 ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@mkdir -p $(PREFIX)/share/icons/hicolor
 	@chmod 755 $(PREFIX)/share/icons/hicolor
-	@for fil in icons/hicolor/*; \
+	@find icons -name 'ordbanken.???' | while read fil; \
 	do\
 	  echo $$fil' -> '"$(PREFIX)/share/$$fil" ; \
-	  cp -rf $$fil "$(PREFIX)/share/$$fil" ; \
+		mkdir -p $$(dirname "$(PREFIX)/share/$$fil") ; \
+		chmod 755 $$(dirname "$(PREFIX)/share/$$fil") ; \
+	  cp -Rf $$fil "$(PREFIX)/share/$$fil" ; \
 	done
 	@echo
 
@@ -114,5 +116,6 @@ uninstall:
 	@echo "Fjernar datafilene i $(DATA_PREFIX)"
 	@rm -rf $(DATA_PREFIX)
 	@echo "Fjernar ikona under $(PREFIX)/share/icons/hicolor"
-	@rm -rf $(PREFIX)/share/icons/hicolor/*/*/ordbanken.png
+	@rm -rf $(PREFIX)/share/icons/hicolor/*/*/ordbanken.???
+	@rm -rf $(PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???
 	@echo
