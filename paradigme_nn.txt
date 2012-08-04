@@ -11,7 +11,8 @@
 * The contents of the database and this export is subject              *
 * to copyright.                                                        *
 *                                                                      *
-* Copyright © 2006, 2007, 2008, 2009, 2010 The University of Oslo      *
+* Copyright © 2006, 2007, 2008, 2009, 2010, 2011, 2012 The University  *
+* of Oslo                                                              *
 *                                                                      *
 * You may freely use, redistribute and/or modify these data            *
 * under the terms of the GNU General Public License as published by    *
@@ -1030,54 +1031,76 @@
 039KL	verb	sterk vokalskifte_E>A>U		slenge	15	imp	-
 40A	verb	på_s		låss	1	inf <st-verb>	låss/t
 40A	verb	på_s		låss	2	pres <st-verb>	læss
-40A	verb	på_s		låss	3	pres sideform <st-verb>	-
-40A	verb	på_s		låss	4	pret <st-verb>	less
-40A	verb	på_s		låss	5	perf-part <st-verb>	låss
+40A	verb	på_s		låss	3	pret <st-verb>	less
+40A	verb	på_s		låss	4	perf-part <st-verb>	låss
 40B	verb	på_s		slåss -	1	inf <st-verb>	slåss/t
 40B	verb	på_s		slåss -	2	pres <st-verb>	slåss
-40B	verb	på_s		slåss -	3	pres sideform <st-verb>	-
-40B	verb	på_s		slåss -	4	pret <st-verb>	sloss
-40B	verb	på_s		slåss -	5	perf-part <st-verb>	slåss
+40B	verb	på_s		slåss -	3	pret <st-verb>	sloss
+40B	verb	på_s		slåss -	4	perf-part <st-verb>	slåss
 40C	verb	på_s		slåss -	1	inf <st-verb>	slåss/t
 40C	verb	på_s		slåss -	2	pres <st-verb>	slåss
-40C	verb	på_s		slåss -	3	pres sideform <st-verb>	slæss
-40C	verb	på_s		slåss -	4	pret <st-verb>	sloss
-40C	verb	på_s		slåss -	5	perf-part <st-verb>	sleges
+40C	verb	på_s		slåss -	3	pret <st-verb>	sloss
+40C	verb	på_s		slåss -	4	perf-part <st-verb>	sleges
+40CK1	verb	på_s	 som 40C, men med es-presens	slåss -	1	inf <st-verb>	slåss/t
+40CK1	verb	på_s	 som 40C, men med es-presens	slåss -	2	pres <st-verb>	slæss
+40CK1	verb	på_s	 som 40C, men med es-presens	slåss -	3	pret <st-verb>	sloss
+40CK1	verb	på_s	 som 40C, men med es-presens	slåss -	4	perf-part <st-verb>	sleges
 40D	verb	på_s		slåss -	1	inf <st-verb>	slåss/t
 40D	verb	på_s		slåss -	2	pres <st-verb>	slåss
-40D	verb	på_s		slåss -	3	pres sideform <st-verb>	slæss
-40D	verb	på_s		slåss -	4	pret <st-verb>	sloss
-40D	verb	på_s		slåss -	5	perf-part <st-verb>	slegis
+40D	verb	på_s		slåss -	3	pret <st-verb>	sloss
+40D	verb	på_s		slåss -	4	perf-part <st-verb>	slegis
+40DK1	verb	på_s	 som 40D, men med es-presens	slåss -	1	inf <st-verb>	slåss/t
+40DK1	verb	på_s	 som 40D, men med es-presens	slåss -	2	pres <st-verb>	slæss
+40DK1	verb	på_s	 som 40D, men med es-presens	slåss -	3	pret <st-verb>	sloss
+40DK1	verb	på_s	 som 40D, men med es-presens	slåss -	4	perf-part <st-verb>	slegis
 40E	verb	på_s		komas -	1	inf <st-verb>	komas|t
 40E	verb	på_s		komas -	2	pres <st-verb>	kjems
-40E	verb	på_s		komas -	3	pres sideform <st-verb>	kjemes
-40E	verb	på_s		komas -	4	pret <st-verb>	koms
-40E	verb	på_s		komas -	5	perf-part <st-verb>	komes
+40E	verb	på_s		komas -	3	pret <st-verb>	koms
+40E	verb	på_s		komas -	4	perf-part <st-verb>	komes
+40EK1	verb	på_s	 som 40E, men med es-presens	komas -	1	inf <st-verb>	komas|t
+40EK1	verb	på_s	 som 40E, men med es-presens	komas -	2	pres <st-verb>	kjemes
+40EK1	verb	på_s	 som 40E, men med es-presens	komas -	3	pret <st-verb>	koms
+40EK1	verb	på_s	 som 40E, men med es-presens	komas -	4	perf-part <st-verb>	komes
 40F	verb	på_s		komas -	1	inf <st-verb>	komas|t
 40F	verb	på_s		komas -	2	pres <st-verb>	kjems
-40F	verb	på_s		komas -	3	pres sideform <st-verb>	kjemes
-40F	verb	på_s		komas -	4	pret <st-verb>	koms
-40F	verb	på_s		komas -	5	perf-part <st-verb>	komis
+40F	verb	på_s		komas -	3	pret <st-verb>	koms
+40F	verb	på_s		komas -	4	perf-part <st-verb>	komis
+40FK1	verb	på_s	 som 40F, men med es-presens	komas -	1	inf <st-verb>	komas|t
+40FK1	verb	på_s	 som 40F, men med es-presens	komas -	2	pres <st-verb>	kjemes
+40FK1	verb	på_s	 som 40F, men med es-presens	komas -	3	pret <st-verb>	koms
+40FK1	verb	på_s	 som 40F, men med es-presens	komas -	4	perf-part <st-verb>	komis
 40I	verb	på_s		kommas -	1	inf <st-verb>	kommas|t
 40I	verb	på_s		kommas -	2	pres <st-verb>	kjems
-40I	verb	på_s		kommas -	3	pres sideform <st-verb>	kjemes
-40I	verb	på_s		kommas -	4	pret <st-verb>	koms
-40I	verb	på_s		kommas -	5	perf-part <st-verb>	kommes
+40I	verb	på_s		kommas -	3	pret <st-verb>	koms
+40I	verb	på_s		kommas -	4	perf-part <st-verb>	kommes
+40IK1	verb	på_s	 som 40I, men med es-presens	kommas -	1	inf <st-verb>	kommas|t
+40IK1	verb	på_s	 som 40I, men med es-presens	kommas -	2	pres <st-verb>	kjemes
+40IK1	verb	på_s	 som 40I, men med es-presens	kommas -	3	pret <st-verb>	koms
+40IK1	verb	på_s	 som 40I, men med es-presens	kommas -	4	perf-part <st-verb>	kommes
 40J	verb	på_s		kommas 	1	inf <st-verb>	kommas|t
 40J	verb	på_s		kommas 	2	pres <st-verb>	kjems
-40J	verb	på_s		kommas 	3	pres sideform <st-verb>	kjemes
-40J	verb	på_s		kommas 	4	pret <st-verb>	koms
-40J	verb	på_s		kommas 	5	perf-part <st-verb>	kommis
+40J	verb	på_s		kommas 	3	pret <st-verb>	koms
+40J	verb	på_s		kommas 	4	perf-part <st-verb>	kommis
+40JK1	verb	på_s	 som 40J, men med es-presens	kommas 	1	inf <st-verb>	kommas|t
+40JK1	verb	på_s	 som 40J, men med es-presens	kommas 	2	pres <st-verb>	kjemes
+40JK1	verb	på_s	 som 40J, men med es-presens	kommas 	3	pret <st-verb>	koms
+40JK1	verb	på_s	 som 40J, men med es-presens	kommas 	4	perf-part <st-verb>	kommis
 40M	verb	på_s		hoggas -	1	inf <st-verb>	hoggas
 40M	verb	på_s		hoggas -	2	pres <st-verb>	høgs
-40M	verb	på_s		hoggas -	3	pres sideform <st-verb>	høgges
-40M	verb	på_s		hoggas -	4	pret <st-verb>	hogs
-40M	verb	på_s		hoggas -	5	perf-part <st-verb>	hogges
+40M	verb	på_s		hoggas -	3	pret <st-verb>	hogs
+40M	verb	på_s		hoggas -	4	perf-part <st-verb>	hogges
+40MK1	verb	på_s	 som 40M, men med es-presens	hoggas -	1	inf <st-verb>	hoggas
+40MK1	verb	på_s	 som 40M, men med es-presens	hoggas -	2	pres <st-verb>	høgges
+40MK1	verb	på_s	 som 40M, men med es-presens	hoggas -	3	pret <st-verb>	hogs
+40MK1	verb	på_s	 som 40M, men med es-presens	hoggas -	4	perf-part <st-verb>	hogges
 40N	verb	på_s		hoggas -	1	inf <st-verb>	hoggas
 40N	verb	på_s		hoggas -	2	pres <st-verb>	høgs
-40N	verb	på_s		hoggas -	3	pres sideform <st-verb>	høgges
-40N	verb	på_s		hoggas -	4	pret <st-verb>	hogs
-40N	verb	på_s		hoggas -	5	perf-part <st-verb>	hoggis
+40N	verb	på_s		hoggas -	3	pret <st-verb>	hogs
+40N	verb	på_s		hoggas -	4	perf-part <st-verb>	hoggis
+40NK1	verb	på_s	 som 40N, men med es-presens	hoggas -	1	inf <st-verb>	hoggas
+40NK1	verb	på_s	 som 40N, men med es-presens	hoggas -	2	pres <st-verb>	høgges
+40NK1	verb	på_s	 som 40N, men med es-presens	hoggas -	3	pret <st-verb>	hogs
+40NK1	verb	på_s	 som 40N, men med es-presens	hoggas -	4	perf-part <st-verb>	hoggis
 041	verb	svak forenkl pret_TE	fullst	stelle	1	inf	++e
 041	verb	svak forenkl pret_TE	fullst	stelle	2	inf	++a
 041	verb	svak forenkl pret_TE	fullst	stelle	3	pres	++er
@@ -1110,104 +1133,116 @@
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	15	imp	-
 41A	verb	på_s		forfaras -	1	inf <st-verb>	a+as|t
 41A	verb	på_s		forfaras -	2	pres <st-verb>	e+s
-41A	verb	på_s		forfaras -	3	pres sideform <st-verb>	e+es
-41A	verb	på_s		forfaras -	4	pret <st-verb>	ó+s
-41A	verb	på_s		forfaras -	5	perf-part <st-verb>	a+es
+41A	verb	på_s		forfaras -	3	pret <st-verb>	ó+s
+41A	verb	på_s		forfaras -	4	perf-part <st-verb>	a+es
+41AK1	verb	på_s	 som 41A, men med es-presens	forfaras -	1	inf <st-verb>	a+as|t
+41AK1	verb	på_s	 som 41A, men med es-presens	forfaras -	2	pres <st-verb>	e+es
+41AK1	verb	på_s	 som 41A, men med es-presens	forfaras -	3	pret <st-verb>	ó+s
+41AK1	verb	på_s	 som 41A, men med es-presens	forfaras -	4	perf-part <st-verb>	a+es
 41B	verb	på_s		forfaras -	1	inf <st-verb>	a+as|t
 41B	verb	på_s		forfaras -	2	pres <st-verb>	e+s
-41B	verb	på_s		forfaras -	3	pres sideform <st-verb>	e+es
-41B	verb	på_s		forfaras -	4	pret <st-verb>	ó+s
-41B	verb	på_s		forfaras -	5	perf-part <st-verb>	a+is
+41B	verb	på_s		forfaras -	3	pret <st-verb>	ó+s
+41B	verb	på_s		forfaras -	4	perf-part <st-verb>	a+is
+41BK1	verb	på_s	 som 41B, men med es-presens	forfaras -	1	inf <st-verb>	a+as|t
+41BK1	verb	på_s	 som 41B, men med es-presens	forfaras -	2	pres <st-verb>	e+es
+41BK1	verb	på_s	 som 41B, men med es-presens	forfaras -	3	pret <st-verb>	ó+s
+41BK1	verb	på_s	 som 41B, men med es-presens	forfaras -	4	perf-part <st-verb>	a+is
 41E	verb	på_s		trivas -	1	inf <st-verb>	i+as|t
 41E	verb	på_s		trivas -	2	pres <st-verb>	i+s
-41E	verb	på_s		trivas -	3	pres sideform <st-verb>	i+es
-41E	verb	på_s		trivas -	4	pret <st-verb>	ei+s
-41E	verb	på_s		trivas -	5	perf-part <st-verb>	i+es
+41E	verb	på_s		trivas -	3	pret <st-verb>	ei+s
+41E	verb	på_s		trivas -	4	perf-part <st-verb>	i+es
+41EK1	verb	på_s	 som 41E, men med es-presens	trivas -	1	inf <st-verb>	i+as|t
+41EK1	verb	på_s	 som 41E, men med es-presens	trivas -	2	pres <st-verb>	i+es
+41EK1	verb	på_s	 som 41E, men med es-presens	trivas -	3	pret <st-verb>	ei+s
+41EK1	verb	på_s	 som 41E, men med es-presens	trivas -	4	perf-part <st-verb>	i+es
 41F	verb	på_s		trivas -	1	inf <st-verb>	i+as|t
 41F	verb	på_s		trivas -	2	pres <st-verb>	i+s
-41F	verb	på_s		trivas -	3	pres sideform <st-verb>	i+es
-41F	verb	på_s		trivas -	4	pret <st-verb>	ei+s
-41F	verb	på_s		trivas -	5	perf-part <st-verb>	i+is
+41F	verb	på_s		trivas -	3	pret <st-verb>	ei+s
+41F	verb	på_s		trivas -	4	perf-part <st-verb>	i+is
+41FK1	verb	på_s	 som 41F, men med es-presens	trivas -	1	inf <st-verb>	i+as|t
+41FK1	verb	på_s	 som 41F, men med es-presens	trivas -	2	pres <st-verb>	i+es
+41FK1	verb	på_s	 som 41F, men med es-presens	trivas -	3	pret <st-verb>	ei+s
+41FK1	verb	på_s	 som 41F, men med es-presens	trivas -	4	perf-part <st-verb>	i+is
 41G	verb	på_st sterk		gjevast	1	inf <st-verb>	gjevast
 41G	verb	på_st sterk		gjevast	2	pres <st-verb>	gjevst
-41G	verb	på_st sterk		gjevast	3	pres sideform <st-verb>	-
-41G	verb	på_st sterk		gjevast	4	pret <st-verb>	gavst
-41G	verb	på_st sterk		gjevast	5	perf-part <st-verb>	-
+41G	verb	på_st sterk		gjevast	3	pret <st-verb>	gavst
+41G	verb	på_st sterk		gjevast	4	perf-part <st-verb>	-
 41GK1	verb	på_s		gjevas	1	inf <st-verb>	gjevas|t
 41GK1	verb	på_s		gjevas	2	pres <st-verb>	gjevs
-41GK1	verb	på_s		gjevas	3	pres sideform <st-verb>	-
-41GK1	verb	på_s		gjevas	4	pret <st-verb>	gavs
-41GK1	verb	på_s		gjevas	5	perf-part <st-verb>	-
+41GK1	verb	på_s		gjevas	3	pret <st-verb>	gavs
+41GK1	verb	på_s		gjevas	4	perf-part <st-verb>	-
 41I	verb	på_s		semjas -	1	inf <st-verb>	e+jas|t
 41I	verb	på_s		semjas -	2	pres <st-verb>	e+s
-41I	verb	på_s		semjas -	3	pres sideform <st-verb>	-
-41I	verb	på_s		semjas -	4	pret <st-verb>	a+des
-41I	verb	på_s		semjas -	5	perf-part <st-verb>	a+s
+41I	verb	på_s		semjas -	3	pret <st-verb>	a+des
+41I	verb	på_s		semjas -	4	perf-part <st-verb>	a+s
 41J	verb	på_s		semjas -	1	inf <st-verb>	e+jas|t
 41J	verb	på_s		semjas -	2	pres <st-verb>	e+s
-41J	verb	på_s		semjas -	3	pres sideform <st-verb>	-
-41J	verb	på_s		semjas -	4	pret <st-verb>	a+tes
-41J	verb	på_s		semjas -	5	perf-part <st-verb>	a+s
+41J	verb	på_s		semjas -	3	pret <st-verb>	a+tes
+41J	verb	på_s		semjas -	4	perf-part <st-verb>	a+s
 41K	verb	på_s		vemjas -	1	inf <st-verb>	jas|t
 41K	verb	på_s		vemjas -	2	pres <st-verb>	s
-41K	verb	på_s		vemjas -	3	pres sideform <st-verb>	-
-41K	verb	på_s		vemjas -	4	pret <st-verb>	des
-41K	verb	på_s		vemjas -	5	perf-part <st-verb>	s
+41K	verb	på_s		vemjas -	3	pret <st-verb>	des
+41K	verb	på_s		vemjas -	4	perf-part <st-verb>	s
 41L	verb	på_s		vemjas -	1	inf <st-verb>	jas|t
 41L	verb	på_s		vemjas -	2	pres <st-verb>	s
-41L	verb	på_s		vemjas -	3	pres sideform <st-verb>	-
-41L	verb	på_s		vemjas -	4	pret <st-verb>	tes
-41L	verb	på_s		vemjas -	5	perf-part <st-verb>	s
+41L	verb	på_s		vemjas -	3	pret <st-verb>	tes
+41L	verb	på_s		vemjas -	4	perf-part <st-verb>	s
 41M	verb	på_s		spørjas -	1	inf <st-verb>	ø+jas|t
 41M	verb	på_s		spørjas -	2	pres <st-verb>	ø+s
-41M	verb	på_s		spørjas -	3	pres sideform <st-verb>	-
-41M	verb	på_s		spørjas -	4	pret <st-verb>	u+des
-41M	verb	på_s		spørjas -	5	perf-part <st-verb>	u+s
+41M	verb	på_s		spørjas -	3	pret <st-verb>	u+des
+41M	verb	på_s		spørjas -	4	perf-part <st-verb>	u+s
 41N	verb	på_s		spørjas -	1	inf <st-verb>	ø+jas|t
 41N	verb	på_s		spørjas -	2	pres <st-verb>	ø+s
-41N	verb	på_s		spørjas -	3	pres sideform <st-verb>	-
-41N	verb	på_s		spørjas -	4	pret <st-verb>	u+tes
-41N	verb	på_s		spørjas -	5	perf-part <st-verb>	u+s
+41N	verb	på_s		spørjas -	3	pret <st-verb>	u+tes
+41N	verb	på_s		spørjas -	4	perf-part <st-verb>	u+s
 41O	verb	på_s		leggas	1	inf <st-verb>	e++as|t
 41O	verb	på_s		leggas	2	pres <st-verb>	e+s
-41O	verb	på_s		leggas	3	pres sideform <st-verb>	-
-41O	verb	på_s		leggas	4	pret <st-verb>	a+des
-41O	verb	på_s		leggas	5	perf-part <st-verb>	a+s
+41O	verb	på_s		leggas	3	pret <st-verb>	a+des
+41O	verb	på_s		leggas	4	perf-part <st-verb>	a+s
 41P	verb	på_s		leggjas	1	inf <st-verb>	e++jas|t
 41P	verb	på_s		leggjas	2	pres <st-verb>	e+s
-41P	verb	på_s		leggjas	3	pres sideform <st-verb>	-
-41P	verb	på_s		leggjas	4	pret <st-verb>	a+des
-41P	verb	på_s		leggjas	5	perf-part <st-verb>	a+s
+41P	verb	på_s		leggjas	3	pret <st-verb>	a+des
+41P	verb	på_s		leggjas	4	perf-part <st-verb>	a+s
 41Q	verb	på_s		rennas -	1	inf <st-verb>	e++as|t
 41Q	verb	på_s		rennas -	2	pres <st-verb>	e+s
-41Q	verb	på_s		rennas -	3	pres sideform <st-verb>	e++es
-41Q	verb	på_s		rennas -	4	pret <st-verb>	a+s
-41Q	verb	på_s		rennas -	5	perf-part <st-verb>	u++es
+41Q	verb	på_s		rennas -	3	pret <st-verb>	a+s
+41Q	verb	på_s		rennas -	4	perf-part <st-verb>	u++es
+41QK1	verb	på_s	 som 41Q, men med es-presens	rennas -	1	inf <st-verb>	e++as|t
+41QK1	verb	på_s	 som 41Q, men med es-presens	rennas -	2	pres <st-verb>	e++es
+41QK1	verb	på_s	 som 41Q, men med es-presens	rennas -	3	pret <st-verb>	a+s
+41QK1	verb	på_s	 som 41Q, men med es-presens	rennas -	4	perf-part <st-verb>	u++es
 41R	verb	på_s		rennas -	1	inf <st-verb>	e++as|t
 41R	verb	på_s		rennas -	2	pres <st-verb>	e+s
-41R	verb	på_s		rennas -	3	pres sideform <st-verb>	e++es
-41R	verb	på_s		rennas -	4	pret <st-verb>	a+s
-41R	verb	på_s		rennas -	5	perf-part <st-verb>	u++is
+41R	verb	på_s		rennas -	3	pret <st-verb>	a+s
+41R	verb	på_s		rennas -	4	perf-part <st-verb>	u++is
+41RK1	verb	på_s	 som 41R, men med es-presens	rennas -	1	inf <st-verb>	e++as|t
+41RK1	verb	på_s	 som 41R, men med es-presens	rennas -	2	pres <st-verb>	e++es
+41RK1	verb	på_s	 som 41R, men med es-presens	rennas -	3	pret <st-verb>	a+s
+41RK1	verb	på_s	 som 41R, men med es-presens	rennas -	4	perf-part <st-verb>	u++is
 41U	verb	på_s		seias	1	inf <st-verb>	seias|t
 41U	verb	på_s		seias	2	pres <st-verb>	seies
-41U	verb	på_s		seias	3	pres sideform <st-verb>	-
-41U	verb	på_s		seias	4	pret <st-verb>	sagdes
-41U	verb	på_s		seias	5	perf-part <st-verb>	sags
+41U	verb	på_s		seias	3	pret <st-verb>	sagdes
+41U	verb	på_s		seias	4	perf-part <st-verb>	sags
 41V	verb	på_s		trengas -	1	inf <st-verb>	e+%as|t
 41V	verb	på_s		trengas -	2	pres <st-verb>	e+%s
-41V	verb	på_s		trengas -	3	pres sideform <st-verb>	e+%es
-41V	verb	på_s		trengas -	4	pret <st-verb>	o+%s
-41V	verb	på_s		trengas -	5	perf-part <st-verb>	u+%es
+41V	verb	på_s		trengas -	3	pret <st-verb>	o+%s
+41V	verb	på_s		trengas -	4	perf-part <st-verb>	u+%es
+41VK1	verb	på_s	 som 41V, men med es-presens	trengas -	1	inf <st-verb>	e+%as|t
+41VK1	verb	på_s	 som 41V, men med es-presens	trengas -	2	pres <st-verb>	e+%es
+41VK1	verb	på_s	 som 41V, men med es-presens	trengas -	3	pret <st-verb>	o+%s
+41VK1	verb	på_s	 som 41V, men med es-presens	trengas -	4	perf-part <st-verb>	u+%es
 41W	verb	på_s		trengas -	1	inf <st-verb>	e+%as|t
 41W	verb	på_s		trengas -	2	pres <st-verb>	e+%s
-41W	verb	på_s		trengas -	3	pres sideform <st-verb>	e+%es
-41W	verb	på_s		trengas -	4	pret <st-verb>	o+%s
-41W	verb	på_s		trengas -	5	perf-part <st-verb>	u+%is
+41W	verb	på_s		trengas -	3	pret <st-verb>	o+%s
+41W	verb	på_s		trengas -	4	perf-part <st-verb>	u+%is
+41WK1	verb	på_s	 som 41W, men med es-presens	trengas -	1	inf <st-verb>	e+%as|t
+41WK1	verb	på_s	 som 41W, men med es-presens	trengas -	2	pres <st-verb>	e+%es
+41WK1	verb	på_s	 som 41W, men med es-presens	trengas -	3	pret <st-verb>	o+%s
+41WK1	verb	på_s	 som 41W, men med es-presens	trengas -	4	perf-part <st-verb>	u+%is
 41Z	verb	på_s		turvas	1	inf <st-verb>	u+%as|t
 41Z	verb	på_s		turvas	2	pres <st-verb>	a+%s
-41Z	verb	på_s		turvas	3	pres sideform <st-verb>	-
-41Z	verb	på_s		turvas	4	pret <st-verb>	u+%tes
-41Z	verb	på_s		turvas	5	perf-part <st-verb>	u+%s
+41Z	verb	på_s		turvas	3	pret <st-verb>	u+%tes
+41Z	verb	på_s		turvas	4	perf-part <st-verb>	u+%s
 042	verb	svak forenkl pret_TE	fullst	sette -	1	inf	++e
 042	verb	svak forenkl pret_TE	fullst	sette -	2	inf	++a
 042	verb	svak forenkl pret_TE	fullst	sette -	3	pres	++
@@ -1240,119 +1275,156 @@
 042K1	verb	svak forenkl pret_TE	fullst som 042, men med as-inf	sette -	15	imp	-
 42A	verb	på_st		gjørast -	1	inf <st-verb>	ø+ast
 42A	verb	på_st		gjørast -	2	pres <st-verb>	ø+st
-42A	verb	på_st		gjørast -	3	pres sideform <st-verb>	-
-42A	verb	på_st		gjørast -	4	pret <st-verb>	o+dest
-42A	verb	på_st		gjørast -	5	perf-part <st-verb>	o+st
+42A	verb	på_st		gjørast -	3	pret <st-verb>	o+dest
+42A	verb	på_st		gjørast -	4	perf-part <st-verb>	o+st
 42B	verb	på_st		gjørast -	1	inf <st-verb>	ø+ast
 42B	verb	på_st		gjørast -	2	pres <st-verb>	ø+st
-42B	verb	på_st		gjørast -	3	pres sideform <st-verb>	-
-42B	verb	på_st		gjørast -	4	pret <st-verb>	o+st
-42B	verb	på_st		gjørast -	5	perf-part <st-verb>	o+st
+42B	verb	på_st		gjørast -	3	pret <st-verb>	o+st
+42B	verb	på_st		gjørast -	4	perf-part <st-verb>	o+st
 42C	verb	på_st		gjøras -	1	inf <st-verb>	ø+as|t
 42C	verb	på_st		gjøras -	2	pres <st-verb>	ø+s
-42C	verb	på_st		gjøras -	3	pres sideform <st-verb>	-
-42C	verb	på_st		gjøras -	4	pret <st-verb>	o+des
-42C	verb	på_st		gjøras -	5	perf-part <st-verb>	o+s
+42C	verb	på_st		gjøras -	3	pret <st-verb>	o+des
+42C	verb	på_st		gjøras -	4	perf-part <st-verb>	o+s
 42D	verb	på_st		gjøras -	1	inf <st-verb>	ø+as|t
 42D	verb	på_st		gjøras -	2	pres <st-verb>	ø+s
-42D	verb	på_st		gjøras -	3	pres sideform <st-verb>	-
-42D	verb	på_st		gjøras -	4	pret <st-verb>	o+s
-42D	verb	på_st		gjøras -	5	perf-part <st-verb>	o+s
+42D	verb	på_st		gjøras -	3	pret <st-verb>	o+s
+42D	verb	på_st		gjøras -	4	perf-part <st-verb>	o+s
 42E	verb	på_st		ljugast -	1	inf <st-verb>	ju+ast
 42E	verb	på_st		ljugast -	2	pres <st-verb>	y+st
-42E	verb	på_st		ljugast -	3	pres sideform <st-verb>	y+est
-42E	verb	på_st		ljugast -	4	pret <st-verb>	au+st
-42E	verb	på_st		ljugast -	5	perf-part <st-verb>	o+est
+42E	verb	på_st		ljugast -	3	pret <st-verb>	au+st
+42E	verb	på_st		ljugast -	4	perf-part <st-verb>	o+est
+42EK1	verb	på_st	 som 42E, men med es-presens	ljugast -	1	inf <st-verb>	ju+ast
+42EK1	verb	på_st	 som 42E, men med es-presens	ljugast -	2	pres <st-verb>	y+est
+42EK1	verb	på_st	 som 42E, men med es-presens	ljugast -	3	pret <st-verb>	au+st
+42EK1	verb	på_st	 som 42E, men med es-presens	ljugast -	4	perf-part <st-verb>	o+est
 42F	verb	på_st		ljugast -	1	inf <st-verb>	ju+ast
 42F	verb	på_st		ljugast -	2	pres <st-verb>	y+st
-42F	verb	på_st		ljugast -	3	pres sideform <st-verb>	y+est
-42F	verb	på_st		ljugast -	4	pret <st-verb>	au+st
-42F	verb	på_st		ljugast -	5	perf-part <st-verb>	o+ist
+42F	verb	på_st		ljugast -	3	pret <st-verb>	au+st
+42F	verb	på_st		ljugast -	4	perf-part <st-verb>	o+ist
+42FK1	verb	på_st	 som 42F, men med es-presens	ljugast -	1	inf <st-verb>	ju+ast
+42FK1	verb	på_st	 som 42F, men med es-presens	ljugast -	2	pres <st-verb>	y+est
+42FK1	verb	på_st	 som 42F, men med es-presens	ljugast -	3	pret <st-verb>	au+st
+42FK1	verb	på_st	 som 42F, men med es-presens	ljugast -	4	perf-part <st-verb>	o+ist
 42G	verb	på_st		lygast -	1	inf <st-verb>	y+ast
 42G	verb	på_st		lygast -	2	pres <st-verb>	y+st
-42G	verb	på_st		lygast -	3	pres sideform <st-verb>	y+est
-42G	verb	på_st		lygast -	4	pret <st-verb>	au+st
-42G	verb	på_st		lygast -	5	perf-part <st-verb>	o+est
+42G	verb	på_st		lygast -	3	pret <st-verb>	au+st
+42G	verb	på_st		lygast -	4	perf-part <st-verb>	o+est
+42GK1	verb	på_st	 som 42G, men med es-presens	lygast -	1	inf <st-verb>	y+ast
+42GK1	verb	på_st	 som 42G, men med es-presens	lygast -	2	pres <st-verb>	y+est
+42GK1	verb	på_st	 som 42G, men med es-presens	lygast -	3	pret <st-verb>	au+st
+42GK1	verb	på_st	 som 42G, men med es-presens	lygast -	4	perf-part <st-verb>	o+est
 42H	verb	på_st		lygast -	1	inf <st-verb>	y+ast
 42H	verb	på_st		lygast -	2	pres <st-verb>	y+st
-42H	verb	på_st		lygast -	3	pres sideform <st-verb>	y+est
-42H	verb	på_st		lygast -	4	pret <st-verb>	au+st
-42H	verb	på_st		lygast -	5	perf-part <st-verb>	o+ist
+42H	verb	på_st		lygast -	3	pret <st-verb>	au+st
+42H	verb	på_st		lygast -	4	perf-part <st-verb>	o+ist
+42HK1	verb	på_st	 som 42H, men med es-presens	lygast -	1	inf <st-verb>	y+ast
+42HK1	verb	på_st	 som 42H, men med es-presens	lygast -	2	pres <st-verb>	y+est
+42HK1	verb	på_st	 som 42H, men med es-presens	lygast -	3	pret <st-verb>	au+st
+42HK1	verb	på_st	 som 42H, men med es-presens	lygast -	4	perf-part <st-verb>	o+ist
 42I	verb	på_st		torast -	1	inf <st-verb>	o+ast
 42I	verb	på_st		torast -	2	pres <st-verb>	ø+st
-42I	verb	på_st		torast -	3	pres sideform <st-verb>	-
-42I	verb	på_st		torast -	4	pret <st-verb>	o+dest
-42I	verb	på_st		torast -	5	perf-part <st-verb>	o+st
+42I	verb	på_st		torast -	3	pret <st-verb>	o+dest
+42I	verb	på_st		torast -	4	perf-part <st-verb>	o+st
 42J	verb	på_st		turvast	1	inf <st-verb>	u+%ast
 42J	verb	på_st		turvast	2	pres <st-verb>	a+%st
-42J	verb	på_st		turvast	3	pres sideform <st-verb>	-
-42J	verb	på_st		turvast	4	pret <st-verb>	u+%test
-42J	verb	på_st		turvast	5	perf-part <st-verb>	u+%st
+42J	verb	på_st		turvast	3	pret <st-verb>	u+%test
+42J	verb	på_st		turvast	4	perf-part <st-verb>	u+%st
 42K	verb	på_s		gjeras -	1	inf <st-verb>	e+as|t
 42K	verb	på_s		gjeras -	2	pres <st-verb>	e+s
-42K	verb	på_s		gjeras -	3	pres sideform <st-verb>	e+es
-42K	verb	på_s		gjeras -	4	pret <st-verb>	o+s
-42K	verb	på_s		gjeras -	5	perf-part <st-verb>	o+s
+42K	verb	på_s		gjeras -	3	pret <st-verb>	o+s
+42K	verb	på_s		gjeras -	4	perf-part <st-verb>	o+s
+42KK1	verb	på_s	 som 42K, men med es-presens	gjeras -	1	inf <st-verb>	e+as|t
+42KK1	verb	på_s	 som 42K, men med es-presens	gjeras -	2	pres <st-verb>	e+es
+42KK1	verb	på_s	 som 42K, men med es-presens	gjeras -	3	pret <st-verb>	o+s
+42KK1	verb	på_s	 som 42K, men med es-presens	gjeras -	4	perf-part <st-verb>	o+s
 42L	verb	på_s		gjeras -	1	inf <st-verb>	e+as|t
 42L	verb	på_s		gjeras -	2	pres <st-verb>	e+s
-42L	verb	på_s		gjeras -	3	pres sideform <st-verb>	e+es
-42L	verb	på_s		gjeras -	4	pret <st-verb>	o+des
-42L	verb	på_s		gjeras -	5	perf-part <st-verb>	o+s
+42L	verb	på_s		gjeras -	3	pret <st-verb>	o+des
+42L	verb	på_s		gjeras -	4	perf-part <st-verb>	o+s
+42LK1	verb	på_s	 som 42L, men med es-presens	gjeras -	1	inf <st-verb>	e+as|t
+42LK1	verb	på_s	 som 42L, men med es-presens	gjeras -	2	pres <st-verb>	e+es
+42LK1	verb	på_s	 som 42L, men med es-presens	gjeras -	3	pret <st-verb>	o+des
+42LK1	verb	på_s	 som 42L, men med es-presens	gjeras -	4	perf-part <st-verb>	o+s
 42M	verb	på_s		ljugas -	1	inf <st-verb>	ju+as|t
 42M	verb	på_s		ljugas -	2	pres <st-verb>	y+s
-42M	verb	på_s		ljugas -	3	pres sideform <st-verb>	y+es
-42M	verb	på_s		ljugas -	4	pret <st-verb>	au+s
-42M	verb	på_s		ljugas -	5	perf-part <st-verb>	o+es
+42M	verb	på_s		ljugas -	3	pret <st-verb>	au+s
+42M	verb	på_s		ljugas -	4	perf-part <st-verb>	o+es
+42MK1	verb	på_s	 som 42M, men med es-presens	ljugas -	1	inf <st-verb>	ju+as|t
+42MK1	verb	på_s	 som 42M, men med es-presens	ljugas -	2	pres <st-verb>	y+es
+42MK1	verb	på_s	 som 42M, men med es-presens	ljugas -	3	pret <st-verb>	au+s
+42MK1	verb	på_s	 som 42M, men med es-presens	ljugas -	4	perf-part <st-verb>	o+es
 42N	verb	på_s		ljugas -	1	inf <st-verb>	ju+as|t
 42N	verb	på_s		ljugas -	2	pres <st-verb>	y+s
-42N	verb	på_s		ljugas -	3	pres sideform <st-verb>	y+es
-42N	verb	på_s		ljugas -	4	pret <st-verb>	au+s
-42N	verb	på_s		ljugas -	5	perf-part <st-verb>	o+is
+42N	verb	på_s		ljugas -	3	pret <st-verb>	au+s
+42N	verb	på_s		ljugas -	4	perf-part <st-verb>	o+is
+42NK1	verb	på_s	 som 42N, men med es-presens	ljugas -	1	inf <st-verb>	ju+as|t
+42NK1	verb	på_s	 som 42N, men med es-presens	ljugas -	2	pres <st-verb>	y+es
+42NK1	verb	på_s	 som 42N, men med es-presens	ljugas -	3	pret <st-verb>	au+s
+42NK1	verb	på_s	 som 42N, men med es-presens	ljugas -	4	perf-part <st-verb>	o+is
 42Q	verb	på_s		lygas -	1	inf <st-verb>	y+as|t
 42Q	verb	på_s		lygas -	2	pres <st-verb>	y+s
-42Q	verb	på_s		lygas -	3	pres sideform <st-verb>	y+es
-42Q	verb	på_s		lygas -	4	pret <st-verb>	au+s
-42Q	verb	på_s		lygas -	5	perf-part <st-verb>	o+es
+42Q	verb	på_s		lygas -	3	pret <st-verb>	au+s
+42Q	verb	på_s		lygas -	4	perf-part <st-verb>	o+es
+42QK1	verb	på_s	 som 42Q, men med es-presens	lygas -	1	inf <st-verb>	y+as|t
+42QK1	verb	på_s	 som 42Q, men med es-presens	lygas -	2	pres <st-verb>	y+es
+42QK1	verb	på_s	 som 42Q, men med es-presens	lygas -	3	pret <st-verb>	au+s
+42QK1	verb	på_s	 som 42Q, men med es-presens	lygas -	4	perf-part <st-verb>	o+es
 42R	verb	på_s		lygas -	1	inf <st-verb>	y+as|t
 42R	verb	på_s		lygas -	2	pres <st-verb>	y+s
-42R	verb	på_s		lygas -	3	pres sideform <st-verb>	y+es
-42R	verb	på_s		lygas -	4	pret <st-verb>	au+s
-42R	verb	på_s		lygas -	5	perf-part <st-verb>	o+is
+42R	verb	på_s		lygas -	3	pret <st-verb>	au+s
+42R	verb	på_s		lygas -	4	perf-part <st-verb>	o+is
+42RK1	verb	på_s	 som 42R, men med es-presens	lygas -	1	inf <st-verb>	y+as|t
+42RK1	verb	på_s	 som 42R, men med es-presens	lygas -	2	pres <st-verb>	y+es
+42RK1	verb	på_s	 som 42R, men med es-presens	lygas -	3	pret <st-verb>	au+s
+42RK1	verb	på_s	 som 42R, men med es-presens	lygas -	4	perf-part <st-verb>	o+is
 42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	1	inf <st-verb>	jast
 42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	2	pres <st-verb>	st
-42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	3	pres sideform <st-verb>	-
-42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	4	pret <st-verb>	test
-42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	5	perf-part <st-verb>	st
+42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	3	pret <st-verb>	test
+42T	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	4	perf-part <st-verb>	st
 42U	verb	på_st		rekas -	1	inf <st-verb>	e+as|t
 42U	verb	på_st		rekas -	2	pres <st-verb>	e+s
-42U	verb	på_st		rekas -	3	pres sideform <st-verb>	e+es
-42U	verb	på_st		rekas -	4	pret <st-verb>	a+s
-42U	verb	på_st		rekas -	5	perf-part <st-verb>	e+es
+42U	verb	på_st		rekas -	3	pret <st-verb>	a+s
+42U	verb	på_st		rekas -	4	perf-part <st-verb>	e+es
+42UK1	verb	på_st	 som 42U, men med es-presens	rekas -	1	inf <st-verb>	e+as|t
+42UK1	verb	på_st	 som 42U, men med es-presens	rekas -	2	pres <st-verb>	e+es
+42UK1	verb	på_st	 som 42U, men med es-presens	rekas -	3	pret <st-verb>	a+s
+42UK1	verb	på_st	 som 42U, men med es-presens	rekas -	4	perf-part <st-verb>	e+es
 42V	verb	på_s		rekas -	1	inf <st-verb>	e+as|t
 42V	verb	på_s		rekas -	2	pres <st-verb>	e+s
-42V	verb	på_s		rekas -	3	pres sideform <st-verb>	e+es
-42V	verb	på_s		rekas -	4	pret <st-verb>	a+s
-42V	verb	på_s		rekas -	5	perf-part <st-verb>	e+is
+42V	verb	på_s		rekas -	3	pret <st-verb>	a+s
+42V	verb	på_s		rekas -	4	perf-part <st-verb>	e+is
+42VK1	verb	på_s	 som 42V, men med es-presens	rekas -	1	inf <st-verb>	e+as|t
+42VK1	verb	på_s	 som 42V, men med es-presens	rekas -	2	pres <st-verb>	e+es
+42VK1	verb	på_s	 som 42V, men med es-presens	rekas -	3	pret <st-verb>	a+s
+42VK1	verb	på_s	 som 42V, men med es-presens	rekas -	4	perf-part <st-verb>	e+is
 42W	verb	på_st sterk		omgåast -	1	inf <st-verb>	gåast
 42W	verb	på_st sterk		omgåast -	2	pres <st-verb>	gåst
-42W	verb	på_st sterk		omgåast -	3	pres sideform <st-verb>	-
-42W	verb	på_st sterk		omgåast -	4	pret <st-verb>	gikst
-42W	verb	på_st sterk		omgåast -	5	perf-part <st-verb>	gåst
+42W	verb	på_st sterk		omgåast -	3	pret <st-verb>	gikst
+42W	verb	på_st sterk		omgåast -	4	perf-part <st-verb>	gåst
 42X	verb	på_st sterk		munnhoggast	1	inf <st-verb>	hoggast
 42X	verb	på_st sterk		munnhoggast	2	pres <st-verb>	høgst
-42X	verb	på_st sterk		munnhoggast	3	pres sideform <st-verb>	høggest
-42X	verb	på_st sterk		munnhoggast	4	pret <st-verb>	hogst
-42X	verb	på_st sterk		munnhoggast	5	perf-part <st-verb>	hoggest
+42X	verb	på_st sterk		munnhoggast	3	pret <st-verb>	hogst
+42X	verb	på_st sterk		munnhoggast	4	perf-part <st-verb>	hoggest
+42XK1	verb	på_st sterk	 som 42X, men med es-presens	munnhoggast	1	inf <st-verb>	hoggast
+42XK1	verb	på_st sterk	 som 42X, men med es-presens	munnhoggast	2	pres <st-verb>	høggest
+42XK1	verb	på_st sterk	 som 42X, men med es-presens	munnhoggast	3	pret <st-verb>	hogst
+42XK1	verb	på_st sterk	 som 42X, men med es-presens	munnhoggast	4	perf-part <st-verb>	hoggest
 42Y	verb	på_s sterk		munnhoggas	1	inf <st-verb>	hoggas|t
 42Y	verb	på_s sterk		munnhoggas	2	pres <st-verb>	høgs
-42Y	verb	på_s sterk		munnhoggas	3	pres sideform <st-verb>	høgges
-42Y	verb	på_s sterk		munnhoggas	4	pret <st-verb>	hogs
-42Y	verb	på_s sterk		munnhoggas	5	perf-part <st-verb>	hogges
+42Y	verb	på_s sterk		munnhoggas	3	pret <st-verb>	hogs
+42Y	verb	på_s sterk		munnhoggas	4	perf-part <st-verb>	hogges
+42YK1	verb	på_s sterk	 som 42Y, men med es-presens	munnhoggas	1	inf <st-verb>	hoggas|t
+42YK1	verb	på_s sterk	 som 42Y, men med es-presens	munnhoggas	2	pres <st-verb>	høgges
+42YK1	verb	på_s sterk	 som 42Y, men med es-presens	munnhoggas	3	pret <st-verb>	hogs
+42YK1	verb	på_s sterk	 som 42Y, men med es-presens	munnhoggas	4	perf-part <st-verb>	hogges
 42Z	verb	på_s sterk		munnhoggas	1	inf <st-verb>	hoggas|t
 42Z	verb	på_s sterk		munnhoggas	2	pres <st-verb>	høgs
-42Z	verb	på_s sterk		munnhoggas	3	pres sideform <st-verb>	høgges
-42Z	verb	på_s sterk		munnhoggas	4	pret <st-verb>	hogs
-42Z	verb	på_s sterk		munnhoggas	5	perf-part <st-verb>	hoggis
+42Z	verb	på_s sterk		munnhoggas	3	pret <st-verb>	hogs
+42Z	verb	på_s sterk		munnhoggas	4	perf-part <st-verb>	hoggis
+42ZK1	verb	på_s sterk	 som 42Z, men med es-presens	munnhoggas	1	inf <st-verb>	hoggas|t
+42ZK1	verb	på_s sterk	 som 42Z, men med es-presens	munnhoggas	2	pres <st-verb>	høgges
+42ZK1	verb	på_s sterk	 som 42Z, men med es-presens	munnhoggas	3	pret <st-verb>	hogs
+42ZK1	verb	på_s sterk	 som 42Z, men med es-presens	munnhoggas	4	perf-part <st-verb>	hoggis
 043	verb	svak vokalskifte_E>A>A J-bortfall forenkl pret_TE	fullst	strekke -	1	inf	e++e
 043	verb	svak vokalskifte_E>A>A J-bortfall forenkl pret_TE	fullst	strekke -	2	inf	e++a
 043	verb	svak vokalskifte_E>A>A J-bortfall forenkl pret_TE	fullst	strekke -	3	pres	e++er
@@ -1385,254 +1457,292 @@
 043K1	verb	svak vokalskifte_E>A>A J-bortfall forenkl pret_TE	fullst som 043, men med as-inf	strekke -	15	imp	-
 43A	verb	på_st sterk		munnhoggast	1	inf <st-verb>	hoggast
 43A	verb	på_st sterk		munnhoggast	2	pres <st-verb>	høgst
-43A	verb	på_st sterk		munnhoggast	3	pres sideform <st-verb>	høggest
-43A	verb	på_st sterk		munnhoggast	4	pret <st-verb>	hogst
-43A	verb	på_st sterk		munnhoggast	5	perf-part <st-verb>	hoggist
+43A	verb	på_st sterk		munnhoggast	3	pret <st-verb>	hogst
+43A	verb	på_st sterk		munnhoggast	4	perf-part <st-verb>	hoggist
+43AK1	verb	på_st sterk	 som 43A, men med es-presens	munnhoggast	1	inf <st-verb>	hoggast
+43AK1	verb	på_st sterk	 som 43A, men med es-presens	munnhoggast	2	pres <st-verb>	høggest
+43AK1	verb	på_st sterk	 som 43A, men med es-presens	munnhoggast	3	pret <st-verb>	hogst
+43AK1	verb	på_st sterk	 som 43A, men med es-presens	munnhoggast	4	perf-part <st-verb>	hoggist
 43B	verb	på_st sterk		seiast	1	inf <st-verb>	seiast
 43B	verb	på_st sterk		seiast	2	pres <st-verb>	seiest
-43B	verb	på_st sterk		seiast	3	pres sideform <st-verb>	-
-43B	verb	på_st sterk		seiast	4	pret <st-verb>	sagdest
-43B	verb	på_st sterk		seiast	5	perf-part <st-verb>	sagst
+43B	verb	på_st sterk		seiast	3	pret <st-verb>	sagdest
+43B	verb	på_st sterk		seiast	4	perf-part <st-verb>	sagst
 43C	verb	på_st sterk		forkomast -	1	inf <st-verb>	komast
 43C	verb	på_st sterk		forkomast -	2	pres <st-verb>	kjemst
-43C	verb	på_st sterk		forkomast -	3	pres sideform <st-verb>	kjemest
-43C	verb	på_st sterk		forkomast -	4	pret <st-verb>	komst
-43C	verb	på_st sterk		forkomast -	5	perf-part <st-verb>	komest
+43C	verb	på_st sterk		forkomast -	3	pret <st-verb>	komst
+43C	verb	på_st sterk		forkomast -	4	perf-part <st-verb>	komest
+43CK1	verb	på_st sterk	 som 43C, men med es-presens	forkomast -	1	inf <st-verb>	komast
+43CK1	verb	på_st sterk	 som 43C, men med es-presens	forkomast -	2	pres <st-verb>	kjemest
+43CK1	verb	på_st sterk	 som 43C, men med es-presens	forkomast -	3	pret <st-verb>	komst
+43CK1	verb	på_st sterk	 som 43C, men med es-presens	forkomast -	4	perf-part <st-verb>	komest
 43D	verb	på_st sterk		forkomast -	1	inf <st-verb>	komast
 43D	verb	på_st sterk		forkomast -	2	pres <st-verb>	kjemst
-43D	verb	på_st sterk		forkomast -	3	pres sideform <st-verb>	kjemest
-43D	verb	på_st sterk		forkomast -	4	pret <st-verb>	komst
-43D	verb	på_st sterk		forkomast -	5	perf-part <st-verb>	komist
+43D	verb	på_st sterk		forkomast -	3	pret <st-verb>	komst
+43D	verb	på_st sterk		forkomast -	4	perf-part <st-verb>	komist
+43DK1	verb	på_st sterk	 som 43D, men med es-presens	forkomast -	1	inf <st-verb>	komast
+43DK1	verb	på_st sterk	 som 43D, men med es-presens	forkomast -	2	pres <st-verb>	kjemest
+43DK1	verb	på_st sterk	 som 43D, men med es-presens	forkomast -	3	pret <st-verb>	komst
+43DK1	verb	på_st sterk	 som 43D, men med es-presens	forkomast -	4	perf-part <st-verb>	komist
 43E	verb	på_st sterk		forkommast -	1	inf <st-verb>	kommast
 43E	verb	på_st sterk		forkommast -	2	pres <st-verb>	kjemst
-43E	verb	på_st sterk		forkommast -	3	pres sideform <st-verb>	kjemest
-43E	verb	på_st sterk		forkommast -	4	pret <st-verb>	komst
-43E	verb	på_st sterk		forkommast -	5	perf-part <st-verb>	kommest
+43E	verb	på_st sterk		forkommast -	3	pret <st-verb>	komst
+43E	verb	på_st sterk		forkommast -	4	perf-part <st-verb>	kommest
+43EK1	verb	på_st sterk	 som 43E, men med es-presens	forkommast -	1	inf <st-verb>	kommast
+43EK1	verb	på_st sterk	 som 43E, men med es-presens	forkommast -	2	pres <st-verb>	kjemest
+43EK1	verb	på_st sterk	 som 43E, men med es-presens	forkommast -	3	pret <st-verb>	komst
+43EK1	verb	på_st sterk	 som 43E, men med es-presens	forkommast -	4	perf-part <st-verb>	kommest
 43F	verb	på_st sterk		forkommast -	1	inf <st-verb>	kommast
 43F	verb	på_st sterk		forkommast -	2	pres <st-verb>	kjemst
-43F	verb	på_st sterk		forkommast -	3	pres sideform <st-verb>	kjemest
-43F	verb	på_st sterk		forkommast -	4	pret <st-verb>	komst
-43F	verb	på_st sterk		forkommast -	5	perf-part <st-verb>	kommist
+43F	verb	på_st sterk		forkommast -	3	pret <st-verb>	komst
+43F	verb	på_st sterk		forkommast -	4	perf-part <st-verb>	kommist
+43FK1	verb	på_st sterk	 som 43F, men med es-presens	forkommast -	1	inf <st-verb>	kommast
+43FK1	verb	på_st sterk	 som 43F, men med es-presens	forkommast -	2	pres <st-verb>	kjemest
+43FK1	verb	på_st sterk	 som 43F, men med es-presens	forkommast -	3	pret <st-verb>	komst
+43FK1	verb	på_st sterk	 som 43F, men med es-presens	forkommast -	4	perf-part <st-verb>	kommist
 43G	verb	på_st sterk		leiast -	1	inf <st-verb>	ast
 43G	verb	på_st sterk		leiast -	2	pres <st-verb>	est
-43G	verb	på_st sterk		leiast -	3	pres sideform <st-verb>	-
-43G	verb	på_st sterk		leiast -	4	pret <st-verb>	ddest
-43G	verb	på_st sterk		leiast -	5	perf-part <st-verb>	dst
+43G	verb	på_st sterk		leiast -	3	pret <st-verb>	ddest
+43G	verb	på_st sterk		leiast -	4	perf-part <st-verb>	dst
 43H	verb	på_st sterk		leiast -	1	inf <st-verb>	ast
 43H	verb	på_st sterk		leiast -	2	pres <st-verb>	est
-43H	verb	på_st sterk		leiast -	3	pres sideform <st-verb>	-
-43H	verb	på_st sterk		leiast -	4	pret <st-verb>	ddest
-43H	verb	på_st sterk		leiast -	5	perf-part <st-verb>	tst
+43H	verb	på_st sterk		leiast -	3	pret <st-verb>	ddest
+43H	verb	på_st sterk		leiast -	4	perf-part <st-verb>	tst
 43I	verb	på_st sterk		bøyast	1	inf <st-verb>	ast
 43I	verb	på_st sterk		bøyast	2	pres <st-verb>	est
-43I	verb	på_st sterk		bøyast	3	pres sideform <st-verb>	-
-43I	verb	på_st sterk		bøyast	4	pret <st-verb>	gdest
-43I	verb	på_st sterk		bøyast	5	perf-part <st-verb>	gst
+43I	verb	på_st sterk		bøyast	3	pret <st-verb>	gdest
+43I	verb	på_st sterk		bøyast	4	perf-part <st-verb>	gst
 43J	verb	på_st sterk		rennast -	1	inf <st-verb>	e++ast
 43J	verb	på_st sterk		rennast -	2	pres <st-verb>	e+st
-43J	verb	på_st sterk		rennast -	3	pres sideform <st-verb>	e++est
-43J	verb	på_st sterk		rennast -	4	pret <st-verb>	a+st
-43J	verb	på_st sterk		rennast -	5	perf-part <st-verb>	u++est
+43J	verb	på_st sterk		rennast -	3	pret <st-verb>	a+st
+43J	verb	på_st sterk		rennast -	4	perf-part <st-verb>	u++est
+43JK1	verb	på_st sterk	 som 43J, men med es-presens	rennast -	1	inf <st-verb>	e++ast
+43JK1	verb	på_st sterk	 som 43J, men med es-presens	rennast -	2	pres <st-verb>	e++est
+43JK1	verb	på_st sterk	 som 43J, men med es-presens	rennast -	3	pret <st-verb>	a+st
+43JK1	verb	på_st sterk	 som 43J, men med es-presens	rennast -	4	perf-part <st-verb>	u++est
 43K	verb	på_st sterk		rennast -	1	inf <st-verb>	e++ast
 43K	verb	på_st sterk		rennast -	2	pres <st-verb>	e+st
-43K	verb	på_st sterk		rennast -	3	pres sideform <st-verb>	e++est
-43K	verb	på_st sterk		rennast -	4	pret <st-verb>	a+st
-43K	verb	på_st sterk		rennast -	5	perf-part <st-verb>	u++ist
+43K	verb	på_st sterk		rennast -	3	pret <st-verb>	a+st
+43K	verb	på_st sterk		rennast -	4	perf-part <st-verb>	u++ist
+43KK1	verb	på_st sterk	 som 43K, men med es-presens	rennast -	1	inf <st-verb>	e++ast
+43KK1	verb	på_st sterk	 som 43K, men med es-presens	rennast -	2	pres <st-verb>	e++est
+43KK1	verb	på_st sterk	 som 43K, men med es-presens	rennast -	3	pret <st-verb>	a+st
+43KK1	verb	på_st sterk	 som 43K, men med es-presens	rennast -	4	perf-part <st-verb>	u++ist
 43L	verb	på_st sterk		rekast -	1	inf <st-verb>	e+ast
 43L	verb	på_st sterk		rekast -	2	pres <st-verb>	e+st
-43L	verb	på_st sterk		rekast -	3	pres sideform <st-verb>	e+est
-43L	verb	på_st sterk		rekast -	4	pret <st-verb>	a+st
-43L	verb	på_st sterk		rekast -	5	perf-part <st-verb>	e+est
+43L	verb	på_st sterk		rekast -	3	pret <st-verb>	a+st
+43L	verb	på_st sterk		rekast -	4	perf-part <st-verb>	e+est
+43LK1	verb	på_st sterk	 som 43L, men med es-presens	rekast -	1	inf <st-verb>	e+ast
+43LK1	verb	på_st sterk	 som 43L, men med es-presens	rekast -	2	pres <st-verb>	e+est
+43LK1	verb	på_st sterk	 som 43L, men med es-presens	rekast -	3	pret <st-verb>	a+st
+43LK1	verb	på_st sterk	 som 43L, men med es-presens	rekast -	4	perf-part <st-verb>	e+est
 43M	verb	på_st sterk		rekast -	1	inf <st-verb>	e+ast
 43M	verb	på_st sterk		rekast -	2	pres <st-verb>	e+st
-43M	verb	på_st sterk		rekast -	3	pres sideform <st-verb>	e+est
-43M	verb	på_st sterk		rekast -	4	pret <st-verb>	a+st
-43M	verb	på_st sterk		rekast -	5	perf-part <st-verb>	e+ist
+43M	verb	på_st sterk		rekast -	3	pret <st-verb>	a+st
+43M	verb	på_st sterk		rekast -	4	perf-part <st-verb>	e+ist
+43MK1	verb	på_st sterk	 som 43M, men med es-presens	rekast -	1	inf <st-verb>	e+ast
+43MK1	verb	på_st sterk	 som 43M, men med es-presens	rekast -	2	pres <st-verb>	e+est
+43MK1	verb	på_st sterk	 som 43M, men med es-presens	rekast -	3	pret <st-verb>	a+st
+43MK1	verb	på_st sterk	 som 43M, men med es-presens	rekast -	4	perf-part <st-verb>	e+ist
 43N	verb	på_s		aldras	1	inf <st-verb>	as|t
 43N	verb	på_s		aldras	2	pres <st-verb>	as
-43N	verb	på_s		aldras	3	pres sideform <st-verb>	-
-43N	verb	på_s		aldras	4	pret <st-verb>	as
-43N	verb	på_s		aldras	5	perf-part <st-verb>	as
+43N	verb	på_s		aldras	3	pret <st-verb>	as
+43N	verb	på_s		aldras	4	perf-part <st-verb>	as
 43O	verb	på_s		bøyas	1	inf <st-verb>	as|t
 43O	verb	på_s		bøyas	2	pres <st-verb>	es
-43O	verb	på_s		bøyas	3	pres sideform <st-verb>	-
-43O	verb	på_s		bøyas	4	pret <st-verb>	gdes
-43O	verb	på_s		bøyas	5	perf-part <st-verb>	gs
+43O	verb	på_s		bøyas	3	pret <st-verb>	gdes
+43O	verb	på_s		bøyas	4	perf-part <st-verb>	gs
 43P	verb	på_s		dimmas -	1	inf <st-verb>	++as|t
 43P	verb	på_s		dimmas -	2	pres <st-verb>	++es
-43P	verb	på_s		dimmas -	3	pres sideform <st-verb>	-
-43P	verb	på_s		dimmas -	4	pret <st-verb>	+des
-43P	verb	på_s		dimmas -	5	perf-part <st-verb>	+s
+43P	verb	på_s		dimmas -	3	pret <st-verb>	+des
+43P	verb	på_s		dimmas -	4	perf-part <st-verb>	+s
 43Q	verb	på_s		dimmas -	1	inf <st-verb>	++as|t
 43Q	verb	på_s		dimmas -	2	pres <st-verb>	++es
-43Q	verb	på_s		dimmas -	3	pres sideform <st-verb>	-
-43Q	verb	på_s		dimmas -	4	pret <st-verb>	+tes
-43Q	verb	på_s		dimmas -	5	perf-part <st-verb>	+s
+43Q	verb	på_s		dimmas -	3	pret <st-verb>	+tes
+43Q	verb	på_s		dimmas -	4	perf-part <st-verb>	+s
 43R	verb	på_s		lydas	1	inf <st-verb>	as|t
 43R	verb	på_s		lydas	2	pres <st-verb>	es
-43R	verb	på_s		lydas	3	pres sideform <st-verb>	-
-43R	verb	på_s		lydas	4	pret <st-verb>	des
-43R	verb	på_s		lydas	5	perf-part <st-verb>	s
+43R	verb	på_s		lydas	3	pret <st-verb>	des
+43R	verb	på_s		lydas	4	perf-part <st-verb>	s
 43S	verb	på_s		synas	1	inf <st-verb>	as|t
 43S	verb	på_s		synas	2	pres <st-verb>	es
-43S	verb	på_s		synas	3	pres sideform <st-verb>	-
-43S	verb	på_s		synas	4	pret <st-verb>	tes
-43S	verb	på_s		synas	5	perf-part <st-verb>	s
+43S	verb	på_s		synas	3	pret <st-verb>	tes
+43S	verb	på_s		synas	4	perf-part <st-verb>	s
 43T	verb	på_s		blygjas	1	inf <st-verb>	jas|t
 43T	verb	på_s		blygjas	2	pres <st-verb>	jes
-43T	verb	på_s		blygjas	3	pres sideform <st-verb>	-
-43T	verb	på_s		blygjas	4	pret <st-verb>	des
-43T	verb	på_s		blygjas	5	perf-part <st-verb>	s
+43T	verb	på_s		blygjas	3	pret <st-verb>	des
+43T	verb	på_s		blygjas	4	perf-part <st-verb>	s
 43U	verb	på_s		likjas	1	inf <st-verb>	jas|t
 43U	verb	på_s		likjas	2	pres <st-verb>	jes
-43U	verb	på_s		likjas	3	pres sideform <st-verb>	-
-43U	verb	på_s		likjas	4	pret <st-verb>	tes
-43U	verb	på_s		likjas	5	perf-part <st-verb>	s
+43U	verb	på_s		likjas	3	pret <st-verb>	tes
+43U	verb	på_s		likjas	4	perf-part <st-verb>	s
 43V	verb	på_s		eldas -	1	inf <st-verb>	as|t
 43V	verb	på_s		eldas -	2	pres <st-verb>	es
-43V	verb	på_s		eldas -	3	pres sideform <st-verb>	-
-43V	verb	på_s		eldas -	4	pret <st-verb>	es
-43V	verb	på_s		eldas -	5	perf-part <st-verb>	s
+43V	verb	på_s		eldas -	3	pret <st-verb>	es
+43V	verb	på_s		eldas -	4	perf-part <st-verb>	s
 43W	verb	på_s		finnas -	1	inf <st-verb>	finnas|t
 43W	verb	på_s		finnas -	2	pres <st-verb>	fins
-43W	verb	på_s		finnas -	3	pres sideform <st-verb>	finnes
-43W	verb	på_s		finnas -	4	pret <st-verb>	fans
-43W	verb	på_s		finnas -	5	perf-part <st-verb>	funnes
+43W	verb	på_s		finnas -	3	pret <st-verb>	fans
+43W	verb	på_s		finnas -	4	perf-part <st-verb>	funnes
+43WK1	verb	på_s	 som 43W, men med es-presens	finnas -	1	inf <st-verb>	finnas|t
+43WK1	verb	på_s	 som 43W, men med es-presens	finnas -	2	pres <st-verb>	finnes
+43WK1	verb	på_s	 som 43W, men med es-presens	finnas -	3	pret <st-verb>	fans
+43WK1	verb	på_s	 som 43W, men med es-presens	finnas -	4	perf-part <st-verb>	funnes
 43X	verb	på_s		finnas -	1	inf <st-verb>	finnas|t
 43X	verb	på_s		finnas -	2	pres <st-verb>	fins
-43X	verb	på_s		finnas -	3	pres sideform <st-verb>	finnes
-43X	verb	på_s		finnas -	4	pret <st-verb>	fans
-43X	verb	på_s		finnas -	5	perf-part <st-verb>	funnis
+43X	verb	på_s		finnas -	3	pret <st-verb>	fans
+43X	verb	på_s		finnas -	4	perf-part <st-verb>	funnis
+43XK1	verb	på_s	 som 43X, men med es-presens	finnas -	1	inf <st-verb>	finnas|t
+43XK1	verb	på_s	 som 43X, men med es-presens	finnas -	2	pres <st-verb>	finnes
+43XK1	verb	på_s	 som 43X, men med es-presens	finnas -	3	pret <st-verb>	fans
+43XK1	verb	på_s	 som 43X, men med es-presens	finnas -	4	perf-part <st-verb>	funnis
 43Y	verb	på_st sterk		spørjast -	1	inf <st-verb>	spørjast
 43Y	verb	på_st sterk		spørjast -	2	pres <st-verb>	spørst
-43Y	verb	på_st sterk		spørjast -	3	pres sideform <st-verb>	-
-43Y	verb	på_st sterk		spørjast -	4	pret <st-verb>	spurtest
-43Y	verb	på_st sterk		spørjast -	5	perf-part <st-verb>	spurst
+43Y	verb	på_st sterk		spørjast -	3	pret <st-verb>	spurtest
+43Y	verb	på_st sterk		spørjast -	4	perf-part <st-verb>	spurst
 43Z	verb	på_st sterk		semjast -	1	inf <st-verb>	e+jast
 43Z	verb	på_st sterk		semjast -	2	pres <st-verb>	e+st
-43Z	verb	på_st sterk		semjast -	3	pres sideform <st-verb>	-
-43Z	verb	på_st sterk		semjast -	4	pret <st-verb>	a+test
-43Z	verb	på_st sterk		semjast -	5	perf-part <st-verb>	a+st
+43Z	verb	på_st sterk		semjast -	3	pret <st-verb>	a+test
+43Z	verb	på_st sterk		semjast -	4	perf-part <st-verb>	a+st
 44A	verb	på_st sterk		trengast -	1	inf <st-verb>	trengast
 44A	verb	på_st sterk		trengast -	2	pres <st-verb>	trengst
-44A	verb	på_st sterk		trengast -	3	pres sideform <st-verb>	trengest
-44A	verb	på_st sterk		trengast -	4	pret <st-verb>	trongst
-44A	verb	på_st sterk		trengast -	5	perf-part <st-verb>	trungest
+44A	verb	på_st sterk		trengast -	3	pret <st-verb>	trongst
+44A	verb	på_st sterk		trengast -	4	perf-part <st-verb>	trungest
+44AK1	verb	på_st sterk	 som 44A, men med es-presens	trengast -	1	inf <st-verb>	trengast
+44AK1	verb	på_st sterk	 som 44A, men med es-presens	trengast -	2	pres <st-verb>	trengest
+44AK1	verb	på_st sterk	 som 44A, men med es-presens	trengast -	3	pret <st-verb>	trongst
+44AK1	verb	på_st sterk	 som 44A, men med es-presens	trengast -	4	perf-part <st-verb>	trungest
 44B	verb	på_st sterk		trengast -	1	inf <st-verb>	trengast
 44B	verb	på_st sterk		trengast -	2	pres <st-verb>	trengst
-44B	verb	på_st sterk		trengast -	3	pres sideform <st-verb>	trengest
-44B	verb	på_st sterk		trengast -	4	pret <st-verb>	trongst
-44B	verb	på_st sterk		trengast -	5	perf-part <st-verb>	trungist
+44B	verb	på_st sterk		trengast -	3	pret <st-verb>	trongst
+44B	verb	på_st sterk		trengast -	4	perf-part <st-verb>	trungist
+44BK1	verb	på_st sterk	 som 44B, men med es-presens	trengast -	1	inf <st-verb>	trengast
+44BK1	verb	på_st sterk	 som 44B, men med es-presens	trengast -	2	pres <st-verb>	trengest
+44BK1	verb	på_st sterk	 som 44B, men med es-presens	trengast -	3	pret <st-verb>	trongst
+44BK1	verb	på_st sterk	 som 44B, men med es-presens	trengast -	4	perf-part <st-verb>	trungist
 44C	verb	på_st sterk		slåst -	1	inf <st-verb>	slåst
 44C	verb	på_st sterk		slåst -	2	pres <st-verb>	slåst
-44C	verb	på_st sterk		slåst -	3	pres sideform <st-verb>	slæst
-44C	verb	på_st sterk		slåst -	4	pret <st-verb>	slost
-44C	verb	på_st sterk		slåst -	5	perf-part <st-verb>	slegest
+44C	verb	på_st sterk		slåst -	3	pret <st-verb>	slost
+44C	verb	på_st sterk		slåst -	4	perf-part <st-verb>	slegest
+44CK1	verb	på_st sterk	 som 44C, men med es-presens	slåst -	1	inf <st-verb>	slåst
+44CK1	verb	på_st sterk	 som 44C, men med es-presens	slåst -	2	pres <st-verb>	slæst
+44CK1	verb	på_st sterk	 som 44C, men med es-presens	slåst -	3	pret <st-verb>	slost
+44CK1	verb	på_st sterk	 som 44C, men med es-presens	slåst -	4	perf-part <st-verb>	slegest
 44D	verb	på_st sterk		slåst -	1	inf <st-verb>	slåst
 44D	verb	på_st sterk		slåst -	2	pres <st-verb>	slåst
-44D	verb	på_st sterk		slåst -	3	pres sideform <st-verb>	slæst
-44D	verb	på_st sterk		slåst -	4	pret <st-verb>	slost
-44D	verb	på_st sterk		slåst -	5	perf-part <st-verb>	slegist
+44D	verb	på_st sterk		slåst -	3	pret <st-verb>	slost
+44D	verb	på_st sterk		slåst -	4	perf-part <st-verb>	slegist
+44DK1	verb	på_st sterk	 som 44D, men med es-presens	slåst -	1	inf <st-verb>	slåst
+44DK1	verb	på_st sterk	 som 44D, men med es-presens	slåst -	2	pres <st-verb>	slæst
+44DK1	verb	på_st sterk	 som 44D, men med es-presens	slåst -	3	pret <st-verb>	slost
+44DK1	verb	på_st sterk	 som 44D, men med es-presens	slåst -	4	perf-part <st-verb>	slegist
 44E	verb	på_st sterk		slåst -	1	inf <st-verb>	slåst
 44E	verb	på_st sterk		slåst -	2	pres <st-verb>	slåst
-44E	verb	på_st sterk		slåst -	3	pres sideform <st-verb>	-
-44E	verb	på_st sterk		slåst -	4	pret <st-verb>	slost
-44E	verb	på_st sterk		slåst -	5	perf-part <st-verb>	slåst
+44E	verb	på_st sterk		slåst -	3	pret <st-verb>	slost
+44E	verb	på_st sterk		slåst -	4	perf-part <st-verb>	slåst
 44F	verb	på_st sterk		trivast -	1	inf <st-verb>	i+ast
 44F	verb	på_st sterk		trivast -	2	pres <st-verb>	i+st
-44F	verb	på_st sterk		trivast -	3	pres sideform <st-verb>	i+est
-44F	verb	på_st sterk		trivast -	4	pret <st-verb>	ei+st
-44F	verb	på_st sterk		trivast -	5	perf-part <st-verb>	i+est
+44F	verb	på_st sterk		trivast -	3	pret <st-verb>	ei+st
+44F	verb	på_st sterk		trivast -	4	perf-part <st-verb>	i+est
+44FK1	verb	på_st sterk	 som 44F, men med es-presens	trivast -	1	inf <st-verb>	i+ast
+44FK1	verb	på_st sterk	 som 44F, men med es-presens	trivast -	2	pres <st-verb>	i+est
+44FK1	verb	på_st sterk	 som 44F, men med es-presens	trivast -	3	pret <st-verb>	ei+st
+44FK1	verb	på_st sterk	 som 44F, men med es-presens	trivast -	4	perf-part <st-verb>	i+est
 44G	verb	på_st sterk		trivast -	1	inf <st-verb>	i+ast
 44G	verb	på_st sterk		trivast -	2	pres <st-verb>	i+st
-44G	verb	på_st sterk		trivast -	3	pres sideform <st-verb>	i+est
-44G	verb	på_st sterk		trivast -	4	pret <st-verb>	ei+st
-44G	verb	på_st sterk		trivast -	5	perf-part <st-verb>	i+ist
+44G	verb	på_st sterk		trivast -	3	pret <st-verb>	ei+st
+44G	verb	på_st sterk		trivast -	4	perf-part <st-verb>	i+ist
+44GK1	verb	på_st sterk	 som 44G, men med es-presens	trivast -	1	inf <st-verb>	i+ast
+44GK1	verb	på_st sterk	 som 44G, men med es-presens	trivast -	2	pres <st-verb>	i+est
+44GK1	verb	på_st sterk	 som 44G, men med es-presens	trivast -	3	pret <st-verb>	ei+st
+44GK1	verb	på_st sterk	 som 44G, men med es-presens	trivast -	4	perf-part <st-verb>	i+ist
 44H	verb	på_st sterk		omgåast -	1	inf <st-verb>	gåast
 44H	verb	på_st sterk		omgåast -	2	pres <st-verb>	gåst
-44H	verb	på_st sterk		omgåast -	3	pres sideform <st-verb>	-
-44H	verb	på_st sterk		omgåast -	4	pret <st-verb>	gjekst
-44H	verb	på_st sterk		omgåast -	5	perf-part <st-verb>	gåst
+44H	verb	på_st sterk		omgåast -	3	pret <st-verb>	gjekst
+44H	verb	på_st sterk		omgåast -	4	perf-part <st-verb>	gåst
 44I	verb	på_st sterk		låst	1	inf <st-verb>	låst
 44I	verb	på_st sterk		låst	2	pres <st-verb>	læst
-44I	verb	på_st sterk		låst	3	pres sideform <st-verb>	-
-44I	verb	på_st sterk		låst	4	pret <st-verb>	lest
-44I	verb	på_st sterk		låst	5	perf-part <st-verb>	låst
+44I	verb	på_st sterk		låst	3	pret <st-verb>	lest
+44I	verb	på_st sterk		låst	4	perf-part <st-verb>	låst
 44J	verb	på_st sterk		omfarast -	1	inf <st-verb>	a+ast
 44J	verb	på_st sterk		omfarast -	2	pres <st-verb>	e+st
-44J	verb	på_st sterk		omfarast -	3	pres sideform <st-verb>	e+est
-44J	verb	på_st sterk		omfarast -	4	pret <st-verb>	ó+st
-44J	verb	på_st sterk		omfarast -	5	perf-part <st-verb>	a+est
+44J	verb	på_st sterk		omfarast -	3	pret <st-verb>	ó+st
+44J	verb	på_st sterk		omfarast -	4	perf-part <st-verb>	a+est
+44JK1	verb	på_st sterk	 som 44J, men med es-presens	omfarast -	1	inf <st-verb>	a+ast
+44JK1	verb	på_st sterk	 som 44J, men med es-presens	omfarast -	2	pres <st-verb>	e+est
+44JK1	verb	på_st sterk	 som 44J, men med es-presens	omfarast -	3	pret <st-verb>	ó+st
+44JK1	verb	på_st sterk	 som 44J, men med es-presens	omfarast -	4	perf-part <st-verb>	a+est
 44K	verb	på_st sterk		omfarast -	1	inf <st-verb>	a+ast
 44K	verb	på_st sterk		omfarast -	2	pres <st-verb>	e+st
-44K	verb	på_st sterk		omfarast -	3	pres sideform <st-verb>	e+est
-44K	verb	på_st sterk		omfarast -	4	pret <st-verb>	ó+st
-44K	verb	på_st sterk		omfarast -	5	perf-part <st-verb>	a+ist
+44K	verb	på_st sterk		omfarast -	3	pret <st-verb>	ó+st
+44K	verb	på_st sterk		omfarast -	4	perf-part <st-verb>	a+ist
+44KK1	verb	på_st sterk	 som 44K, men med es-presens	omfarast -	1	inf <st-verb>	a+ast
+44KK1	verb	på_st sterk	 som 44K, men med es-presens	omfarast -	2	pres <st-verb>	e+est
+44KK1	verb	på_st sterk	 som 44K, men med es-presens	omfarast -	3	pret <st-verb>	ó+st
+44KK1	verb	på_st sterk	 som 44K, men med es-presens	omfarast -	4	perf-part <st-verb>	a+ist
 44L	verb	på_st sterk		gjerast -	1	inf <st-verb>	e+ast
 44L	verb	på_st sterk		gjerast -	2	pres <st-verb>	e+st
-44L	verb	på_st sterk		gjerast -	3	pres sideform <st-verb>	e+est
-44L	verb	på_st sterk		gjerast -	4	pret <st-verb>	o+dest
-44L	verb	på_st sterk		gjerast -	5	perf-part <st-verb>	o+st
+44L	verb	på_st sterk		gjerast -	3	pret <st-verb>	o+dest
+44L	verb	på_st sterk		gjerast -	4	perf-part <st-verb>	o+st
+44LK1	verb	på_st sterk	 som 44L, men med es-presens	gjerast -	1	inf <st-verb>	e+ast
+44LK1	verb	på_st sterk	 som 44L, men med es-presens	gjerast -	2	pres <st-verb>	e+est
+44LK1	verb	på_st sterk	 som 44L, men med es-presens	gjerast -	3	pret <st-verb>	o+dest
+44LK1	verb	på_st sterk	 som 44L, men med es-presens	gjerast -	4	perf-part <st-verb>	o+st
 44N	verb	på_s		gåas -	1	inf <st-verb>	gåas|t
 44N	verb	på_s		gåas -	2	pres <st-verb>	gås
-44N	verb	på_s		gåas -	3	pres sideform <st-verb>	-
-44N	verb	på_s		gåas -	4	pret <st-verb>	gjeks
-44N	verb	på_s		gåas -	5	perf-part <st-verb>	gås
+44N	verb	på_s		gåas -	3	pret <st-verb>	gjeks
+44N	verb	på_s		gåas -	4	perf-part <st-verb>	gås
 44O	verb	på_s		gåas -	1	inf <st-verb>	gåas|t
 44O	verb	på_s		gåas -	2	pres <st-verb>	gås
-44O	verb	på_s		gåas -	3	pres sideform <st-verb>	-
-44O	verb	på_s		gåas -	4	pret <st-verb>	giks
-44O	verb	på_s		gåas -	5	perf-part <st-verb>	gås
+44O	verb	på_s		gåas -	3	pret <st-verb>	giks
+44O	verb	på_s		gåas -	4	perf-part <st-verb>	gås
 44P	verb	på_s		styggjas	1	inf <st-verb>	++jas|t
 44P	verb	på_s		styggjas	2	pres <st-verb>	++jes
-44P	verb	på_s		styggjas	3	pres sideform <st-verb>	-
-44P	verb	på_s		styggjas	4	pret <st-verb>	+des
-44P	verb	på_s		styggjas	5	perf-part <st-verb>	+s
+44P	verb	på_s		styggjas	3	pret <st-verb>	+des
+44P	verb	på_s		styggjas	4	perf-part <st-verb>	+s
 44Q	verb	på_s		sjåas	1	inf <st-verb>	sjåas|t
 44Q	verb	på_s		sjåas	2	pres <st-verb>	ses
-44Q	verb	på_s		sjåas	3	pres sideform <st-verb>	-
-44Q	verb	på_s		sjåas	4	pret <st-verb>	sågs
-44Q	verb	på_s		sjåas	5	perf-part <st-verb>	ses
+44Q	verb	på_s		sjåas	3	pret <st-verb>	sågs
+44Q	verb	på_s		sjåas	4	perf-part <st-verb>	ses
 44R	verb	på_s		leias -	1	inf <st-verb>	as|t
 44R	verb	på_s		leias -	2	pres <st-verb>	es
-44R	verb	på_s		leias -	3	pres sideform <st-verb>	-
-44R	verb	på_s		leias -	4	pret <st-verb>	ddes
-44R	verb	på_s		leias -	5	perf-part <st-verb>	ds
+44R	verb	på_s		leias -	3	pret <st-verb>	ddes
+44R	verb	på_s		leias -	4	perf-part <st-verb>	ds
 44S	verb	på_s		leias -	1	inf <st-verb>	as|t
 44S	verb	på_s		leias -	2	pres <st-verb>	es
-44S	verb	på_s		leias -	3	pres sideform <st-verb>	-
-44S	verb	på_s		leias -	4	pret <st-verb>	ddes
-44S	verb	på_s		leias -	5	perf-part <st-verb>	ts
+44S	verb	på_s		leias -	3	pret <st-verb>	ddes
+44S	verb	på_s		leias -	4	perf-part <st-verb>	ts
 44T	verb	på_s		ordskiftas -	1	inf <st-verb>	tas|t
 44T	verb	på_s		ordskiftas -	2	pres <st-verb>	tes
-44T	verb	på_s		ordskiftas -	3	pres sideform <st-verb>	-
-44T	verb	på_s		ordskiftas -	4	pret <st-verb>	tes
-44T	verb	på_s		ordskiftas -	5	perf-part <st-verb>	s
+44T	verb	på_s		ordskiftas -	3	pret <st-verb>	tes
+44T	verb	på_s		ordskiftas -	4	perf-part <st-verb>	s
 44U	verb	på_s		tekkjas	1	inf <st-verb>	++jas|t
 44U	verb	på_s		tekkjas	2	pres <st-verb>	++jes
-44U	verb	på_s		tekkjas	3	pres sideform <st-verb>	-
-44U	verb	på_s		tekkjas	4	pret <st-verb>	+tes
-44U	verb	på_s		tekkjas	5	perf-part <st-verb>	+s
+44U	verb	på_s		tekkjas	3	pret <st-verb>	+tes
+44U	verb	på_s		tekkjas	4	perf-part <st-verb>	+s
 44V	verb	på_s		dragas -	1	inf <st-verb>	a+as|t
 44V	verb	på_s		dragas -	2	pres <st-verb>	e+s
-44V	verb	på_s		dragas -	3	pres sideform <st-verb>	e+es
-44V	verb	på_s		dragas -	4	pret <st-verb>	o+s
-44V	verb	på_s		dragas -	5	perf-part <st-verb>	e+es
+44V	verb	på_s		dragas -	3	pret <st-verb>	o+s
+44V	verb	på_s		dragas -	4	perf-part <st-verb>	e+es
+44VK1	verb	på_s	 som 44V, men med es-presens	dragas -	1	inf <st-verb>	a+as|t
+44VK1	verb	på_s	 som 44V, men med es-presens	dragas -	2	pres <st-verb>	e+est
+44VK1	verb	på_s	 som 44V, men med es-presens	dragas -	3	pret <st-verb>	o+s
+44VK1	verb	på_s	 som 44V, men med es-presens	dragas -	4	perf-part <st-verb>	e+es
 44W	verb	på_s		dragas -	1	inf <st-verb>	a+as|t
 44W	verb	på_s		dragas -	2	pres <st-verb>	e+s
-44W	verb	på_s		dragas -	3	pres sideform <st-verb>	e+es
-44W	verb	på_s		dragas -	4	pret <st-verb>	o+s
-44W	verb	på_s		dragas -	5	perf-part <st-verb>	e+is
+44W	verb	på_s		dragas -	3	pret <st-verb>	o+s
+44W	verb	på_s		dragas -	4	perf-part <st-verb>	e+is
+44WK1	verb	på_s	 som 44W, men med es-presens	dragas -	1	inf <st-verb>	a+as|t
+44WK1	verb	på_s	 som 44W, men med es-presens	dragas -	2	pres <st-verb>	e+est
+44WK1	verb	på_s	 som 44W, men med es-presens	dragas -	3	pret <st-verb>	o+s
+44WK1	verb	på_s	 som 44W, men med es-presens	dragas -	4	perf-part <st-verb>	e+is
 44X	verb	på_st sterk		leggast	1	inf <st-verb>	e++ast
 44X	verb	på_st sterk		leggast	2	pres <st-verb>	e+st
-44X	verb	på_st sterk		leggast	3	pres sideform <st-verb>	-
-44X	verb	på_st sterk		leggast	4	pret <st-verb>	a+dest
-44X	verb	på_st sterk		leggast	5	perf-part <st-verb>	a+st
+44X	verb	på_st sterk		leggast	3	pret <st-verb>	a+dest
+44X	verb	på_st sterk		leggast	4	perf-part <st-verb>	a+st
 44Y	verb	på_s		toras -	1	inf <st-verb>	o+as|t
 44Y	verb	på_s		toras -	2	pres <st-verb>	ø+s
-44Y	verb	på_s		toras -	3	pres sideform <st-verb>	-
-44Y	verb	på_s		toras -	4	pret <st-verb>	o+des
-44Y	verb	på_s		toras -	5	perf-part <st-verb>	o+s
+44Y	verb	på_s		toras -	3	pret <st-verb>	o+des
+44Y	verb	på_s		toras -	4	perf-part <st-verb>	o+s
 045	verb	svak J-bortfall pret_TE	fullst	tenkje	1	inf	je
 045	verb	svak J-bortfall pret_TE	fullst	tenkje	2	inf	ja
 045	verb	svak J-bortfall pret_TE	fullst	tenkje	3	pres	jer
@@ -15290,109 +15400,104 @@
 428K1	verb	svak vokalskifte_E>A>A J-bortfall pres_0/AR 	fullst som 428, men med as-inf	telje -	15	imp	-
 429	verb	på st		aldrast	1	inf <st-verb>	ast
 429	verb	på st		aldrast	2	pres <st-verb>	ast
-429	verb	på st		aldrast	3	pres sideform <st-verb>	-
-429	verb	på st		aldrast	4	pret <st-verb>	ast
-429	verb	på st		aldrast	5	perf-part <st-verb>	ast
+429	verb	på st		aldrast	3	pret <st-verb>	ast
+429	verb	på st		aldrast	4	perf-part <st-verb>	ast
 429S	verb	på s	som 429 men med as	reddas	1	inf <st-verb>	as|t
 429S	verb	på s	som 429 men med as	reddas	2	pres <st-verb>	as
-429S	verb	på s	som 429 men med as	reddas	3	pres sideform <st-verb>	-
-429S	verb	på s	som 429 men med as	reddas	4	pret <st-verb>	as
-429S	verb	på s	som 429 men med as	reddas	5	perf-part <st-verb>	as
+429S	verb	på s	som 429 men med as	reddas	3	pret <st-verb>	as
+429S	verb	på s	som 429 men med as	reddas	4	perf-part <st-verb>	as
 430	verb	på_st svak pret_DE J-bortfall		blygjast	1	inf <st-verb>	jast
 430	verb	på_st svak pret_DE J-bortfall		blygjast	2	pres <st-verb>	jest
-430	verb	på_st svak pret_DE J-bortfall		blygjast	3	pres sideform <st-verb>	-
-430	verb	på_st svak pret_DE J-bortfall		blygjast	4	pret <st-verb>	dest
-430	verb	på_st svak pret_DE J-bortfall		blygjast	5	perf-part <st-verb>	st
+430	verb	på_st svak pret_DE J-bortfall		blygjast	3	pret <st-verb>	dest
+430	verb	på_st svak pret_DE J-bortfall		blygjast	4	perf-part <st-verb>	st
 431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	1	inf <st-verb>	jast
 431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	2	pres <st-verb>	st
-431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	3	pres sideform <st-verb>	-
-431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	4	pret <st-verb>	dest
-431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	5	perf-part <st-verb>	st
+431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	3	pret <st-verb>	dest
+431	verb	på_st svak pret_DE J-bortfall pres_ST		vemjast -	4	perf-part <st-verb>	st
 432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	1	inf <st-verb>	++jast
 432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	2	pres <st-verb>	++jest
-432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	3	pres sideform <st-verb>	-
-432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	4	pret <st-verb>	+dest
-432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	5	perf-part <st-verb>	+st
+432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	3	pret <st-verb>	+dest
+432	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	4	perf-part <st-verb>	+st
 433	verb	på_st svak pret_A/TE på_T		ordskiftast -	1	inf <st-verb>	tast
 433	verb	på_st svak pret_A/TE på_T		ordskiftast -	2	pres <st-verb>	test
-433	verb	på_st svak pret_A/TE på_T		ordskiftast -	3	pres sideform <st-verb>	-
-433	verb	på_st svak pret_A/TE på_T		ordskiftast -	4	pret <st-verb>	test
-433	verb	på_st svak pret_A/TE på_T		ordskiftast -	5	perf-part <st-verb>	st
+433	verb	på_st svak pret_A/TE på_T		ordskiftast -	3	pret <st-verb>	test
+433	verb	på_st svak pret_A/TE på_T		ordskiftast -	4	perf-part <st-verb>	st
 434	verb	på_st svak pret_TE		synast	1	inf <st-verb>	ast
 434	verb	på_st svak pret_TE		synast	2	pres <st-verb>	est
-434	verb	på_st svak pret_TE		synast	3	pres sideform <st-verb>	-
-434	verb	på_st svak pret_TE		synast	4	pret <st-verb>	test
-434	verb	på_st svak pret_TE		synast	5	perf-part <st-verb>	st
+434	verb	på_st svak pret_TE		synast	3	pret <st-verb>	test
+434	verb	på_st svak pret_TE		synast	4	perf-part <st-verb>	st
 435	verb	på_st svak pret_TE forenkl		dimmast -	1	inf <st-verb>	++ast
 435	verb	på_st svak pret_TE forenkl		dimmast -	2	pres <st-verb>	++est
-435	verb	på_st svak pret_TE forenkl		dimmast -	3	pres sideform <st-verb>	-
-435	verb	på_st svak pret_TE forenkl		dimmast -	4	pret <st-verb>	+test
-435	verb	på_st svak pret_TE forenkl		dimmast -	5	perf-part <st-verb>	+st
+435	verb	på_st svak pret_TE forenkl		dimmast -	3	pret <st-verb>	+test
+435	verb	på_st svak pret_TE forenkl		dimmast -	4	perf-part <st-verb>	+st
 436	verb	på_st svak pret_TE J		likjast	1	inf <st-verb>	jast
 436	verb	på_st svak pret_TE J		likjast	2	pres <st-verb>	jest
-436	verb	på_st svak pret_TE J		likjast	3	pres sideform <st-verb>	-
-436	verb	på_st svak pret_TE J		likjast	4	pret <st-verb>	test
-436	verb	på_st svak pret_TE J		likjast	5	perf-part <st-verb>	st
+436	verb	på_st svak pret_TE J		likjast	3	pret <st-verb>	test
+436	verb	på_st svak pret_TE J		likjast	4	perf-part <st-verb>	st
 437	verb	på_st svak pret_TE forenkl J		tekkjast	1	inf <st-verb>	++jast
 437	verb	på_st svak pret_TE forenkl J		tekkjast	2	pres <st-verb>	++jest
-437	verb	på_st svak pret_TE forenkl J		tekkjast	3	pres sideform <st-verb>	-
-437	verb	på_st svak pret_TE forenkl J		tekkjast	4	pret <st-verb>	+test
-437	verb	på_st svak pret_TE forenkl J		tekkjast	5	perf-part <st-verb>	+st
+437	verb	på_st svak pret_TE forenkl J		tekkjast	3	pret <st-verb>	+test
+437	verb	på_st svak pret_TE forenkl J		tekkjast	4	perf-part <st-verb>	+st
 438	verb	på_st svak på_D pret_D		lydast	1	inf <st-verb>	ast
 438	verb	på_st svak på_D pret_D		lydast	2	pres <st-verb>	est
-438	verb	på_st svak på_D pret_D		lydast	3	pres sideform <st-verb>	-
-438	verb	på_st svak på_D pret_D		lydast	4	pret <st-verb>	dest
-438	verb	på_st svak på_D pret_D		lydast	5	perf-part <st-verb>	st
+438	verb	på_st svak på_D pret_D		lydast	3	pret <st-verb>	dest
+438	verb	på_st svak på_D pret_D		lydast	4	perf-part <st-verb>	st
 439	verb	på_st svak på_D		eldast	1	inf <st-verb>	ast
 439	verb	på_st svak på_D		eldast	2	pres <st-verb>	est
-439	verb	på_st svak på_D		eldast	3	pres sideform <st-verb>	-
-439	verb	på_st svak på_D		eldast	4	pret <st-verb>	est
-439	verb	på_st svak på_D		eldast	5	perf-part <st-verb>	st
+439	verb	på_st svak på_D		eldast	3	pret <st-verb>	est
+439	verb	på_st svak på_D		eldast	4	perf-part <st-verb>	st
 440	verb	på_st svak forenkl pret_D		dimmast -	1	inf <st-verb>	++ast
 440	verb	på_st svak forenkl pret_D		dimmast -	2	pres <st-verb>	++est
-440	verb	på_st svak forenkl pret_D		dimmast -	3	pres sideform <st-verb>	-
-440	verb	på_st svak forenkl pret_D		dimmast -	4	pret <st-verb>	+dest
-440	verb	på_st svak forenkl pret_D		dimmast -	5	perf-part <st-verb>	+st
+440	verb	på_st svak forenkl pret_D		dimmast -	3	pret <st-verb>	+dest
+440	verb	på_st svak forenkl pret_D		dimmast -	4	perf-part <st-verb>	+st
 441	verb	på_st sterk		finnast -	1	inf <st-verb>	finnast
 441	verb	på_st sterk		finnast -	2	pres <st-verb>	finst
-441	verb	på_st sterk		finnast -	3	pres sideform <st-verb>	finnest
-441	verb	på_st sterk		finnast -	4	pret <st-verb>	fanst
-441	verb	på_st sterk		finnast -	5	perf-part <st-verb>	funnest
+441	verb	på_st sterk		finnast -	3	pret <st-verb>	fanst
+441	verb	på_st sterk		finnast -	4	perf-part <st-verb>	funnest
+441K1	verb	på_st sterk	 som 441, men med es-presens	finnast -	1	inf <st-verb>	finnast
+441K1	verb	på_st sterk	 som 441, men med es-presens	finnast -	2	pres <st-verb>	finnest
+441K1	verb	på_st sterk	 som 441, men med es-presens	finnast -	3	pret <st-verb>	fanst
+441K1	verb	på_st sterk	 som 441, men med es-presens	finnast -	4	perf-part <st-verb>	funnest
 442	verb	på_st sterk		finnast -	1	inf <st-verb>	finnast
 442	verb	på_st sterk		finnast -	2	pres <st-verb>	finst
-442	verb	på_st sterk		finnast -	3	pres sideform <st-verb>	finnest
-442	verb	på_st sterk		finnast -	4	pret <st-verb>	fanst
-442	verb	på_st sterk		finnast -	5	perf-part <st-verb>	funnist
+442	verb	på_st sterk		finnast -	3	pret <st-verb>	fanst
+442	verb	på_st sterk		finnast -	4	perf-part <st-verb>	funnist
+442K1	verb	på_st sterk	 som 442, men med es-presens	finnast -	1	inf <st-verb>	finnast
+442K1	verb	på_st sterk	 som 442, men med es-presens	finnast -	2	pres <st-verb>	finnest
+442K1	verb	på_st sterk	 som 442, men med es-presens	finnast -	3	pret <st-verb>	fanst
+442K1	verb	på_st sterk	 som 442, men med es-presens	finnast -	4	perf-part <st-verb>	funnist
 443	verb	på_st sterk		leggjast	1	inf <st-verb>	e++jast
 443	verb	på_st sterk		leggjast	2	pres <st-verb>	e+st
-443	verb	på_st sterk		leggjast	3	pres sideform <st-verb>	-
-443	verb	på_st sterk		leggjast	4	pret <st-verb>	a+dest
-443	verb	på_st sterk		leggjast	5	perf-part <st-verb>	a+st
+443	verb	på_st sterk		leggjast	3	pret <st-verb>	a+dest
+443	verb	på_st sterk		leggjast	4	perf-part <st-verb>	a+st
 444	verb	på_st sterk		dragast -	1	inf <st-verb>	a+ast
 444	verb	på_st sterk		dragast -	2	pres <st-verb>	e+st
-444	verb	på_st sterk		dragast -	3	pres sideform <st-verb>	e+est
-444	verb	på_st sterk		dragast -	4	pret <st-verb>	o+st
-444	verb	på_st sterk		dragast -	5	perf-part <st-verb>	e+est
+444	verb	på_st sterk		dragast -	3	pret <st-verb>	o+st
+444	verb	på_st sterk		dragast -	4	perf-part <st-verb>	e+est
+444K1	verb	på_st sterk	 som 444, men med es-presens	dragast -	1	inf <st-verb>	a+ast
+444K1	verb	på_st sterk	 som 444, men med es-presens	dragast -	2	pres <st-verb>	e+est
+444K1	verb	på_st sterk	 som 444, men med es-presens	dragast -	3	pret <st-verb>	o+st
+444K1	verb	på_st sterk	 som 444, men med es-presens	dragast -	4	perf-part <st-verb>	e+est
 445	verb	på_st sterk		dragast -	1	inf <st-verb>	a+ast
 445	verb	på_st sterk		dragast -	2	pres <st-verb>	e+st
-445	verb	på_st sterk		dragast -	3	pres sideform <st-verb>	e+est
-445	verb	på_st sterk		dragast -	4	pret <st-verb>	o+st
-445	verb	på_st sterk		dragast -	5	perf-part <st-verb>	e+ist
+445	verb	på_st sterk		dragast -	3	pret <st-verb>	o+st
+445	verb	på_st sterk		dragast -	4	perf-part <st-verb>	e+ist
+445K1	verb	på_st sterk	 som 445, men med es-presens	dragast -	1	inf <st-verb>	a+ast
+445K1	verb	på_st sterk	 som 445, men med es-presens	dragast -	2	pres <st-verb>	e+est
+445K1	verb	på_st sterk	 som 445, men med es-presens	dragast -	3	pret <st-verb>	o+st
+445K1	verb	på_st sterk	 som 445, men med es-presens	dragast -	4	perf-part <st-verb>	e+ist
 447	verb	på_st sterk		semjast -	1	inf <st-verb>	e+jast
 447	verb	på_st sterk		semjast -	2	pres <st-verb>	e+st
-447	verb	på_st sterk		semjast -	3	pres sideform <st-verb>	-
-447	verb	på_st sterk		semjast -	4	pret <st-verb>	a+dest
-447	verb	på_st sterk		semjast -	5	perf-part <st-verb>	a+st
+447	verb	på_st sterk		semjast -	3	pret <st-verb>	a+dest
+447	verb	på_st sterk		semjast -	4	perf-part <st-verb>	a+st
 448	verb	på_st sterk		sjåast	1	inf <st-verb>	sjåast
 448	verb	på_st sterk		sjåast	2	pres <st-verb>	sest
-448	verb	på_st sterk		sjåast	3	pres sideform <st-verb>	-
-448	verb	på_st sterk		sjåast	4	pret <st-verb>	sågst
-448	verb	på_st sterk		sjåast	5	perf-part <st-verb>	sest
+448	verb	på_st sterk		sjåast	3	pret <st-verb>	sågst
+448	verb	på_st sterk		sjåast	4	perf-part <st-verb>	sest
 449	verb	på_st sterk		spørjast -	1	inf <st-verb>	spørjast
 449	verb	på_st sterk		spørjast -	2	pres <st-verb>	spørst
-449	verb	på_st sterk		spørjast -	3	pres sideform <st-verb>	-
-449	verb	på_st sterk		spørjast -	4	pret <st-verb>	spurdest
-449	verb	på_st sterk		spørjast -	5	perf-part <st-verb>	spurst
+449	verb	på_st sterk		spørjast -	3	pret <st-verb>	spurdest
+449	verb	på_st sterk		spørjast -	4	perf-part <st-verb>	spurst
 450	pron pers 1 eint hum			eg	1	nom	eg
 450	pron pers 1 eint hum			eg	2	akk	meg
 451	pron pers 2 eint hum			du	1	nom	du

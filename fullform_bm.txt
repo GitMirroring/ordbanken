@@ -11,7 +11,8 @@
 * The contents of the database and this export is subject              *
 * to copyright.                                                        *
 *                                                                      *
-* Copyright © 2006, 2007, 2008, 2009, 2010 The University of Oslo      *
+* Copyright Â© 2006, 2007, 2008, 2009, 2010, 2011, 2012 The University  *
+* of Oslo                                                              *
 *                                                                      *
 * You may freely use, redistribute and/or modify these data            *
 * under the terms of the GNU General Public License as published by    *
@@ -2354,10 +2355,10 @@
 419	BCG-vaksine	BCG-vaksina	subst fem appell ent be unormert	902	2
 419	BCG-vaksine	BCG-vaksiner	subst fem appell fl ub unormert	902	3
 419	BCG-vaksine	BCG-vaksinene	subst fem appell fl be unormert	902	4
-420	BH	BH	subst mask appell ent ub normert	700	1
-420	BH	BHen	subst mask appell ent be normert	700	2
-420	BH	BHer	subst mask appell fl ub normert	700	3
-420	BH	BHene	subst mask appell fl be normert	700	4
+420	BH	BH	subst mask appell ent ub normert	701	1
+420	BH	BH-en	subst mask appell ent be normert	701	2
+420	BH	BH-er	subst mask appell fl ub normert	701	3
+420	BH	BH-ene	subst mask appell fl be normert	701	4
 421	Ba	Ba	symb subst normert	000	0
 422	Basedows sjukdom	Basedows sjukdom	subst mask appell ent ub normert	725	1
 422	Basedows sjukdom	Basedows sjukdommen	subst mask appell ent be normert	725	2
@@ -2431,10 +2432,10 @@
 440	C-vitamin	C-vitaminet	subst nøyt appell ent be normert	811	2
 440	C-vitamin	C-vitaminer	subst nøyt appell fl ub normert	811	3
 440	C-vitamin	C-vitaminene	subst nøyt appell fl be normert	811	4
-442	CD	CD	subst mask appell ent ub normert	700	1
-442	CD	CDen	subst mask appell ent be normert	700	2
-442	CD	CDer	subst mask appell fl ub normert	700	3
-442	CD	CDene	subst mask appell fl be normert	700	4
+442	CD	CD	subst mask appell ent ub normert	701	1
+442	CD	CD-en	subst mask appell ent be normert	701	2
+442	CD	CD-er	subst mask appell fl ub normert	701	3
+442	CD	CD-ene	subst mask appell fl be normert	701	4
 443	CD-plate	CD-plate	subst mask appell ent ub normert	702	1
 443	CD-plate	CD-platen	subst mask appell ent be normert	702	2
 443	CD-plate	CD-plater	subst mask appell fl ub normert	702	3
@@ -2659,10 +2660,10 @@
 491	EM	EM-et	subst nøyt appell ent be normert	813	2
 491	EM	EM	subst nøyt appell fl ub normert	813	3
 491	EM	EM-ene	subst nøyt appell fl be normert	813	4
-492	EP	EP	subst mask appell ent ub normert	700	1
-492	EP	EPen	subst mask appell ent be normert	700	2
-492	EP	EPer	subst mask appell fl ub normert	700	3
-492	EP	EPene	subst mask appell fl be normert	700	4
+492	EP	EP	subst mask appell ent ub normert	701	1
+492	EP	EP-en	subst mask appell ent be normert	701	2
+492	EP	EP-er	subst mask appell fl ub normert	701	3
+492	EP	EP-ene	subst mask appell fl be normert	701	4
 493	EP-plate	EP-plate	subst mask appell ent ub normert	702	1
 493	EP-plate	EP-platen	subst mask appell ent be normert	702	2
 493	EP-plate	EP-plater	subst mask appell fl ub normert	702	3
@@ -2949,10 +2950,10 @@
 570	L	L-ene	subst mask appell fl be normert	701	4
 571	L	L	det <romertall> normert	000	0
 572	LK	LK	fork subst @TITTEL normert	000	0
-573	LP	LP	subst mask appell ent ub normert	700	1
-573	LP	LPen	subst mask appell ent be normert	700	2
-573	LP	LPer	subst mask appell fl ub normert	700	3
-573	LP	LPene	subst mask appell fl be normert	700	4
+573	LP	LP	subst mask appell ent ub normert	701	1
+573	LP	LP-en	subst mask appell ent be normert	701	2
+573	LP	LP-er	subst mask appell fl ub normert	701	3
+573	LP	LP-ene	subst mask appell fl be normert	701	4
 574	LP-plate	LP-plate	subst mask appell ent ub normert	702	1
 574	LP-plate	LP-platen	subst mask appell ent be normert	702	2
 574	LP-plate	LP-plater	subst mask appell fl ub normert	702	3
@@ -2961,10 +2962,10 @@
 574	LP-plate	LP-plata	subst fem appell ent be normert	902	2
 574	LP-plate	LP-plater	subst fem appell fl ub normert	902	3
 574	LP-plate	LP-platene	subst fem appell fl be normert	902	4
-575	LSD	LSD	subst mask appell ent ub normert	700	1
-575	LSD	LSDen	subst mask appell ent be normert	700	2
-575	LSD	LSDer	subst mask appell fl ub normert	700	3
-575	LSD	LSDene	subst mask appell fl be normert	700	4
+575	LSD	LSD	subst mask appell ent ub normert	701	1
+575	LSD	LSD-en	subst mask appell ent be normert	701	2
+575	LSD	LSD-er	subst mask appell fl ub normert	701	3
+575	LSD	LSD-ene	subst mask appell fl be normert	701	4
 576	LSD-rus	LSD-rus	subst mask appell ent ub normert	700	1
 576	LSD-rus	LSD-rusen	subst mask appell ent be normert	700	2
 576	LSD-rus	LSD-ruser	subst mask appell fl ub normert	700	3
@@ -3114,10 +3115,10 @@
 633	PC	PC-en	subst mask appell ent be normert	701	2
 633	PC	PC-er	subst mask appell fl ub normert	701	3
 633	PC	PC-ene	subst mask appell fl be normert	701	4
-634	PD	PD	subst mask appell ent ub normert	700	1
-634	PD	PDen	subst mask appell ent be normert	700	2
-634	PD	PDer	subst mask appell fl ub normert	700	3
-634	PD	PDene	subst mask appell fl be normert	700	4
+634	PD	PD	subst mask appell ent ub normert	701	1
+634	PD	PD-en	subst mask appell ent be normert	701	2
+634	PD	PD-er	subst mask appell fl ub normert	701	3
+634	PD	PD-ene	subst mask appell fl be normert	701	4
 635	PD-setting	PD-setting	subst mask appell ent ub normert	700	1
 635	PD-setting	PD-settingen	subst mask appell ent be normert	700	2
 635	PD-setting	PD-settinger	subst mask appell fl ub normert	700	3
@@ -3126,22 +3127,22 @@
 635	PD-setting	PD-settinga	subst fem appell ent be normert	900	2
 635	PD-setting	PD-settinger	subst fem appell fl ub normert	900	3
 635	PD-setting	PD-settingene	subst fem appell fl be normert	900	4
-636	PM	PM	subst nøyt appell ent ub normert	800	1
-636	PM	PMet	subst nøyt appell ent be normert	800	2
-636	PM	PM	subst nøyt appell fl ub normert	800	3
-636	PM	PMa	subst nøyt appell fl be normert	800	4
-636	PM	PM	subst nøyt appell ent ub normert	801	1
-636	PM	PMet	subst nøyt appell ent be normert	801	2
-636	PM	PMer	subst nøyt appell fl ub normert	801	3
-636	PM	PMa	subst nøyt appell fl be normert	801	4
-636	PM	PM	subst nøyt appell ent ub normert	810	1
-636	PM	PMet	subst nøyt appell ent be normert	810	2
-636	PM	PM	subst nøyt appell fl ub normert	810	3
-636	PM	PMene	subst nøyt appell fl be normert	810	4
-636	PM	PM	subst nøyt appell ent ub normert	811	1
-636	PM	PMet	subst nøyt appell ent be normert	811	2
-636	PM	PMer	subst nøyt appell fl ub normert	811	3
-636	PM	PMene	subst nøyt appell fl be normert	811	4
+636	PM	PM	subst nøyt appell ent ub normert	803	1
+636	PM	PM-et	subst nøyt appell ent be normert	803	2
+636	PM	PM	subst nøyt appell fl ub normert	803	3
+636	PM	PM-a	subst nøyt appell fl be normert	803	4
+636	PM	PM	subst nøyt appell ent ub normert	805	1
+636	PM	PM-et	subst nøyt appell ent be normert	805	2
+636	PM	PM-er	subst nøyt appell fl ub normert	805	3
+636	PM	PM-ene	subst nøyt appell fl be normert	805	4
+636	PM	PM	subst nøyt appell ent ub normert	806	1
+636	PM	PM-et	subst nøyt appell ent be normert	806	2
+636	PM	PM-er	subst nøyt appell fl ub normert	806	3
+636	PM	PM-a	subst nøyt appell fl be normert	806	4
+636	PM	PM	subst nøyt appell ent ub normert	813	1
+636	PM	PM-et	subst nøyt appell ent be normert	813	2
+636	PM	PM	subst nøyt appell fl ub normert	813	3
+636	PM	PM-ene	subst nøyt appell fl be normert	813	4
 637	PR	PR	subst mask appell ent ub normert	701	1
 637	PR	PR-en	subst mask appell ent be normert	701	2
 637	PR	PR-er	subst mask appell fl ub normert	701	3
@@ -3157,22 +3158,22 @@
 639	PR-mann	PR-mannen	subst mask appell ent be normert	764	2
 639	PR-mann	PR-menn	subst mask appell fl ub normert	764	3
 639	PR-mann	PR-mennene	subst mask appell fl be normert	764	4
-640	PS	PS	subst nøyt appell ent ub normert	800	1
-640	PS	PSet	subst nøyt appell ent be normert	800	2
-640	PS	PS	subst nøyt appell fl ub normert	800	3
-640	PS	PSa	subst nøyt appell fl be normert	800	4
-640	PS	PS	subst nøyt appell ent ub normert	801	1
-640	PS	PSet	subst nøyt appell ent be normert	801	2
-640	PS	PSer	subst nøyt appell fl ub normert	801	3
-640	PS	PSa	subst nøyt appell fl be normert	801	4
-640	PS	PS	subst nøyt appell ent ub normert	810	1
-640	PS	PSet	subst nøyt appell ent be normert	810	2
-640	PS	PS	subst nøyt appell fl ub normert	810	3
-640	PS	PSene	subst nøyt appell fl be normert	810	4
-640	PS	PS	subst nøyt appell ent ub normert	811	1
-640	PS	PSet	subst nøyt appell ent be normert	811	2
-640	PS	PSer	subst nøyt appell fl ub normert	811	3
-640	PS	PSene	subst nøyt appell fl be normert	811	4
+640	PS	PS	subst nøyt appell ent ub normert	803	1
+640	PS	PS-et	subst nøyt appell ent be normert	803	2
+640	PS	PS	subst nøyt appell fl ub normert	803	3
+640	PS	PS-a	subst nøyt appell fl be normert	803	4
+640	PS	PS	subst nøyt appell ent ub normert	805	1
+640	PS	PS-et	subst nøyt appell ent be normert	805	2
+640	PS	PS-er	subst nøyt appell fl ub normert	805	3
+640	PS	PS-ene	subst nøyt appell fl be normert	805	4
+640	PS	PS	subst nøyt appell ent ub normert	806	1
+640	PS	PS-et	subst nøyt appell ent be normert	806	2
+640	PS	PS-er	subst nøyt appell fl ub normert	806	3
+640	PS	PS-a	subst nøyt appell fl be normert	806	4
+640	PS	PS	subst nøyt appell ent ub normert	813	1
+640	PS	PS-et	subst nøyt appell ent be normert	813	2
+640	PS	PS	subst nøyt appell fl ub normert	813	3
+640	PS	PS-ene	subst nøyt appell fl be normert	813	4
 641	PVC	PVC	fork subst ent ub be normert	000	0
 642	PVRK	PVRK	fork subst mask appell ent fl ub be normert	000	0
 642	PVRK	pvrk	fork subst mask appell ent fl ub be normert	000	0
@@ -3640,22 +3641,22 @@
 760	W	W-en	subst mask appell ent be normert	701	2
 760	W	W-er	subst mask appell fl ub normert	701	3
 760	W	W-ene	subst mask appell fl be normert	701	4
-761	WC	WC	subst nøyt appell ent ub normert	800	1
-761	WC	WCet	subst nøyt appell ent be normert	800	2
-761	WC	WC	subst nøyt appell fl ub normert	800	3
-761	WC	WCa	subst nøyt appell fl be normert	800	4
-761	WC	WC	subst nøyt appell ent ub normert	801	1
-761	WC	WCet	subst nøyt appell ent be normert	801	2
-761	WC	WCer	subst nøyt appell fl ub normert	801	3
-761	WC	WCa	subst nøyt appell fl be normert	801	4
-761	WC	WC	subst nøyt appell ent ub normert	810	1
-761	WC	WCet	subst nøyt appell ent be normert	810	2
-761	WC	WC	subst nøyt appell fl ub normert	810	3
-761	WC	WCene	subst nøyt appell fl be normert	810	4
-761	WC	WC	subst nøyt appell ent ub normert	811	1
-761	WC	WCet	subst nøyt appell ent be normert	811	2
-761	WC	WCer	subst nøyt appell fl ub normert	811	3
-761	WC	WCene	subst nøyt appell fl be normert	811	4
+761	WC	WC	subst nøyt appell ent ub normert	803	1
+761	WC	WC-et	subst nøyt appell ent be normert	803	2
+761	WC	WC	subst nøyt appell fl ub normert	803	3
+761	WC	WC-a	subst nøyt appell fl be normert	803	4
+761	WC	WC	subst nøyt appell ent ub normert	805	1
+761	WC	WC-et	subst nøyt appell ent be normert	805	2
+761	WC	WC-er	subst nøyt appell fl ub normert	805	3
+761	WC	WC-ene	subst nøyt appell fl be normert	805	4
+761	WC	WC	subst nøyt appell ent ub normert	806	1
+761	WC	WC-et	subst nøyt appell ent be normert	806	2
+761	WC	WC-er	subst nøyt appell fl ub normert	806	3
+761	WC	WC-a	subst nøyt appell fl be normert	806	4
+761	WC	WC	subst nøyt appell ent ub normert	813	1
+761	WC	WC-et	subst nøyt appell ent be normert	813	2
+761	WC	WC	subst nøyt appell fl ub normert	813	3
+761	WC	WC-ene	subst nøyt appell fl be normert	813	4
 762	Wb	Wb	symb subst normert	000	0
 763	Wh	Wh	symb subst normert	000	0
 764	X	X'en	subst mask appell ent be unormert	000	0
@@ -3882,14 +3883,14 @@
 817	abbreviere	abbrevierte	adj <perf-part> fl <trans1> normert	020	9
 817	abbreviere	abbrevierende	adj <pres-part> <trans1> normert	020	10
 817	abbreviere	abbrevier	verb imp <trans1> normert	020	11
-818	abc	abc	subst mask appell ent ub normert	700	1
-818	abc	abcen	subst mask appell ent be normert	700	2
-818	abc	abcer	subst mask appell fl ub normert	700	3
-818	abc	abcene	subst mask appell fl be normert	700	4
-818	abc	abc	subst fem appell ent ub normert	900	1
-818	abc	abca	subst fem appell ent be normert	900	2
-818	abc	abcer	subst fem appell fl ub normert	900	3
-818	abc	abcene	subst fem appell fl be normert	900	4
+818	abc	abc	subst mask appell ent ub normert	701	1
+818	abc	abc-en	subst mask appell ent be normert	701	2
+818	abc	abc-er	subst mask appell fl ub normert	701	3
+818	abc	abc-ene	subst mask appell fl be normert	701	4
+818	abc	abc	subst fem appell ent ub normert	901	1
+818	abc	abc-a	subst fem appell ent be normert	901	2
+818	abc	abc-er	subst fem appell fl ub normert	901	3
+818	abc	abc-ene	subst fem appell fl be normert	901	4
 819	abc-bok	abc-bok	subst mask appell ent ub normert	769	1
 819	abc-bok	abc-boken	subst mask appell ent be normert	769	2
 819	abc-bok	abc-bøker	subst mask appell fl ub normert	769	3
@@ -52038,13 +52039,10 @@
 6750	beære	beær	verb imp normert	011	11
 6751	bfr	bfr	fork subst normert	000	0
 6751	bfr	bfr.	fork subst unormert	000	0
-6752	bh	bh-en	subst mask appell ent ub normert	000	0
-6752	bh	bh-ene	subst mask appell fl b normert	000	0
-6752	bh	bh-er	subst mask appell fl ub normert	000	0
-6752	bh	bh	subst mask appell ent ub normert	700	1
-6752	bh	bhen	subst mask appell ent be normert	700	2
-6752	bh	bher	subst mask appell fl ub normert	700	3
-6752	bh	bhene	subst mask appell fl be normert	700	4
+6752	bh	bh	subst mask appell ent ub normert	701	1
+6752	bh	bh-en	subst mask appell ent be normert	701	2
+6752	bh	bh-er	subst mask appell fl ub normert	701	3
+6752	bh	bh-ene	subst mask appell fl be normert	701	4
 6753	bhutaner	bhutaner	subst mask appell ent ub unormert	711	1
 6753	bhutaner	bhutaneren	subst mask appell ent be unormert	711	2
 6753	bhutaner	bhutanerer	subst mask appell fl ub unormert	711	3
@@ -85503,39 +85501,39 @@
 11409	demisjonssøknad	demisjonssøknaden	subst mask appell ent be normert	700	2
 11409	demisjonssøknad	demisjonssøknader	subst mask appell fl ub normert	700	3
 11409	demisjonssøknad	demisjonssøknadene	subst mask appell fl be normert	700	4
-11410	demme	demme	verb inf <part1/opp+for> <part1/opp> unormert	001	1
-11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> unormert	001	2
-11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> unormert	001	3
-11410	demme	demma	verb pret <part1/opp+for> <part1/opp> unormert	001	4
-11410	demme	demma	verb perf-part <part1/opp+for> <part1/opp> unormert	001	5
-11410	demme	demma	adj <perf-part> nøyt ub ent <part1/opp+for> <part1/opp> unormert	001	6
-11410	demme	demma	adj <perf-part> m/f ub ent <part1/opp+for> <part1/opp> unormert	001	7
-11410	demme	demma	adj <perf-part> be ent <part1/opp+for> <part1/opp> unormert	001	8
-11410	demme	demma	adj <perf-part> fl <part1/opp+for> <part1/opp> unormert	001	9
-11410	demme	demmende	adj <pres-part> <part1/opp+for> <part1/opp> unormert	001	10
-11410	demme	demm	verb imp <part1/opp+for> <part1/opp> unormert	001	11
-11410	demme	demme	verb inf <part1/opp+for> <part1/opp> normert	010	1
-11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> normert	010	2
-11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> normert	010	3
-11410	demme	demmet	verb pret <part1/opp+for> <part1/opp> normert	010	4
-11410	demme	demmet	verb perf-part <part1/opp+for> <part1/opp> normert	010	5
-11410	demme	demmet	adj <perf-part> nøyt ub ent <part1/opp+for> <part1/opp> normert	010	6
-11410	demme	demmet	adj <perf-part> m/f ub ent <part1/opp+for> <part1/opp> normert	010	7
-11410	demme	demmete	adj <perf-part> be ent <part1/opp+for> <part1/opp> normert	010	8
-11410	demme	demmete	adj <perf-part> fl <part1/opp+for> <part1/opp> normert	010	9
-11410	demme	demmende	adj <pres-part> <part1/opp+for> <part1/opp> normert	010	10
-11410	demme	demm	verb imp <part1/opp+for> <part1/opp> normert	010	11
-11410	demme	demme	verb inf <part1/opp+for> <part1/opp> normert	011	1
-11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> normert	011	2
-11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> normert	011	3
-11410	demme	demmet	verb pret <part1/opp+for> <part1/opp> normert	011	4
-11410	demme	demmet	verb perf-part <part1/opp+for> <part1/opp> normert	011	5
-11410	demme	demmet	adj <perf-part> nøyt ub ent <part1/opp+for> <part1/opp> normert	011	6
-11410	demme	demmet	adj <perf-part> m/f ub ent <part1/opp+for> <part1/opp> normert	011	7
-11410	demme	demmede	adj <perf-part> be ent <part1/opp+for> <part1/opp> normert	011	8
-11410	demme	demmede	adj <perf-part> fl <part1/opp+for> <part1/opp> normert	011	9
-11410	demme	demmende	adj <pres-part> <part1/opp+for> <part1/opp> normert	011	10
-11410	demme	demm	verb imp <part1/opp+for> <part1/opp> normert	011	11
+11410	demme	demme	verb inf <part1/opp+for> <part1/opp> unormert	002	1
+11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> unormert	002	2
+11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> unormert	002	3
+11410	demme	demma	verb pret <part1/opp+for> <part1/opp> unormert	002	4
+11410	demme	demma	verb perf-part <part1/opp+for> <part1/opp> unormert	002	5
+11410	demme	demma	adj <perf-part> nøyt ub ent <part1/opp+for> <part1/opp> unormert	002	6
+11410	demme	demma	adj <perf-part> m/f ub ent <part1/opp+for> <part1/opp> unormert	002	7
+11410	demme	demma	adj <perf-part> be ent <part1/opp+for> <part1/opp> unormert	002	8
+11410	demme	demma	adj <perf-part> fl <part1/opp+for> <part1/opp> unormert	002	9
+11410	demme	demmende	adj <pres-part> <part1/opp+for> <part1/opp> unormert	002	10
+11410	demme	dem	verb imp <part1/opp+for> <part1/opp> unormert	002	11
+11410	demme	demme	verb inf <part1/opp+for> <part1/opp> normert	012	1
+11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> normert	012	2
+11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> normert	012	3
+11410	demme	demmet	verb pret <part1/opp+for> <part1/opp> normert	012	4
+11410	demme	demmet	verb perf-part <part1/opp+for> <part1/opp> normert	012	5
+11410	demme	demmet	adj <perf-part> nøyt ub ent <part1/opp+for> <part1/opp> normert	012	6
+11410	demme	demmet	adj <perf-part> m/f ub ent <part1/opp+for> <part1/opp> normert	012	7
+11410	demme	demmete	adj <perf-part> be ent <part1/opp+for> <part1/opp> normert	012	8
+11410	demme	demmete	adj <perf-part> fl <part1/opp+for> <part1/opp> normert	012	9
+11410	demme	demmende	adj <pres-part> <part1/opp+for> <part1/opp> normert	012	10
+11410	demme	dem	verb imp <part1/opp+for> <part1/opp> normert	012	11
+11410	demme	demme	verb inf <part1/opp+for> <part1/opp> normert	015	1
+11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> normert	015	2
+11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> normert	015	3
+11410	demme	demmet	verb pret <part1/opp+for> <part1/opp> normert	015	4
+11410	demme	demmet	verb perf-part <part1/opp+for> <part1/opp> normert	015	5
+11410	demme	demmet	adj <perf-part> nøyt ub ent <part1/opp+for> <part1/opp> normert	015	6
+11410	demme	demmet	adj <perf-part> m/f ub ent <part1/opp+for> <part1/opp> normert	015	7
+11410	demme	demmede	adj <perf-part> be ent <part1/opp+for> <part1/opp> normert	015	8
+11410	demme	demmede	adj <perf-part> fl <part1/opp+for> <part1/opp> normert	015	9
+11410	demme	demmende	adj <pres-part> <part1/opp+for> <part1/opp> normert	015	10
+11410	demme	dem	verb imp <part1/opp+for> <part1/opp> normert	015	11
 11410	demme	demme	verb inf <part1/opp+for> <part1/opp> normert	022	1
 11410	demme	demmer	verb pres <part1/opp+for> <part1/opp> normert	022	2
 11410	demme	demmes	verb inf pres pass <part1/opp+for> <part1/opp> normert	022	3
@@ -111545,10 +111543,10 @@
 15028	eolsharpe	eolsharpa	subst fem appell ent be normert	902	2
 15028	eolsharpe	eolsharper	subst fem appell fl ub normert	902	3
 15028	eolsharpe	eolsharpene	subst fem appell fl be normert	902	4
-15029	ep	ep	subst mask appell ent ub normert	700	1
-15029	ep	epen	subst mask appell ent be normert	700	2
-15029	ep	eper	subst mask appell fl ub normert	700	3
-15029	ep	epene	subst mask appell fl be normert	700	4
+15029	ep	ep	subst mask appell ent ub normert	701	1
+15029	ep	ep-en	subst mask appell ent be normert	701	2
+15029	ep	ep-er	subst mask appell fl ub normert	701	3
+15029	ep	ep-ene	subst mask appell fl be normert	701	4
 15030	ep-plate	ep-plate	subst mask appell ent ub normert	702	1
 15030	ep-plate	ep-platen	subst mask appell ent be normert	702	2
 15030	ep-plate	ep-plater	subst mask appell fl ub normert	702	3
@@ -136676,39 +136674,39 @@
 18189	fløke	fløket	subst nøyt appell ent be normert	812	2
 18189	fløke	fløker	subst nøyt appell fl ub normert	812	3
 18189	fløke	fløkene	subst nøyt appell fl be normert	812	4
-18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> unormert	001	1
-18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> unormert	001	2
-18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> unormert	001	3
-18190	flømme	flømma	verb pret <intrans2> <part4/over> <part4/utover> unormert	001	4
-18190	flømme	flømma	verb perf-part <intrans2> <part4/over> <part4/utover> unormert	001	5
-18190	flømme	flømma	adj <perf-part> nøyt ub ent <intrans2> <part4/over> <part4/utover> unormert	001	6
-18190	flømme	flømma	adj <perf-part> m/f ub ent <intrans2> <part4/over> <part4/utover> unormert	001	7
-18190	flømme	flømma	adj <perf-part> be ent <intrans2> <part4/over> <part4/utover> unormert	001	8
-18190	flømme	flømma	adj <perf-part> fl <intrans2> <part4/over> <part4/utover> unormert	001	9
-18190	flømme	flømmende	adj <pres-part> <intrans2> <part4/over> <part4/utover> unormert	001	10
-18190	flømme	flømm	verb imp <intrans2> <part4/over> <part4/utover> unormert	001	11
-18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> normert	010	1
-18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> normert	010	2
-18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> normert	010	3
-18190	flømme	flømmet	verb pret <intrans2> <part4/over> <part4/utover> normert	010	4
-18190	flømme	flømmet	verb perf-part <intrans2> <part4/over> <part4/utover> normert	010	5
-18190	flømme	flømmet	adj <perf-part> nøyt ub ent <intrans2> <part4/over> <part4/utover> normert	010	6
-18190	flømme	flømmet	adj <perf-part> m/f ub ent <intrans2> <part4/over> <part4/utover> normert	010	7
-18190	flømme	flømmete	adj <perf-part> be ent <intrans2> <part4/over> <part4/utover> normert	010	8
-18190	flømme	flømmete	adj <perf-part> fl <intrans2> <part4/over> <part4/utover> normert	010	9
-18190	flømme	flømmende	adj <pres-part> <intrans2> <part4/over> <part4/utover> normert	010	10
-18190	flømme	flømm	verb imp <intrans2> <part4/over> <part4/utover> normert	010	11
-18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> normert	011	1
-18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> normert	011	2
-18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> normert	011	3
-18190	flømme	flømmet	verb pret <intrans2> <part4/over> <part4/utover> normert	011	4
-18190	flømme	flømmet	verb perf-part <intrans2> <part4/over> <part4/utover> normert	011	5
-18190	flømme	flømmet	adj <perf-part> nøyt ub ent <intrans2> <part4/over> <part4/utover> normert	011	6
-18190	flømme	flømmet	adj <perf-part> m/f ub ent <intrans2> <part4/over> <part4/utover> normert	011	7
-18190	flømme	flømmede	adj <perf-part> be ent <intrans2> <part4/over> <part4/utover> normert	011	8
-18190	flømme	flømmede	adj <perf-part> fl <intrans2> <part4/over> <part4/utover> normert	011	9
-18190	flømme	flømmende	adj <pres-part> <intrans2> <part4/over> <part4/utover> normert	011	10
-18190	flømme	flømm	verb imp <intrans2> <part4/over> <part4/utover> normert	011	11
+18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> unormert	002	1
+18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> unormert	002	2
+18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> unormert	002	3
+18190	flømme	flømma	verb pret <intrans2> <part4/over> <part4/utover> unormert	002	4
+18190	flømme	flømma	verb perf-part <intrans2> <part4/over> <part4/utover> unormert	002	5
+18190	flømme	flømma	adj <perf-part> nøyt ub ent <intrans2> <part4/over> <part4/utover> unormert	002	6
+18190	flømme	flømma	adj <perf-part> m/f ub ent <intrans2> <part4/over> <part4/utover> unormert	002	7
+18190	flømme	flømma	adj <perf-part> be ent <intrans2> <part4/over> <part4/utover> unormert	002	8
+18190	flømme	flømma	adj <perf-part> fl <intrans2> <part4/over> <part4/utover> unormert	002	9
+18190	flømme	flømmende	adj <pres-part> <intrans2> <part4/over> <part4/utover> unormert	002	10
+18190	flømme	fløm	verb imp <intrans2> <part4/over> <part4/utover> unormert	002	11
+18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> normert	012	1
+18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> normert	012	2
+18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> normert	012	3
+18190	flømme	flømmet	verb pret <intrans2> <part4/over> <part4/utover> normert	012	4
+18190	flømme	flømmet	verb perf-part <intrans2> <part4/over> <part4/utover> normert	012	5
+18190	flømme	flømmet	adj <perf-part> nøyt ub ent <intrans2> <part4/over> <part4/utover> normert	012	6
+18190	flømme	flømmet	adj <perf-part> m/f ub ent <intrans2> <part4/over> <part4/utover> normert	012	7
+18190	flømme	flømmete	adj <perf-part> be ent <intrans2> <part4/over> <part4/utover> normert	012	8
+18190	flømme	flømmete	adj <perf-part> fl <intrans2> <part4/over> <part4/utover> normert	012	9
+18190	flømme	flømmende	adj <pres-part> <intrans2> <part4/over> <part4/utover> normert	012	10
+18190	flømme	fløm	verb imp <intrans2> <part4/over> <part4/utover> normert	012	11
+18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> normert	015	1
+18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> normert	015	2
+18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> normert	015	3
+18190	flømme	flømmet	verb pret <intrans2> <part4/over> <part4/utover> normert	015	4
+18190	flømme	flømmet	verb perf-part <intrans2> <part4/over> <part4/utover> normert	015	5
+18190	flømme	flømmet	adj <perf-part> nøyt ub ent <intrans2> <part4/over> <part4/utover> normert	015	6
+18190	flømme	flømmet	adj <perf-part> m/f ub ent <intrans2> <part4/over> <part4/utover> normert	015	7
+18190	flømme	flømmede	adj <perf-part> be ent <intrans2> <part4/over> <part4/utover> normert	015	8
+18190	flømme	flømmede	adj <perf-part> fl <intrans2> <part4/over> <part4/utover> normert	015	9
+18190	flømme	flømmende	adj <pres-part> <intrans2> <part4/over> <part4/utover> normert	015	10
+18190	flømme	fløm	verb imp <intrans2> <part4/over> <part4/utover> normert	015	11
 18190	flømme	flømme	verb inf <intrans2> <part4/over> <part4/utover> normert	022	1
 18190	flømme	flømmer	verb pres <intrans2> <part4/over> <part4/utover> normert	022	2
 18190	flømme	flømmes	verb inf pres pass <intrans2> <part4/over> <part4/utover> normert	022	3
@@ -198573,10 +198571,13 @@
 25465	gørrlei	gørrleiere	adj komp normert	500	5
 25465	gørrlei	gørrleiest	adj sup ub normert	500	6
 25465	gørrlei	gørrleieste	adj sup be normert	500	7
-25466	gøy	gøy	adj pos m/f ub ent normert	513	1
-25466	gøy	gøy	adj pos fl normert	513	2
-25466	gøy	gøy	adj pos be ent normert	513	3
-25466	gøy	gøy	adj pos nøyt ub ent normert	513	4
+25466	gøy	gøy	adj pos m/f ub ent normert	504	1
+25466	gøy	gøye	adj pos fl normert	504	2
+25466	gøy	gøye	adj pos be ent normert	504	3
+25466	gøy	gøy	adj pos nøyt ub ent normert	504	4
+25466	gøy	gøyere	adj komp normert	504	5
+25466	gøy	gøyest	adj sup ub normert	504	6
+25466	gøy	gøyeste	adj sup be normert	504	7
 25467	gøy	gøy	subst mask appell ubøy normert	790	0
 25467	gøy	gøy	subst nøyt appell ubøy normert	890	0
 25468	gøyal	gøyal	adj pos m/f ub ent normert	500	1
@@ -321895,10 +321896,10 @@
 41670	lovverk	lovverket	subst nøyt appell ent be normert	811	2
 41670	lovverk	lovverker	subst nøyt appell fl ub normert	811	3
 41670	lovverk	lovverkene	subst nøyt appell fl be normert	811	4
-41671	lp	lp	subst mask appell ent ub normert	700	1
-41671	lp	lpen	subst mask appell ent be normert	700	2
-41671	lp	lper	subst mask appell fl ub normert	700	3
-41671	lp	lpene	subst mask appell fl be normert	700	4
+41671	lp	lp	subst mask appell ent ub normert	701	1
+41671	lp	lp-en	subst mask appell ent be normert	701	2
+41671	lp	lp-er	subst mask appell fl ub normert	701	3
+41671	lp	lp-ene	subst mask appell fl be normert	701	4
 41672	lp-plate	lp-plate	subst mask appell ent ub normert	702	1
 41672	lp-plate	lp-platen	subst mask appell ent be normert	702	2
 41672	lp-plate	lp-plater	subst mask appell fl ub normert	702	3
@@ -321907,10 +321908,10 @@
 41672	lp-plate	lp-plata	subst fem appell ent be normert	902	2
 41672	lp-plate	lp-plater	subst fem appell fl ub normert	902	3
 41672	lp-plate	lp-platene	subst fem appell fl be normert	902	4
-41673	lsd	lsd	subst mask appell ent ub normert	700	1
-41673	lsd	lsden	subst mask appell ent be normert	700	2
-41673	lsd	lsder	subst mask appell fl ub normert	700	3
-41673	lsd	lsdene	subst mask appell fl be normert	700	4
+41673	lsd	lsd	subst mask appell ent ub normert	701	1
+41673	lsd	lsd-en	subst mask appell ent be normert	701	2
+41673	lsd	lsd-er	subst mask appell fl ub normert	701	3
+41673	lsd	lsd-ene	subst mask appell fl be normert	701	4
 41674	lsd-rus	lsd-rus	subst mask appell ent ub normert	700	1
 41674	lsd-rus	lsd-rusen	subst mask appell ent be normert	700	2
 41674	lsd-rus	lsd-ruser	subst mask appell fl ub normert	700	3
@@ -363455,39 +363456,39 @@
 47358	nedbøyd	nedbøydere	adj komp normert	504	5
 47358	nedbøyd	nedbøydest	adj sup ub normert	504	6
 47358	nedbøyd	nedbøydeste	adj sup be normert	504	7
-47359	neddemme	neddemme	verb inf <trans1> unormert	001	1
-47359	neddemme	neddemmer	verb pres <trans1> unormert	001	2
-47359	neddemme	neddemmes	verb inf pres pass <trans1> unormert	001	3
-47359	neddemme	neddemma	verb pret <trans1> unormert	001	4
-47359	neddemme	neddemma	verb perf-part <trans1> unormert	001	5
-47359	neddemme	neddemma	adj <perf-part> nøyt ub ent <trans1> unormert	001	6
-47359	neddemme	neddemma	adj <perf-part> m/f ub ent <trans1> unormert	001	7
-47359	neddemme	neddemma	adj <perf-part> be ent <trans1> unormert	001	8
-47359	neddemme	neddemma	adj <perf-part> fl <trans1> unormert	001	9
-47359	neddemme	neddemmende	adj <pres-part> <trans1> unormert	001	10
-47359	neddemme	neddemm	verb imp <trans1> unormert	001	11
-47359	neddemme	neddemme	verb inf <trans1> normert	010	1
-47359	neddemme	neddemmer	verb pres <trans1> normert	010	2
-47359	neddemme	neddemmes	verb inf pres pass <trans1> normert	010	3
-47359	neddemme	neddemmet	verb pret <trans1> normert	010	4
-47359	neddemme	neddemmet	verb perf-part <trans1> normert	010	5
-47359	neddemme	neddemmet	adj <perf-part> nøyt ub ent <trans1> normert	010	6
-47359	neddemme	neddemmet	adj <perf-part> m/f ub ent <trans1> normert	010	7
-47359	neddemme	neddemmete	adj <perf-part> be ent <trans1> normert	010	8
-47359	neddemme	neddemmete	adj <perf-part> fl <trans1> normert	010	9
-47359	neddemme	neddemmende	adj <pres-part> <trans1> normert	010	10
-47359	neddemme	neddemm	verb imp <trans1> normert	010	11
-47359	neddemme	neddemme	verb inf <trans1> normert	011	1
-47359	neddemme	neddemmer	verb pres <trans1> normert	011	2
-47359	neddemme	neddemmes	verb inf pres pass <trans1> normert	011	3
-47359	neddemme	neddemmet	verb pret <trans1> normert	011	4
-47359	neddemme	neddemmet	verb perf-part <trans1> normert	011	5
-47359	neddemme	neddemmet	adj <perf-part> nøyt ub ent <trans1> normert	011	6
-47359	neddemme	neddemmet	adj <perf-part> m/f ub ent <trans1> normert	011	7
-47359	neddemme	neddemmede	adj <perf-part> be ent <trans1> normert	011	8
-47359	neddemme	neddemmede	adj <perf-part> fl <trans1> normert	011	9
-47359	neddemme	neddemmende	adj <pres-part> <trans1> normert	011	10
-47359	neddemme	neddemm	verb imp <trans1> normert	011	11
+47359	neddemme	neddemme	verb inf <trans1> unormert	002	1
+47359	neddemme	neddemmer	verb pres <trans1> unormert	002	2
+47359	neddemme	neddemmes	verb inf pres pass <trans1> unormert	002	3
+47359	neddemme	neddemma	verb pret <trans1> unormert	002	4
+47359	neddemme	neddemma	verb perf-part <trans1> unormert	002	5
+47359	neddemme	neddemma	adj <perf-part> nøyt ub ent <trans1> unormert	002	6
+47359	neddemme	neddemma	adj <perf-part> m/f ub ent <trans1> unormert	002	7
+47359	neddemme	neddemma	adj <perf-part> be ent <trans1> unormert	002	8
+47359	neddemme	neddemma	adj <perf-part> fl <trans1> unormert	002	9
+47359	neddemme	neddemmende	adj <pres-part> <trans1> unormert	002	10
+47359	neddemme	neddem	verb imp <trans1> unormert	002	11
+47359	neddemme	neddemme	verb inf <trans1> normert	012	1
+47359	neddemme	neddemmer	verb pres <trans1> normert	012	2
+47359	neddemme	neddemmes	verb inf pres pass <trans1> normert	012	3
+47359	neddemme	neddemmet	verb pret <trans1> normert	012	4
+47359	neddemme	neddemmet	verb perf-part <trans1> normert	012	5
+47359	neddemme	neddemmet	adj <perf-part> nøyt ub ent <trans1> normert	012	6
+47359	neddemme	neddemmet	adj <perf-part> m/f ub ent <trans1> normert	012	7
+47359	neddemme	neddemmete	adj <perf-part> be ent <trans1> normert	012	8
+47359	neddemme	neddemmete	adj <perf-part> fl <trans1> normert	012	9
+47359	neddemme	neddemmende	adj <pres-part> <trans1> normert	012	10
+47359	neddemme	neddem	verb imp <trans1> normert	012	11
+47359	neddemme	neddemme	verb inf <trans1> normert	015	1
+47359	neddemme	neddemmer	verb pres <trans1> normert	015	2
+47359	neddemme	neddemmes	verb inf pres pass <trans1> normert	015	3
+47359	neddemme	neddemmet	verb pret <trans1> normert	015	4
+47359	neddemme	neddemmet	verb perf-part <trans1> normert	015	5
+47359	neddemme	neddemmet	adj <perf-part> nøyt ub ent <trans1> normert	015	6
+47359	neddemme	neddemmet	adj <perf-part> m/f ub ent <trans1> normert	015	7
+47359	neddemme	neddemmede	adj <perf-part> be ent <trans1> normert	015	8
+47359	neddemme	neddemmede	adj <perf-part> fl <trans1> normert	015	9
+47359	neddemme	neddemmende	adj <pres-part> <trans1> normert	015	10
+47359	neddemme	neddem	verb imp <trans1> normert	015	11
 47359	neddemme	neddemme	verb inf <trans1> normert	022	1
 47359	neddemme	neddemmer	verb pres <trans1> normert	022	2
 47359	neddemme	neddemmes	verb inf pres pass <trans1> normert	022	3
@@ -391918,20 +391919,20 @@
 50922	pampas	pampasen	subst mask appell ent be normert	700	2
 50922	pampas	pampaser	subst mask appell fl ub normert	700	3
 50922	pampas	pampasene	subst mask appell fl be normert	700	4
-50923	pampet	pampet	adj pos m/f ub ent normert	502	1
-50923	pampet	pampete	adj pos fl normert	502	2
-50923	pampet	pampete	adj pos be ent normert	502	3
-50923	pampet	pampettt	adj pos nøyt ub ent normert	502	4
-50923	pampet	pampetere	adj komp normert	502	5
-50923	pampet	pampetest	adj sup ub normert	502	6
-50923	pampet	pampeteste	adj sup be normert	502	7
-50923	pampet	pampet	adj pos m/f ub ent normert	506	1
-50923	pampet	pampet	adj pos fl normert	506	2
-50923	pampet	pampet	adj pos be ent normert	506	3
-50923	pampet	pampettt	adj pos nøyt ub ent normert	506	4
-50923	pampet	pampetere	adj komp normert	506	5
-50923	pampet	pampetest	adj sup ub normert	506	6
-50923	pampet	pampeteste	adj sup be normert	506	7
+50923	pampet	pampet	adj pos m/f ub ent normert	504	1
+50923	pampet	pampete	adj pos fl normert	504	2
+50923	pampet	pampete	adj pos be ent normert	504	3
+50923	pampet	pampet	adj pos nøyt ub ent normert	504	4
+50923	pampet	pampetere	adj komp normert	504	5
+50923	pampet	pampetest	adj sup ub normert	504	6
+50923	pampet	pampeteste	adj sup be normert	504	7
+50923	pampet	pampet	adj pos m/f ub ent normert	534	1
+50923	pampet	pampede	adj pos fl normert	534	2
+50923	pampet	pampede	adj pos be ent normert	534	3
+50923	pampet	pampet	adj pos nøyt ub ent normert	534	4
+50923	pampet	pampetere	adj komp normert	534	5
+50923	pampet	pampetest	adj sup ub normert	534	6
+50923	pampet	pampeteste	adj sup be normert	534	7
 50924	pampete	pampete	adj pos m/f ub ent normert	513	1
 50924	pampete	pampete	adj pos fl normert	513	2
 50924	pampete	pampete	adj pos be ent normert	513	3
@@ -395836,10 +395837,10 @@
 51448	pc	pc-en	subst mask appell ent be normert	701	2
 51448	pc	pc-er	subst mask appell fl ub normert	701	3
 51448	pc	pc-ene	subst mask appell fl be normert	701	4
-51449	pd	pd	subst mask appell ent ub normert	700	1
-51449	pd	pden	subst mask appell ent be normert	700	2
-51449	pd	pder	subst mask appell fl ub normert	700	3
-51449	pd	pdene	subst mask appell fl be normert	700	4
+51449	pd	pd	subst mask appell ent ub normert	701	1
+51449	pd	pd-en	subst mask appell ent be normert	701	2
+51449	pd	pd-er	subst mask appell fl ub normert	701	3
+51449	pd	pd-ene	subst mask appell fl be normert	701	4
 51450	pd-setting	pd-setting	subst mask appell ent ub normert	700	1
 51450	pd-setting	pd-settingen	subst mask appell ent be normert	700	2
 51450	pd-setting	pd-settinger	subst mask appell fl ub normert	700	3
@@ -403873,22 +403874,22 @@
 52340	pløye	pløya	subst fem appell ent be normert	902	2
 52340	pløye	pløyer	subst fem appell fl ub normert	902	3
 52340	pløye	pløyene	subst fem appell fl be normert	902	4
-52341	pm	pm	subst nøyt appell ent ub normert	800	1
-52341	pm	pmet	subst nøyt appell ent be normert	800	2
-52341	pm	pm	subst nøyt appell fl ub normert	800	3
-52341	pm	pma	subst nøyt appell fl be normert	800	4
-52341	pm	pm	subst nøyt appell ent ub normert	801	1
-52341	pm	pmet	subst nøyt appell ent be normert	801	2
-52341	pm	pmer	subst nøyt appell fl ub normert	801	3
-52341	pm	pma	subst nøyt appell fl be normert	801	4
-52341	pm	pm	subst nøyt appell ent ub normert	810	1
-52341	pm	pmet	subst nøyt appell ent be normert	810	2
-52341	pm	pm	subst nøyt appell fl ub normert	810	3
-52341	pm	pmene	subst nøyt appell fl be normert	810	4
-52341	pm	pm	subst nøyt appell ent ub normert	811	1
-52341	pm	pmet	subst nøyt appell ent be normert	811	2
-52341	pm	pmer	subst nøyt appell fl ub normert	811	3
-52341	pm	pmene	subst nøyt appell fl be normert	811	4
+52341	pm	pm	subst nøyt appell ent ub normert	803	1
+52341	pm	pm-et	subst nøyt appell ent be normert	803	2
+52341	pm	pm	subst nøyt appell fl ub normert	803	3
+52341	pm	pm-a	subst nøyt appell fl be normert	803	4
+52341	pm	pm	subst nøyt appell ent ub normert	805	1
+52341	pm	pm-et	subst nøyt appell ent be normert	805	2
+52341	pm	pm-er	subst nøyt appell fl ub normert	805	3
+52341	pm	pm-ene	subst nøyt appell fl be normert	805	4
+52341	pm	pm	subst nøyt appell ent ub normert	806	1
+52341	pm	pm-et	subst nøyt appell ent be normert	806	2
+52341	pm	pm-er	subst nøyt appell fl ub normert	806	3
+52341	pm	pm-a	subst nøyt appell fl be normert	806	4
+52341	pm	pm	subst nøyt appell ent ub normert	813	1
+52341	pm	pm-et	subst nøyt appell ent be normert	813	2
+52341	pm	pm	subst nøyt appell fl ub normert	813	3
+52341	pm	pm-ene	subst nøyt appell fl be normert	813	4
 52342	pneumatikk	pneumatikk	subst mask appell ent ub normert	700	1
 52342	pneumatikk	pneumatikken	subst mask appell ent be normert	700	2
 52342	pneumatikk	pneumatikker	subst mask appell fl ub normert	700	3
@@ -415415,22 +415416,22 @@
 53786	prøyssisk	prøyssiskere	adj komp normert	504	5
 53786	prøyssisk	prøyssiskest	adj sup ub normert	504	6
 53786	prøyssisk	prøyssiskeste	adj sup be normert	504	7
-53787	ps	ps	subst nøyt appell ent ub normert	800	1
-53787	ps	pset	subst nøyt appell ent be normert	800	2
-53787	ps	ps	subst nøyt appell fl ub normert	800	3
-53787	ps	psa	subst nøyt appell fl be normert	800	4
-53787	ps	ps	subst nøyt appell ent ub normert	801	1
-53787	ps	pset	subst nøyt appell ent be normert	801	2
-53787	ps	pser	subst nøyt appell fl ub normert	801	3
-53787	ps	psa	subst nøyt appell fl be normert	801	4
-53787	ps	ps	subst nøyt appell ent ub normert	810	1
-53787	ps	pset	subst nøyt appell ent be normert	810	2
-53787	ps	ps	subst nøyt appell fl ub normert	810	3
-53787	ps	psene	subst nøyt appell fl be normert	810	4
-53787	ps	ps	subst nøyt appell ent ub normert	811	1
-53787	ps	pset	subst nøyt appell ent be normert	811	2
-53787	ps	pser	subst nøyt appell fl ub normert	811	3
-53787	ps	psene	subst nøyt appell fl be normert	811	4
+53787	ps	ps	subst nøyt appell ent ub normert	803	1
+53787	ps	ps-et	subst nøyt appell ent be normert	803	2
+53787	ps	ps	subst nøyt appell fl ub normert	803	3
+53787	ps	ps-a	subst nøyt appell fl be normert	803	4
+53787	ps	ps	subst nøyt appell ent ub normert	805	1
+53787	ps	ps-et	subst nøyt appell ent be normert	805	2
+53787	ps	ps-er	subst nøyt appell fl ub normert	805	3
+53787	ps	ps-ene	subst nøyt appell fl be normert	805	4
+53787	ps	ps	subst nøyt appell ent ub normert	806	1
+53787	ps	ps-et	subst nøyt appell ent be normert	806	2
+53787	ps	ps-er	subst nøyt appell fl ub normert	806	3
+53787	ps	ps-a	subst nøyt appell fl be normert	806	4
+53787	ps	ps	subst nøyt appell ent ub normert	813	1
+53787	ps	ps-et	subst nøyt appell ent be normert	813	2
+53787	ps	ps	subst nøyt appell fl ub normert	813	3
+53787	ps	ps-ene	subst nøyt appell fl be normert	813	4
 53789	pseudonym	pseudonym	adj pos m/f ub ent normert	500	1
 53789	pseudonym	pseudonyme	adj pos fl normert	500	2
 53789	pseudonym	pseudonyme	adj pos be ent normert	500	3
@@ -427273,6 +427274,10 @@
 55104	reknemester	reknemesteren	subst mask appell ent be unormert	711	2
 55104	reknemester	reknemesterer	subst mask appell fl ub unormert	711	3
 55104	reknemester	reknemesterne	subst mask appell fl be unormert	711	4
+55104	reknemester	reknemester	subst mask appell ent ub normert	724	1
+55104	reknemester	reknemesteren	subst mask appell ent be normert	724	2
+55104	reknemester	reknemestre	subst mask appell fl ub normert	724	3
+55104	reknemester	reknemestrene	subst mask appell fl be normert	724	4
 55105	reknemester	reknemester	subst mask appell ent ub unormert	711	1
 55105	reknemester	reknemesteren	subst mask appell ent be unormert	711	2
 55105	reknemester	reknemesterer	subst mask appell fl ub unormert	711	3
@@ -431671,20 +431676,20 @@
 55710	ribbestrikking	ribbestrikkinga	subst fem appell ent be normert	900	2
 55710	ribbestrikking	ribbestrikkinger	subst fem appell fl ub normert	900	3
 55710	ribbestrikking	ribbestrikkingene	subst fem appell fl be normert	900	4
-55711	ribbet	ribbet	adj pos m/f ub ent normert	502	1
-55711	ribbet	ribbete	adj pos fl normert	502	2
-55711	ribbet	ribbete	adj pos be ent normert	502	3
-55711	ribbet	ribbettt	adj pos nøyt ub ent normert	502	4
-55711	ribbet	ribbetere	adj komp normert	502	5
-55711	ribbet	ribbetest	adj sup ub normert	502	6
-55711	ribbet	ribbeteste	adj sup be normert	502	7
-55711	ribbet	ribbet	adj pos m/f ub ent normert	506	1
-55711	ribbet	ribbet	adj pos fl normert	506	2
-55711	ribbet	ribbet	adj pos be ent normert	506	3
-55711	ribbet	ribbettt	adj pos nøyt ub ent normert	506	4
-55711	ribbet	ribbetere	adj komp normert	506	5
-55711	ribbet	ribbetest	adj sup ub normert	506	6
-55711	ribbet	ribbeteste	adj sup be normert	506	7
+55711	ribbet	ribbet	adj pos m/f ub ent normert	504	1
+55711	ribbet	ribbete	adj pos fl normert	504	2
+55711	ribbet	ribbete	adj pos be ent normert	504	3
+55711	ribbet	ribbet	adj pos nøyt ub ent normert	504	4
+55711	ribbet	ribbetere	adj komp normert	504	5
+55711	ribbet	ribbetest	adj sup ub normert	504	6
+55711	ribbet	ribbeteste	adj sup be normert	504	7
+55711	ribbet	ribbet	adj pos m/f ub ent normert	534	1
+55711	ribbet	ribbede	adj pos fl normert	534	2
+55711	ribbet	ribbede	adj pos be ent normert	534	3
+55711	ribbet	ribbet	adj pos nøyt ub ent normert	534	4
+55711	ribbet	ribbetere	adj komp normert	534	5
+55711	ribbet	ribbetest	adj sup ub normert	534	6
+55711	ribbet	ribbeteste	adj sup be normert	534	7
 55712	ribbete	ribbete	adj pos m/f ub ent normert	513	1
 55712	ribbete	ribbete	adj pos fl normert	513	2
 55712	ribbete	ribbete	adj pos be ent normert	513	3
@@ -512399,39 +512404,39 @@
 65517	stemme	stemte	adj <perf-part> fl <trans1> <part5/i> <part5/opp> <trans11/for> <trans11/med> <trans11/mot> <trans11/på> <part1/ned> <part1/opp> <intrans2> normert	022	9
 65517	stemme	stemmende	adj <pres-part> <trans1> <part5/i> <part5/opp> <trans11/for> <trans11/med> <trans11/mot> <trans11/på> <part1/ned> <part1/opp> <intrans2> normert	022	10
 65517	stemme	stem	verb imp <trans1> <part5/i> <part5/opp> <trans11/for> <trans11/med> <trans11/mot> <trans11/på> <part1/ned> <part1/opp> <intrans2> normert	022	11
-65518	stemme	stemme	verb inf <trans1> <part1/ut> unormert	001	1
-65518	stemme	stemmer	verb pres <trans1> <part1/ut> unormert	001	2
-65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> unormert	001	3
-65518	stemme	stemma	verb pret <trans1> <part1/ut> unormert	001	4
-65518	stemme	stemma	verb perf-part <trans1> <part1/ut> unormert	001	5
-65518	stemme	stemma	adj <perf-part> nøyt ub ent <trans1> <part1/ut> unormert	001	6
-65518	stemme	stemma	adj <perf-part> m/f ub ent <trans1> <part1/ut> unormert	001	7
-65518	stemme	stemma	adj <perf-part> be ent <trans1> <part1/ut> unormert	001	8
-65518	stemme	stemma	adj <perf-part> fl <trans1> <part1/ut> unormert	001	9
-65518	stemme	stemmende	adj <pres-part> <trans1> <part1/ut> unormert	001	10
-65518	stemme	stemm	verb imp <trans1> <part1/ut> unormert	001	11
-65518	stemme	stemme	verb inf <trans1> <part1/ut> normert	010	1
-65518	stemme	stemmer	verb pres <trans1> <part1/ut> normert	010	2
-65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> normert	010	3
-65518	stemme	stemmet	verb pret <trans1> <part1/ut> normert	010	4
-65518	stemme	stemmet	verb perf-part <trans1> <part1/ut> normert	010	5
-65518	stemme	stemmet	adj <perf-part> nøyt ub ent <trans1> <part1/ut> normert	010	6
-65518	stemme	stemmet	adj <perf-part> m/f ub ent <trans1> <part1/ut> normert	010	7
-65518	stemme	stemmete	adj <perf-part> be ent <trans1> <part1/ut> normert	010	8
-65518	stemme	stemmete	adj <perf-part> fl <trans1> <part1/ut> normert	010	9
-65518	stemme	stemmende	adj <pres-part> <trans1> <part1/ut> normert	010	10
-65518	stemme	stemm	verb imp <trans1> <part1/ut> normert	010	11
-65518	stemme	stemme	verb inf <trans1> <part1/ut> normert	011	1
-65518	stemme	stemmer	verb pres <trans1> <part1/ut> normert	011	2
-65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> normert	011	3
-65518	stemme	stemmet	verb pret <trans1> <part1/ut> normert	011	4
-65518	stemme	stemmet	verb perf-part <trans1> <part1/ut> normert	011	5
-65518	stemme	stemmet	adj <perf-part> nøyt ub ent <trans1> <part1/ut> normert	011	6
-65518	stemme	stemmet	adj <perf-part> m/f ub ent <trans1> <part1/ut> normert	011	7
-65518	stemme	stemmede	adj <perf-part> be ent <trans1> <part1/ut> normert	011	8
-65518	stemme	stemmede	adj <perf-part> fl <trans1> <part1/ut> normert	011	9
-65518	stemme	stemmende	adj <pres-part> <trans1> <part1/ut> normert	011	10
-65518	stemme	stemm	verb imp <trans1> <part1/ut> normert	011	11
+65518	stemme	stemme	verb inf <trans1> <part1/ut> unormert	002	1
+65518	stemme	stemmer	verb pres <trans1> <part1/ut> unormert	002	2
+65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> unormert	002	3
+65518	stemme	stemma	verb pret <trans1> <part1/ut> unormert	002	4
+65518	stemme	stemma	verb perf-part <trans1> <part1/ut> unormert	002	5
+65518	stemme	stemma	adj <perf-part> nøyt ub ent <trans1> <part1/ut> unormert	002	6
+65518	stemme	stemma	adj <perf-part> m/f ub ent <trans1> <part1/ut> unormert	002	7
+65518	stemme	stemma	adj <perf-part> be ent <trans1> <part1/ut> unormert	002	8
+65518	stemme	stemma	adj <perf-part> fl <trans1> <part1/ut> unormert	002	9
+65518	stemme	stemmende	adj <pres-part> <trans1> <part1/ut> unormert	002	10
+65518	stemme	stem	verb imp <trans1> <part1/ut> unormert	002	11
+65518	stemme	stemme	verb inf <trans1> <part1/ut> normert	012	1
+65518	stemme	stemmer	verb pres <trans1> <part1/ut> normert	012	2
+65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> normert	012	3
+65518	stemme	stemmet	verb pret <trans1> <part1/ut> normert	012	4
+65518	stemme	stemmet	verb perf-part <trans1> <part1/ut> normert	012	5
+65518	stemme	stemmet	adj <perf-part> nøyt ub ent <trans1> <part1/ut> normert	012	6
+65518	stemme	stemmet	adj <perf-part> m/f ub ent <trans1> <part1/ut> normert	012	7
+65518	stemme	stemmete	adj <perf-part> be ent <trans1> <part1/ut> normert	012	8
+65518	stemme	stemmete	adj <perf-part> fl <trans1> <part1/ut> normert	012	9
+65518	stemme	stemmende	adj <pres-part> <trans1> <part1/ut> normert	012	10
+65518	stemme	stem	verb imp <trans1> <part1/ut> normert	012	11
+65518	stemme	stemme	verb inf <trans1> <part1/ut> normert	015	1
+65518	stemme	stemmer	verb pres <trans1> <part1/ut> normert	015	2
+65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> normert	015	3
+65518	stemme	stemmet	verb pret <trans1> <part1/ut> normert	015	4
+65518	stemme	stemmet	verb perf-part <trans1> <part1/ut> normert	015	5
+65518	stemme	stemmet	adj <perf-part> nøyt ub ent <trans1> <part1/ut> normert	015	6
+65518	stemme	stemmet	adj <perf-part> m/f ub ent <trans1> <part1/ut> normert	015	7
+65518	stemme	stemmede	adj <perf-part> be ent <trans1> <part1/ut> normert	015	8
+65518	stemme	stemmede	adj <perf-part> fl <trans1> <part1/ut> normert	015	9
+65518	stemme	stemmende	adj <pres-part> <trans1> <part1/ut> normert	015	10
+65518	stemme	stem	verb imp <trans1> <part1/ut> normert	015	11
 65518	stemme	stemme	verb inf <trans1> <part1/ut> normert	022	1
 65518	stemme	stemmer	verb pres <trans1> <part1/ut> normert	022	2
 65518	stemme	stemmes	verb inf pres pass <trans1> <part1/ut> normert	022	3
@@ -627678,22 +627683,22 @@
 80129	watutsi	watutsien	subst mask appell ent be normert	700	2
 80129	watutsi	watutsier	subst mask appell fl ub normert	700	3
 80129	watutsi	watutsiene	subst mask appell fl be normert	700	4
-80130	wc	wc	subst nøyt appell ent ub normert	800	1
-80130	wc	wcet	subst nøyt appell ent be normert	800	2
-80130	wc	wc	subst nøyt appell fl ub normert	800	3
-80130	wc	wca	subst nøyt appell fl be normert	800	4
-80130	wc	wc	subst nøyt appell ent ub normert	801	1
-80130	wc	wcet	subst nøyt appell ent be normert	801	2
-80130	wc	wcer	subst nøyt appell fl ub normert	801	3
-80130	wc	wca	subst nøyt appell fl be normert	801	4
-80130	wc	wc	subst nøyt appell ent ub normert	810	1
-80130	wc	wcet	subst nøyt appell ent be normert	810	2
-80130	wc	wc	subst nøyt appell fl ub normert	810	3
-80130	wc	wcene	subst nøyt appell fl be normert	810	4
-80130	wc	wc	subst nøyt appell ent ub normert	811	1
-80130	wc	wcet	subst nøyt appell ent be normert	811	2
-80130	wc	wcer	subst nøyt appell fl ub normert	811	3
-80130	wc	wcene	subst nøyt appell fl be normert	811	4
+80130	wc	wc	subst nøyt appell ent ub normert	803	1
+80130	wc	wc-et	subst nøyt appell ent be normert	803	2
+80130	wc	wc	subst nøyt appell fl ub normert	803	3
+80130	wc	wc-a	subst nøyt appell fl be normert	803	4
+80130	wc	wc	subst nøyt appell ent ub normert	805	1
+80130	wc	wc-et	subst nøyt appell ent be normert	805	2
+80130	wc	wc-er	subst nøyt appell fl ub normert	805	3
+80130	wc	wc-ene	subst nøyt appell fl be normert	805	4
+80130	wc	wc	subst nøyt appell ent ub normert	806	1
+80130	wc	wc-et	subst nøyt appell ent be normert	806	2
+80130	wc	wc-er	subst nøyt appell fl ub normert	806	3
+80130	wc	wc-a	subst nøyt appell fl be normert	806	4
+80130	wc	wc	subst nøyt appell ent ub normert	813	1
+80130	wc	wc-et	subst nøyt appell ent be normert	813	2
+80130	wc	wc	subst nøyt appell fl ub normert	813	3
+80130	wc	wc-ene	subst nøyt appell fl be normert	813	4
 80131	weasel	weasel	subst mask appell ent ub normert	700	1
 80131	weasel	weaselen	subst mask appell ent be normert	700	2
 80131	weasel	weaseler	subst mask appell fl ub normert	700	3
@@ -654864,22 +654869,22 @@
 84224	varmestove	varmestova	subst fem appell ent be normert	902	2
 84224	varmestove	varmestover	subst fem appell fl ub normert	902	3
 84224	varmestove	varmestovene	subst fem appell fl be normert	902	4
-84225	WC	WC	subst nøyt appell ent ub normert	800	1
-84225	WC	WCet	subst nøyt appell ent be normert	800	2
-84225	WC	WC	subst nøyt appell fl ub normert	800	3
-84225	WC	WCa	subst nøyt appell fl be normert	800	4
-84225	WC	WC	subst nøyt appell ent ub normert	801	1
-84225	WC	WCet	subst nøyt appell ent be normert	801	2
-84225	WC	WCer	subst nøyt appell fl ub normert	801	3
-84225	WC	WCa	subst nøyt appell fl be normert	801	4
-84225	WC	WC	subst nøyt appell ent ub normert	810	1
-84225	WC	WCet	subst nøyt appell ent be normert	810	2
-84225	WC	WC	subst nøyt appell fl ub normert	810	3
-84225	WC	WCene	subst nøyt appell fl be normert	810	4
-84225	WC	WC	subst nøyt appell ent ub normert	811	1
-84225	WC	WCet	subst nøyt appell ent be normert	811	2
-84225	WC	WCer	subst nøyt appell fl ub normert	811	3
-84225	WC	WCene	subst nøyt appell fl be normert	811	4
+84225	WC	WC	subst nøyt appell ent ub normert	803	1
+84225	WC	WC-et	subst nøyt appell ent be normert	803	2
+84225	WC	WC	subst nøyt appell fl ub normert	803	3
+84225	WC	WC-a	subst nøyt appell fl be normert	803	4
+84225	WC	WC	subst nøyt appell ent ub normert	805	1
+84225	WC	WC-et	subst nøyt appell ent be normert	805	2
+84225	WC	WC-er	subst nøyt appell fl ub normert	805	3
+84225	WC	WC-ene	subst nøyt appell fl be normert	805	4
+84225	WC	WC	subst nøyt appell ent ub normert	806	1
+84225	WC	WC-et	subst nøyt appell ent be normert	806	2
+84225	WC	WC-er	subst nøyt appell fl ub normert	806	3
+84225	WC	WC-a	subst nøyt appell fl be normert	806	4
+84225	WC	WC	subst nøyt appell ent ub normert	813	1
+84225	WC	WC-et	subst nøyt appell ent be normert	813	2
+84225	WC	WC	subst nøyt appell fl ub normert	813	3
+84225	WC	WC-ene	subst nøyt appell fl be normert	813	4
 84226	whiplash	whiplash	subst mask appell ent ub normert	700	1
 84226	whiplash	whiplashen	subst mask appell ent be normert	700	2
 84226	whiplash	whiplasher	subst mask appell fl ub normert	700	3
@@ -656332,14 +656337,14 @@
 85145	Aasland	Aasland	subst prop normert	996	0
 85146	Aass	Aass	subst prop normert	996	0
 85147	Abadan	Abadan	subst prop normert	996	0
-85148	ABC	ABC	subst mask appell ent ub normert	700	1
-85148	ABC	ABCen	subst mask appell ent be normert	700	2
-85148	ABC	ABCer	subst mask appell fl ub normert	700	3
-85148	ABC	ABCene	subst mask appell fl be normert	700	4
-85148	ABC	ABC	subst fem appell ent ub normert	900	1
-85148	ABC	ABCa	subst fem appell ent be normert	900	2
-85148	ABC	ABCer	subst fem appell fl ub normert	900	3
-85148	ABC	ABCene	subst fem appell fl be normert	900	4
+85148	ABC	ABC	subst mask appell ent ub normert	701	1
+85148	ABC	ABC-en	subst mask appell ent be normert	701	2
+85148	ABC	ABC-er	subst mask appell fl ub normert	701	3
+85148	ABC	ABC-ene	subst mask appell fl be normert	701	4
+85148	ABC	ABC	subst fem appell ent ub normert	901	1
+85148	ABC	ABC-a	subst fem appell ent be normert	901	2
+85148	ABC	ABC-er	subst fem appell fl ub normert	901	3
+85148	ABC	ABC-ene	subst fem appell fl be normert	901	4
 85149	ABC-ansatt	ABC-ansatt	adj pos m/f ub ent normert	504	1
 85149	ABC-ansatt	ABC-ansatte	adj pos fl normert	504	2
 85149	ABC-ansatt	ABC-ansatte	adj pos be ent normert	504	3
@@ -962779,39 +962784,39 @@
 128743	overflødighet	overflødigheta	subst fem appell ent be normert	900	2
 128743	overflødighet	overflødigheter	subst fem appell fl ub normert	900	3
 128743	overflødighet	overflødighetene	subst fem appell fl be normert	900	4
-128744	overflømme	overflømme	verb inf unormert	001	1
-128744	overflømme	overflømmer	verb pres unormert	001	2
-128744	overflømme	overflømmes	verb inf pres pass unormert	001	3
-128744	overflømme	overflømma	verb pret unormert	001	4
-128744	overflømme	overflømma	verb perf-part unormert	001	5
-128744	overflømme	overflømma	adj <perf-part> nøyt ub ent unormert	001	6
-128744	overflømme	overflømma	adj <perf-part> m/f ub ent unormert	001	7
-128744	overflømme	overflømma	adj <perf-part> be ent unormert	001	8
-128744	overflømme	overflømma	adj <perf-part> fl unormert	001	9
-128744	overflømme	overflømmende	adj <pres-part> unormert	001	10
-128744	overflømme	overflømm	verb imp unormert	001	11
-128744	overflømme	overflømme	verb inf normert	010	1
-128744	overflømme	overflømmer	verb pres normert	010	2
-128744	overflømme	overflømmes	verb inf pres pass normert	010	3
-128744	overflømme	overflømmet	verb pret normert	010	4
-128744	overflømme	overflømmet	verb perf-part normert	010	5
-128744	overflømme	overflømmet	adj <perf-part> nøyt ub ent normert	010	6
-128744	overflømme	overflømmet	adj <perf-part> m/f ub ent normert	010	7
-128744	overflømme	overflømmete	adj <perf-part> be ent normert	010	8
-128744	overflømme	overflømmete	adj <perf-part> fl normert	010	9
-128744	overflømme	overflømmende	adj <pres-part> normert	010	10
-128744	overflømme	overflømm	verb imp normert	010	11
-128744	overflømme	overflømme	verb inf normert	011	1
-128744	overflømme	overflømmer	verb pres normert	011	2
-128744	overflømme	overflømmes	verb inf pres pass normert	011	3
-128744	overflømme	overflømmet	verb pret normert	011	4
-128744	overflømme	overflømmet	verb perf-part normert	011	5
-128744	overflømme	overflømmet	adj <perf-part> nøyt ub ent normert	011	6
-128744	overflømme	overflømmet	adj <perf-part> m/f ub ent normert	011	7
-128744	overflømme	overflømmede	adj <perf-part> be ent normert	011	8
-128744	overflømme	overflømmede	adj <perf-part> fl normert	011	9
-128744	overflømme	overflømmende	adj <pres-part> normert	011	10
-128744	overflømme	overflømm	verb imp normert	011	11
+128744	overflømme	overflømme	verb inf unormert	002	1
+128744	overflømme	overflømmer	verb pres unormert	002	2
+128744	overflømme	overflømmes	verb inf pres pass unormert	002	3
+128744	overflømme	overflømma	verb pret unormert	002	4
+128744	overflømme	overflømma	verb perf-part unormert	002	5
+128744	overflømme	overflømma	adj <perf-part> nøyt ub ent unormert	002	6
+128744	overflømme	overflømma	adj <perf-part> m/f ub ent unormert	002	7
+128744	overflømme	overflømma	adj <perf-part> be ent unormert	002	8
+128744	overflømme	overflømma	adj <perf-part> fl unormert	002	9
+128744	overflømme	overflømmende	adj <pres-part> unormert	002	10
+128744	overflømme	overfløm	verb imp unormert	002	11
+128744	overflømme	overflømme	verb inf normert	012	1
+128744	overflømme	overflømmer	verb pres normert	012	2
+128744	overflømme	overflømmes	verb inf pres pass normert	012	3
+128744	overflømme	overflømmet	verb pret normert	012	4
+128744	overflømme	overflømmet	verb perf-part normert	012	5
+128744	overflømme	overflømmet	adj <perf-part> nøyt ub ent normert	012	6
+128744	overflømme	overflømmet	adj <perf-part> m/f ub ent normert	012	7
+128744	overflømme	overflømmete	adj <perf-part> be ent normert	012	8
+128744	overflømme	overflømmete	adj <perf-part> fl normert	012	9
+128744	overflømme	overflømmende	adj <pres-part> normert	012	10
+128744	overflømme	overfløm	verb imp normert	012	11
+128744	overflømme	overflømme	verb inf normert	015	1
+128744	overflømme	overflømmer	verb pres normert	015	2
+128744	overflømme	overflømmes	verb inf pres pass normert	015	3
+128744	overflømme	overflømmet	verb pret normert	015	4
+128744	overflømme	overflømmet	verb perf-part normert	015	5
+128744	overflømme	overflømmet	adj <perf-part> nøyt ub ent normert	015	6
+128744	overflømme	overflømmet	adj <perf-part> m/f ub ent normert	015	7
+128744	overflømme	overflømmede	adj <perf-part> be ent normert	015	8
+128744	overflømme	overflømmede	adj <perf-part> fl normert	015	9
+128744	overflømme	overflømmende	adj <pres-part> normert	015	10
+128744	overflømme	overfløm	verb imp normert	015	11
 128744	overflømme	overflømme	verb inf normert	022	1
 128744	overflømme	overflømmer	verb pres normert	022	2
 128744	overflømme	overflømmes	verb inf pres pass normert	022	3
@@ -1051376,37 +1051381,37 @@
 140978	sognepreststilling	sognepreststillinga	subst fem appell ent be normert	900	2
 140978	sognepreststilling	sognepreststillinger	subst fem appell fl ub normert	900	3
 140978	sognepreststilling	sognepreststillingene	subst fem appell fl be normert	900	4
-140979	sojvet	sojvet	subst nøyt appell ent ub normert	800	1
-140979	sojvet	sojvetet	subst nøyt appell ent be normert	800	2
-140979	sojvet	sojvet	subst nøyt appell fl ub normert	800	3
-140979	sojvet	sojveta	subst nøyt appell fl be normert	800	4
-140979	sojvet	sojvet	subst nøyt appell ent ub normert	801	1
-140979	sojvet	sojvetet	subst nøyt appell ent be normert	801	2
-140979	sojvet	sojveter	subst nøyt appell fl ub normert	801	3
-140979	sojvet	sojveta	subst nøyt appell fl be normert	801	4
-140979	sojvet	sojvet	subst nøyt appell ent ub normert	810	1
-140979	sojvet	sojvetet	subst nøyt appell ent be normert	810	2
-140979	sojvet	sojvet	subst nøyt appell fl ub normert	810	3
-140979	sojvet	sojvetene	subst nøyt appell fl be normert	810	4
-140979	sojvet	sojvet	subst nøyt appell ent ub normert	811	1
-140979	sojvet	sojvetet	subst nøyt appell ent be normert	811	2
-140979	sojvet	sojveter	subst nøyt appell fl ub normert	811	3
-140979	sojvet	sojvetene	subst nøyt appell fl be normert	811	4
-140980	sojveter	sojveter	subst mask appell ent ub unormert	711	1
-140980	sojveter	sojveteren	subst mask appell ent be unormert	711	2
-140980	sojveter	sojveterer	subst mask appell fl ub unormert	711	3
-140980	sojveter	sojveterne	subst mask appell fl be unormert	711	4
-140980	sojveter	sojveter	subst mask appell ent ub normert	712	1
-140980	sojveter	sojveteren	subst mask appell ent be normert	712	2
-140980	sojveter	sojvetere	subst mask appell fl ub normert	712	3
-140980	sojveter	sojveterne	subst mask appell fl be normert	712	4
-140981	sojvetisk	sojvetisk	adj pos m/f ub ent normert	504	1
-140981	sojvetisk	sojvetiske	adj pos fl normert	504	2
-140981	sojvetisk	sojvetiske	adj pos be ent normert	504	3
-140981	sojvetisk	sojvetisk	adj pos nøyt ub ent normert	504	4
-140981	sojvetisk	sojvetiskere	adj komp normert	504	5
-140981	sojvetisk	sojvetiskest	adj sup ub normert	504	6
-140981	sojvetisk	sojvetiskeste	adj sup be normert	504	7
+140979	sovjet	sovjet	subst nøyt appell ent ub normert	800	1
+140979	sovjet	sovjetet	subst nøyt appell ent be normert	800	2
+140979	sovjet	sovjet	subst nøyt appell fl ub normert	800	3
+140979	sovjet	sovjeta	subst nøyt appell fl be normert	800	4
+140979	sovjet	sovjet	subst nøyt appell ent ub normert	801	1
+140979	sovjet	sovjetet	subst nøyt appell ent be normert	801	2
+140979	sovjet	sovjeter	subst nøyt appell fl ub normert	801	3
+140979	sovjet	sovjeta	subst nøyt appell fl be normert	801	4
+140979	sovjet	sovjet	subst nøyt appell ent ub normert	810	1
+140979	sovjet	sovjetet	subst nøyt appell ent be normert	810	2
+140979	sovjet	sovjet	subst nøyt appell fl ub normert	810	3
+140979	sovjet	sovjetene	subst nøyt appell fl be normert	810	4
+140979	sovjet	sovjet	subst nøyt appell ent ub normert	811	1
+140979	sovjet	sovjetet	subst nøyt appell ent be normert	811	2
+140979	sovjet	sovjeter	subst nøyt appell fl ub normert	811	3
+140979	sovjet	sovjetene	subst nøyt appell fl be normert	811	4
+140980	sovjeter	sovjeter	subst mask appell ent ub unormert	711	1
+140980	sovjeter	sovjeteren	subst mask appell ent be unormert	711	2
+140980	sovjeter	sovjeterer	subst mask appell fl ub unormert	711	3
+140980	sovjeter	sovjeterne	subst mask appell fl be unormert	711	4
+140980	sovjeter	sovjeter	subst mask appell ent ub normert	712	1
+140980	sovjeter	sovjeteren	subst mask appell ent be normert	712	2
+140980	sovjeter	sovjetere	subst mask appell fl ub normert	712	3
+140980	sovjeter	sovjeterne	subst mask appell fl be normert	712	4
+140981	sovjetisk	sovjetisk	adj pos m/f ub ent normert	504	1
+140981	sovjetisk	sovjetiske	adj pos fl normert	504	2
+140981	sovjetisk	sovjetiske	adj pos be ent normert	504	3
+140981	sovjetisk	sovjetisk	adj pos nøyt ub ent normert	504	4
+140981	sovjetisk	sovjetiskere	adj komp normert	504	5
+140981	sovjetisk	sovjetiskest	adj sup ub normert	504	6
+140981	sovjetisk	sovjetiskeste	adj sup be normert	504	7
 140982	sokkeball	sokkeball	subst nøyt appell ent ub normert	800	1
 140982	sokkeball	sokkeballet	subst nøyt appell ent be normert	800	2
 140982	sokkeball	sokkeball	subst nøyt appell fl ub normert	800	3
@@ -1086094,17 +1086099,17 @@
 145855	terminforfall	terminforfallet	subst nøyt appell ent be normert	810	2
 145855	terminforfall	terminforfall	subst nøyt appell fl ub normert	810	3
 145855	terminforfall	terminforfallene	subst nøyt appell fl be normert	810	4
-145856	terminforskyve	terminforskyve	verb inf unormert	23A	1
-145856	terminforskyve	terminforskyver	verb pres unormert	23A	2
-145856	terminforskyve	terminforskyves	verb inf pres pass unormert	23A	3
-145856	terminforskyve	terminforskøyv	verb pret unormert	23A	4
-145856	terminforskyve	terminforskuvv	verb perf-part unormert	23A	5
-145856	terminforskyve	terminforskuvv	adj <perf-part> nøyt ub ent unormert	23A	6
-145856	terminforskyve	terminforskuvv	adj <perf-part> m/f ub ent unormert	23A	7
-145856	terminforskyve	terminforskuvve	adj <perf-part> be ent unormert	23A	8
-145856	terminforskyve	terminforskuvve	adj <perf-part> fl unormert	23A	9
-145856	terminforskyve	terminforskyvende	adj <pres-part> unormert	23A	10
-145856	terminforskyve	terminforskyv	verb imp unormert	23A	11
+145856	terminforskyve	terminforskyve	verb inf unormert	23B	1
+145856	terminforskyve	terminforskyver	verb pres unormert	23B	2
+145856	terminforskyve	terminforskyves	verb inf pres pass unormert	23B	3
+145856	terminforskyve	terminforskøyv	verb pret unormert	23B	4
+145856	terminforskyve	terminforskyvd	verb perf-part unormert	23B	5
+145856	terminforskyve	terminforskyvd	adj <perf-part> nøyt ub ent unormert	23B	6
+145856	terminforskyve	terminforskyvd	adj <perf-part> m/f ub ent unormert	23B	7
+145856	terminforskyve	terminforskyvde	adj <perf-part> be ent unormert	23B	8
+145856	terminforskyve	terminforskyvde	adj <perf-part> fl unormert	23B	9
+145856	terminforskyve	terminforskyvende	adj <pres-part> unormert	23B	10
+145856	terminforskyve	terminforskyv	verb imp unormert	23B	11
 145856	terminforskyve	terminforskyve	verb inf normert	24A	1
 145856	terminforskyve	terminforskyve	verb inf normert	24B	1
 145856	terminforskyve	terminforskyver	verb pres normert	24A	2
@@ -1091915,39 +1091920,39 @@
 146610	tilstrømmende	tilstrømmende	adj pos fl normert	513	2
 146610	tilstrømmende	tilstrømmende	adj pos be ent normert	513	3
 146610	tilstrømmende	tilstrømmende	adj pos nøyt ub ent normert	513	4
-146611	tilstramme	tilstramme	verb inf normert	001	1
-146611	tilstramme	tilstrammer	verb pres normert	001	2
-146611	tilstramme	tilstrammes	verb inf pres pass normert	001	3
-146611	tilstramme	tilstramma	verb pret normert	001	4
-146611	tilstramme	tilstramma	verb perf-part normert	001	5
-146611	tilstramme	tilstramma	adj <perf-part> nøyt ub ent normert	001	6
-146611	tilstramme	tilstramma	adj <perf-part> m/f ub ent normert	001	7
-146611	tilstramme	tilstramma	adj <perf-part> be ent normert	001	8
-146611	tilstramme	tilstramma	adj <perf-part> fl normert	001	9
-146611	tilstramme	tilstrammende	adj <pres-part> normert	001	10
-146611	tilstramme	tilstramm	verb imp normert	001	11
-146611	tilstramme	tilstramme	verb inf normert	010	1
-146611	tilstramme	tilstrammer	verb pres normert	010	2
-146611	tilstramme	tilstrammes	verb inf pres pass normert	010	3
-146611	tilstramme	tilstrammet	verb pret normert	010	4
-146611	tilstramme	tilstrammet	verb perf-part normert	010	5
-146611	tilstramme	tilstrammet	adj <perf-part> nøyt ub ent normert	010	6
-146611	tilstramme	tilstrammet	adj <perf-part> m/f ub ent normert	010	7
-146611	tilstramme	tilstrammete	adj <perf-part> be ent normert	010	8
-146611	tilstramme	tilstrammete	adj <perf-part> fl normert	010	9
-146611	tilstramme	tilstrammende	adj <pres-part> normert	010	10
-146611	tilstramme	tilstramm	verb imp normert	010	11
-146611	tilstramme	tilstramme	verb inf normert	011	1
-146611	tilstramme	tilstrammer	verb pres normert	011	2
-146611	tilstramme	tilstrammes	verb inf pres pass normert	011	3
-146611	tilstramme	tilstrammet	verb pret normert	011	4
-146611	tilstramme	tilstrammet	verb perf-part normert	011	5
-146611	tilstramme	tilstrammet	adj <perf-part> nøyt ub ent normert	011	6
-146611	tilstramme	tilstrammet	adj <perf-part> m/f ub ent normert	011	7
-146611	tilstramme	tilstrammede	adj <perf-part> be ent normert	011	8
-146611	tilstramme	tilstrammede	adj <perf-part> fl normert	011	9
-146611	tilstramme	tilstrammende	adj <pres-part> normert	011	10
-146611	tilstramme	tilstramm	verb imp normert	011	11
+146611	tilstramme	tilstramme	verb inf normert	002	1
+146611	tilstramme	tilstrammer	verb pres normert	002	2
+146611	tilstramme	tilstrammes	verb inf pres pass normert	002	3
+146611	tilstramme	tilstramma	verb pret normert	002	4
+146611	tilstramme	tilstramma	verb perf-part normert	002	5
+146611	tilstramme	tilstramma	adj <perf-part> nøyt ub ent normert	002	6
+146611	tilstramme	tilstramma	adj <perf-part> m/f ub ent normert	002	7
+146611	tilstramme	tilstramma	adj <perf-part> be ent normert	002	8
+146611	tilstramme	tilstramma	adj <perf-part> fl normert	002	9
+146611	tilstramme	tilstrammende	adj <pres-part> normert	002	10
+146611	tilstramme	tilstram	verb imp normert	002	11
+146611	tilstramme	tilstramme	verb inf normert	012	1
+146611	tilstramme	tilstrammer	verb pres normert	012	2
+146611	tilstramme	tilstrammes	verb inf pres pass normert	012	3
+146611	tilstramme	tilstrammet	verb pret normert	012	4
+146611	tilstramme	tilstrammet	verb perf-part normert	012	5
+146611	tilstramme	tilstrammet	adj <perf-part> nøyt ub ent normert	012	6
+146611	tilstramme	tilstrammet	adj <perf-part> m/f ub ent normert	012	7
+146611	tilstramme	tilstrammete	adj <perf-part> be ent normert	012	8
+146611	tilstramme	tilstrammete	adj <perf-part> fl normert	012	9
+146611	tilstramme	tilstrammende	adj <pres-part> normert	012	10
+146611	tilstramme	tilstram	verb imp normert	012	11
+146611	tilstramme	tilstramme	verb inf normert	015	1
+146611	tilstramme	tilstrammer	verb pres normert	015	2
+146611	tilstramme	tilstrammes	verb inf pres pass normert	015	3
+146611	tilstramme	tilstrammet	verb pret normert	015	4
+146611	tilstramme	tilstrammet	verb perf-part normert	015	5
+146611	tilstramme	tilstrammet	adj <perf-part> nøyt ub ent normert	015	6
+146611	tilstramme	tilstrammet	adj <perf-part> m/f ub ent normert	015	7
+146611	tilstramme	tilstrammede	adj <perf-part> be ent normert	015	8
+146611	tilstramme	tilstrammede	adj <perf-part> fl normert	015	9
+146611	tilstramme	tilstrammende	adj <pres-part> normert	015	10
+146611	tilstramme	tilstram	verb imp normert	015	11
 146612	tilstramningstiltak	tilstramningstiltak	subst nøyt appell ent ub normert	800	1
 146612	tilstramningstiltak	tilstramningstiltaket	subst nøyt appell ent be normert	800	2
 146612	tilstramningstiltak	tilstramningstiltak	subst nøyt appell fl ub normert	800	3
@@ -1162178,10 +1162183,10 @@
 156600	pocket	pocketen	subst mask appell ent be unormert	700	2
 156600	pocket	pocketer	subst mask appell fl ub unormert	700	3
 156600	pocket	pocketene	subst mask appell fl be unormert	700	4
-156601	cd	cd	subst mask appell ent ub normert	700	1
-156601	cd	cden	subst mask appell ent be normert	700	2
-156601	cd	cder	subst mask appell fl ub normert	700	3
-156601	cd	cdene	subst mask appell fl be normert	700	4
+156601	cd	cd	subst mask appell ent ub normert	701	1
+156601	cd	cd-en	subst mask appell ent be normert	701	2
+156601	cd	cd-er	subst mask appell fl ub normert	701	3
+156601	cd	cd-ene	subst mask appell fl be normert	701	4
 156602	hokus pokus	hokus pokus	interj normert	694	0
 156604	printe	printe	verb inf normert	001	1
 156604	printe	printer	verb pres normert	001	2
@@ -1162290,14 +1162295,14 @@
 156621	internett	internettet	subst nøyt appell ent be normert	810	2
 156621	internett	internett	subst nøyt appell fl ub normert	810	3
 156621	internett	internettene	subst nøyt appell fl be normert	810	4
-156622	DVD	DVD	subst mask appell ent ub normert	700	1
-156622	DVD	DVDen	subst mask appell ent be normert	700	2
-156622	DVD	DVDer	subst mask appell fl ub normert	700	3
-156622	DVD	DVDene	subst mask appell fl be normert	700	4
-156623	DV	DV	subst mask appell ent ub normert	700	1
-156623	DV	DVen	subst mask appell ent be normert	700	2
-156623	DV	DVer	subst mask appell fl ub normert	700	3
-156623	DV	DVene	subst mask appell fl be normert	700	4
+156622	DVD	DVD	subst mask appell ent ub normert	701	1
+156622	DVD	DVD-en	subst mask appell ent be normert	701	2
+156622	DVD	DVD-er	subst mask appell fl ub normert	701	3
+156622	DVD	DVD-ene	subst mask appell fl be normert	701	4
+156623	DV	DV	subst mask appell ent ub normert	701	1
+156623	DV	DV-en	subst mask appell ent be normert	701	2
+156623	DV	DV-er	subst mask appell fl ub normert	701	3
+156623	DV	DV-ene	subst mask appell fl be normert	701	4
 156625	fly forbanna	fly forbanna	adv+adj adj normert	000	0
 156626	fly forbannet	fly forbannet	adv+adj adj normert	000	0
 156627	felleseiet	felleseiet	adj pos m/f ub ent normert	504	1
@@ -1162712,10 +1162717,10 @@
 156825	pr. stykk	pr. stykk	prep+subst adv @ADV normert	000	0
 156826	vask og legg	vask og legg	subst mask appell ubøy normert	790	0
 156827	ansikts sved	ansikts sved	subst+subst subst normert	000	0
-156828	dvd	dvd	subst mask appell ent ub normert	700	1
-156828	dvd	dvden	subst mask appell ent be normert	700	2
-156828	dvd	dvder	subst mask appell fl ub normert	700	3
-156828	dvd	dvdene	subst mask appell fl be normert	700	4
+156828	dvd	dvd	subst mask appell ent ub normert	701	1
+156828	dvd	dvd-en	subst mask appell ent be normert	701	2
+156828	dvd	dvd-er	subst mask appell fl ub normert	701	3
+156828	dvd	dvd-ene	subst mask appell fl be normert	701	4
 156829	hiphop	hiphop	subst mask appell ent ub normert	700	1
 156829	hiphop	hiphopen	subst mask appell ent be normert	700	2
 156829	hiphop	hiphoper	subst mask appell fl ub normert	700	3
@@ -1168623,39 +1168628,39 @@
 157643	gurkha	gurkhaen	subst mask appell ent be normert	700	2
 157643	gurkha	gurkhaer	subst mask appell fl ub normert	700	3
 157643	gurkha	gurkhaene	subst mask appell fl be normert	700	4
-157644	gymme	gymme	verb inf normert	001	1
-157644	gymme	gymmer	verb pres normert	001	2
-157644	gymme	gymmes	verb inf pres pass normert	001	3
-157644	gymme	gymma	verb pret normert	001	4
-157644	gymme	gymma	verb perf-part normert	001	5
-157644	gymme	gymma	adj <perf-part> nøyt ub ent normert	001	6
-157644	gymme	gymma	adj <perf-part> m/f ub ent normert	001	7
-157644	gymme	gymma	adj <perf-part> be ent normert	001	8
-157644	gymme	gymma	adj <perf-part> fl normert	001	9
-157644	gymme	gymmende	adj <pres-part> normert	001	10
-157644	gymme	gymm	verb imp normert	001	11
-157644	gymme	gymme	verb inf normert	010	1
-157644	gymme	gymmer	verb pres normert	010	2
-157644	gymme	gymmes	verb inf pres pass normert	010	3
-157644	gymme	gymmet	verb pret normert	010	4
-157644	gymme	gymmet	verb perf-part normert	010	5
-157644	gymme	gymmet	adj <perf-part> nøyt ub ent normert	010	6
-157644	gymme	gymmet	adj <perf-part> m/f ub ent normert	010	7
-157644	gymme	gymmete	adj <perf-part> be ent normert	010	8
-157644	gymme	gymmete	adj <perf-part> fl normert	010	9
-157644	gymme	gymmende	adj <pres-part> normert	010	10
-157644	gymme	gymm	verb imp normert	010	11
-157644	gymme	gymme	verb inf normert	011	1
-157644	gymme	gymmer	verb pres normert	011	2
-157644	gymme	gymmes	verb inf pres pass normert	011	3
-157644	gymme	gymmet	verb pret normert	011	4
-157644	gymme	gymmet	verb perf-part normert	011	5
-157644	gymme	gymmet	adj <perf-part> nøyt ub ent normert	011	6
-157644	gymme	gymmet	adj <perf-part> m/f ub ent normert	011	7
-157644	gymme	gymmede	adj <perf-part> be ent normert	011	8
-157644	gymme	gymmede	adj <perf-part> fl normert	011	9
-157644	gymme	gymmende	adj <pres-part> normert	011	10
-157644	gymme	gymm	verb imp normert	011	11
+157644	gymme	gymme	verb inf normert	002	1
+157644	gymme	gymmer	verb pres normert	002	2
+157644	gymme	gymmes	verb inf pres pass normert	002	3
+157644	gymme	gymma	verb pret normert	002	4
+157644	gymme	gymma	verb perf-part normert	002	5
+157644	gymme	gymma	adj <perf-part> nøyt ub ent normert	002	6
+157644	gymme	gymma	adj <perf-part> m/f ub ent normert	002	7
+157644	gymme	gymma	adj <perf-part> be ent normert	002	8
+157644	gymme	gymma	adj <perf-part> fl normert	002	9
+157644	gymme	gymmende	adj <pres-part> normert	002	10
+157644	gymme	gym	verb imp normert	002	11
+157644	gymme	gymme	verb inf normert	012	1
+157644	gymme	gymmer	verb pres normert	012	2
+157644	gymme	gymmes	verb inf pres pass normert	012	3
+157644	gymme	gymmet	verb pret normert	012	4
+157644	gymme	gymmet	verb perf-part normert	012	5
+157644	gymme	gymmet	adj <perf-part> nøyt ub ent normert	012	6
+157644	gymme	gymmet	adj <perf-part> m/f ub ent normert	012	7
+157644	gymme	gymmete	adj <perf-part> be ent normert	012	8
+157644	gymme	gymmete	adj <perf-part> fl normert	012	9
+157644	gymme	gymmende	adj <pres-part> normert	012	10
+157644	gymme	gym	verb imp normert	012	11
+157644	gymme	gymme	verb inf normert	015	1
+157644	gymme	gymmer	verb pres normert	015	2
+157644	gymme	gymmes	verb inf pres pass normert	015	3
+157644	gymme	gymmet	verb pret normert	015	4
+157644	gymme	gymmet	verb perf-part normert	015	5
+157644	gymme	gymmet	adj <perf-part> nøyt ub ent normert	015	6
+157644	gymme	gymmet	adj <perf-part> m/f ub ent normert	015	7
+157644	gymme	gymmede	adj <perf-part> be ent normert	015	8
+157644	gymme	gymmede	adj <perf-part> fl normert	015	9
+157644	gymme	gymmende	adj <pres-part> normert	015	10
+157644	gymme	gym	verb imp normert	015	11
 157645	gåfold	gåfold	subst mask appell ent ub normert	700	1
 157645	gåfold	gåfolden	subst mask appell ent be normert	700	2
 157645	gåfold	gåfolder	subst mask appell fl ub normert	700	3
