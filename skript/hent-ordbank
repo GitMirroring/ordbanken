@@ -29,10 +29,12 @@ cd ..
 unzip -o -a -aa ordbank_bm.zip
 unzip -o -a -aa ordbank_nn.zip
 
-# Kod filene om til UTF-8.
+# Kod filene om til UTF-8,
+# og rett opp problem med linjeskift.
 for fil in *.txt
 do
   recode latin1..utf8 $fil
+  dos2unix $fil
 done
 
 # Sorter filene.
