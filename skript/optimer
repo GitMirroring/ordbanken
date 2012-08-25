@@ -31,7 +31,7 @@ echo $fil
 #       noko problem om alle oppføringar besto av eitt ord, då «column» som
 #       standard handterer mellomrom og tabulatorar likt, men ordbanken har
 #       oppføringar som «på kryss og tvers», og då ville alle orda få kvar si
-#       kolonne (bruk «på» som oppslagsord for å sjå oppføringa).
+#       kolonne (bruk «på\ %» som oppslagsord for å sjå oppføringa).
 #  sed: Fjern kodar (på forma <kode1>) som inneheld tal (interne/uforståelige kodar).
 #  sed: Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
 #  sed: Fjern talkoden på starten av linja.
@@ -39,7 +39,7 @@ echo $fil
 #  tr: Slå saman etterfølgjande tabulatorar til éin.
 #  sort: Sorter fila (slik at oppslag med «look» går raskare).
 grep -v '^\*' $fil \
-| grep -Fv "unormert" \
+| awk -F '\t' '{ if ( $4 !~ '/"unormert"/') {print $0}}' \
 | sed 'h;s/^\([^	]\{1,\}	[^	]\{1,\}	[^	]\{1,\}	\)\(.*\)/\2/;s/ /	/g;G;s/\(.*\)\n\([^	]\{1,\}	[^	]\{1,\}	[^	]\{1,\}	\)\(.*\)/\2\1/' \
 | sed 's/<[^>]*[0-9][^>]*>\{1,\}/	/g' \
 | sed 's/	[0-9]\{1,\}[A-Z]\{0,\}[0-9]\{0,\}	.*/	/g' \
