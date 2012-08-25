@@ -322,11 +322,9 @@ fi
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
-#        og ved regulære uttrykk), så etter om det er klammeform
-#        eller ikkje, og til slutt etter ordklassar (på ein lur måte).
+#        og ved regulære uttrykk), og så etter ordklassar (på ein lur måte).
 #  sed:  Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
-#  sed:  Legg eventuelt til klammeparentes rundt klammeformene.
 resultat=$(echo "$oppslag" \
 | grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
 | grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
