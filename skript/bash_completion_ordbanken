@@ -188,8 +188,7 @@ _ordbanken()
   # Tips om gyldige argument som startar med «-».
   if [[ "$cur" == -* ]] && [ "$prev" != "--" ]; then
     COMPREPLY=( $( compgen -W '--sprak	-snn	-snb	-e	--eksempel	-f	--fargekod	\
-    -F	--ikkje-fargekod	-k	--klammer	-K	--ikkje-klammer	-p	\
-    --parentes	-P	--ikkje-parentes	-r	--regulært-uttrykk	--tekst	--html	\
+    -F	--ikkje-fargekod	-r	--regulært-uttrykk	--tekst	--html	\
     -h	--hjelp	-v	--versjon'\
     -- "$cur" ) )
   else

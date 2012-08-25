@@ -45,16 +45,10 @@ class Ordbanken(plasmascript.Applet):
     ikon.setIcon("ordbanken")
     ikon.setMaximumHeight(self.skrivefelt.preferredHeight());
 
-    # Avkryssingboks for klammeformer
-    self.klammer = Plasma.CheckBox(self.applet)
-    self.klammer.setText(u"Vis òg klammeformer")
-    self.klammer.setChecked(True)
-
     # Ei «rad» som inneheld toppelementa
     vassLayout = QGraphicsLinearLayout(Qt.Horizontal)
     vassLayout.addItem(ikon)
     vassLayout.addItem(self.skrivefelt)
-    vassLayout.addItem(self.klammer)
 
     # Køyr søket når brukaren trykker på «Enter»
     QObject.connect(self.skrivefelt, SIGNAL("returnPressed()"), self.nyTekst)
@@ -75,10 +69,6 @@ class Ordbanken(plasmascript.Applet):
     if tekst != "":
       # Kommandolinjekomponentane å køyra (fleire i framtida?)
       argument = ["ordbanken", "--html"]
-
-      # Vis òg klammeformer, om brukaren ønskjer
-      if not self.klammer.isChecked():
-        argument.append("--ikkje-klammer")
 
       # Legg til søkeordet
       argument.append("--")

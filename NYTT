@@ -8,8 +8,17 @@ Versjon 2012-xx-yy
 ──────────────────
 
 – Oppdatert fullformsordlistene til 2012-08-23-utgåva frå
-  Norsk ordbank. Denne inneheld endringane i den nye
-  nynorskrettskrivinga.
+  Norsk ordbank. Dei inneheld endringane i den nye
+  nynorskrettskrivinga som gjeld frå 1. august 2012.
+
+  Viss du heller vil bruka dei siste ordlistefilene frå
+  før rettskrivingsreforma, hent ned revisjon 103 av
+  ordlistefilene og programmet:
+    svn co -r103 svn://svn.savannah.nongnu.org/ordbanken/
+
+– Fjerna støtte for oppslag og spesialvising av klammeformer
+  (sidan det ikkje lenger finst noko skilje mellom hovud-
+  og klammeformer på nynorsk eller bokmål).
 
 – Forbetra layout for ordbanken-plasmoiden, spesielt ved
   endring av storleik.

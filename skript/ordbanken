@@ -23,8 +23,6 @@ mappe="/usr/local/share/ordbanken"
 fargekod=1   # Fargelegg resultatet.
 fargetvang=0 # Men ikkje fargelegg dersom utdata går til eit
              # røyr (med mindre brukaren tvingar det gjennom).
-klammer=1    # Vis òg klammeformer.
-parentes=1   # Legg klammeparentes rundt klammeformene.
 html=0       # Vis tekst og ikkje HTML.
 regular=0    # Ikkje bruk regulære uttrykk.
 
@@ -36,7 +34,7 @@ fi
 
 # Versjonsnummer og copyright-år.
 versjon='2010-05-11'
-copyar='2008, 2009, 2010'
+copyar='2008, 2009, 2010, 2011, 2012'
 
 # Namn og adresse for feilrapportar.
 adresse='Karl Ove Hufthammer <karl@huftis.org>'
@@ -64,10 +62,6 @@ echo \
   -e, --eksempel	Vis eksempel på bruk, samt nokre tips.
   -f, --fargekod	Fargekod resultatet (standard).
   -F, --ikkje-fargekod	Ikkje fargekod resultatet.
-  -k, --klammer	Vis òg klammeformer (standard).
-  -K, --ikkje-klammer	Vis ikkje klammeformer.
-  -p, --parentes	Vis klammeparentesar rundt klammeformer (standard).
-  -P, --ikkje-parentes	Ikkje vis klammeparentesar rundt klammeformer.
   -r, --regulært-uttrykk	Oppslagsteksten er eit regulært uttrykk.
       --tekst	Vis resultatet som rein tekst (standard).
       --html	Vis resultatet som HTML.
@@ -120,11 +114,11 @@ Fleirtal av substantivet «hoppe» på bokmål:
 Ordet «annan», med fargekoding (som er standard):
   ordbanken --fargekod annan
 
-Same, men no utan fargekoding, og utan klammeformer:
-  ordbanken --ikkje-fargekod --ikkje-klammer annan
+Same, men no utan fargekoding:
+  ordbanken --ikkje-fargekod annan
 
 Same som over, berre mindre å skriva:
-  ordbanken -FK annan
+  ordbanken -F annan
 
 Lagra resultatet som HTML i fila «annan.html»:
   ordbanken --html annan > annan.html
@@ -189,7 +183,9 @@ tasten slik:
 
 $ ordbanken [tab]
 ordbanken --sprak
-(Valet «--sprak» vart automatisk lagt til.)
+(Valet «--sprak» vart automatisk lagt til.
+Skjer berre viss SPRAK_ORDBANKEN ikkje
+er definert.)
 
 $ ordbanken --sprak [tab]
 nb nn
@@ -198,29 +194,25 @@ ordbanken --sprak n
 og bokstaven «n» vart lagd til.)
 
 $ ordbanken -[tab]
--e                  --ikkje-klammer     --regulært-uttrykk
---eksempel          --ikkje-parentes    -s
--F                  -K                  -snb
--f                  -k                  -snn
---fargekod          --klammer           --sprak
--h                  -P                  --tekst
---hjelp             -p                  -v
---html              --parentes          --versjon
---ikkje-fargekod    -r
+-e                  --html              -snn
+--eksempel          --ikkje-fargekod    --sprak
+-f                  -r                  --tekst
+--fargekod          --regulært-uttrykk  -v
+--hjelp             -snb                --versjon
 (Liste over alle moglege argument vart vist.)
 
 $ ordbanken --sprak nn ym[tab]
-ym         ymislig    ymse       ymsing
-ymis       ymisskap   ymsefinna  ymt
-ymiskvar   ymist      ymsen      ymte
-ymisleg    ymje       ymsesidig  ymting
+ym         ymisskap   ymsefinna  ymt
+ymis       ymist      ymsen      ymte
+ymiskvar   ymje       ymsesidig  ymting
+ymisleg    ymse       ymsing 
 (Liste over alle nynorskord som startar med «ym» vart vist.)
 
 $ ordbanken --sprak nn hoppe [tab]
-adj         fem         klammeform  pres        ub
-appell      fl          m/f         pret        verb
-bu          imp         nøyt        st-form
-eint        inf         perf-part   subst
+adj        fem        m/f        pres-part  verb
+appell     fl         nøyt       pret       
+bu         imp        perf-part  subst      
+eint       inf        pres       ub         
 (Liste over alle filtreringskriterium (ordklassar)
 ein kan bruka for nynorskordet «hoppe».)
 
@@ -231,8 +223,8 @@ bu    fl    m/f   pos   ub
 }
 
 # Hent kommandolinjevala.
-val=$(getopt -n "$0" --options="s:ehvkKfFpPr" \
-      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,klammer,ikkje-klammer,parentes,ikkje-parentes,regulært-uttrykk,tekst,html" -- "$@")
+val=$(getopt -n "$0" --options="s:ehvfFr" \
+      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,regulært-uttrykk,tekst,html" -- "$@")
 ret=$?
 
 eval set -- "$val"
@@ -252,10 +244,6 @@ while true; do
     -e | --eksempel )  eksempel; exit 0 ;;
     -f | --fargekod) fargekod=1; fargetvang=1 ;;
     -F | --ikkje-fargekod ) fargekod=0 ;;
-    -k | --klammer ) klammer=1;;
-    -K | --ikkje-klammer ) klammer=0 ;;
-    -p | --parentes ) parentes=1 ;;
-    -P | --ikkje-parentes ) parentes=0 ;;
     -r | --regulært-uttrykk ) regular=1 ;;
     -s | --sprak ) shift; sprak=$1 ;;
     --tekst ) html=0;;
@@ -274,26 +262,6 @@ if [ ! -n "$ord" ]
 then
   bruk
   exit 1
-fi
-
-# Eventuelt filter for utfiltrering av klammeformer.
-# Klammeformkoden kjem alltid heilt på slutten, eller
-# har ein kode som startar på «<» etter seg (eksempel:
-# orda «forgjeve» og «blåse»).
-klammekode="klammeform\(	<.*\)\{0,1\}$" # Identifikator for klammeformlinjer.
-if [ $klammer = 1 ]
-then
-  klammer="#ingafiltrering#"
-else
-  klammer="$klammekode"
-fi
-
-# Eventuell utbytingstekst som legg til klammeparentes rundt klammeformer.
-if [ $parentes = 1 ]
-then
-  partekst='\[\2\]'
-else
-  partekst='\2'
 fi
 
 # Intern språkkode (ordbanken brukar «bm» for bokmål, merkelig nok).
@@ -351,30 +319,19 @@ else
 fi
 
 # Forklaring på kommandoane nedanfor:
-#  grep: Filtrer eventuelt vekk klammeformer.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
-#  sed:  Legg til 0 på starten av linjer med klammeformer, og
-#        1 på dei utan. Vert brukt til å sortera klammeformene
-#        til toppen (innanfor kvart oppslagsord).
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
 #        og ved regulære uttrykk), så etter om det er klammeform
 #        eller ikkje, og til slutt etter ordklassar (på ein lur måte).
-#  cut:  Fjern klammeformmarkøren 0 eller 1 på starten av linjene.
 #  sed:  Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
-#  sed:  Gjer om to etterfølgjande «klammeform»-kodar til éin.
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 #  sed:  Legg eventuelt til klammeparentes rundt klammeformene.
 resultat=$(echo "$oppslag" \
-| grep -v "$klammer" \
 | grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
 | grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
-| sed -e "/$klammekode/s/^/0	/" -e "/$klammekode/!s/^/1	/" \
-| sort -k2,2 -k1,1 -k4,4 -k5,5 -k7,7 -k8,8 -k9,9 -k6,6 -s "-t	" \
-| cut -f2- \
-| sed 's/	klammeform	klammeform\b/	klammeform/' \
-| uniq \
-| sed '/.*	.*	.*klammeform/s/^\([^	]\{1,\}	\)\([^	]\{1,\}\)/\1'"$partekst"'/g')
+| sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
+| uniq)
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
@@ -394,10 +351,7 @@ html=$(echo "$html" | sed \
 '/\(<td>.*\)\{3,\}<td>mask<\/td>/s/<tr/<tr class="mask"/;'\
 '/\(<td>.*\)\{3,\}<td>fem<\/td>/s/<tr/<tr class="fem"/;'\
 '/\(<td>.*\)\{3,\}<td>m\/f<\/td>/s/<tr/<tr class="mf"/;'\
-'/\(<td>.*\)\{3,\}<td>nøyt<\/td>/s/<tr/<tr class="noyt"/;'\
-'/\(<td>.*\)\{3,\}<td>klammeform<\/td>/{
-s/<tr class="\([^"]\{1,\}\)"/<tr class="klamme \1"/;
-s/<tr>/<tr class="klamme">/;}')
+'/\(<td>.*\)\{3,\}<td>nøyt<\/td>/s/<tr/<tr class="noyt"/;')
 
 # HTML-koden før og etter tabellen.
 html=$(
@@ -414,8 +368,7 @@ echo \
   <title>Fullformsordliste'" ($spraknamn): $*"'</title>
   <style type="text/css">
     body    { color: black; background: white; }
-    td + td { padding-left: 2em; }
-    .klamme { font-style: italic; }'
+    td + td { padding-left: 2em; }'
 if [ $fargekod = 1 ] # Eventuelt legg til CSS-kode for fargelegging.
 then
 echo \
@@ -468,8 +421,7 @@ resultat=$(echo "$resultat" \
 | sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(mask\)\b\(.*\)/\1[1;34m\2[0m\3/g' \
 | sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(fem\)\b\(.*\)/\1[1;35m\2[0m\3/g' \
 | sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(m\/f\)\b\(.*\)/\1[1;32m\2[0m\3/g' \
-| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(nøyt\)\b\(.*\)/\1[1;33m\2[0m\3/g' \
-| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(klammeform\)\b\(.*\)/\1[0;31m\2[0m\3/g')
+| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(nøyt\)\b\(.*\)/\1[1;33m\2[0m\3/g')
 fi
 
 # Skriv til slutt ut resultat.
