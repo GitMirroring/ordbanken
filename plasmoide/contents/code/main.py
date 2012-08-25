@@ -33,6 +33,7 @@ class Ordbanken(plasmascript.Applet):
 
     # Nettlesarkomponent
     self.webView = Plasma.WebView(self.applet)
+    self.webView.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Expanding)
 
     # Skrivefelt
     self.skrivefelt=Plasma.LineEdit(self.applet)
@@ -42,11 +43,11 @@ class Ordbanken(plasmascript.Applet):
     # Ikon
     ikon = Plasma.IconWidget(self.applet)
     ikon.setIcon("ordbanken")
+    ikon.setMaximumHeight(self.skrivefelt.preferredHeight());
 
     # Avkryssingboks for klammeformer
     self.klammer = Plasma.CheckBox(self.applet)
     self.klammer.setText(u"Vis òg klammeformer")
-    self.klammer.setSizePolicy(QSizePolicy.Minimum, QSizePolicy.Minimum)
     self.klammer.setChecked(True)
 
     # Ei «rad» som inneheld toppelementa
