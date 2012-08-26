@@ -99,6 +99,14 @@ det held å bruka starten av eventuelle kodar.
 Bøying av ordet «å lese» på standardspråket:
   ordbanken lese
 
+Ein kan velja mellom e- og a-infinitiv:
+  ordbanken hoppe
+  ordbanken hoppa
+Merk at resultata vert litt forskjellige,
+då eit oppslag på «hoppa» ikkje vil finna
+substantivet «hoppe» (ein hohest), berre
+verbet og avleidde adjektivformer.
+
 Berre perfektum partisipp-former:
   ordbanken lese perf
 
@@ -301,22 +309,30 @@ fi
 #
 # Viss me har eit regulært uttrykk, bruk «awk» (som er mykje
 # tregare enn «look», som me kan bruka elles.
-if [ $regular = 1 ]
+hentOppslag() {
+  if [ $regular = 1 ]
+  then
+    oppslagstekst="$(awk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' $ordbok)"
+  elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
+				    # bruk «look» om det finst, og «awk» elles.
+  then
+    oppslagstekst="$(LC_ALL=C $LOOK_PROG -- "$1	" $ordbok)"
+  else
+    oppslagstekst="$(awk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' $ordbok)"
+  fi
+  echo "$oppslagstekst"
+}
+
+oppslag=$(hentOppslag "$ord")
+everb="$(echo $ord | sed -e 's/a$/e/')"
+if [ "$everb" != "$ord" ]
 then
-  oppslag="$(awk -F '\t' '{ if ( $1 ~ '/"$ord"/') {print $0}}' $ordbok)"
-elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
-                           # bruk «look» om det finst, og «awk» elles.
-then
-# Tillat både tabulatorteikn og mellomrom som ordskiljar;
-# derfor to oppslag for «look»-kommandoen». Nyttig ved
-# uttrykk med fleire ord, som «på kryss og tvers»
-# (oppslagsordet «på»).
-  oppslag="$(LC_ALL=C $LOOK_PROG -- "$ord	" $ordbok)"
-else
-# Men «awk» tolkar som standard både tabulator og mellomrom
-# som feltskiljeteikn, så her treng me berre eitt oppslag.
-  oppslag="$(awk -F '\t' '{ if ( $1 == '\""$ord"\"') {print $0}}' $ordbok)"
+  oppslagVerb=$(hentOppslag "$everb" | awk -F'\t' \
+                '{if ( $3 == "verb" || ($3 == "adj" && $4 ~ /<(perf|pres)-part>/) ) {print $0}}')
+  oppslag="$oppslag
+$oppslagVerb"
 fi
+
 
 # Forklaring på kommandoane nedanfor:
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.

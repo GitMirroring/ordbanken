@@ -20,6 +20,16 @@ Versjon 2012-xx-yy
   (sidan det ikkje lenger finst noko skilje mellom hovud-
   og klammeformer på nynorsk eller bokmål).
 
+– Lagt til støtte for a-infinitiv ved oppslag. Oppslaga
+  gjev informasjon om verbet og tilhøyrande adjektiv laga
+  av partisippet. For eksempel vil oppslag på «møta»
+  finna verbbøyingane av «å møta» og adjektivformene
+  «møtande», «møtte» («dei vart møtte») og «møtt», men
+  ikkje substantivet «møte». Tilsvarande vil eit oppslag
+  på «undra» finna det avleidde adjektivet «undrande»
+  men ikkje adjektivet «undst» (som er avleidd av adjektivet
+  «undre», ikkje av verbet «undre»/«undra»).
+
 – Forbetra layout for ordbanken-plasmoiden, spesielt ved
   endring av storleik.
 
