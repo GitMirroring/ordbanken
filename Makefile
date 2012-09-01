@@ -35,13 +35,17 @@ BUILT_IN_PREFIX=/usr/local
 # Kor datafilene skal installerast:
 DATA_PREFIX=$(INST_PREFIX)/share/ordbanken
 
+# Kor dokumentasjonsfilene skal installerast:
+DOC_PREFIX=$(INST_PREFIX)/share/doc/packages/ordbanken
+
 # Namna på ordlistefilene:
 OPT_FILES=$(wildcard *.dat)
 DICT_FILES=$(wildcard fullform_*.txt)
 DICT_TO_OPT=$(DICT_FILES:fullform_%.txt=fullform_%.dat)
 
 # Namna på dei ulike tekstfilene som skal installerast:
-INST_FILES=dataformat.txt fullform_bm.dat fullform_nn.dat gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt
+DATA_FILES=fullform_bm.dat fullform_nn.dat
+DOC_FILES=dataformat.txt gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt
 
 
 # «make» utan argument klargjer ordlistefilene.
@@ -72,10 +76,16 @@ install: all
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/ordbanken > $(INST_PREFIX)/bin/ordbanken
 	@chmod 755 $(INST_PREFIX)/bin/ordbanken
 	@mkdir -p $(DATA_PREFIX)
-	@for fil in $(INST_FILES); \
+	@for fil in $(DATA_FILES); \
 	do\
 	  echo $$fil' -> '"$(DATA_PREFIX)/$$fil" ; \
 	  cp -f $$fil "$(DATA_PREFIX)/$$fil" ; \
+	done
+	@mkdir -p $(DOC_PREFIX)
+	@for fil in $(DOC_FILES); \
+	do\
+	  echo $$fil' -> '"$(DOC_PREFIX)/$$fil" ; \
+	  cp -f $$fil "$(DOC_PREFIX)/$$fil" ; \
 	done
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
@@ -118,6 +128,9 @@ uninstall:
 	@rm -f ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo "Fjernar datafilene i $(DATA_PREFIX)"
 	@rm -rf $(DATA_PREFIX)
+	@echo "Fjernar dokumentasjonsfilene i $(DOC_PREFIX)"
+	@rm -rf $(DOC_PREFIX)
+	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
 	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/ordbanken.???
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???
