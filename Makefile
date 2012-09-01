@@ -90,7 +90,6 @@ install: all
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken
-	@chmod 755 ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@mkdir -p $(INST_PREFIX)/share/icons/hicolor
 	@chmod 755 $(INST_PREFIX)/share/icons/hicolor
 	@find icons -name 'ordbanken.???' | while read fil; \
