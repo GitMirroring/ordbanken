@@ -21,16 +21,19 @@
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 # Toppmappe for installering (tom som standard):
-DESTDIR=""
+DESTDIR ?=
 
-# Kor skal ting installerast:
-PREFIX=${DESTDIR}/usr/local
+# Kva undermappe under DESTDIR ting skal installerast:
+PREFIX ?= /usr/local
+
+# Kor ting skal installerast:
+INST_PREFIX=$(DESTDIR)$(PREFIX)
 
 # Mappeadressa brukt i skripta frå før:
 BUILT_IN_PREFIX=/usr/local
 
 # Kor datafilene skal installerast:
-DATA_PREFIX=$(PREFIX)/share/ordbanken
+DATA_PREFIX=$(INST_PREFIX)/share/ordbanken
 
 # Namna på ordlistefilene:
 OPT_FILES=$(wildcard *.dat)
@@ -62,12 +65,12 @@ ordbanken.plasmoid : plasmoide/metadata.desktop plasmoide/contents/code/main.py
 # Installer ordbankskripta og fullformsordlistene:
 install: all
 	@echo
-	@echo "Installerer Ordbanken til mappa «$(PREFIX)»."
+	@echo "Installerer Ordbanken til mappa «$(INST_PREFIX)»."
 	@echo
-	@mkdir -p $(PREFIX)/bin
-	@echo 'skript/ordbanken -> '$(PREFIX)/bin/ordbanken
-	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/ordbanken > $(PREFIX)/bin/ordbanken
-	@chmod 755 $(PREFIX)/bin/ordbanken
+	@mkdir -p $(INST_PREFIX)/bin
+	@echo 'skript/ordbanken -> '$(INST_PREFIX)/bin/ordbanken
+	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/ordbanken > $(INST_PREFIX)/bin/ordbanken
+	@chmod 755 $(INST_PREFIX)/bin/ordbanken
 	@mkdir -p $(DATA_PREFIX)
 	@for fil in $(INST_FILES); \
 	do\
@@ -78,14 +81,14 @@ install: all
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@chmod 755 ${DESTDIR}/etc/bash_completion.d/ordbanken
-	@mkdir -p $(PREFIX)/share/icons/hicolor
-	@chmod 755 $(PREFIX)/share/icons/hicolor
+	@mkdir -p $(INST_PREFIX)/share/icons/hicolor
+	@chmod 755 $(INST_PREFIX)/share/icons/hicolor
 	@find icons -name 'ordbanken.???' | while read fil; \
 	do\
-	  echo $$fil' -> '"$(PREFIX)/share/$$fil" ; \
-		mkdir -p $$(dirname "$(PREFIX)/share/$$fil") ; \
-		chmod 755 $$(dirname "$(PREFIX)/share/$$fil") ; \
-	  cp -Rf $$fil "$(PREFIX)/share/$$fil" ; \
+	  echo $$fil' -> '"$(INST_PREFIX)/share/$$fil" ; \
+		mkdir -p $$(dirname "$(INST_PREFIX)/share/$$fil") ; \
+		chmod 755 $$(dirname "$(INST_PREFIX)/share/$$fil") ; \
+	  cp -Rf $$fil "$(INST_PREFIX)/share/$$fil" ; \
 	done
 	@echo
 
@@ -107,15 +110,15 @@ install: all
 # når du installerte.
 uninstall:
 	@echo
-	@echo "Avinstallerer ordbanken frå «$(DATA_PREFIX)»."
+	@echo "Avinstallerer ordbanken frå «$(INST_PREFIX)»."
 	@echo
-	@echo "Fjernar programfila $(PREFIX)/bin/ordbanken"
-	@rm -f $(PREFIX)/bin/ordbanken
+	@echo "Fjernar programfila $(INST_PREFIX)/bin/ordbanken"
+	@rm -f $(INST_PREFIX)/bin/ordbanken
 	@echo "Fjernar autofullføringsskriptet /etc/bash_completion.d/ordbanken"
 	@rm -f ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo "Fjernar datafilene i $(DATA_PREFIX)"
 	@rm -rf $(DATA_PREFIX)
-	@echo "Fjernar ikona under $(PREFIX)/share/icons/hicolor"
-	@rm -rf $(PREFIX)/share/icons/hicolor/*/*/ordbanken.???
-	@rm -rf $(PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???
+	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
+	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/ordbanken.???
+	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???
 	@echo
