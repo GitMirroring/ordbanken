@@ -323,12 +323,23 @@ hentOppslag() {
   echo "$oppslagstekst"
 }
 
+# Hent ut oppslaget for ordet
 oppslag=$(hentOppslag "$ord")
+# Prøv å handtera a-infinitiv, ved å søkja etter same ordet
+# men med a-en til slutt bytt ut med ein e.
 everb="$(echo $ord | sed -e 's/a$/e/')"
-if [ "$everb" != "$ord" ]
+if [ "$everb" != "$ord" ] & [ $regular = 0 ]
 then
+  # Slå berre opp på verba og avleidde adjektiv
   oppslagVerb=$(hentOppslag "$everb" | awk -F'\t' \
                 '{if ( $3 == "verb" || ($3 == "adj" && $4 ~ /<(perf|pres)-part>/) ) {print $0}}')
+  # Sjekk at a-ordet finst som imperativform
+  # (slik at ikkje oppslag på «ta» gjev bøyinga
+  # til verbet «te»).
+  if ! (echo "$oppslagVerb" | grep -q "^$everb	$ord	verb	inf")
+  then
+    oppslagVerb=""
+  fi
   oppslag="$oppslag
 $oppslagVerb"
 fi
