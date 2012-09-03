@@ -2,7 +2,7 @@
 Name=Ordbanken
 Name[nb]=Ordbanken
 Name[nn]=Ordbanken
-Exec=plasmoidviewer ordbanken
+Exec=plasmoidviewer ordbanken-plasmoid
 Type=Application
 Icon=ordbanken
 GenericName=Dictionary
