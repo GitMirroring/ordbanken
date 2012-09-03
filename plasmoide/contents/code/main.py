@@ -61,6 +61,9 @@ class Ordbanken(plasmascript.Applet):
     self.setLayout(self.layout)
     self.resize(BREIDD, HOGD)
 
+    # Flytt fokuset til skrivefeltet
+    self.skrivefelt.setFocus();
+
   # Slå opp i ordbanken og vis resultatet
   def nyTekst(self):
 
