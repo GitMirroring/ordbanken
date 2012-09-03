@@ -1,9 +1,6 @@
 # Ordbanken – Skript og fullformsordlister for oppslag i Norsk ordbank.
 #
-# Copyright © 2008, 2009 Karl Ove Hufthammer
-# karl@huftis.org
-#
-# Copyright © 2008, 2009 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008, 2009, 2010, 2011, 2012 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -38,6 +35,9 @@ DATA_PREFIX=$(INST_PREFIX)/share/ordbanken
 # Kor dokumentasjonsfilene skal installerast:
 DOC_PREFIX=$(INST_PREFIX)/share/doc/packages/ordbanken
 
+# Kor plasmoiden skal installerast:
+PLASMOID_PREFIX=$(INST_PREFIX)/share/kde4/apps/plasma/plasmoids/ordbanken-plasmoid
+
 # Namna på ordlistefilene:
 OPT_FILES=$(wildcard *.dat)
 DICT_FILES=$(wildcard fullform_*.txt)
@@ -49,7 +49,7 @@ DOC_FILES=dataformat.txt gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.t
 
 
 # «make» utan argument klargjer ordlistefilene.
-all: $(OPT_FILES) $(DICT_TO_OPT) ordbanken.plasmoid
+all: $(OPT_FILES) $(DICT_TO_OPT)
 
 # Klargjer ordlistefilene.
 fullform_%.dat : fullform_%.txt skript/optimer
@@ -57,14 +57,6 @@ fullform_%.dat : fullform_%.txt skript/optimer
 	@echo "Klargjer ordlistefilene."
 	@echo
 	@./skript/optimer $<
-
-# Klargjer plasmoiden.
-ordbanken.plasmoid : plasmoide/metadata.desktop plasmoide/contents/code/main.py
-	@echo
-	@echo "Klargjer plasmoide."
-	@echo
-	@rm -f ordbanken.plasmoid
-	@cd plasmoide && zip -q -r ../ordbanken.plasmoid . -x \*.svn\*
 
 # Installer ordbankskripta og fullformsordlistene:
 install: all
@@ -90,6 +82,21 @@ install: all
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken
+	@echo
+
+# Installer plasmoiden, ikon og andre GUI-ting:
+install-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents/code/main.py
+	@echo
+	@echo "Installerer KDE-brukargrensesnitt til mappa «$(PLASMOID_PREFIX)»."
+	@mkdir -p $(PLASMOID_PREFIX)/contents/code
+	@echo 'plasmoide/metadata.desktop -> '$(PLASMOID_PREFIX)/metadata.desktop
+	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)
+	@echo 'plasmoide/contents/code/main.py -> '$(PLASMOID_PREFIX)/contents/code/main.py
+	@cp -f plasmoide/contents/code/main.py $(PLASMOID_PREFIX)/contents/code
+	@ln -fs $(PLASMOID_PREFIX)/metadata.desktop $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
+	@echo 'ordbanken.desktop -> '$(INST_PREFIX)/share/applications/ordbanken.desktop
+	@cp -f ordbanken.desktop $(INST_PREFIX)/share/applications
+	@echo "Installerer ikon"
 	@mkdir -p $(INST_PREFIX)/share/icons/hicolor
 	@chmod 755 $(INST_PREFIX)/share/icons/hicolor
 	@find icons -name 'ordbanken.???' | while read fil; \
@@ -129,7 +136,9 @@ uninstall:
 	@rm -rf $(DATA_PREFIX)
 	@echo "Fjernar dokumentasjonsfilene i $(DOC_PREFIX)"
 	@rm -rf $(DOC_PREFIX)
-	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
+	@echo "Fjernar plasmoiden i $(PLASMOID_PREFIX)"
+	@rm -rf $(PLASMOID_PREFIX)
+	@rm -f $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
 	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/ordbanken.???
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???

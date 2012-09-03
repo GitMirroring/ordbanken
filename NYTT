@@ -13,6 +13,14 @@ Versjon 2012-xx-yy
   for å bli med i oppslagsresultata. Merk at det
   framleis kan finnast feil, då oppslag ikkje skil
   mellom ulike oppslagsord med same skrivemåte.
+  (Dette vert kanskje rett i ein framtidig versjon.)
+
+– Lagt til enklare installering av KDE-skjermelementet,
+  samt installering av eit frittståande KDE-basert
+  grafisk brukargrensesnittet (som internt brukar)
+  skjermelementet. Det siste skal vera tilgjengeleg
+  i den vanlege programmenyen. Sjå fila «LESMEG»
+  for installasjonsinstruksar.
 
 
 Versjon 2012-09-01

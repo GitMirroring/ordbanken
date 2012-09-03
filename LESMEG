@@ -22,16 +22,14 @@ programmet du treng bruka. Det har innebygd hjelp
 med eksempel og tips.
 
 Viss du brukar KDE, kan du òg installera eit grafisk
-brukargrensesnitt, eit såkalla «skjermelement». Skriv
-«plasmapkg -i ordbanken.plasmoid» etter at du har 
-køyrt «make» for å installera det. Byt eventuelt ut
-«-i» med «-u» for å oppgradera, eller med «-r» for å
-fjerna elementet att. Etter installering er det
-tilgjengeleg saman med dei andre skjermelementa i
-KDE. Du finn det blant anna i vindauget som dukkar
-opp når du høgreklikkar på skrivebordet og vel «Legg
-til element». Du kan òg køyra det i eit eige vindauge
-ved å køyra kommandoen «plasmoidviewer ordbanken».
+brukargrensesnitt og eit såkalla «skjermelement»
+(«widget»). Skriv «make install-gui» (typisk som
+rotbrukar), eventuelt «make install-gui PREFIX=adresse».
+Avslutt så med «kbuildsycoca4» (som vanleg brukar).
+No skal programmet vera tilgjengeleg i programmenyen
+og i skjermelementmenyen. Sistenemnde finn du ved
+høgreklikka på skrivebordet og velja «Legg til 
+element».
 
 Eg vil regelmessig oppdatera ordlistefilene med dei
 nyaste frå Norsk ordbank.
