@@ -23,7 +23,7 @@ med eksempel og tips.
 
 Viss du brukar KDE, kan du òg installera eit grafisk
 brukargrensesnitt og eit såkalla «skjermelement»
-(«widget»). Skriv «make install-gui» (typisk som
+(«widget»). Skriv «make install-kde-gui» (typisk som
 rotbrukar), eventuelt «make install-gui PREFIX=adresse».
 Avslutt så med «kbuildsycoca4» (som vanleg brukar).
 No skal programmet vera tilgjengeleg i programmenyen

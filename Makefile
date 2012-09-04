@@ -85,7 +85,7 @@ install: all
 	@echo
 
 # Installer plasmoiden, ikon og andre GUI-ting:
-install-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents/code/main.py
+install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents/code/main.py
 	@echo
 	@echo "Installerer KDE-brukargrensesnitt til mappa «$(PLASMOID_PREFIX)»."
 	@mkdir -p $(PLASMOID_PREFIX)/contents/code
