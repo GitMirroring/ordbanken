@@ -149,8 +149,7 @@ eventuelt nokre vilkårlege bokstavar, og til slutt
 ein «d». Dette finn blant anna ordet «kryssord»:
   ordbanken kr_ss%d
 
-Ordet «på», samt uttrykk (idiom) der førsteleddet
-er «på»:
+Uttrykk (idiom) der førsteleddet er «på»:
   ordbanken '\''på %'\''
 
 Programmet støttar òg regulære uttrykk, med
