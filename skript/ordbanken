@@ -347,15 +347,27 @@ fi
 # Forklaring på kommandoane nedanfor:
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
+#  awk:  Flytt ord-ID og paradigmekode til starten av linje,
+#        slik at me kan sortera på dei med «sort» (under).
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
-#        og ved regulære uttrykk), og så etter ordklassar (på ein lur måte).
-#  sed:  Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
+#        og ved regulære uttrykk), så etter paradigmekode og
+#        til slutt etter ordklassar (på ein lur måte).
+#  awk:  Legg til eventuelle ordskiljeteikn og paradigmeskiljeteikn.
+#  awk:  Fjern ord-ID-ane og paradigmekodane igjen.
+#  sed:  Fjern tabulatorteikn som står igjen først og sist på linja.
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 resultat=$(echo "$oppslag" \
 | grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
 | grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
-| sort -k1,1 -k3,3 -k4,4 -k6,6 -k7,7 -k8,8 -k5,5 -s "-t	" \
+| awk -F'\t' 'BEGIN {OFS="\t"} {print $(NF-1), $NF, $0}' \
+| sort -k3,3 -k1n,1n -k2n,2n -k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -s "-t	" \
+| awk '{if ($1 != ordid && ordid != "") {print "==="; } else
+          {if ($2 != paradigme && paradigme != "") {print "---"}};
+        ordid=$1; paradigme=$2; print $0 }' \
+| awk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2=$(NF-1)=$NF="" }; print $0}' \
+| sed 's/^	\+//' | sed 's/	\+$//' \
 | uniq)
+
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
@@ -423,7 +435,21 @@ echo \
 echo "$html"
 
 else # html = 0, altso tekstvising.
-resultat=$(echo "$resultat" | column -t -s"	") # Formater som ein fin tabell.
+resultat=$(echo "$resultat" \
+| column -t -s"	") # Formater som ein fin tabell.
+
+# Rekn ut lengda til den lengeste linja (0-en først
+# trengst i tilfelle det ikkje var nokon resultat
+linjelengd=0$(echo "$resultat" | awk ' { if ( length > stlengd ) { stlengd = length } } END{ print stlengd }' )
+
+# Formater ord- og paradigmeskiljeteikna som lange strekar som dekkjer
+# heile skjermbreidda.
+resultat=$(echo "$resultat" \
+| awk -F'\t' 'BEGIN { OFS="\t"; while (o++<'$linjelengd') nyttord=nyttord "═";
+             while (p++<'$linjelengd') nyttparadigme=nyttparadigme "─"; }
+      {if ($1=="===") { print nyttord } else
+         { if ($1=="---") { print nyttparadigme } else
+           { print $0} }}')
 
 # Eventuell fargekoding. Igjen litt komplisert for å unngå
 # at for eksempel grunnordet «fem» (og tilhøyrande bøying)

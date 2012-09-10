@@ -24,26 +24,22 @@ echo $fil
 
 # Forklaring på filtreringskommandoane.
 #  grep: Filtrer vekk kommentarar (linjer som startar med «*»).
-#  fgrep: Filtrer unormerte ord.
-#  sed: Gjer om mellomrom i siste del av linja (der kodane er) til tabulatorar.
-#       (Korfor den kompliserte sed-kommandoen? Fordi kodane i utgangspunktet er
-#       skilde med mellomrom i staden for med tabulatorar. Dette ville ikkje vore
-#       noko problem om alle oppføringar besto av eitt ord, då «column» som
-#       standard handterer mellomrom og tabulatorar likt, men ordbanken har
-#       oppføringar som «på kryss og tvers», og då ville alle orda få kvar si
-#       kolonne (bruk «på\ %» som oppslagsord for å sjå oppføringa).
-#  sed: Fjern kodar (på forma <kode1>) som inneheld tal (interne/uforståelige kodar).
-#  sed: Fjern kodar («ord» utan <>) som startar med tal (interne/uforståelige kodar).
-#  sed: Fjern talkoden på starten av linja.
-#  sed: Fjern teksten «normert» og tabulatorteikn og mellomrom på slutten av linja.
+#  awk: – Filtrer vekk ord som ikkje er normerte.
+#       – Fjern «uforståelege» kodar som <intrans2> og <part4/på>, altså 
+#         som står mellom vinkelteikn og inneheld tal (<perf-part> o.l.
+#         vert ikkje fjerna).
+#       – Fjern koden «normert».
+#       – Byt ut mellomrom i paradigmekodane med tabulatorteikn. (Kan ikkje
+#         gjerast globalt, på grunn av oppføringar som «på kryss og tvers».)
+#       – Skriv til slutt ut informasjonen med oppslagsordet først, så ord-ID,
+#         så paradigmekode og til slutt morfologisk skildring.
 #  tr: Slå saman etterfølgjande tabulatorar til éin.
 #  sort: Sorter fila (slik at oppslag med «look» går raskare).
 grep -v '^\*' $fil \
-| awk -F '\t' '{ if ( $4 !~ '/"unormert"/') {print $0}}' \
-| sed 'h;s/^\([^	]\{1,\}	[^	]\{1,\}	[^	]\{1,\}	\)\(.*\)/\2/;s/ /	/g;G;s/\(.*\)\n\([^	]\{1,\}	[^	]\{1,\}	[^	]\{1,\}	\)\(.*\)/\2\1/' \
-| sed 's/<[^>]*[0-9][^>]*>\{1,\}/	/g' \
-| sed 's/	[0-9]\{1,\}[A-Z]\{0,\}[0-9]\{0,\}	.*/	/g' \
-| sed 's/^[0-9]\{1,\}	\{1,\}//' \
-| sed 's/[	 ]\{1,\}\(normert\)\{0,1\}[	 ]*$//' \
+| awk -F'\t' 'BEGIN {OFS="\t" } { if ( $4 ~ '/" normert"/')
+              { gsub(/<[^>]*[0-9][^>]*> ?/, "", $4);
+                gsub(/ normert/, "", $4);
+                gsub(/ /, "\t", $4);
+                print $2, $3, $4, $1, $5; }}' \
 | tr -s '\t' \
 | LC_ALL=C sort > "${fil%.txt}.dat"
