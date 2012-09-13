@@ -360,7 +360,7 @@ resultat=$(echo "$oppslag" \
 | grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
 | grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
 | awk -F'\t' 'BEGIN {OFS="\t"} {print $(NF-1), $NF, $0}' \
-| sort -k3,3 -k1n,1n -k2n,2n -k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -s "-t	" \
+| sort -k3,3 -k1n,1n -k2,2 -k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -s "-t	" \
 | awk '{if ($1 != ordid && ordid != "") {print "==="; } else
           {if ($2 != paradigme && paradigme != "") {print "---"}};
         ordid=$1; paradigme=$2; print $0 }' \
