@@ -374,20 +374,22 @@ if [ $html = 1 ]
 then
 # Lag tabell av resultatet.
 html=$(echo "$resultat" \
-| sed \
-'s/</\&lt;/;'\
-'s/^\([^	<]\{1,\}\)/    <tr><td>\1<\/td>/;'\
-'s/$/<\/tr>/;'\
-'s/	\([^	<]\{1,\}\)/<td>\1<\/td>/g;')
-
-# Legg til klassar for seinare fargelegging. Grunnen til
-# dei litt kompliserte uttrykka er at for eksempel ordet
-# «fem» ikkje skal reknast som eit hokjønnsord.
-html=$(echo "$html" | sed \
-'/\(<td>.*\)\{3,\}<td>mask<\/td>/s/<tr/<tr class="mask"/;'\
-'/\(<td>.*\)\{3,\}<td>fem<\/td>/s/<tr/<tr class="fem"/;'\
-'/\(<td>.*\)\{3,\}<td>m\/f<\/td>/s/<tr/<tr class="mf"/;'\
-'/\(<td>.*\)\{3,\}<td>nøyt<\/td>/s/<tr/<tr class="noyt"/;')
+| awk '{
+gsub("<", "\\&lt;", $0)
+if ($0=="===")  {print "    </tbody>\n    <tbody>"} else {
+  if( $0=="---")  { klasse=klasse" nyttparadigme"; getline }
+  linje="      <tr>\n        <td>"$0"</td>\n      </tr>"
+  gsub("\t","</td>\n        <td>",linje)
+  if ( $0 ~ "\t.*\t.*nøyt") klasse=klasse" noyt"
+  if ( $0 ~ "\t.*\t.*mask") klasse=klasse" mask"
+  if ( $0 ~ "\t.*\t.*fem") klasse=klasse" fem"
+  if ( $0 ~ "\t.*\t.*m/f") klasse=klasse" mf"
+  sub("^ ", "", klasse)
+  if ( klasse != "" ) sub("<tr", "<tr class=\""klasse"\"", linje)
+  print linje
+}
+klasse=""
+'})
 
 # HTML-koden før og etter tabellen.
 html=$(
@@ -403,8 +405,12 @@ echo \
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>Fullformsordliste'" ($spraknamn): $*"'</title>
   <style type="text/css">
-    body    { color: black; background: white; }
-    td + td { padding-left: 2em; }'
+    body                 { color: black; background: white; }
+    table                { border-collapse: collapse; }
+    tr:first-child td    { padding-top: 1.5em; }
+    tbody:first-child td { padding-top: 0; }
+    tr.nyttparadigme     { border-top: 1px dotted silver; }
+    td + td              { padding-left: 2em; }'
 if [ $fargekod = 1 ] # Eventuelt legg til CSS-kode for fargelegging.
 then
 echo \
@@ -420,12 +426,12 @@ echo \
 <body>'
 if [ -n "$resultat" ] # Ikkje legg til tabell om han er tom.
 then
-echo '  <table>'
+echo '  <table>
+    <tbody>'
 
-echo "$html" | sed 's/<td/\
-      <td/g;s/<\/tr>/\
-      <\/tr>/' # Legg til linjeskift for fin formatering.
-echo '  </table>'
+echo "$html"
+echo '    </tbody>
+  </table>'
 fi
 echo \
 '</body>
