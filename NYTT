@@ -9,11 +9,8 @@ Versjon 2012-xx-yy
 
 – Retta oppslag på a-infinitiv, slik at for eksempel
   oppslag på «ta» ikkje vil finna verbet «te». No
-  må eit e-verb ha a-varianten som infintivsbøying
-  for å bli med i oppslagsresultata. Merk at det
-  framleis kan finnast feil, då oppslag ikkje skil
-  mellom ulike oppslagsord med same skrivemåte.
-  (Dette vert kanskje rett i ein framtidig versjon.)
+  må eit e-verb ha a-varianten som mogleg infintivsbøying
+  for å bli med i oppslagsresultata.
 
 – Lagt til enklare installering av KDE-skjermelementet,
   samt installering av eit frittståande KDE-basert
