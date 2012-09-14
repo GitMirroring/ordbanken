@@ -395,7 +395,7 @@ resultat=$(echo "$oppslag" \
 | awk '{if ($1 != ordid && ordid != "" && "'$grpord'"=="1") {print "==="; } else
           {if ($2 != paradigme && paradigme != "" && "'$grppara'"=="1") {print "---"}};
         ordid=$1; paradigme=$2; print $0 }' \
-| awk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2=$(NF-1)=$NF="" }; print $0}' \
+| awk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2="" }; print $0}' \
 | sed 's/^	\+//' | sed 's/	\+$//' \
 | uniq)
 
