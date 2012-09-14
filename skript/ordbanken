@@ -379,8 +379,8 @@ fi
 #  awk:  Flytt ord-ID og paradigmekode til starten av linje,
 #        slik at me kan sortera på dei med «sort» (under).
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
-#        og ved regulære uttrykk), så etter paradigmekode og
-#        til slutt etter ordklassar (på ein lur måte).
+#        og ved regulære uttrykk), så ev. etter ord-ID og/eller 
+#        paradigmekode og til slutt etter ordklassar (på ein lur måte).
 #  awk:  Legg til eventuelle ordskiljeteikn og paradigmeskiljeteikn.
 #  awk:  Fjern ord-ID-ane og paradigmekodane igjen.
 #  sed:  Fjern tabulatorteikn som står igjen først og sist på linja.
