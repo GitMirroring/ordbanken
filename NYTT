@@ -7,6 +7,27 @@ oversikt over alle endringane.)
 Versjon 2012-xx-yy
 ──────────────────
 
+– Gjort det mogleg å gruppera oppslaga etter ord og bøyings-
+  paradigme. Gruppering etter ord er nyttig når ein slår
+  opp på mange ord samtidig, med regulære uttrykk, eller når
+  ein slår opp på homograf. For eksempel er oppslagsordet «fly»
+  seks forskjellige ord – to substantiv, eitt adjektiv, to
+  verb (med avleidde adjektiv) og eitt adverb. Før vart resulata
+  for alle desse blanda.
+
+  Gruppering etter bøyingsparadigme er nyttig for ord som kan 
+  bøyast på ulike måtar, men der ein ikkje kan blanda bøyingane. 
+  Eitt eksempel er verbet «å strida», som kan bøyast på fem 
+  forskjellige måtar. Merk for øvrig at med 2012-rettskrivinga 
+  er det no lovleg å bruka såkalla blanda bøying for a- og e-verb,
+  slik at ein for eksempel kan skriva «brukar» men «brukte».
+  Dette gjeld berre slike verb; noko tilsvarande gjeld ikkje
+  for eksempel «stride». Merk òg at ei slik blanding ikkje framgår
+  av søkjeresultata når ein slår opp ord som «bruke».
+
+  Som standard vert oppslaga grupperte både på ord og bøyings-
+  paradigme, men ein kan velja å slå av éin eller begge grupperingane.
+
 – Retta oppslag på a-infinitiv, slik at for eksempel
   oppslag på «ta» ikkje vil finna verbet «te». No
   må eit e-verb ha a-varianten som mogleg infintivsbøying

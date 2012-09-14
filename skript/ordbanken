@@ -25,6 +25,8 @@ fargetvang=0 # Men ikkje fargelegg dersom utdata går til eit
              # røyr (med mindre brukaren tvingar det gjennom).
 html=0       # Vis tekst og ikkje HTML.
 regular=0    # Ikkje bruk regulære uttrykk.
+grpord=1     # Grupper ord som standard.
+grppara=1    # Grupper bøyingsparadigme som standard.
 
 sprak=$SPRAK_ORDBANKEN
 if [ -z "$sprak" ] # Nynorsk som standardspråk viss ikkje noko anna er valt.
@@ -62,6 +64,10 @@ echo \
   -e, --eksempel	Vis eksempel på bruk, samt nokre tips.
   -f, --fargekod	Fargekod resultatet (standard).
   -F, --ikkje-fargekod	Ikkje fargekod resultatet.
+  -g, --grupper-ord	Grupper oppslaga etter ord (standard).
+  -G, --ikkje-grupper-ord	Ikkje grupper oppslaga etter ord.
+  -p, --grupper-paradigme	Grupper oppslaga etter bøyingsparadigme (standard).
+  -P, --ikkje-grupper-paradigme	Ikkje grupper oppslaga etter bøyingsparadigme.
   -r, --regulært-uttrykk	Oppslagsteksten er eit regulært uttrykk.
       --tekst	Vis resultatet som rein tekst (standard).
       --html	Vis resultatet som HTML.
@@ -130,6 +136,17 @@ Same som over, berre mindre å skriva:
 
 Lagra resultatet som HTML i fila «annan.html»:
   ordbanken --html annan > annan.html
+
+Ikkje grupper resultata etter ord:
+  ordbanken --ikkje-grupper-ord spele
+  ordbanken -G spele
+
+Ikkje grupper resultata etter bøyingsparadigme:
+  ordbanken --ikkje-grupper-paradigme spele
+  ordbanken -P spele
+
+Verken grupper på ord eller bøyingsparadigme:
+  ordbanken -GP spele
 
 Viss oppføringa startar med ein bindestrek, må
 me bruka «--» for å skilja argument og oppslagsord:
@@ -230,8 +247,8 @@ bu    fl    m/f   pos   ub
 }
 
 # Hent kommandolinjevala.
-val=$(getopt -n "$0" --options="s:ehvfFr" \
-      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,regulært-uttrykk,tekst,html" -- "$@")
+val=$(getopt -n "$0" --options="s:ehvfFgGpPr" \
+      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,grupper-ord,ikkje-grupper-ord,grupper-paradigme,ikkje-grupper-paradigme,regulært-uttrykk,tekst,html" -- "$@")
 ret=$?
 
 eval set -- "$val"
@@ -251,6 +268,10 @@ while true; do
     -e | --eksempel )  eksempel; exit 0 ;;
     -f | --fargekod) fargekod=1; fargetvang=1 ;;
     -F | --ikkje-fargekod ) fargekod=0 ;;
+    -g | --grupper-ord) grpord=1 ;;
+    -G | --ikkje-grupper-ord) grpord=0 ;;
+    -p | --grupper-paradigme) grppara=1 ;;
+    -P | --ikkje-grupper-paradigme) grppara=0 ;;
     -r | --regulært-uttrykk ) regular=1 ;;
     -s | --sprak ) shift; sprak=$1 ;;
     --tekst ) html=0;;
@@ -364,13 +385,15 @@ fi
 #  awk:  Fjern ord-ID-ane og paradigmekodane igjen.
 #  sed:  Fjern tabulatorteikn som står igjen først og sist på linja.
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
+if [ $grpord = 1 ]; then sortering="-k1n,1n"; fi
+if [ $grppara = 1 ]; then sortering="$sortering -k2,2"; fi
 resultat=$(echo "$oppslag" \
 | grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
 | grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
-| awk -F'\t' 'BEGIN {OFS="\t"} {print $(NF-1), $NF, $0}' \
-| sort -k3,3 -k1n,1n -k2,2 -k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -k4,4 -s "-t	" \
-| awk '{if ($1 != ordid && ordid != "") {print "==="; } else
-          {if ($2 != paradigme && paradigme != "") {print "---"}};
+| awk -F'\t' 'BEGIN {OFS="\t"; ORS=""} {print $(NF-1), $NF; $(NF-1)=$NF=""; print "\t"$0"\n"}' \
+| eval 'sort -k3,3' $sortering '-k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -k4,4 -s "-t	"' \
+| awk '{if ($1 != ordid && ordid != "" && "'$grpord'"=="1") {print "==="; } else
+          {if ($2 != paradigme && paradigme != "" && "'$grppara'"=="1") {print "---"}};
         ordid=$1; paradigme=$2; print $0 }' \
 | awk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2=$(NF-1)=$NF="" }; print $0}' \
 | sed 's/^	\+//' | sed 's/	\+$//' \
