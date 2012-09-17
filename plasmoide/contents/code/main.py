@@ -38,7 +38,16 @@ class Ordbanken(plasmascript.Applet):
     # Skrivefelt
     self.skrivefelt=Plasma.LineEdit(self.applet)
     self.skrivefelt.nativeWidget().setClearButtonShown(True)
-    self.skrivefelt.nativeWidget().setClickMessage(u"Skriv inn ordet du vil sjå bøyinga til"); 
+    self.skrivefelt.nativeWidget().setClickMessage(u"Skriv inn ordet du vil sjå bøyinga til");
+    
+    # Avkryssingboksar for gruppering
+    self.grpord = Plasma.CheckBox(self.applet)
+    self.grpord.setText(u"Grupper etter ord")
+    self.grpord.setChecked(True)
+     
+    self.grppara = Plasma.CheckBox(self.applet)
+    self.grppara.setText(u"Grupper etter bøyingsparadigme")
+    self.grppara.setChecked(True)
 
     # Ikon
     ikon = Plasma.IconWidget(self.applet)
@@ -49,6 +58,9 @@ class Ordbanken(plasmascript.Applet):
     vassLayout = QGraphicsLinearLayout(Qt.Horizontal)
     vassLayout.addItem(ikon)
     vassLayout.addItem(self.skrivefelt)
+    vassLayout.addItem(self.grpord)
+    vassLayout.addItem(self.grppara)
+
 
     # Køyr søket når brukaren trykker på «Enter»
     QObject.connect(self.skrivefelt, SIGNAL("returnPressed()"), self.nyTekst)
@@ -72,6 +84,12 @@ class Ordbanken(plasmascript.Applet):
     if tekst != "":
       # Kommandolinjekomponentane å køyra (fleire i framtida?)
       argument = ["ordbanken", "--html"]
+      
+      # Ev. ikkje grupper etter ord og bøyingsparadigme
+      if not self.grpord.isChecked():
+        argument.append("--ikkje-grupper-ord")
+      if not self.grppara.isChecked():
+        argument.append("--ikkje-grupper-paradigme")
 
       # Legg til søkeordet
       argument.append("--")
