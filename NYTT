@@ -1,8 +1,12 @@
 STØRRE ENDRINGAR I ORDBANKEN
 ════════════════════════════
 
-(Sjå SVN-loggen for fullstendig
-oversikt over alle endringane.)
+Her er oversikt over alle større/viktige/synlege endringar
+i programmet. I tillegg er det gjort mange småendringar. Sjå
+SVN-loggen for fullstendig oversikt over desse, for eksempel
+med denne kommandoen:
+  svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
+
 
 Versjon 2012-xx-yy
 ──────────────────
