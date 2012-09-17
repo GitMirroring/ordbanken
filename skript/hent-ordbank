@@ -30,11 +30,15 @@ unzip -o -a -aa ordbank_bm.zip
 unzip -o -a -aa ordbank_nn.zip
 
 # Kod filene om til UTF-8,
-# og rett opp problem med linjeskift.
+# rett opp problem med linjeskift
+# og gjer programmerings-apostrofar
+# om til ekte apostrofar.
+tmpfil=$(mktemp)
 for fil in *.txt
 do
   recode latin1..utf8 $fil
   dos2unix $fil
+  sed -i "s/'/’/g" $fil
 done
 
 # Sorter filene.
@@ -42,5 +46,3 @@ cd skript
   ./sorter
 cd ..
 
-# Fjern unødvendige filer.
-rm -f *.zip
