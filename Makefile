@@ -120,8 +120,6 @@ install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents
 	@echo
 	@echo "Slettar alle .dat-filene (klargjorde ordlistefiler)."
 	@rm -f *.dat
-	@echo "Slettar plasmoide-pakken."
-	@rm -f plasmoide.zip
 	@echo
 
 .PHONY releaseclean: clean
