@@ -46,4 +46,3 @@ cd ..
 # Gjer programmerings-apostrofar
 # om til ekte apostrofar.
 sed -i "s/'/’/g" fullform_*.txt
-

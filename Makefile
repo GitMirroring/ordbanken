@@ -44,19 +44,26 @@ DICT_FILES=$(wildcard fullform_*.txt)
 DICT_TO_OPT=$(DICT_FILES:fullform_%.txt=fullform_%.dat)
 
 # Namna på dei ulike tekstfilene som skal installerast:
-DATA_FILES=fullform_bm.dat fullform_nn.dat
+DATA_FILES=fullform_bm.dat fullform_nn.dat urlkoding.dat
 DOC_FILES=dataformat.txt gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt
 
 
 # «make» utan argument klargjer ordlistefilene.
-all: $(OPT_FILES) $(DICT_TO_OPT)
+all: $(OPT_FILES) $(DICT_TO_OPT) urlkoding.dat
 
 # Klargjer ordlistefilene.
 fullform_%.dat : fullform_%.txt skript/optimer
 	@echo
-	@echo "Klargjer ordlistefilene."
+	@echo "Gjer klar ordlistefilene."
 	@echo
 	@./skript/optimer $<
+
+# Lagar klar URL-kodingsskriptet.
+urlkoding.dat : $(DICT_FILES)
+	@echo
+	@echo "Gjer klar URL-kodingsskript."
+	@echo
+	@./skript/urlkoding
 
 # Installer ordbankskripta og fullformsordlistene:
 install: all

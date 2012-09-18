@@ -403,14 +403,26 @@ resultat=$(echo "$oppslag" \
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
 then
-# Lag tabell av resultatet.
+
+# Språkkode brukt til oppslag i ordboka på nett
+if [ $sprak = "nn" ]
+then
+  urlsprakkode="nynorsk"
+else
+  urlsprakkode="bokmaal"
+fi
+
+# Lag sjølve tabellen, men lenkjer til nettordbøkene, og med fargekoding.
 html=$(echo "$resultat" \
-| awk '{
+| awk -F'\t' -v urlsprakkode=$urlsprakkode 'BEGIN { OFS="\t" } {
 gsub("<", "\\&lt;", $0)
 if ($0=="===")  {print "    </tbody>\n    <tbody>"} else {
   if( $0=="---")  { klasse=klasse" nyttparadigme"; getline }
-  linje="      <tr>\n        <td>"$0"</td>\n      </tr>"
+  linje="      <tr>\n        <td><a href=\"http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=###"$1"###&"urlsprakkode"=+\">"$1"</a></td>"
+  $1=""
+  linje=linje$0
   gsub("\t","</td>\n        <td>",linje)
+  linje=linje"</td>\n      </tr>"
   if ( $0 ~ "\t.*\t.*nøyt") klasse=klasse" noyt"
   if ( $0 ~ "\t.*\t.*mask") klasse=klasse" mask"
   if ( $0 ~ "\t.*\t.*fem") klasse=klasse" fem"
@@ -420,7 +432,7 @@ if ($0=="===")  {print "    </tbody>\n    <tbody>"} else {
   print linje
 }
 klasse=""
-'})
+}' | sed -f $mappe/urlkoding.dat)
 
 # HTML-koden før og etter tabellen.
 html=$(
@@ -445,7 +457,8 @@ echo \
 if [ $fargekod = 1 ] # Eventuelt legg til CSS-kode for fargelegging.
 then
 echo \
-'    body   { color: black; }
+'    body, :link, :visited { color: black; }
+    :link, :visited        { font-style: italic; }
     .mask   { text-shadow: 0px 0px 0.1em royalblue; }
     .fem    { text-shadow: 0px 0px 0.1em red; }
     .mf     { text-shadow: 0px 0px 0.1em limegreen; }
@@ -472,7 +485,7 @@ echo \
 )
 echo "$html"
 
-else # html = 0, altso tekstvising.
+else # html = 0, altså tekstvising.
 resultat=$(echo "$resultat" \
 | column -t -s"	") # Formater som ein fin tabell.
 

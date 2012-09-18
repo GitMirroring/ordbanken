@@ -44,6 +44,12 @@ Versjon 2012-xx-yy
   i den vanlege programmenyen. Sjå fila «LESMEG»
   for installasjonsinstruksar.
 
+– Ved eksport til HTML vert oppslagsorda lenkja til
+  Nynorskordboka og Bokmålsordboka på nett, slik at ein
+  kjapt og enkelt kan slå oppp i definisjonane til orda.
+  Dette gjeld òg det grafiske brukargrensesnittet (som
+  brukar HTML-eksporten).
+
 
 Versjon 2012-09-01
 ──────────────────
