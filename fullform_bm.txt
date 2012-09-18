@@ -2101,7 +2101,7 @@
 375	14C-datering	14C-dateringa	subst fem appell ent be normert	900	2
 375	14C-datering	14C-dateringer	subst fem appell fl ub normert	900	3
 375	14C-datering	14C-dateringene	subst fem appell fl be normert	900	4
-376	A	A'en	subst mask appell ent be unormert	000	0
+376	A	A’en	subst mask appell ent be unormert	000	0
 376	A	A	subst mask appell ent ub normert	701	1
 376	A	A-en	subst mask appell ent be normert	701	2
 376	A	A-er	subst mask appell fl ub normert	701	3
@@ -2274,7 +2274,7 @@
 407	Ass-dur	Ass-durene	subst mask appell fl be normert	700	4
 408	At	At	symb subst normert	000	0
 409	Au	Au	symb subst normert	000	0
-410	B	B'en	subst mask appell ent be unormert	000	0
+410	B	B’en	subst mask appell ent be unormert	000	0
 410	B	B	subst mask appell ent ub normert	701	1
 410	B	B-en	subst mask appell ent be normert	701	2
 410	B	B-er	subst mask appell fl ub normert	701	3
@@ -2383,7 +2383,7 @@
 433	Br	Br	symb subst normert	000	0
 434	Bruna	Bruna	subst fem prop normert	995	0
 435	Brunen	Brunen	subst mask prop normert	795	0
-436	C	C'en	subst mask appell ent be unormert	000	0
+436	C	C’en	subst mask appell ent be unormert	000	0
 436	C	C	subst mask appell ent ub normert	701	1
 436	C	C-en	subst mask appell ent be normert	701	2
 436	C	C-er	subst mask appell fl ub normert	701	3
@@ -2488,7 +2488,7 @@
 460	Cr	Cr	symb subst normert	000	0
 461	Cs	Cs	symb subst normert	000	0
 462	Cu	Cu	symb subst normert	000	0
-463	D	D'en	subst mask appell ent be unormert	000	0
+463	D	D’en	subst mask appell ent be unormert	000	0
 463	D	D	subst mask appell ent ub normert	701	1
 463	D	D-en	subst mask appell ent be normert	701	2
 463	D	D-er	subst mask appell fl ub normert	701	3
@@ -2578,7 +2578,7 @@
 476	Downs syndrom	Downs syndromer	subst nøyt appell fl ub normert	811	3
 476	Downs syndrom	Downs syndromene	subst nøyt appell fl be normert	811	4
 477	Dy	Dy	symb subst normert	000	0
-478	E	E'en	subst mask appell ent be unormert	000	0
+478	E	E’en	subst mask appell ent be unormert	000	0
 478	E	E	subst mask appell ent ub normert	701	1
 478	E	E-en	subst mask appell ent be normert	701	2
 478	E	E-er	subst mask appell fl ub normert	701	3
@@ -2694,7 +2694,7 @@
 501	EØS-avtale	EØS-avtalen	subst mask appell ent be normert	702	2
 501	EØS-avtale	EØS-avtaler	subst mask appell fl ub normert	702	3
 501	EØS-avtale	EØS-avtalene	subst mask appell fl be normert	702	4
-502	F	F'en	subst mask appell ent be unormert	000	0
+502	F	F’en	subst mask appell ent be unormert	000	0
 502	F	F	subst mask appell ent ub normert	701	1
 502	F	F-en	subst mask appell ent be normert	701	2
 502	F	F-er	subst mask appell fl ub normert	701	3
@@ -2754,7 +2754,7 @@
 514	Fm	Fm	symb subst normert	000	0
 515	Fortran	Fortran	subst prop normert	996	0
 516	Fr	Fr	symb subst normert	000	0
-517	G	G'en	subst mask appell ent be unormert	000	0
+517	G	G’en	subst mask appell ent be unormert	000	0
 517	G	G	subst mask appell ent ub normert	701	1
 517	G	G-en	subst mask appell ent be normert	701	2
 517	G	G-er	subst mask appell fl ub normert	701	3
@@ -2792,7 +2792,7 @@
 530	Giss-dur	Giss-durer	subst mask appell fl ub normert	700	3
 530	Giss-dur	Giss-durene	subst mask appell fl be normert	700	4
 531	Gy	Gy	symb subst normert	000	0
-532	H	H'en	subst mask appell ent be unormert	000	0
+532	H	H’en	subst mask appell ent be unormert	000	0
 532	H	H	subst mask appell ent ub normert	701	1
 532	H	H-en	subst mask appell ent be normert	701	2
 532	H	H-er	subst mask appell fl ub normert	701	3
@@ -2895,7 +2895,7 @@
 553	Hi-Fi	Hi-Fiene	subst mask appell fl be normert	700	4
 554	Ho	Ho	symb subst normert	000	0
 555	Hz	Hz	symb subst normert	000	0
-556	I	I'en	subst mask appell ent be unormert	000	0
+556	I	I’en	subst mask appell ent be unormert	000	0
 556	I	I	subst mask appell ent ub normert	701	1
 556	I	I-en	subst mask appell ent be normert	701	2
 556	I	I-er	subst mask appell fl ub normert	701	3
@@ -2910,7 +2910,7 @@
 560	IQ	IQ	fork subst mask appell ent fl ub be normert	000	0
 561	In	In	symb subst normert	000	0
 562	Ir	Ir	symb subst normert	000	0
-563	J	J'en	subst mask appell ent be unormert	000	0
+563	J	J’en	subst mask appell ent be unormert	000	0
 563	J	J	subst mask appell ent ub normert	701	1
 563	J	J-en	subst mask appell ent be normert	701	2
 563	J	J-er	subst mask appell fl ub normert	701	3
@@ -2923,7 +2923,7 @@
 564	Jesusbilde	Jesusbildet	subst nøyt appell ent be normert	812	2
 564	Jesusbilde	Jesusbilder	subst nøyt appell fl ub normert	812	3
 564	Jesusbilde	Jesusbildene	subst nøyt appell fl be normert	812	4
-565	K	K'en	subst mask appell ent be unormert	000	0
+565	K	K’en	subst mask appell ent be unormert	000	0
 565	K	K	subst mask appell ent ub normert	701	1
 565	K	K-en	subst mask appell ent be normert	701	2
 565	K	K-er	subst mask appell fl ub normert	701	3
@@ -2943,7 +2943,7 @@
 568	KS	k/s	fork subst nøyt appell ent fl ub be @<SUBST unormert	000	0
 568	KS	ks	fork subst nøyt appell ent fl ub be @<SUBST unormert	000	0
 569	Kr	Kr	symb subst normert	000	0
-570	L	L'en	subst mask appell ent be unormert	000	0
+570	L	L’en	subst mask appell ent be unormert	000	0
 570	L	L	subst mask appell ent ub normert	701	1
 570	L	L-en	subst mask appell ent be normert	701	2
 570	L	L-er	subst mask appell fl ub normert	701	3
@@ -2984,7 +2984,7 @@
 580	Lr	Lr	symb subst normert	000	0
 581	Lt.	Lt.	fork subst prop normert	000	0
 582	Lu	Lu	symb subst normert	000	0
-583	M	M'en	subst mask appell ent be unormert	000	0
+583	M	M’en	subst mask appell ent be unormert	000	0
 583	M	M	subst mask appell ent ub normert	701	1
 583	M	M-en	subst mask appell ent be normert	701	2
 583	M	M-er	subst mask appell fl ub normert	701	3
@@ -3022,7 +3022,7 @@
 602	Mr.	Mr.	fork subst @TITTEL normert	000	0
 602	Mr.	mr.	fork subst @TITTEL unormert	000	0
 603	Mt	Mt	symb subst normert	000	0
-604	N	N'en	subst mask appell ent be unormert	000	0
+604	N	N’en	subst mask appell ent be unormert	000	0
 604	N	N	subst mask appell ent ub normert	701	1
 604	N	N-en	subst mask appell ent be normert	701	2
 604	N	N-er	subst mask appell fl ub normert	701	3
@@ -3080,7 +3080,7 @@
 621	No	No	symb subst normert	000	0
 622	Norden	Norden	subst nøyt prop normert	895	0
 623	Np	Np	symb subst normert	000	0
-624	O	O'en	subst mask appell ent be unormert	000	0
+624	O	O’en	subst mask appell ent be unormert	000	0
 624	O	O	subst mask appell ent ub normert	701	1
 624	O	O-en	subst mask appell ent be normert	701	2
 624	O	O-er	subst mask appell fl ub normert	701	3
@@ -3106,7 +3106,7 @@
 629	Ola	Ola	subst mask prop normert	795	0
 630	Os	Os	symb subst normert	000	0
 631	Ot.	Ot.	fork subst prop normert	000	0
-632	P	P'en	subst mask appell ent be unormert	000	0
+632	P	P’en	subst mask appell ent be unormert	000	0
 632	P	P	subst mask appell ent ub normert	701	1
 632	P	P-en	subst mask appell ent be normert	701	2
 632	P	P-er	subst mask appell fl ub normert	701	3
@@ -3206,7 +3206,7 @@
 656	Pr	Pr	symb subst normert	000	0
 657	Pt	Pt	symb subst normert	000	0
 658	Pu	Pu	symb subst normert	000	0
-659	Q	Q'en	subst mask appell ent be unormert	000	0
+659	Q	Q’en	subst mask appell ent be unormert	000	0
 659	Q	Q	subst mask appell ent ub normert	701	1
 659	Q	Q-en	subst mask appell ent be normert	701	2
 659	Q	Q-er	subst mask appell fl ub normert	701	3
@@ -3215,7 +3215,7 @@
 660	Q-verdi	Q-verdien	subst mask appell ent be normert	700	2
 660	Q-verdi	Q-verdier	subst mask appell fl ub normert	700	3
 660	Q-verdi	Q-verdiene	subst mask appell fl be normert	700	4
-661	R	R'en	subst mask appell ent be unormert	000	0
+661	R	R’en	subst mask appell ent be unormert	000	0
 661	R	R	subst mask appell ent ub normert	701	1
 661	R	R-en	subst mask appell ent be normert	701	2
 661	R	R-er	subst mask appell fl ub normert	701	3
@@ -3230,7 +3230,7 @@
 666	Rh-faktor	Rh-faktorene	subst mask appell fl be normert	700	4
 667	Rn	Rn	symb subst normert	000	0
 668	Ru	Ru	symb subst normert	000	0
-669	S	S'en	subst mask appell ent be unormert	000	0
+669	S	S’en	subst mask appell ent be unormert	000	0
 669	S	S	subst mask appell ent ub normert	701	1
 669	S	S-en	subst mask appell ent be normert	701	2
 669	S	S-er	subst mask appell fl ub normert	701	3
@@ -3276,7 +3276,7 @@
 686	St.	St.	fork subst @TITTEL normert	000	0
 687	Sv	Sv	symb subst normert	000	0
 688	Syden	Syden	subst nøyt prop normert	895	0
-689	T	T'en	subst mask appell ent be unormert	000	0
+689	T	T’en	subst mask appell ent be unormert	000	0
 689	T	T	subst mask appell ent ub normert	701	1
 689	T	T-en	subst mask appell ent be normert	701	2
 689	T	T-er	subst mask appell fl ub normert	701	3
@@ -3491,7 +3491,7 @@
 728	Thalia	Thalia	subst prop normert	996	0
 729	Tl	Tl	symb subst normert	000	0
 730	Tm	Tm	symb subst normert	000	0
-731	U	U'en	subst mask appell ent be unormert	000	0
+731	U	U’en	subst mask appell ent be unormert	000	0
 731	U	U	subst mask appell ent ub normert	701	1
 731	U	U-en	subst mask appell ent be normert	701	2
 731	U	U-er	subst mask appell fl ub normert	701	3
@@ -3538,7 +3538,7 @@
 738	UFO	UFOen	subst mask appell ent be normert	700	2
 738	UFO	UFOer	subst mask appell fl ub normert	700	3
 738	UFO	UFOene	subst mask appell fl be normert	700	4
-739	V	V'en	subst mask appell ent be unormert	000	0
+739	V	V’en	subst mask appell ent be unormert	000	0
 739	V	V	subst mask appell ent ub normert	701	1
 739	V	V-en	subst mask appell ent be normert	701	2
 739	V	V-er	subst mask appell fl ub normert	701	3
@@ -3636,7 +3636,7 @@
 757	VVS-ingeniør	VVS-ingeniørene	subst mask appell fl be normert	700	4
 758	Vesten	Vesten	subst mask prop normert	795	0
 759	Vårherre	Vårherre	subst prop normert	996	0
-760	W	W'en	subst mask appell ent be unormert	000	0
+760	W	W’en	subst mask appell ent be unormert	000	0
 760	W	W	subst mask appell ent ub normert	701	1
 760	W	W-en	subst mask appell ent be normert	701	2
 760	W	W-er	subst mask appell fl ub normert	701	3
@@ -3659,19 +3659,19 @@
 761	WC	WC-ene	subst nøyt appell fl be normert	813	4
 762	Wb	Wb	symb subst normert	000	0
 763	Wh	Wh	symb subst normert	000	0
-764	X	X'en	subst mask appell ent be unormert	000	0
+764	X	X’en	subst mask appell ent be unormert	000	0
 764	X	X	subst mask appell ent ub normert	701	1
 764	X	X-en	subst mask appell ent be normert	701	2
 764	X	X-er	subst mask appell fl ub normert	701	3
 764	X	X-ene	subst mask appell fl be normert	701	4
 765	Xe	Xe	symb subst normert	000	0
-766	Y	Y'en	subst mask appell ent be unormert	000	0
+766	Y	Y’en	subst mask appell ent be unormert	000	0
 766	Y	Y	subst mask appell ent ub normert	701	1
 766	Y	Y-en	subst mask appell ent be normert	701	2
 766	Y	Y-er	subst mask appell fl ub normert	701	3
 766	Y	Y-ene	subst mask appell fl be normert	701	4
 767	Yb	Yb	symb subst normert	000	0
-768	Z	Z'en	subst mask appell ent be unormert	000	0
+768	Z	Z’en	subst mask appell ent be unormert	000	0
 768	Z	Z	subst mask appell ent ub normert	701	1
 768	Z	Z-en	subst mask appell ent be normert	701	2
 768	Z	Z-er	subst mask appell fl ub normert	701	3
@@ -3688,7 +3688,7 @@
 772	Zr	Zr	symb subst normert	000	0
 773	a	a	prep normert	691	0
 774	a	a	interj normert	694	0
-775	a	a'en	subst mask appell ent be unormert	000	0
+775	a	a’en	subst mask appell ent be unormert	000	0
 775	a	a	subst mask appell ent ub normert	701	1
 775	a	a-en	subst mask appell ent be normert	701	2
 775	a	a-er	subst mask appell fl ub normert	701	3
@@ -34151,7 +34151,7 @@
 4746	aztekisk	aztekiskere	adj komp normert	504	5
 4746	aztekisk	aztekiskest	adj sup ub normert	504	6
 4746	aztekisk	aztekiskeste	adj sup be normert	504	7
-4747	b	b'en	subst mask appell ent be unormert	000	0
+4747	b	b’en	subst mask appell ent be unormert	000	0
 4747	b	b	subst mask appell ent ub normert	701	1
 4747	b	b-en	subst mask appell ent be normert	701	2
 4747	b	b-er	subst mask appell fl ub normert	701	3
@@ -77690,7 +77690,7 @@
 10293	bøyningsverk	bøyningsverket	subst nøyt appell ent be normert	811	2
 10293	bøyningsverk	bøyningsverker	subst nøyt appell fl ub normert	811	3
 10293	bøyningsverk	bøyningsverkene	subst nøyt appell fl be normert	811	4
-10294	c	c'en	subst mask appell ent be unormert	000	0
+10294	c	c’en	subst mask appell ent be unormert	000	0
 10294	c	c	subst mask appell ent ub normert	701	1
 10294	c	c-en	subst mask appell ent be normert	701	2
 10294	c	c-er	subst mask appell fl ub normert	701	3
@@ -78679,10 +78679,10 @@
 10462	changere	changerte	adj <perf-part> fl <intrans1> normert	020	9
 10462	changere	changerende	adj <pres-part> <intrans1> normert	020	10
 10462	changere	changer	verb imp <intrans1> normert	020	11
-10463	chargé d'affaires	chargé d'affairesen	subst mask appell ent be normert	000	0
-10463	chargé d'affaires	chargé d'affaires	subst mask appell ent ub normert	000	0
-10463	chargé d'affaires	chargés d'affaires	subst mask appell fl be normert	000	0
-10463	chargé d'affaires	chargés d'affaires	subst mask appell fl ub normert	000	0
+10463	chargé d’affaires	chargé d’affairesen	subst mask appell ent be normert	000	0
+10463	chargé d’affaires	chargé d’affaires	subst mask appell ent ub normert	000	0
+10463	chargé d’affaires	chargés d’affaires	subst mask appell fl be normert	000	0
+10463	chargé d’affaires	chargés d’affaires	subst mask appell fl ub normert	000	0
 10464	charleston	charleston	subst mask appell ent ub normert	700	1
 10464	charleston	charlestonen	subst mask appell ent be normert	700	2
 10464	charleston	charlestoner	subst mask appell fl ub normert	700	3
@@ -79576,7 +79576,7 @@
 10588	commandotropp	commandotropper	subst mask appell fl ub normert	700	3
 10588	commandotropp	commandotroppene	subst mask appell fl be normert	700	4
 10590	comme il faut	comme il faut	adj normert	000	0
-10591	commedia dell'arte	commedia dell'arte	subst appell ubøy normert	999	0
+10591	commedia dell’arte	commedia dell’arte	subst appell ubøy normert	999	0
 10592	computertomografi	computertomografi	subst mask appell ent ub normert	700	1
 10592	computertomografi	computertomografien	subst mask appell ent be normert	700	2
 10592	computertomografi	computertomografier	subst mask appell fl ub normert	700	3
@@ -80196,7 +80196,7 @@
 10699	cøliakisk	cøliakiskere	adj komp normert	504	5
 10699	cøliakisk	cøliakiskest	adj sup ub normert	504	6
 10699	cøliakisk	cøliakiskeste	adj sup be normert	504	7
-10700	d	d'en	subst mask appell ent be unormert	000	0
+10700	d	d’en	subst mask appell ent be unormert	000	0
 10700	d	d	subst mask appell ent ub normert	701	1
 10700	d	d-en	subst mask appell ent be normert	701	2
 10700	d	d-er	subst mask appell fl ub normert	701	3
@@ -97161,10 +97161,10 @@
 12921	dublett	dubletten	subst mask appell ent be normert	700	2
 12921	dublett	dubletter	subst mask appell fl ub normert	700	3
 12921	dublett	dublettene	subst mask appell fl be normert	700	4
-12923	duc d'albe	duc d'albe	subst mask appell ent ub normert	702	1
-12923	duc d'albe	duc d'alben	subst mask appell ent be normert	702	2
-12923	duc d'albe	duc d'alber	subst mask appell fl ub normert	702	3
-12923	duc d'albe	duc d'albene	subst mask appell fl be normert	702	4
+12923	duc d’albe	duc d’albe	subst mask appell ent ub normert	702	1
+12923	duc d’albe	duc d’alben	subst mask appell ent be normert	702	2
+12923	duc d’albe	duc d’alber	subst mask appell fl ub normert	702	3
+12923	duc d’albe	duc d’albene	subst mask appell fl be normert	702	4
 12924	duce	duce	subst appell ubøy normert	999	0
 12925	duchesse	duchesse	subst mask appell ent ub normert	702	1
 12925	duchesse	duchessen	subst mask appell ent be normert	702	2
@@ -102181,7 +102181,7 @@
 13565	døyve	døyvde	adj <perf-part> fl <trans1> normert	030	9
 13565	døyve	døyvende	adj <pres-part> <trans1> normert	030	10
 13565	døyve	døyv	verb imp <trans1> normert	030	11
-13566	e	e'en	subst mask appell ent be unormert	000	0
+13566	e	e’en	subst mask appell ent be unormert	000	0
 13566	e	e	subst mask appell ent ub normert	701	1
 13566	e	e-en	subst mask appell ent be normert	701	2
 13566	e	e-er	subst mask appell fl ub normert	701	3
@@ -116562,7 +116562,7 @@
 15691	eyeliner	eyelineren	subst mask appell ent be normert	712	2
 15691	eyeliner	eyelinere	subst mask appell fl ub normert	712	3
 15691	eyeliner	eyelinerne	subst mask appell fl be normert	712	4
-15692	f	f'en	subst mask appell ent be unormert	000	0
+15692	f	f’en	subst mask appell ent be unormert	000	0
 15692	f	f	subst mask appell ent ub normert	701	1
 15692	f	f-en	subst mask appell ent be normert	701	2
 15692	f	f-er	subst mask appell fl ub normert	701	3
@@ -171060,7 +171060,7 @@
 22008	føyse	føyste	adj <perf-part> fl <part1/bort> <part1/ut> normert	020	9
 22008	føyse	føysende	adj <pres-part> <part1/bort> <part1/ut> normert	020	10
 22008	føyse	føys	verb imp <part1/bort> <part1/ut> normert	020	11
-22009	g	g'en	subst mask appell ent be unormert	000	0
+22009	g	g’en	subst mask appell ent be unormert	000	0
 22009	g	g	subst mask appell ent ub normert	701	1
 22009	g	g-en	subst mask appell ent be normert	701	2
 22009	g	g-er	subst mask appell fl ub normert	701	3
@@ -176164,7 +176164,7 @@
 22762	gentil	gentileste	adj sup be normert	500	7
 22763	gentleman	gentleman	subst mask appell ent ub normert	776	1
 22763	gentleman	gentlemen	subst mask appell fl ub normert	776	3
-22764	gentlemen's agreement	gentlemen's agreement	subst nøyt appell ubøy normert	890	0
+22764	gentlemen’s agreement	gentlemen’s agreement	subst nøyt appell ubøy normert	890	0
 22765	genuafokk	genuafokk	subst mask appell ent ub normert	700	1
 22765	genuafokk	genuafokken	subst mask appell ent be normert	700	2
 22765	genuafokk	genuafokker	subst mask appell fl ub normert	700	3
@@ -198602,7 +198602,7 @@
 25470	gøyse	gøyste	adj <perf-part> fl <intrans2> <adv12> normert	020	9
 25470	gøyse	gøysende	adj <pres-part> <intrans2> <adv12> normert	020	10
 25470	gøyse	gøys	verb imp <intrans2> <adv12> normert	020	11
-25471	h	h'en	subst mask appell ent be unormert	000	0
+25471	h	h’en	subst mask appell ent be unormert	000	0
 25471	h	h	subst mask appell ent ub normert	701	1
 25471	h	h-en	subst mask appell ent be normert	701	2
 25471	h	h-er	subst mask appell fl ub normert	701	3
@@ -220102,7 +220102,7 @@
 28583	hors	horset	subst nøyt appell ent be normert	810	2
 28583	hors	hors	subst nøyt appell fl ub normert	810	3
 28583	hors	horsene	subst nøyt appell fl be normert	810	4
-28584	hors d'oeuvre	hors d'oeuvre	subst mask appell ubøy normert	790	0
+28584	hors d’oeuvre	hors d’oeuvre	subst mask appell ubøy normert	790	0
 28585	horse	horse	verb inf <intrans1> normert	001	1
 28585	horse	horser	verb pres <intrans1> normert	001	2
 28585	horse	horses	verb inf pres pass <intrans1> normert	001	3
@@ -231800,7 +231800,7 @@
 30437	høyættet	høyættetest	adj sup ub normert	534	6
 30437	høyættet	høyætteteste	adj sup be normert	534	7
 30438	i	i	prep normert	691	0
-30439	i	i'en	subst mask appell ent be unormert	000	0
+30439	i	i’en	subst mask appell ent be unormert	000	0
 30439	i	i	subst mask appell ent ub normert	701	1
 30439	i	i-en	subst mask appell ent be normert	701	2
 30439	i	i-er	subst mask appell fl ub normert	701	3
@@ -248085,7 +248085,7 @@
 32492	iøynefallende	iøynefallende	adj pos fl normert	513	2
 32492	iøynefallende	iøynefallende	adj pos be ent normert	513	3
 32492	iøynefallende	iøynefallende	adj pos nøyt ub ent normert	513	4
-32493	j	j'en	subst mask appell ent be unormert	000	0
+32493	j	j’en	subst mask appell ent be unormert	000	0
 32493	j	j	subst mask appell ent ub normert	701	1
 32493	j	j-en	subst mask appell ent be normert	701	2
 32493	j	j-er	subst mask appell fl ub normert	701	3
@@ -254002,7 +254002,7 @@
 33305	jøye	jøyende	adj <pres-part> <refl4> normert	011	10
 33305	jøye	jøy	verb imp <refl4> normert	011	11
 33306	jøye	jøye	interj normert	694	0
-33307	k	k'en	subst mask appell ent be unormert	000	0
+33307	k	k’en	subst mask appell ent be unormert	000	0
 33307	k	k	subst mask appell ent ub normert	701	1
 33307	k	k-en	subst mask appell ent be normert	701	2
 33307	k	k-er	subst mask appell fl ub normert	701	3
@@ -303752,7 +303752,7 @@
 39240	køystrekk	køystrekket	subst nøyt appell ent be normert	810	2
 39240	køystrekk	køystrekk	subst nøyt appell fl ub normert	810	3
 39240	køystrekk	køystrekkene	subst nøyt appell fl be normert	810	4
-39241	l	l'en	subst mask appell ent be unormert	000	0
+39241	l	l’en	subst mask appell ent be unormert	000	0
 39241	l	l	subst mask appell ent ub normert	701	1
 39241	l	l-en	subst mask appell ent be normert	701	2
 39241	l	l-er	subst mask appell fl ub normert	701	3
@@ -303760,8 +303760,8 @@
 39242	l	l	symb subst normert	000	0
 39242	l	L	symb subst unormert	000	0
 39242	l	l.	symb subst unormert	000	0
-39243	l'art pour l'art	l'art pour l'art	interj normert	694	0
-39244	l'hombre	l'hombre	subst mask appell ubøy normert	790	0
+39243	l’art pour l’art	l’art pour l’art	interj normert	694	0
+39244	l’hombre	l’hombre	subst mask appell ubøy normert	790	0
 39245	la	la	subst mask appell ent ub normert	700	1
 39245	la	laen	subst mask appell ent be normert	700	2
 39245	la	laer	subst mask appell fl ub normert	700	3
@@ -321418,10 +321418,10 @@
 41616	louis-seize-stil	louis-seize-stilen	subst mask appell ent be normert	700	2
 41616	louis-seize-stil	louis-seize-stiler	subst mask appell fl ub normert	700	3
 41616	louis-seize-stil	louis-seize-stilene	subst mask appell fl be normert	700	4
-41617	louisd'or	louisd'or	subst mask appell ent ub normert	700	1
-41617	louisd'or	louisd'oren	subst mask appell ent be normert	700	2
-41617	louisd'or	louisd'orer	subst mask appell fl ub normert	700	3
-41617	louisd'or	louisd'orene	subst mask appell fl be normert	700	4
+41617	louisd’or	louisd’or	subst mask appell ent ub normert	700	1
+41617	louisd’or	louisd’oren	subst mask appell ent be normert	700	2
+41617	louisd’or	louisd’orer	subst mask appell fl ub normert	700	3
+41617	louisd’or	louisd’orene	subst mask appell fl be normert	700	4
 41618	lov	lov	subst nøyt appell ubøy normert	890	0
 41619	lovart	lovart	subst appell ubøy normert	999	0
 41621	lovbestemt	lovbestemt	adj pos m/f ub ent normert	504	1
@@ -330301,7 +330301,7 @@
 42806	løyving	løyvinga	subst fem appell ent be normert	900	2
 42806	løyving	løyvinger	subst fem appell fl ub normert	900	3
 42806	løyving	løyvingene	subst fem appell fl be normert	900	4
-42807	m	m'en	subst mask appell ent be unormert	000	0
+42807	m	m’en	subst mask appell ent be unormert	000	0
 42807	m	m	subst mask appell ent ub normert	701	1
 42807	m	m-en	subst mask appell ent be normert	701	2
 42807	m	m-er	subst mask appell fl ub normert	701	3
@@ -360233,7 +360233,7 @@
 46915	møysommelig	møysommeligere	adj komp normert	508	5
 46915	møysommelig	møysommeligst	adj sup ub normert	508	6
 46915	møysommelig	møysommeligste	adj sup be normert	508	7
-46916	n	n'en	subst mask appell ent be unormert	000	0
+46916	n	n’en	subst mask appell ent be unormert	000	0
 46916	n	n	subst mask appell ent ub normert	701	1
 46916	n	n-en	subst mask appell ent be normert	701	2
 46916	n	n-er	subst mask appell fl ub normert	701	3
@@ -373898,7 +373898,7 @@
 48807	nøytrumsord	nøytrumsordet	subst nøyt appell ent be normert	810	2
 48807	nøytrumsord	nøytrumsord	subst nøyt appell fl ub normert	810	3
 48807	nøytrumsord	nøytrumsordene	subst nøyt appell fl be normert	810	4
-48808	o	o'en	subst mask appell ent be unormert	000	0
+48808	o	o’en	subst mask appell ent be unormert	000	0
 48808	o	o	subst mask appell ent ub normert	701	1
 48808	o	o-en	subst mask appell ent be normert	701	2
 48808	o	o-er	subst mask appell fl ub normert	701	3
@@ -419759,7 +419759,7 @@
 54212	pøse	pøste	adj <perf-part> fl <intrans2> <part4/ned> <part4/ut> <part1/ut> <adv6> normert	020	9
 54212	pøse	pøsende	adj <pres-part> <intrans2> <part4/ned> <part4/ut> <part1/ut> <adv6> normert	020	10
 54212	pøse	pøs	verb imp <intrans2> <part4/ned> <part4/ut> <part1/ut> <adv6> normert	020	11
-54213	q	q'en	subst mask appell ent be unormert	000	0
+54213	q	q’en	subst mask appell ent be unormert	000	0
 54213	q	q	subst mask appell ent ub normert	701	1
 54213	q	q-en	subst mask appell ent be normert	701	2
 54213	q	q-er	subst mask appell fl ub normert	701	3
@@ -419849,7 +419849,7 @@
 54232	quo vadis	quo vadis	interj normert	694	0
 54233	quod erat demonstrandum	quod erat demonstrandum	interj normert	694	0
 54234	quodlibet	quodlibet	subst nøyt appell ubøy normert	890	0
-54235	r	r'en	subst mask appell ent be unormert	000	0
+54235	r	r’en	subst mask appell ent be unormert	000	0
 54235	r	r	subst mask appell ent ub normert	701	1
 54235	r	r-en	subst mask appell ent be normert	701	2
 54235	r	r-er	subst mask appell fl ub normert	701	3
@@ -442106,7 +442106,7 @@
 56876	røyte	røytede	adj <perf-part> fl <intrans2> normert	011	9
 56876	røyte	røytende	adj <pres-part> <intrans2> normert	011	10
 56876	røyte	røyt	verb imp <intrans2> normert	011	11
-56877	s	s'en	subst mask appell ent be unormert	000	0
+56877	s	s’en	subst mask appell ent be unormert	000	0
 56877	s	s	subst mask appell ent ub normert	701	1
 56877	s	s-en	subst mask appell ent be normert	701	2
 56877	s	s-er	subst mask appell fl ub normert	701	3
@@ -534182,7 +534182,7 @@
 68123	søylehelgen	søylehelgenen	subst mask appell ent be normert	700	2
 68123	søylehelgen	søylehelgener	subst mask appell fl ub normert	700	3
 68123	søylehelgen	søylehelgenene	subst mask appell fl be normert	700	4
-68124	t	t'en	subst mask appell ent be unormert	000	0
+68124	t	t’en	subst mask appell ent be unormert	000	0
 68124	t	t	subst mask appell ent ub normert	701	1
 68124	t	t-en	subst mask appell ent be normert	701	2
 68124	t	t-er	subst mask appell fl ub normert	701	3
@@ -572128,7 +572128,7 @@
 72753	tøyte	tøyta	subst fem appell ent be normert	902	2
 72753	tøyte	tøyter	subst fem appell fl ub normert	902	3
 72753	tøyte	tøytene	subst fem appell fl be normert	902	4
-72754	u	u'en	subst mask appell ent be unormert	000	0
+72754	u	u’en	subst mask appell ent be unormert	000	0
 72754	u	u	subst mask appell ent ub normert	701	1
 72754	u	u-en	subst mask appell ent be normert	701	2
 72754	u	u-er	subst mask appell fl ub normert	701	3
@@ -597464,7 +597464,7 @@
 75874	uøvet	uøvetere	adj komp normert	534	5
 75874	uøvet	uøvetest	adj sup ub normert	534	6
 75874	uøvet	uøveteste	adj sup be normert	534	7
-75875	v	v'en	subst mask appell ent be unormert	000	0
+75875	v	v’en	subst mask appell ent be unormert	000	0
 75875	v	v	subst mask appell ent ub normert	701	1
 75875	v	v-en	subst mask appell ent be normert	701	2
 75875	v	v-er	subst mask appell fl ub normert	701	3
@@ -627538,7 +627538,7 @@
 80106	vørterkake	vørterkaka	subst fem appell ent be normert	902	2
 80106	vørterkake	vørterkaker	subst fem appell fl ub normert	902	3
 80106	vørterkake	vørterkakene	subst fem appell fl be normert	902	4
-80107	w	w'en	subst mask appell ent be unormert	000	0
+80107	w	w’en	subst mask appell ent be unormert	000	0
 80107	w	w	subst mask appell ent ub normert	701	1
 80107	w	w-en	subst mask appell ent be normert	701	2
 80107	w	w-er	subst mask appell fl ub normert	701	3
@@ -628034,7 +628034,7 @@
 80183	world cup-renn	world cup-rennet	subst nøyt appell ent be normert	810	2
 80183	world cup-renn	world cup-renn	subst nøyt appell fl ub normert	810	3
 80183	world cup-renn	world cup-rennene	subst nøyt appell fl be normert	810	4
-80184	x	x'en	subst mask appell ent be unormert	000	0
+80184	x	x’en	subst mask appell ent be unormert	000	0
 80184	x	x	subst mask appell ent ub normert	701	1
 80184	x	x-en	subst mask appell ent be normert	701	2
 80184	x	x-er	subst mask appell fl ub normert	701	3
@@ -628248,7 +628248,7 @@
 80217	xylografisk	xylografiskere	adj komp normert	504	5
 80217	xylografisk	xylografiskest	adj sup ub normert	504	6
 80217	xylografisk	xylografiskeste	adj sup be normert	504	7
-80218	y	y'en	subst mask appell ent be unormert	000	0
+80218	y	y’en	subst mask appell ent be unormert	000	0
 80218	y	y	subst mask appell ent ub normert	701	1
 80218	y	y-en	subst mask appell ent be normert	701	2
 80218	y	y-er	subst mask appell fl ub normert	701	3
@@ -629730,7 +629730,7 @@
 80387	yttrium	yttriumet	subst nøyt appell ent be normert	810	2
 80387	yttrium	yttrium	subst nøyt appell fl ub normert	810	3
 80387	yttrium	yttriumene	subst nøyt appell fl be normert	810	4
-80388	z	z'en	subst mask appell ent be unormert	000	0
+80388	z	z’en	subst mask appell ent be unormert	000	0
 80388	z	z	subst mask appell ent ub normert	701	1
 80388	z	z-en	subst mask appell ent be normert	701	2
 80388	z	z-er	subst mask appell fl ub normert	701	3
@@ -630091,14 +630091,14 @@
 80447	zygotisk	zygotiskere	adj komp normert	504	5
 80447	zygotisk	zygotiskest	adj sup ub normert	504	6
 80447	zygotisk	zygotiskeste	adj sup be normert	504	7
-80448	Å	Å'en	subst mask appell ent be unormert	000	0
+80448	Å	Å’en	subst mask appell ent be unormert	000	0
 80448	Å	Å	subst mask appell ent ub normert	701	1
 80448	Å	Å-en	subst mask appell ent be normert	701	2
 80448	Å	Å-er	subst mask appell fl ub normert	701	3
 80448	Å	Å-ene	subst mask appell fl be normert	701	4
 80449	å	å	interj normert	694	0
 80450	å	å	inf-merke normert	696	0
-80451	å	å'en	subst mask appell ent be unormert	000	0
+80451	å	å’en	subst mask appell ent be unormert	000	0
 80451	å	å	subst mask appell ent ub normert	701	1
 80451	å	å-en	subst mask appell ent be normert	701	2
 80451	å	å-er	subst mask appell fl ub normert	701	3
@@ -632487,19 +632487,19 @@
 80787	åvokster	åvoksteren	subst mask appell ent be normert	724	2
 80787	åvokster	åvokstre	subst mask appell fl ub normert	724	3
 80787	åvokster	åvokstrene	subst mask appell fl be normert	724	4
-80788	Æ	Æ'en	subst mask appell ent be unormert	000	0
+80788	Æ	Æ’en	subst mask appell ent be unormert	000	0
 80788	Æ	Æ	subst mask appell ent ub normert	701	1
 80788	Æ	Æ-en	subst mask appell ent be normert	701	2
 80788	Æ	Æ-er	subst mask appell fl ub normert	701	3
 80788	Æ	Æ-ene	subst mask appell fl be normert	701	4
 80789	Østen	Østen	subst nøyt prop normert	895	0
-80790	Ø	Ø'en	subst mask appell ent be unormert	000	0
+80790	Ø	Ø’en	subst mask appell ent be unormert	000	0
 80790	Ø	Ø	subst mask appell ent ub normert	701	1
 80790	Ø	Ø-en	subst mask appell ent be normert	701	2
 80790	Ø	Ø-er	subst mask appell fl ub normert	701	3
 80790	Ø	Ø-ene	subst mask appell fl be normert	701	4
 80791	æ	æ	interj normert	694	0
-80792	æ	æ'en	subst mask appell ent be unormert	000	0
+80792	æ	æ’en	subst mask appell ent be unormert	000	0
 80792	æ	æ	subst mask appell ent ub normert	701	1
 80792	æ	æ-en	subst mask appell ent be normert	701	2
 80792	æ	æ-er	subst mask appell fl ub normert	701	3
@@ -633165,7 +633165,7 @@
 80873	ævelig	æveligere	adj komp normert	508	5
 80873	ævelig	æveligst	adj sup ub normert	508	6
 80873	ævelig	æveligste	adj sup be normert	508	7
-80874	ø	ø'en	subst mask appell ent be unormert	000	0
+80874	ø	ø’en	subst mask appell ent be unormert	000	0
 80874	ø	ø	subst mask appell ent ub normert	701	1
 80874	ø	ø-en	subst mask appell ent be normert	701	2
 80874	ø	ø-er	subst mask appell fl ub normert	701	3
@@ -651814,7 +651814,7 @@
 83822	opptagelse	opptagelsen	subst mask appell ent be normert	702	2
 83822	opptagelse	opptagelser	subst mask appell fl ub normert	702	3
 83822	opptagelse	opptagelsene	subst mask appell fl be normert	702	4
-83823	p	p'en	subst mask appell ent be unormert	000	0
+83823	p	p’en	subst mask appell ent be unormert	000	0
 83823	p	p	subst mask appell ent ub normert	701	1
 83823	p	p-en	subst mask appell ent be normert	701	2
 83823	p	p-er	subst mask appell fl ub normert	701	3
@@ -655101,7 +655101,7 @@
 84339	blitz	blitzen	subst mask appell ent be normert	700	2
 84339	blitz	blitzer	subst mask appell fl ub normert	700	3
 84339	blitz	blitzene	subst mask appell fl be normert	700	4
-84341	brutter'n	brutter'n	subst mask appell ent be normert	791	2
+84341	brutter’n	brutter’n	subst mask appell ent be normert	791	2
 84343	dengang	dengang	adv normert	695	0
 84344	denslags	denslags	adj pos m/f ub ent normert	513	1
 84344	denslags	denslags	adj pos fl normert	513	2
@@ -655121,7 +655121,7 @@
 84352	evindelig	evindeligere	adj komp normert	508	5
 84352	evindelig	evindeligst	adj sup ub normert	508	6
 84352	evindelig	evindeligste	adj sup be normert	508	7
-84353	fanker'n	fanker'n	interj normert	694	0
+84353	fanker’n	fanker’n	interj normert	694	0
 84355	farve	farve	verb inf normert	001	1
 84355	farve	farver	verb pres normert	001	2
 84355	farve	farves	verb inf pres pass normert	001	3
@@ -655159,8 +655159,8 @@
 84356	farve	farven	subst mask appell ent be normert	702	2
 84356	farve	farver	subst mask appell fl ub normert	702	3
 84356	farve	farvene	subst mask appell fl be normert	702	4
-84357	fatter'n	fatter'n	subst mask appell ent be normert	791	2
-84359	finger'n	finger'n	subst mask appell ent be normert	791	2
+84357	fatter’n	fatter’n	subst mask appell ent be normert	791	2
+84359	finger’n	finger’n	subst mask appell ent be normert	791	2
 84360	fordømrade	fordømrade	adv normert	695	0
 84361	foreksempel	foreksempel	adv normert	695	0
 84362	forsåvidt	forsåvidt	adv normert	695	0
@@ -655197,10 +655197,10 @@
 84370	grube	gruba	subst fem appell ent be normert	902	2
 84370	grube	gruber	subst fem appell fl ub normert	902	3
 84370	grube	grubene	subst fem appell fl be normert	902	4
-84371	gæ'ernt	gæ'ernt	adj pos m/f ub ent normert	513	1
-84371	gæ'ernt	gæ'ernt	adj pos fl normert	513	2
-84371	gæ'ernt	gæ'ernt	adj pos be ent normert	513	3
-84371	gæ'ernt	gæ'ernt	adj pos nøyt ub ent normert	513	4
+84371	gæ’ernt	gæ’ernt	adj pos m/f ub ent normert	513	1
+84371	gæ’ernt	gæ’ernt	adj pos fl normert	513	2
+84371	gæ’ernt	gæ’ernt	adj pos be ent normert	513	3
+84371	gæ’ernt	gæ’ernt	adj pos nøyt ub ent normert	513	4
 84372	gølv	gølv	subst nøyt appell ent ub normert	800	1
 84372	gølv	gølvet	subst nøyt appell ent be normert	800	2
 84372	gølv	gølv	subst nøyt appell fl ub normert	800	3
@@ -655377,7 +655377,7 @@
 84412	lebestift	lebestiften	subst mask appell ent be normert	700	2
 84412	lebestift	lebestifter	subst mask appell fl ub normert	700	3
 84412	lebestift	lebestiftene	subst mask appell fl be normert	700	4
-84413	mutter'n	mutter'n	subst mask appell ent be normert	791	2
+84413	mutter’n	mutter’n	subst mask appell ent be normert	791	2
 84414	målsetning	målsetning	subst mask appell ent ub normert	700	1
 84414	målsetning	målsetningen	subst mask appell ent be normert	700	2
 84414	målsetning	målsetninger	subst mask appell fl ub normert	700	3
@@ -714640,10 +714640,10 @@
 93666	delkomponent	delkomponenten	subst mask appell ent be normert	700	2
 93666	delkomponent	delkomponenter	subst mask appell fl ub normert	700	3
 93666	delkomponent	delkomponentene	subst mask appell fl be normert	700	4
-93667	dell'arte	dell'arte	adj pos m/f ub ent normert	513	1
-93667	dell'arte	dell'arte	adj pos fl normert	513	2
-93667	dell'arte	dell'arte	adj pos be ent normert	513	3
-93667	dell'arte	dell'arte	adj pos nøyt ub ent normert	513	4
+93667	dell’arte	dell’arte	adj pos m/f ub ent normert	513	1
+93667	dell’arte	dell’arte	adj pos fl normert	513	2
+93667	dell’arte	dell’arte	adj pos be ent normert	513	3
+93667	dell’arte	dell’arte	adj pos nøyt ub ent normert	513	4
 93668	delleverandør	delleverandør	subst mask appell ent ub normert	700	1
 93668	delleverandør	delleverandøren	subst mask appell ent be normert	700	2
 93668	delleverandør	delleverandører	subst mask appell fl ub normert	700	3
@@ -851372,7 +851372,7 @@
 112956	kinesiskinspirert	kinesiskinspirertere	adj komp normert	504	5
 112956	kinesiskinspirert	kinesiskinspirertest	adj sup ub normert	504	6
 112956	kinesiskinspirert	kinesiskinspirerteste	adj sup be normert	504	7
-112957	King's	King's	subst prop normert	996	0
+112957	King’s	King’s	subst prop normert	996	0
 112958	kinge	kinge	verb inf normert	001	1
 112958	kinge	kinger	verb pres normert	001	2
 112958	kinge	kinges	verb inf pres pass normert	001	3
@@ -896437,7 +896437,7 @@
 119107	Lamy	Lamy	subst prop normert	996	0
 119108	Lancaster	Lancaster	subst prop normert	996	0
 119109	Land	Land	subst prop normert	996	0
-119110	Land's	Land's	subst prop normert	996	0
+119110	Land’s	Land’s	subst prop normert	996	0
 119111	landanlegg	landanlegg	subst nøyt appell ent ub normert	800	1
 119111	landanlegg	landanlegget	subst nøyt appell ent be normert	800	2
 119111	landanlegg	landanlegg	subst nøyt appell fl ub normert	800	3
@@ -1161231,9 +1161231,9 @@
 156292	gæærn	gæærnest	adj sup ub normert	500	6
 156292	gæærn	gæærneste	adj sup be normert	500	7
 156293	tiern	tiern	subst mask appell ent be normert	000	0
-156294	ha'kke	ha'kke	pres+adv verb pres  normert	000	0
-156295	må'kke	må'kke	verb pres+adv  normert	000	0
-156296	ska'kke	ska'kke	verb pres+adv normert	000	0
+156294	ha’kke	ha’kke	pres+adv verb pres  normert	000	0
+156295	må’kke	må’kke	verb pres+adv  normert	000	0
+156296	ska’kke	ska’kke	verb pres+adv normert	000	0
 156297	audition	audition	subst mask appell ent ub normert	700	1
 156297	audition	auditionen	subst mask appell ent be normert	700	2
 156297	audition	auditioner	subst mask appell fl ub normert	700	3
@@ -1161515,7 +1161515,7 @@
 156352	TV 2	TV 2	subst prop normert	000	0
 156352	TV 2	TV2	subst prop normert	000	0
 156353	sørpe	sørpe	adv normert	695	0
-156354	no'	no'	det kvant normert	49L	0
+156354	no’	no’	det kvant normert	49L	0
 156355	den dag i dag	den dag i dag	det+subst+prep+subst adv @ADV normert	000	0
 156356	joint venture	joint venture	subst appell ubøy normert	999	0
 156357	A.	A.	fork subst prop normert	000	0
@@ -1161919,8 +1161919,8 @@
 156547	hverandres	hverandres	det poss res fem ent normert	47F	2
 156547	hverandres	hverandres	det poss res nøyt ent normert	47F	3
 156547	hverandres	hverandres	det poss res fl normert	47F	4
-156548	'n	'n	pron pers 3 ent mask hum nom unormert	45D	1
-156548	'n	'n	pron pers 3 ent mask hum akk unormert	45D	2
+156548	’n	’n	pron pers 3 ent mask hum nom unormert	45D	1
+156548	’n	’n	pron pers 3 ent mask hum akk unormert	45D	2
 156549	skilting	skilting	subst mask appell ent ub normert	700	1
 156549	skilting	skiltingen	subst mask appell ent be normert	700	2
 156549	skilting	skiltinger	subst mask appell fl ub normert	700	3
@@ -1161929,7 +1161929,7 @@
 156549	skilting	skiltinga	subst fem appell ent be normert	900	2
 156549	skilting	skiltinger	subst fem appell fl ub normert	900	3
 156549	skilting	skiltingene	subst fem appell fl be normert	900	4
-156550	'kke	'kke	adv unormert	695	0
+156550	’kke	’kke	adv unormert	695	0
 156551	Salman	Salman	subst mask prop normert	795	0
 156552	avd.	avd.	fork subst appell normert	000	0
 156552	avd.	avd	fork subst appell unormert	000	0
@@ -1162233,10 +1162233,10 @@
 156607	inter-rail	inter-railen	subst mask appell ent be normert	700	2
 156607	inter-rail	inter-railer	subst mask appell fl ub normert	700	3
 156607	inter-rail	inter-railene	subst mask appell fl be normert	700	4
-156608	rock'n roll	rock'n roll	subst mask appell ent ub normert	700	1
-156608	rock'n roll	rock'n rollen	subst mask appell ent be normert	700	2
-156608	rock'n roll	rock'n roller	subst mask appell fl ub normert	700	3
-156608	rock'n roll	rock'n rollene	subst mask appell fl be normert	700	4
+156608	rock’n roll	rock’n roll	subst mask appell ent ub normert	700	1
+156608	rock’n roll	rock’n rollen	subst mask appell ent be normert	700	2
+156608	rock’n roll	rock’n roller	subst mask appell fl ub normert	700	3
+156608	rock’n roll	rock’n rollene	subst mask appell fl be normert	700	4
 156609	prof.	prof.	fork subst mask appell normert	000	0
 156610	bare	bare	sbu normert	693	0
 156611	enda	enda	sbu normert	693	0

@@ -103915,15 +103915,15 @@
 12684	changere	changerande	adj <pres-part> <intrans1> unormert	037K1	12
 12684	changere	changer	verb imp <intrans1> normert	037	13
 12684	changere	changer	verb imp <intrans1> unormert	037K1	13
-12685	chargé d'affaires	chargé d'affairs	subst normert	000	0
-12685	chargé d'affaires	chargé d'affaires	subst mask appell eint ub normert	738	1
-12685	chargé d'affaires	chargé d'affairesen	subst mask appell eint bu normert	738	2
-12685	chargé d'affaires	chargé d'affairess	subst mask appell fl ub normert	738	3
-12685	chargé d'affaires	chargé d'affairess	subst mask appell fl bu normert	738	4
-12685	chargé d'affaires	chargé d'affaires	subst mask appell eint ub normert	785	1
-12685	chargé d'affaires	chargé d'affairesen	subst mask appell eint bu normert	785	2
-12685	chargé d'affaires	chargé d'affairess	subst mask appell fl ub normert	785	3
-12685	chargé d'affaires	chargé d'affairesane	subst mask appell fl bu normert	785	4
+12685	chargé d’affaires	chargé d’affairs	subst normert	000	0
+12685	chargé d’affaires	chargé d’affaires	subst mask appell eint ub normert	738	1
+12685	chargé d’affaires	chargé d’affairesen	subst mask appell eint bu normert	738	2
+12685	chargé d’affaires	chargé d’affairess	subst mask appell fl ub normert	738	3
+12685	chargé d’affaires	chargé d’affairess	subst mask appell fl bu normert	738	4
+12685	chargé d’affaires	chargé d’affaires	subst mask appell eint ub normert	785	1
+12685	chargé d’affaires	chargé d’affairesen	subst mask appell eint bu normert	785	2
+12685	chargé d’affaires	chargé d’affairess	subst mask appell fl ub normert	785	3
+12685	chargé d’affaires	chargé d’affairesane	subst mask appell fl bu normert	785	4
 12686	charleston	charleston	subst mask appell eint ub normert	700	1
 12686	charleston	charlestonen	subst mask appell eint bu normert	700	2
 12686	charleston	charlestonar	subst mask appell fl ub normert	700	3
@@ -130483,10 +130483,10 @@
 15590	dublungsnavar	dublungsnavaren	subst mask appell eint bu normert	722	2
 15590	dublungsnavar	dublungsnavrar	subst mask appell fl ub normert	722	3
 15590	dublungsnavar	dublungsnavrane	subst mask appell fl bu normert	722	4
-15591	duc d'albe	duc d'albe	subst mask appell eint ub normert	702	1
-15591	duc d'albe	duc d'alben	subst mask appell eint bu normert	702	2
-15591	duc d'albe	duc d'albar	subst mask appell fl ub normert	702	3
-15591	duc d'albe	duc d'albane	subst mask appell fl bu normert	702	4
+15591	duc d’albe	duc d’albe	subst mask appell eint ub normert	702	1
+15591	duc d’albe	duc d’alben	subst mask appell eint bu normert	702	2
+15591	duc d’albe	duc d’albar	subst mask appell fl ub normert	702	3
+15591	duc d’albe	duc d’albane	subst mask appell fl bu normert	702	4
 15592	dykdalb	dykdalb	subst mask appell eint ub normert	700	1
 15592	dykdalb	dykdalben	subst mask appell eint bu normert	700	2
 15592	dykdalb	dykdalbar	subst mask appell fl ub normert	700	3
@@ -257937,7 +257937,7 @@
 29940	gentlemansregel	gentlemansregelen	subst mask appell eint bu normert	720	2
 29940	gentlemansregel	gentlemansreglar	subst mask appell fl ub normert	720	3
 29940	gentlemansregel	gentlemansreglane	subst mask appell fl bu normert	720	4
-29941	gentlemen's agreement	gentlemen's agreement	subst nøyt appell normert	89A	1
+29941	gentlemen’s agreement	gentlemen’s agreement	subst nøyt appell normert	89A	1
 29942	genuafokk	genuafokk	subst fem appell eint ub normert	900	1
 29942	genuafokk	genuafokka	subst fem appell eint bu normert	900	2
 29942	genuafokk	genuafokker	subst fem appell fl ub normert	900	3
@@ -333056,7 +333056,7 @@
 38021	hors	horset	subst nøyt appell eint bu unormert	810	2
 38021	hors	hors	subst nøyt appell fl ub unormert	810	3
 38021	hors	horsi	subst nøyt appell fl bu unormert	810	4
-38022	hors d'oeuvre	hors d'oeuvre	subst mask appell normert	79A	1
+38022	hors d’oeuvre	hors d’oeuvre	subst mask appell normert	79A	1
 38023	horse	horse	subst fem appell eint ub normert	905	1
 38023	horse	horsa	subst fem appell eint ub unormert	905B	1
 38023	horse	horsa	subst fem appell eint bu normert	905	2
@@ -476394,7 +476394,7 @@
 55365	lg	log.	fork subst appell normert	000	0
 55365	lg	lg	fork subst mask appell eint fl ub bu normert	000	0
 55365	lg	Lg	fork susbt mask appell eint fl ub bu normert	000	0
-55366	l'hombre	l'hombre	subst mask appell normert	79A	1
+55366	l’hombre	l’hombre	subst mask appell normert	79A	1
 55368	li	li	subst fem appell eint ub normert	900	1
 55368	li	lia	subst fem appell eint bu normert	900	2
 55368	li	lier	subst fem appell fl ub normert	900	3
@@ -991370,7 +991370,7 @@
 117781	av vegen	av vegen	prep+subst adv @ADV normert	000	0
 117782	bfr	bfr	fork subst normert	000	0
 117782	bfr	bfr.	fork subst normert	000	0
-117783	commedia dell'arte	commedia dell'arte	subst normert	000	0
+117783	commedia dell’arte	commedia dell’arte	subst normert	000	0
 117784	cash and carry	cash and carry	subst normert	000	0
 117785	d.c.	d. c.	fork adv @ADV normert	000	0
 117785	d.c.	d.c.	fork adv @ADV normert	000	0
@@ -991421,7 +991421,7 @@
 117819	jo visst	jau visst	interj+adv adv @ADV normert	000	0
 117819	jo visst	jo visst	interj+adv adv @ADV normert	000	0
 117820	kerrs pink	kerrs pink	subst normert	000	0
-117821	l'art pour l'art	l'art pour l'art	interj @INTERJ normert	000	0
+117821	l’art pour l’art	l’art pour l’art	interj @INTERJ normert	000	0
 117822	la dolce vita	la dolce vita	subst normert	000	0
 117823	lev vel	lev vel	interj @INTERJ normert	000	0
 117824	likn.	lign.	fork adj normert	000	0
@@ -993660,7 +993660,7 @@
 120042	Kilimanjaro	Kilimanjaro	subst prop normert	997	1
 120043	Kina	Kina	subst prop normert	997	1
 120044	Kinahavet	Kinahavet	subst nøyt prop normert	89B	1
-120045	King's	King's	subst prop normert	997	1
+120045	King’s	King’s	subst prop normert	997	1
 120046	Kingston	Kingston	subst prop normert	997	1
 120047	Kinn	Kinn	subst prop normert	997	1
 120048	Kinsarvik	Kinsarvik	subst prop normert	997	1
@@ -998291,8 +998291,8 @@
 122969	til verks	til verks	prep+subst adv @ADV normert	000	0
 122970	syndas frukt	syndas frukt	subst fem appell eint ub normert	000	0
 122970	syndas frukt	syndens frukt	subst fem appell eint ub normert	000	0
-122971	'n	'n	pron pers 3 eint mask nom unormert	471	1
-122971	'n	'n	pron pers 3 eint mask akk unormert	471	2
+122971	’n	’n	pron pers 3 eint mask nom unormert	471	1
+122971	’n	’n	pron pers 3 eint mask akk unormert	471	2
 122972	snikring	snikring	subst fem appell eint ub unormert	900	1
 122972	snikring	snikringa	subst fem appell eint bu unormert	900	2
 122972	snikring	snikringer	subst fem appell fl ub unormert	900	3
@@ -1004634,10 +1004634,10 @@
 123343	body	bodyar	subst mask appell fl ub unormert	700	3
 123343	body	bodyane	subst mask appell fl bu unormert	700	4
 123344	inter-rail	inter-rail	subst appell unormert	990	1
-123345	rock'n roll	rock'n roll	subst mask appell eint ub unormert	700	1
-123345	rock'n roll	rock'n rollen	subst mask appell eint bu unormert	700	2
-123345	rock'n roll	rock'n rollar	subst mask appell fl ub unormert	700	3
-123345	rock'n roll	rock'n rollane	subst mask appell fl bu unormert	700	4
+123345	rock’n roll	rock’n roll	subst mask appell eint ub unormert	700	1
+123345	rock’n roll	rock’n rollen	subst mask appell eint bu unormert	700	2
+123345	rock’n roll	rock’n rollar	subst mask appell fl ub unormert	700	3
+123345	rock’n roll	rock’n rollane	subst mask appell fl bu unormert	700	4
 123346	kofte	kofte	subst fem appell eint ub normert	905	1
 123346	kofte	kofta	subst fem appell eint ub unormert	905B	1
 123346	kofte	kofta	subst fem appell eint bu normert	905	2

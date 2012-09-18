@@ -27,11 +27,11 @@ Vær oppmerksom på følgende:
 - Hvis et ord kan bøyes på flere måter, får det flere bøyingskoder. 
   Dette kan generere flere identiske fullformer
 - Adjektiv og substantiv har full bøying, alle verb skal ha attributive 
-  former (også meningsløsheter som ”optimistiskere” ”gåtte” eller ”mjølker”)
+  former (også meningsløsheter som optimistiskere gåtte eller mjølker)
 - Norsk ordbank er foreløpig ikke oppdatert iht rettskrivingsendringene i 
   Bokmålsordboka (2005) og Nynorskordboka (2006). Norsk ordbank inneholder 
   også ord eller ordformer som er unormert iht til tidligere rettskrivning. 
-  Disse ordene er merket ”unormert” i fjerde kolonne
+  Disse ordene er merket unormert i fjerde kolonne
 
 Eksempel fra fullform_bm.txt:
 85475   AIDS-pasient    AIDS-pasient    subst mask appell ent ub        700     1
