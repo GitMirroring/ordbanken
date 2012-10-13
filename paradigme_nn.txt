@@ -1706,6 +1706,10 @@
 44ZK1	verb	på_s		givas	2	pres <st-verb>	givs
 44ZK1	verb	på_s		givas	3	pret <st-verb>	gavs
 44ZK1	verb	på_s		givas	4	perf-part <st-verb>	-
+44ZZ	verb	på_st sterk		forgangast	1	inf <st-verb>	gangast
+44ZZ	verb	på_st sterk		forgangast	2	pres <st-verb>	gjengst
+44ZZ	verb	på_st sterk		forgangast	3	pret <st-verb>	gjekst
+44ZZ	verb	på_st sterk		forgangast	4	perf-part <st-verb>	gjengest
 045	verb	svak J-bortfall pret_TE	fullst	tenkje	1	inf	je
 045	verb	svak J-bortfall pret_TE	fullst	tenkje	2	inf	ja
 045	verb	svak J-bortfall pret_TE	fullst	tenkje	3	pres	jer
@@ -8238,6 +8242,21 @@
 268	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	13	imp	it
 268	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	14	imp	-
 268	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	15	imp	-
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	1	inf	itte
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	2	inf	itta
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	3	pres	it
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	4		ittast
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	5	pret	at
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	6	perf-part	ete
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	7	adj <perf-part> nøyt ub eint	ete
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	8	adj <perf-part> m/f ub eint	eten
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	9	adj <perf-part> fem ub eint	-
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	10	adj <perf-part> bu eint	etne
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	11	adj <perf-part> fl	etne
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	12	adj <pres-part>	ittande
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	13	imp	itt
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	14	imp	-
+268J	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	15	imp	-
 268K1	verb	sterk vokalskifte_I>A>E uten_attr	 som 268, men med as-inf	sitte -	1	inf	itte
 268K1	verb	sterk vokalskifte_I>A>E uten_attr	 som 268, men med as-inf	sitte -	2	inf	itta
 268K1	verb	sterk vokalskifte_I>A>E uten_attr	 som 268, men med as-inf	sitte -	3	pres	itt
@@ -13278,6 +13297,21 @@
 372	verb	sterk vokalskifte_E>O>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv		vekse -	13	imp	e+%
 372	verb	sterk vokalskifte_E>O>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv		vekse -	14	imp	-
 372	verb	sterk vokalskifte_E>O>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv		vekse -	15	imp	-
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	1	inf	e+%e
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	2	inf	e+%a
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	3	pres	e+%
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	4		e+%ast
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	5	pret	a+%
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	6	perf-part	a+%e
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	7	adj <perf-part> nøyt ub eint	a+%e
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	8	adj <perf-part> m/f ub eint	a+%en
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	9	adj <perf-part> fem ub eint	-
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	10	adj <perf-part> bu eint	a+%ne
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	11	adj <perf-part> fl	a+%ne
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	12	adj <pres-part>	e+%ande
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	13	imp	e+%
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	14	imp	-
+372A	verb	sterk vokalskifte_E>A>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	nytt frå 2021	vekse	15	imp	-
 372K1	verb	sterk vokalskifte_E>O>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	 som 372, men med as-inf	vekse -	1	inf	e+%e
 372K1	verb	sterk vokalskifte_E>O>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	 som 372, men med as-inf	vekse -	2	inf	e+%a
 372K1	verb	sterk vokalskifte_E>O>A dobbeltkons_ulike uten_attr pres_0 uten_S-infinitiv	 som 372, men med as-inf	vekse -	3	pres	e+%
@@ -14290,7 +14324,7 @@
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	5	pret	de
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	6	perf-part	t
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	7	adj <perf-part> nøyt ub eint	t
-402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	8	adj <perf-part> m/f ub eint	t
+402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	8	adj <perf-part> m/f ub eint	d
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	9	adj <perf-part> fem ub eint	-
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	10	adj <perf-part> bu eint	de
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	11	adj <perf-part> fl	de
@@ -15568,6 +15602,10 @@
 472	det poss			din	2	fem eint	di
 472	det poss			din	3	nøyt eint	ditt
 472	det poss			din	4	fl	dine
+473	det	før ubunden artikkel		ein	1	mask eint	ein
+473	det	før ubunden artikkel		ein	2	fem eint	ei
+473	det	før ubunden artikkel		ein	3	nøyt eint	eit
+473	det	før ubunden artikkel		ein	4	fl	-
 474	det poss			sin	1	mask eint	sin
 474	det poss			sin	2	fem eint	si
 474	det poss			sin	3	nøyt eint	sitt
