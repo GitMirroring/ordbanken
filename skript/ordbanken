@@ -358,9 +358,13 @@ then
 
   # Hent ut oppføringane der a-versjonen finst som infinitiv
   # av eit verb, og hent så ut ord-ID-ane til desse.
+  # (sed-kommandoen er for å hindra problem når ein slår opp
+  # ord som inneheld skråstrekar og andre spesialteikn.)
   echo "$oppslagVerb" | awk '/^$everb	$ord	verb	inf/'
   ordidar=$(echo "$oppslagVerb" | awk -F'\t' \
-            "/^$everb\t$ord\tverb\tinf/{print "'"\t"$(NF-1)"\t[^\t]\\+$\n"'";}" | grep -v '^$')
+            "/^$(echo $everb | sed 's!\([]\*\$\/&[]\)!\\\1!g')\t$(echo $ord | \
+            sed 's!\([]\*\$\/&[]\)!\\\1!g')\tverb\tinf/{print "'"\t"$(NF-1)"\t[^\t]\\+$\n"'";}" \
+           | grep -v '^$')
 
   # Viss det fanst nokon slike ord, legg dei til i søkjeresultata
   if [ "$ordidar" != "" ]
