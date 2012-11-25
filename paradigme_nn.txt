@@ -3772,6 +3772,36 @@
 146	verb	svak	fullst enkelttilfelle	eige	13	imp	eig
 146	verb	svak	fullst enkelttilfelle	eige	14	imp	-
 146	verb	svak	fullst enkelttilfelle	eige	15	imp	-
+146D	verb	svak	fullst. enkelttilfelle	eige	1	inf	eige
+146D	verb	svak	fullst. enkelttilfelle	eige	2	inf	eiga
+146D	verb	svak	fullst. enkelttilfelle	eige	3	pres	eig
+146D	verb	svak	fullst. enkelttilfelle	eige	4		eigast
+146D	verb	svak	fullst. enkelttilfelle	eige	5	pret	eigde
+146D	verb	svak	fullst. enkelttilfelle	eige	6	perf-part	eigd
+146D	verb	svak	fullst. enkelttilfelle	eige	7	adj <perf-part> nøyt ub eint	eigd
+146D	verb	svak	fullst. enkelttilfelle	eige	8	adj <perf-part> m/f ub eint	eigd
+146D	verb	svak	fullst. enkelttilfelle	eige	9	adj <perf-part> fem ub eint	-
+146D	verb	svak	fullst. enkelttilfelle	eige	10	adj <perf-part> bu eint	eigde
+146D	verb	svak	fullst. enkelttilfelle	eige	11	adj <perf-part> fl	eigde
+146D	verb	svak	fullst. enkelttilfelle	eige	12	adj <pres-part>	eigande
+146D	verb	svak	fullst. enkelttilfelle	eige	13	imp	eig
+146D	verb	svak	fullst. enkelttilfelle	eige	14	imp	-
+146D	verb	svak	fullst. enkelttilfelle	eige	15	imp	-
+146DT	verb	svak	fullst. enkelttilfelle	eige	1	inf	eige
+146DT	verb	svak	fullst. enkelttilfelle	eige	2	inf	eiga
+146DT	verb	svak	fullst. enkelttilfelle	eige	3	pres	eig
+146DT	verb	svak	fullst. enkelttilfelle	eige	4		eigast
+146DT	verb	svak	fullst. enkelttilfelle	eige	5	pret	eigde
+146DT	verb	svak	fullst. enkelttilfelle	eige	6	perf-part	eigt
+146DT	verb	svak	fullst. enkelttilfelle	eige	7	adj <perf-part> nøyt ub eint	eigt
+146DT	verb	svak	fullst. enkelttilfelle	eige	8	adj <perf-part> m/f ub eint	eigd
+146DT	verb	svak	fullst. enkelttilfelle	eige	9	adj <perf-part> fem ub eint	-
+146DT	verb	svak	fullst. enkelttilfelle	eige	10	adj <perf-part> bu eint	eigde
+146DT	verb	svak	fullst. enkelttilfelle	eige	11	adj <perf-part> fl	eigde
+146DT	verb	svak	fullst. enkelttilfelle	eige	12	adj <pres-part>	eigande
+146DT	verb	svak	fullst. enkelttilfelle	eige	13	imp	eig
+146DT	verb	svak	fullst. enkelttilfelle	eige	14	imp	-
+146DT	verb	svak	fullst. enkelttilfelle	eige	15	imp	-
 146K1	verb	svak	fullst enkelttilfelle som 146, men med as-inf	eige	1	inf	eige
 146K1	verb	svak	fullst enkelttilfelle som 146, men med as-inf	eige	2	inf	eiga
 146K1	verb	svak	fullst enkelttilfelle som 146, men med as-inf	eige	3	pres	eig

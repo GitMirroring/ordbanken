@@ -141281,77 +141281,101 @@
 16842	eige	eigor	subst fem appell fl ub unormert	905B	3
 16842	eige	eigene	subst fem appell fl bu normert	905	4
 16842	eige	eigone	subst fem appell fl bu unormert	905B	4
-16843	eige	eige	verb inf <trans5> normert	015	1
+16843	eige	eige	verb inf <trans5> unormert	015	1
 16843	eige	eige	verb inf <trans5> unormert	015K1	1
-16843	eige	eiga	verb inf <trans5> normert	015	2
+16843	eige	eiga	verb inf <trans5> unormert	015	2
 16843	eige	eiga	verb inf <trans5> unormert	015K1	2
-16843	eige	eiger	verb pres <trans5> normert	015	3
+16843	eige	eiger	verb pres <trans5> unormert	015	3
 16843	eige	eiger	verb pres <trans5> unormert	015K1	3
-16843	eige	eigast	verb  <trans5> normert	015	4
 16843	eige	eigas	verb  <trans5> unormert	015K1	4
-16843	eige	eigde	verb pret <trans5> normert	015	5
+16843	eige	eigast	verb  <trans5> unormert	015	4
+16843	eige	eigde	verb pret <trans5> unormert	015	5
 16843	eige	eigde	verb pret <trans5> unormert	015K1	5
-16843	eige	eigt	verb perf-part <trans5> normert	015	6
+16843	eige	eigt	verb perf-part <trans5> unormert	015	6
 16843	eige	eigt	verb perf-part <trans5> unormert	015K1	6
-16843	eige	eigt	adj <perf-part> nøyt ub eint <trans5> normert	015	7
+16843	eige	eigt	adj <perf-part> nøyt ub eint <trans5> unormert	015	7
 16843	eige	eigt	adj <perf-part> nøyt ub eint <trans5> unormert	015K1	7
-16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> normert	015	8
+16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> unormert	015	8
 16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> unormert	015K1	8
-16843	eige	eigde	adj <perf-part> bu eint <trans5> normert	015	10
+16843	eige	eigde	adj <perf-part> bu eint <trans5> unormert	015	10
 16843	eige	eigde	adj <perf-part> bu eint <trans5> unormert	015K1	10
-16843	eige	eigde	adj <perf-part> fl <trans5> normert	015	11
+16843	eige	eigde	adj <perf-part> fl <trans5> unormert	015	11
 16843	eige	eigde	adj <perf-part> fl <trans5> unormert	015K1	11
-16843	eige	eigande	adj <pres-part> <trans5> normert	015	12
+16843	eige	eigande	adj <pres-part> <trans5> unormert	015	12
 16843	eige	eigande	adj <pres-part> <trans5> unormert	015K1	12
-16843	eige	eig	verb imp <trans5> normert	015	13
+16843	eige	eig	verb imp <trans5> unormert	015	13
 16843	eige	eig	verb imp <trans5> unormert	015K1	13
-16843	eige	eige	verb inf <trans5> normert	030	1
+16843	eige	eige	verb inf <trans5> unormert	030	1
 16843	eige	eige	verb inf <trans5> unormert	030K1	1
-16843	eige	eiga	verb inf <trans5> normert	030	2
+16843	eige	eiga	verb inf <trans5> unormert	030	2
 16843	eige	eiga	verb inf <trans5> unormert	030K1	2
-16843	eige	eiger	verb pres <trans5> normert	030	3
+16843	eige	eiger	verb pres <trans5> unormert	030	3
 16843	eige	eiger	verb pres <trans5> unormert	030K1	3
-16843	eige	eigast	verb  <trans5> normert	030	4
 16843	eige	eigas	verb  <trans5> unormert	030K1	4
-16843	eige	eigde	verb pret <trans5> normert	030	5
+16843	eige	eigast	verb  <trans5> unormert	030	4
+16843	eige	eigde	verb pret <trans5> unormert	030	5
 16843	eige	eigde	verb pret <trans5> unormert	030K1	5
-16843	eige	eigd	verb perf-part <trans5> normert	030	6
+16843	eige	eigd	verb perf-part <trans5> unormert	030	6
 16843	eige	eigd	verb perf-part <trans5> unormert	030K1	6
-16843	eige	eigd	adj <perf-part> nøyt ub eint <trans5> normert	030	7
+16843	eige	eigd	adj <perf-part> nøyt ub eint <trans5> unormert	030	7
 16843	eige	eigd	adj <perf-part> nøyt ub eint <trans5> unormert	030K1	7
-16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> normert	030	8
+16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> unormert	030	8
 16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> unormert	030K1	8
-16843	eige	eigde	adj <perf-part> bu eint <trans5> normert	030	10
+16843	eige	eigde	adj <perf-part> bu eint <trans5> unormert	030	10
 16843	eige	eigde	adj <perf-part> bu eint <trans5> unormert	030K1	10
-16843	eige	eigde	adj <perf-part> fl <trans5> normert	030	11
+16843	eige	eigde	adj <perf-part> fl <trans5> unormert	030	11
 16843	eige	eigde	adj <perf-part> fl <trans5> unormert	030K1	11
-16843	eige	eigande	adj <pres-part> <trans5> normert	030	12
+16843	eige	eigande	adj <pres-part> <trans5> unormert	030	12
 16843	eige	eigande	adj <pres-part> <trans5> unormert	030K1	12
-16843	eige	eig	verb imp <trans5> normert	030	13
+16843	eige	eig	verb imp <trans5> unormert	030	13
 16843	eige	eig	verb imp <trans5> unormert	030K1	13
 16843	eige	eige	verb inf <trans5> normert	146	1
+16843	eige	eige	verb inf <trans5> normert	146D	1
+16843	eige	eige	verb inf <trans5> normert	146DT	1
 16843	eige	eige	verb inf <trans5> unormert	146K1	1
 16843	eige	eiga	verb inf <trans5> normert	146	2
+16843	eige	eiga	verb inf <trans5> normert	146D	2
+16843	eige	eiga	verb inf <trans5> normert	146DT	2
 16843	eige	eiga	verb inf <trans5> unormert	146K1	2
 16843	eige	eig	verb pres <trans5> normert	146	3
+16843	eige	eig	verb pres <trans5> normert	146D	3
+16843	eige	eig	verb pres <trans5> normert	146DT	3
 16843	eige	eig	verb pres <trans5> unormert	146K1	3
 16843	eige	eigast	verb  <trans5> normert	146	4
+16843	eige	eigast	verb  <trans5> normert	146D	4
+16843	eige	eigast	verb  <trans5> normert	146DT	4
 16843	eige	eigas	verb  <trans5> unormert	146K1	4
+16843	eige	eigde	verb pret <trans5> normert	146D	5
+16843	eige	eigde	verb pret <trans5> normert	146DT	5
 16843	eige	åtte	verb pret <trans5> normert	146	5
 16843	eige	åtte	verb pret <trans5> unormert	146K1	5
+16843	eige	eigd	verb perf-part <trans5> normert	146D	6
+16843	eige	eigt	verb perf-part <trans5> normert	146DT	6
 16843	eige	ått	verb perf-part <trans5> normert	146	6
 16843	eige	ått	verb perf-part <trans5> unormert	146K1	6
+16843	eige	eigd	adj <perf-part> nøyt ub eint <trans5> normert	146D	7
+16843	eige	eigt	adj <perf-part> nøyt ub eint <trans5> normert	146DT	7
 16843	eige	ått	adj <perf-part> nøyt ub eint <trans5> normert	146	7
 16843	eige	ått	adj <perf-part> nøyt ub eint <trans5> unormert	146K1	7
+16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> normert	146D	8
+16843	eige	eigd	adj <perf-part> m/f ub eint <trans5> normert	146DT	8
 16843	eige	ått	adj <perf-part> m/f ub eint <trans5> normert	146	8
 16843	eige	ått	adj <perf-part> m/f ub eint <trans5> unormert	146K1	8
+16843	eige	eigde	adj <perf-part> bu eint <trans5> normert	146D	10
+16843	eige	eigde	adj <perf-part> bu eint <trans5> normert	146DT	10
 16843	eige	åtte	adj <perf-part> bu eint <trans5> normert	146	10
 16843	eige	åtte	adj <perf-part> bu eint <trans5> unormert	146K1	10
+16843	eige	eigde	adj <perf-part> fl <trans5> normert	146D	11
+16843	eige	eigde	adj <perf-part> fl <trans5> normert	146DT	11
 16843	eige	åtte	adj <perf-part> fl <trans5> normert	146	11
 16843	eige	åtte	adj <perf-part> fl <trans5> unormert	146K1	11
 16843	eige	eigande	adj <pres-part> <trans5> normert	146	12
+16843	eige	eigande	adj <pres-part> <trans5> normert	146D	12
+16843	eige	eigande	adj <pres-part> <trans5> normert	146DT	12
 16843	eige	eigande	adj <pres-part> <trans5> unormert	146K1	12
 16843	eige	eig	verb imp <trans5> normert	146	13
+16843	eige	eig	verb imp <trans5> normert	146D	13
+16843	eige	eig	verb imp <trans5> normert	146DT	13
 16843	eige	eig	verb imp <trans5> unormert	146K1	13
 16844	eigedel	eigedel	subst mask appell eint ub normert	700	1
 16844	eigedel	eigedelen	subst mask appell eint bu normert	700	2
@@ -367393,13 +367417,10 @@
 41972	interdikt	interdiktet	subst nøyt appell eint bu unormert	810	2
 41972	interdikt	interdikt	subst nøyt appell fl ub unormert	810	3
 41972	interdikt	interdikti	subst nøyt appell fl bu unormert	810	4
-41973	interessant	interessant	adj pos m/f ub eint normert	510	1
-41973	interessant	interessante	adj pos fl normert	510	2
-41973	interessant	interessante	adj pos bu eint normert	510	3
-41973	interessant	interessant	adj pos nøyt ub eint normert	510	4
-41973	interessant	interessantare	adj komp normert	510	5
-41973	interessant	interessantast	adj sup ub normert	510	6
-41973	interessant	interessantaste	adj sup bu normert	510	7
+41973	interessant	interessant	adj pos m/f ub eint normert	511	1
+41973	interessant	interessante	adj pos fl normert	511	2
+41973	interessant	interessante	adj pos bu eint normert	511	3
+41973	interessant	interessant	adj pos nøyt ub eint normert	511	4
 41974	interesse	interesse	subst fem appell eint ub normert	905	1
 41974	interesse	interessa	subst fem appell eint ub unormert	905B	1
 41974	interesse	interessa	subst fem appell eint bu normert	905	2
@@ -459250,29 +459271,29 @@
 53285	kyrke	kyrken	subst mask appell eint bu normert	702	2
 53285	kyrke	kyrkar	subst mask appell fl ub normert	702	3
 53285	kyrke	kyrkane	subst mask appell fl bu normert	702	4
-53286	kyrke	kyrke	verb inf unormert	037	1
+53286	kyrke	kyrke	verb inf normert	037	1
 53286	kyrke	kyrke	verb inf unormert	037K1	1
-53286	kyrke	kyrka	verb inf unormert	037	2
+53286	kyrke	kyrka	verb inf normert	037	2
 53286	kyrke	kyrka	verb inf unormert	037K1	2
-53286	kyrke	kyrker	verb pres unormert	037	3
+53286	kyrke	kyrker	verb pres normert	037	3
 53286	kyrke	kyrker	verb pres unormert	037K1	3
+53286	kyrke	kyrkast	verb normert	037	4
 53286	kyrke	kyrkas	verb unormert	037K1	4
-53286	kyrke	kyrkast	verb unormert	037	4
-53286	kyrke	kyrkte	verb pret unormert	037	5
+53286	kyrke	kyrkte	verb pret normert	037	5
 53286	kyrke	kyrkte	verb pret unormert	037K1	5
-53286	kyrke	kyrkt	verb perf-part unormert	037	6
+53286	kyrke	kyrkt	verb perf-part normert	037	6
 53286	kyrke	kyrkt	verb perf-part unormert	037K1	6
-53286	kyrke	kyrkt	adj <perf-part> nøyt ub eint unormert	037	7
+53286	kyrke	kyrkt	adj <perf-part> nøyt ub eint normert	037	7
 53286	kyrke	kyrkt	adj <perf-part> nøyt ub eint unormert	037K1	7
-53286	kyrke	kyrkt	adj <perf-part> m/f ub eint unormert	037	8
+53286	kyrke	kyrkt	adj <perf-part> m/f ub eint normert	037	8
 53286	kyrke	kyrkt	adj <perf-part> m/f ub eint unormert	037K1	8
-53286	kyrke	kyrkte	adj <perf-part> bu eint unormert	037	10
+53286	kyrke	kyrkte	adj <perf-part> bu eint normert	037	10
 53286	kyrke	kyrkte	adj <perf-part> bu eint unormert	037K1	10
-53286	kyrke	kyrkte	adj <perf-part> fl unormert	037	11
+53286	kyrke	kyrkte	adj <perf-part> fl normert	037	11
 53286	kyrke	kyrkte	adj <perf-part> fl unormert	037K1	11
-53286	kyrke	kyrkande	adj <pres-part> unormert	037	12
+53286	kyrke	kyrkande	adj <pres-part> normert	037	12
 53286	kyrke	kyrkande	adj <pres-part> unormert	037K1	12
-53286	kyrke	kyrk	verb imp unormert	037	13
+53286	kyrke	kyrk	verb imp normert	037	13
 53286	kyrke	kyrk	verb imp unormert	037K1	13
 53287	kyrken	kyrken	adj pos mask ub eint unormert	66M	1
 53287	kyrken	kyrki	adj pos fem ub eint unormert	66M	2
@@ -535943,29 +535964,29 @@
 63037	mørker	mørkret	subst nøyt appell eint bu unormert	879	2
 63037	mørker	mørker	subst nøyt appell fl ub unormert	879	3
 63037	mørker	mørkeri	subst nøyt appell fl bu unormert	879	4
-63038	mørke	mørke	verb inf unormert	037	1
+63038	mørke	mørke	verb inf normert	037	1
 63038	mørke	mørke	verb inf unormert	037K1	1
-63038	mørke	mørka	verb inf unormert	037	2
+63038	mørke	mørka	verb inf normert	037	2
 63038	mørke	mørka	verb inf unormert	037K1	2
-63038	mørke	mørker	verb pres unormert	037	3
+63038	mørke	mørker	verb pres normert	037	3
 63038	mørke	mørker	verb pres unormert	037K1	3
+63038	mørke	mørkast	verb normert	037	4
 63038	mørke	mørkas	verb unormert	037K1	4
-63038	mørke	mørkast	verb unormert	037	4
-63038	mørke	mørkte	verb pret unormert	037	5
+63038	mørke	mørkte	verb pret normert	037	5
 63038	mørke	mørkte	verb pret unormert	037K1	5
-63038	mørke	mørkt	verb perf-part unormert	037	6
+63038	mørke	mørkt	verb perf-part normert	037	6
 63038	mørke	mørkt	verb perf-part unormert	037K1	6
-63038	mørke	mørkt	adj <perf-part> nøyt ub eint unormert	037	7
+63038	mørke	mørkt	adj <perf-part> nøyt ub eint normert	037	7
 63038	mørke	mørkt	adj <perf-part> nøyt ub eint unormert	037K1	7
-63038	mørke	mørkt	adj <perf-part> m/f ub eint unormert	037	8
+63038	mørke	mørkt	adj <perf-part> m/f ub eint normert	037	8
 63038	mørke	mørkt	adj <perf-part> m/f ub eint unormert	037K1	8
-63038	mørke	mørkte	adj <perf-part> bu eint unormert	037	10
+63038	mørke	mørkte	adj <perf-part> bu eint normert	037	10
 63038	mørke	mørkte	adj <perf-part> bu eint unormert	037K1	10
-63038	mørke	mørkte	adj <perf-part> fl unormert	037	11
+63038	mørke	mørkte	adj <perf-part> fl normert	037	11
 63038	mørke	mørkte	adj <perf-part> fl unormert	037K1	11
-63038	mørke	mørkande	adj <pres-part> unormert	037	12
+63038	mørke	mørkande	adj <pres-part> normert	037	12
 63038	mørke	mørkande	adj <pres-part> unormert	037K1	12
-63038	mørke	mørk	verb imp unormert	037	13
+63038	mørke	mørk	verb imp normert	037	13
 63038	mørke	mørk	verb imp unormert	037K1	13
 63043	mørkegrøn	mørkegrøn	adj pos m/f ub eint normert	500	1
 63043	mørkegrøn	mørkegrøne	adj pos fl normert	500	2
@@ -779340,29 +779361,29 @@
 90131	stjernelære	stjernelæror	subst fem appell fl ub unormert	905B	3
 90131	stjernelære	stjernelærene	subst fem appell fl bu normert	905	4
 90131	stjernelære	stjernelærone	subst fem appell fl bu unormert	905B	4
-90132	stjernemerke	stjernemerke	verb inf unormert	037	1
+90132	stjernemerke	stjernemerke	verb inf normert	037	1
 90132	stjernemerke	stjernemerke	verb inf unormert	037K1	1
-90132	stjernemerke	stjernemerka	verb inf unormert	037	2
+90132	stjernemerke	stjernemerka	verb inf normert	037	2
 90132	stjernemerke	stjernemerka	verb inf unormert	037K1	2
-90132	stjernemerke	stjernemerker	verb pres unormert	037	3
+90132	stjernemerke	stjernemerker	verb pres normert	037	3
 90132	stjernemerke	stjernemerker	verb pres unormert	037K1	3
+90132	stjernemerke	stjernemerkast	verb normert	037	4
 90132	stjernemerke	stjernemerkas	verb unormert	037K1	4
-90132	stjernemerke	stjernemerkast	verb unormert	037	4
-90132	stjernemerke	stjernemerkte	verb pret unormert	037	5
+90132	stjernemerke	stjernemerkte	verb pret normert	037	5
 90132	stjernemerke	stjernemerkte	verb pret unormert	037K1	5
-90132	stjernemerke	stjernemerkt	verb perf-part unormert	037	6
+90132	stjernemerke	stjernemerkt	verb perf-part normert	037	6
 90132	stjernemerke	stjernemerkt	verb perf-part unormert	037K1	6
-90132	stjernemerke	stjernemerkt	adj <perf-part> nøyt ub eint unormert	037	7
+90132	stjernemerke	stjernemerkt	adj <perf-part> nøyt ub eint normert	037	7
 90132	stjernemerke	stjernemerkt	adj <perf-part> nøyt ub eint unormert	037K1	7
-90132	stjernemerke	stjernemerkt	adj <perf-part> m/f ub eint unormert	037	8
+90132	stjernemerke	stjernemerkt	adj <perf-part> m/f ub eint normert	037	8
 90132	stjernemerke	stjernemerkt	adj <perf-part> m/f ub eint unormert	037K1	8
-90132	stjernemerke	stjernemerkte	adj <perf-part> bu eint unormert	037	10
+90132	stjernemerke	stjernemerkte	adj <perf-part> bu eint normert	037	10
 90132	stjernemerke	stjernemerkte	adj <perf-part> bu eint unormert	037K1	10
-90132	stjernemerke	stjernemerkte	adj <perf-part> fl unormert	037	11
+90132	stjernemerke	stjernemerkte	adj <perf-part> fl normert	037	11
 90132	stjernemerke	stjernemerkte	adj <perf-part> fl unormert	037K1	11
-90132	stjernemerke	stjernemerkande	adj <pres-part> unormert	037	12
+90132	stjernemerke	stjernemerkande	adj <pres-part> normert	037	12
 90132	stjernemerke	stjernemerkande	adj <pres-part> unormert	037K1	12
-90132	stjernemerke	stjernemerk	verb imp unormert	037	13
+90132	stjernemerke	stjernemerk	verb imp normert	037	13
 90132	stjernemerke	stjernemerk	verb imp unormert	037K1	13
 90133	stjernemerkje	stjernemerkje	verb inf normert	045	1
 90133	stjernemerkje	stjernemerkje	verb inf unormert	045K1	1
@@ -792764,6 +792785,20 @@
 91523	styltre	styltre	verb imp <intrans1> <trans11/på> <part2/opp> unormert	001K1	14
 91523	styltre	styltra	verb imp <intrans1> <trans11/på> <part2/opp> unormert	001	15
 91523	styltre	styltra	verb imp <intrans1> <trans11/på> <part2/opp> unormert	001K1	15
+91524	stønne	stønne	verb inf <intrans1> <trans11/av> <trans11/over> normert	001	1
+91524	stønne	stønna	verb inf <intrans1> <trans11/av> <trans11/over> normert	001	2
+91524	stønne	stønnar	verb pres <intrans1> <trans11/av> <trans11/over> normert	001	3
+91524	stønne	stønnast	verb  <intrans1> <trans11/av> <trans11/over> normert	001	4
+91524	stønne	stønna	verb pret <intrans1> <trans11/av> <trans11/over> normert	001	5
+91524	stønne	stønna	verb perf-part <intrans1> <trans11/av> <trans11/over> normert	001	6
+91524	stønne	stønna	adj <perf-part> nøyt ub eint <intrans1> <trans11/av> <trans11/over> normert	001	7
+91524	stønne	stønna	adj <perf-part> m/f ub eint <intrans1> <trans11/av> <trans11/over> normert	001	8
+91524	stønne	stønna	adj <perf-part> bu eint <intrans1> <trans11/av> <trans11/over> normert	001	10
+91524	stønne	stønna	adj <perf-part> fl <intrans1> <trans11/av> <trans11/over> normert	001	11
+91524	stønne	stønnande	adj <pres-part> <intrans1> <trans11/av> <trans11/over> normert	001	12
+91524	stønne	stønn	verb imp <intrans1> <trans11/av> <trans11/over> normert	001	13
+91524	stønne	stønne	verb imp <intrans1> <trans11/av> <trans11/over> normert	001	14
+91524	stønne	stønna	verb imp <intrans1> <trans11/av> <trans11/over> normert	001	15
 91524	stønne	stønne	verb inf <intrans1> <trans11/av> <trans11/over> normert	041	1
 91524	stønne	stønne	verb inf <intrans1> <trans11/av> <trans11/over> unormert	041K1	1
 91524	stønne	stønna	verb inf <intrans1> <trans11/av> <trans11/over> normert	041	2
@@ -793312,29 +793347,29 @@
 91578	styrke	styrken	subst mask appell eint bu normert	702	2
 91578	styrke	styrkar	subst mask appell fl ub normert	702	3
 91578	styrke	styrkane	subst mask appell fl bu normert	702	4
-91579	styrke	styrke	verb inf unormert	037	1
+91579	styrke	styrke	verb inf normert	037	1
 91579	styrke	styrke	verb inf unormert	037K1	1
-91579	styrke	styrka	verb inf unormert	037	2
+91579	styrke	styrka	verb inf normert	037	2
 91579	styrke	styrka	verb inf unormert	037K1	2
-91579	styrke	styrker	verb pres unormert	037	3
+91579	styrke	styrker	verb pres normert	037	3
 91579	styrke	styrker	verb pres unormert	037K1	3
+91579	styrke	styrkast	verb normert	037	4
 91579	styrke	styrkas	verb unormert	037K1	4
-91579	styrke	styrkast	verb unormert	037	4
-91579	styrke	styrkte	verb pret unormert	037	5
+91579	styrke	styrkte	verb pret normert	037	5
 91579	styrke	styrkte	verb pret unormert	037K1	5
-91579	styrke	styrkt	verb perf-part unormert	037	6
+91579	styrke	styrkt	verb perf-part normert	037	6
 91579	styrke	styrkt	verb perf-part unormert	037K1	6
-91579	styrke	styrkt	adj <perf-part> nøyt ub eint unormert	037	7
+91579	styrke	styrkt	adj <perf-part> nøyt ub eint normert	037	7
 91579	styrke	styrkt	adj <perf-part> nøyt ub eint unormert	037K1	7
-91579	styrke	styrkt	adj <perf-part> m/f ub eint unormert	037	8
+91579	styrke	styrkt	adj <perf-part> m/f ub eint normert	037	8
 91579	styrke	styrkt	adj <perf-part> m/f ub eint unormert	037K1	8
-91579	styrke	styrkte	adj <perf-part> bu eint unormert	037	10
+91579	styrke	styrkte	adj <perf-part> bu eint normert	037	10
 91579	styrke	styrkte	adj <perf-part> bu eint unormert	037K1	10
-91579	styrke	styrkte	adj <perf-part> fl unormert	037	11
+91579	styrke	styrkte	adj <perf-part> fl normert	037	11
 91579	styrke	styrkte	adj <perf-part> fl unormert	037K1	11
-91579	styrke	styrkande	adj <pres-part> unormert	037	12
+91579	styrke	styrkande	adj <pres-part> normert	037	12
 91579	styrke	styrkande	adj <pres-part> unormert	037K1	12
-91579	styrke	styrk	verb imp unormert	037	13
+91579	styrke	styrk	verb imp normert	037	13
 91579	styrke	styrk	verb imp unormert	037K1	13
 91580	styrkebelte	styrkebelte	subst nøyt appell eint ub normert	802	1
 91580	styrkebelte	styrkebeltet	subst nøyt appell eint bu normert	802	2
@@ -856652,29 +856687,29 @@
 98833	treskjar	treskjaren	subst mask appell eint bu normert	700	2
 98833	treskjar	treskjarar	subst mask appell fl ub normert	700	3
 98833	treskjar	treskjarane	subst mask appell fl bu normert	700	4
-98834	treske	treske	verb inf <trans1> unormert	037	1
+98834	treske	treske	verb inf <trans1> normert	037	1
 98834	treske	treske	verb inf <trans1> unormert	037K1	1
-98834	treske	treska	verb inf <trans1> unormert	037	2
+98834	treske	treska	verb inf <trans1> normert	037	2
 98834	treske	treska	verb inf <trans1> unormert	037K1	2
-98834	treske	tresker	verb pres <trans1> unormert	037	3
+98834	treske	tresker	verb pres <trans1> normert	037	3
 98834	treske	tresker	verb pres <trans1> unormert	037K1	3
+98834	treske	treskast	verb  <trans1> normert	037	4
 98834	treske	treskas	verb  <trans1> unormert	037K1	4
-98834	treske	treskast	verb  <trans1> unormert	037	4
-98834	treske	treskte	verb pret <trans1> unormert	037	5
+98834	treske	treskte	verb pret <trans1> normert	037	5
 98834	treske	treskte	verb pret <trans1> unormert	037K1	5
-98834	treske	treskt	verb perf-part <trans1> unormert	037	6
+98834	treske	treskt	verb perf-part <trans1> normert	037	6
 98834	treske	treskt	verb perf-part <trans1> unormert	037K1	6
-98834	treske	treskt	adj <perf-part> nøyt ub eint <trans1> unormert	037	7
+98834	treske	treskt	adj <perf-part> nøyt ub eint <trans1> normert	037	7
 98834	treske	treskt	adj <perf-part> nøyt ub eint <trans1> unormert	037K1	7
-98834	treske	treskt	adj <perf-part> m/f ub eint <trans1> unormert	037	8
+98834	treske	treskt	adj <perf-part> m/f ub eint <trans1> normert	037	8
 98834	treske	treskt	adj <perf-part> m/f ub eint <trans1> unormert	037K1	8
-98834	treske	treskte	adj <perf-part> bu eint <trans1> unormert	037	10
+98834	treske	treskte	adj <perf-part> bu eint <trans1> normert	037	10
 98834	treske	treskte	adj <perf-part> bu eint <trans1> unormert	037K1	10
-98834	treske	treskte	adj <perf-part> fl <trans1> unormert	037	11
+98834	treske	treskte	adj <perf-part> fl <trans1> normert	037	11
 98834	treske	treskte	adj <perf-part> fl <trans1> unormert	037K1	11
-98834	treske	treskande	adj <pres-part> <trans1> unormert	037	12
+98834	treske	treskande	adj <pres-part> <trans1> normert	037	12
 98834	treske	treskande	adj <pres-part> <trans1> unormert	037K1	12
-98834	treske	tresk	verb imp <trans1> unormert	037	13
+98834	treske	tresk	verb imp <trans1> normert	037	13
 98834	treske	tresk	verb imp <trans1> unormert	037K1	13
 98835	treskje	treskje	verb inf <trans1> normert	045	1
 98835	treskje	treskje	verb inf <trans1> unormert	045K1	1
@@ -949548,29 +949583,29 @@
 110121	verke	verke	verb imp <intrans2> <predik2> <trans1> <trans11/for> unormert	001K1	14
 110121	verke	verka	verb imp <intrans2> <predik2> <trans1> <trans11/for> normert	001	15
 110121	verke	verka	verb imp <intrans2> <predik2> <trans1> <trans11/for> unormert	001K1	15
-110122	verke	verke	verb inf unormert	037	1
+110122	verke	verke	verb inf normert	037	1
 110122	verke	verke	verb inf unormert	037K1	1
-110122	verke	verka	verb inf unormert	037	2
+110122	verke	verka	verb inf normert	037	2
 110122	verke	verka	verb inf unormert	037K1	2
-110122	verke	verker	verb pres unormert	037	3
+110122	verke	verker	verb pres normert	037	3
 110122	verke	verker	verb pres unormert	037K1	3
+110122	verke	verkast	verb normert	037	4
 110122	verke	verkas	verb unormert	037K1	4
-110122	verke	verkast	verb unormert	037	4
-110122	verke	verkte	verb pret unormert	037	5
+110122	verke	verkte	verb pret normert	037	5
 110122	verke	verkte	verb pret unormert	037K1	5
-110122	verke	verkt	verb perf-part unormert	037	6
+110122	verke	verkt	verb perf-part normert	037	6
 110122	verke	verkt	verb perf-part unormert	037K1	6
-110122	verke	verkt	adj <perf-part> nøyt ub eint unormert	037	7
+110122	verke	verkt	adj <perf-part> nøyt ub eint normert	037	7
 110122	verke	verkt	adj <perf-part> nøyt ub eint unormert	037K1	7
-110122	verke	verkt	adj <perf-part> m/f ub eint unormert	037	8
+110122	verke	verkt	adj <perf-part> m/f ub eint normert	037	8
 110122	verke	verkt	adj <perf-part> m/f ub eint unormert	037K1	8
-110122	verke	verkte	adj <perf-part> bu eint unormert	037	10
+110122	verke	verkte	adj <perf-part> bu eint normert	037	10
 110122	verke	verkte	adj <perf-part> bu eint unormert	037K1	10
-110122	verke	verkte	adj <perf-part> fl unormert	037	11
+110122	verke	verkte	adj <perf-part> fl normert	037	11
 110122	verke	verkte	adj <perf-part> fl unormert	037K1	11
-110122	verke	verkande	adj <pres-part> unormert	037	12
+110122	verke	verkande	adj <pres-part> normert	037	12
 110122	verke	verkande	adj <pres-part> unormert	037K1	12
-110122	verke	verk	verb imp unormert	037	13
+110122	verke	verk	verb imp normert	037	13
 110122	verke	verk	verb imp unormert	037K1	13
 110124	verkebyll	verkebyll	subst mask appell eint ub normert	700	1
 110124	verkebyll	verkebyllen	subst mask appell eint bu normert	700	2
@@ -988942,29 +988977,29 @@
 115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> unormert	030K1	12
 115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	030	13
 115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	030K1	13
-115376	tåle	tåle	verb inf <trans5> <trans18> <trans19> unormert	037	1
+115376	tåle	tåle	verb inf <trans5> <trans18> <trans19> normert	037	1
 115376	tåle	tåle	verb inf <trans5> <trans18> <trans19> unormert	037K1	1
-115376	tåle	tåla	verb inf <trans5> <trans18> <trans19> unormert	037	2
+115376	tåle	tåla	verb inf <trans5> <trans18> <trans19> normert	037	2
 115376	tåle	tåla	verb inf <trans5> <trans18> <trans19> unormert	037K1	2
-115376	tåle	tåler	verb pres <trans5> <trans18> <trans19> unormert	037	3
+115376	tåle	tåler	verb pres <trans5> <trans18> <trans19> normert	037	3
 115376	tåle	tåler	verb pres <trans5> <trans18> <trans19> unormert	037K1	3
+115376	tåle	tålast	verb  <trans5> <trans18> <trans19> normert	037	4
 115376	tåle	tålas	verb  <trans5> <trans18> <trans19> unormert	037K1	4
-115376	tåle	tålast	verb  <trans5> <trans18> <trans19> unormert	037	4
-115376	tåle	tålte	verb pret <trans5> <trans18> <trans19> unormert	037	5
+115376	tåle	tålte	verb pret <trans5> <trans18> <trans19> normert	037	5
 115376	tåle	tålte	verb pret <trans5> <trans18> <trans19> unormert	037K1	5
-115376	tåle	tålt	verb perf-part <trans5> <trans18> <trans19> unormert	037	6
+115376	tåle	tålt	verb perf-part <trans5> <trans18> <trans19> normert	037	6
 115376	tåle	tålt	verb perf-part <trans5> <trans18> <trans19> unormert	037K1	6
-115376	tåle	tålt	adj <perf-part> nøyt ub eint <trans5> <trans18> <trans19> unormert	037	7
+115376	tåle	tålt	adj <perf-part> nøyt ub eint <trans5> <trans18> <trans19> normert	037	7
 115376	tåle	tålt	adj <perf-part> nøyt ub eint <trans5> <trans18> <trans19> unormert	037K1	7
-115376	tåle	tålt	adj <perf-part> m/f ub eint <trans5> <trans18> <trans19> unormert	037	8
+115376	tåle	tålt	adj <perf-part> m/f ub eint <trans5> <trans18> <trans19> normert	037	8
 115376	tåle	tålt	adj <perf-part> m/f ub eint <trans5> <trans18> <trans19> unormert	037K1	8
-115376	tåle	tålte	adj <perf-part> bu eint <trans5> <trans18> <trans19> unormert	037	10
+115376	tåle	tålte	adj <perf-part> bu eint <trans5> <trans18> <trans19> normert	037	10
 115376	tåle	tålte	adj <perf-part> bu eint <trans5> <trans18> <trans19> unormert	037K1	10
-115376	tåle	tålte	adj <perf-part> fl <trans5> <trans18> <trans19> unormert	037	11
+115376	tåle	tålte	adj <perf-part> fl <trans5> <trans18> <trans19> normert	037	11
 115376	tåle	tålte	adj <perf-part> fl <trans5> <trans18> <trans19> unormert	037K1	11
-115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> unormert	037	12
+115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> normert	037	12
 115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> unormert	037K1	12
-115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	037	13
+115376	tåle	tål	verb imp <trans5> <trans18> <trans19> normert	037	13
 115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	037K1	13
 115378	tosætes	tosætes	adj pos m/f ub eint unormert	533	1
 115378	tosætes	tosætes	adj pos fl unormert	533	2
