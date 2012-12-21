@@ -245985,17 +245985,17 @@
 28149	føre	førande	adj <pres-part> <trans1> <refl4> <adv7> <adv6> <part1/inn> <part1/opp> <trans12/til> <adv12> <part3/med> <adv2> unormert	037K1	12
 28149	føre	før	verb imp <trans1> <refl4> <adv7> <adv6> <part1/inn> <part1/opp> <trans12/til> <adv12> <part3/med> <adv2> normert	037	13
 28149	føre	før	verb imp <trans1> <refl4> <adv7> <adv6> <part1/inn> <part1/opp> <trans12/til> <adv12> <part3/med> <adv2> unormert	037K1	13
-28152	førebels	førebels	adj pos m/f ub eint normert	532	1
-28152	førebels	førebels	adj pos fl normert	532	2
-28152	førebels	førebels	adj pos bu eint normert	532	3
-28152	førebels	førebels	adj pos nøyt ub eint normert	532	4
-28152	førebels	førebels	adj pos m/f ub eint unormert	533	1
-28152	førebels	førebels	adj pos fl unormert	533	2
-28152	førebels	førebels	adj pos bu eint unormert	533	3
-28152	førebels	førebels	adj pos nøyt ub eint unormert	533	4
-28152	førebels	førebelsare	adj komp unormert	533	5
-28152	førebels	førebelsast	adj sup ub unormert	533	6
-28152	førebels	førebelsaste	adj sup bu unormert	533	7
+28152	førebels	førebels	adj pos m/f ub eint unormert	510	1
+28152	førebels	førebelse	adj pos fl unormert	510	2
+28152	førebels	førebelse	adj pos bu eint unormert	510	3
+28152	førebels	førebels	adj pos nøyt ub eint unormert	510	4
+28152	førebels	førebelsare	adj komp unormert	510	5
+28152	førebels	førebelsast	adj sup ub unormert	510	6
+28152	førebels	førebelsaste	adj sup bu unormert	510	7
+28152	førebels	førebels	adj pos m/f ub eint normert	511	1
+28152	førebels	førebelse	adj pos fl normert	511	2
+28152	førebels	førebelse	adj pos bu eint normert	511	3
+28152	førebels	førebels	adj pos nøyt ub eint normert	511	4
 28153	førebere	førebere	verb inf <intrans1> <trans1> unormert	263	1
 28153	førebere	førebere	verb inf <intrans1> <trans1> unormert	263K1	1
 28153	førebere	førebere	verb inf <intrans1> <trans1> unormert	263K2	1
@@ -768753,10 +768753,10 @@
 88990	spøke	spøkande	adj <pres-part> unormert	037K1	12
 88990	spøke	spøk	verb imp normert	037	13
 88990	spøke	spøk	verb imp unormert	037K1	13
-88991	spøkelse	spøkelse	subst nøyt appell eint ub unormert	802	1
-88991	spøkelse	spøkelset	subst nøyt appell eint bu unormert	802	2
-88991	spøkelse	spøkelse	subst nøyt appell fl ub unormert	802	3
-88991	spøkelse	spøkelsa	subst nøyt appell fl bu unormert	802	4
+88991	spøkelse	spøkelse	subst nøyt appell eint ub normert	802	1
+88991	spøkelse	spøkelset	subst nøyt appell eint bu normert	802	2
+88991	spøkelse	spøkelse	subst nøyt appell fl ub normert	802	3
+88991	spøkelse	spøkelsa	subst nøyt appell fl bu normert	802	4
 88991	spøkelse	spøkelse	subst nøyt appell eint ub unormert	811	1
 88991	spøkelse	spøkelset	subst nøyt appell eint bu unormert	811	2
 88991	spøkelse	spøkelse	subst nøyt appell fl ub unormert	811	3
@@ -1030843,18 +1030843,6 @@
 126628	lykkynske	lykkynskte	adj <perf-part> fl normert	037	11
 126628	lykkynske	lykkynskande	adj <pres-part> normert	037	12
 126628	lykkynske	lykkynsk	verb imp normert	037	13
-126629	ynske	ynske	verb inf normert	037	1
-126629	ynske	ynska	verb inf normert	037	2
-126629	ynske	ynsker	verb pres normert	037	3
-126629	ynske	ynskast	verb normert	037	4
-126629	ynske	ynskte	verb pret normert	037	5
-126629	ynske	ynskt	verb perf-part normert	037	6
-126629	ynske	ynskt	adj <perf-part> nøyt ub eint normert	037	7
-126629	ynske	ynskt	adj <perf-part> m/f ub eint normert	037	8
-126629	ynske	ynskte	adj <perf-part> bu eint normert	037	10
-126629	ynske	ynskte	adj <perf-part> fl normert	037	11
-126629	ynske	ynskande	adj <pres-part> normert	037	12
-126629	ynske	ynsk	verb imp normert	037	13
 126630	lukkønske	lukkønske	verb inf normert	037	1
 126630	lukkønske	lukkønska	verb inf normert	037	2
 126630	lukkønske	lukkønsker	verb pres normert	037	3
@@ -1030879,18 +1030867,6 @@
 126631	lykkønske	lykkønskte	adj <perf-part> fl normert	037	11
 126631	lykkønske	lykkønskande	adj <pres-part> normert	037	12
 126631	lykkønske	lykkønsk	verb imp normert	037	13
-126632	ønske	ønske	verb inf normert	037	1
-126632	ønske	ønska	verb inf normert	037	2
-126632	ønske	ønsker	verb pres normert	037	3
-126632	ønske	ønskast	verb normert	037	4
-126632	ønske	ønskte	verb pret normert	037	5
-126632	ønske	ønskt	verb perf-part normert	037	6
-126632	ønske	ønskt	adj <perf-part> nøyt ub eint normert	037	7
-126632	ønske	ønskt	adj <perf-part> m/f ub eint normert	037	8
-126632	ønske	ønskte	adj <perf-part> bu eint normert	037	10
-126632	ønske	ønskte	adj <perf-part> fl normert	037	11
-126632	ønske	ønskande	adj <pres-part> normert	037	12
-126632	ønske	ønsk	verb imp normert	037	13
 126633	stein	stein	adv normert	680	1
 126634	sørgeband	sørgeband	subst nøyt appell eint ub normert	800	1
 126634	sørgeband	sørgebandet	subst nøyt appell eint bu normert	800	2
@@ -1032292,3 +1032268,31 @@
 126949	bølgelengde	bølgelengda	subst fem appell eint bu normert	905	2
 126949	bølgelengde	bølgelengder	subst fem appell fl ub normert	905	3
 126949	bølgelengde	bølgelengdene	subst fem appell fl bu normert	905	4
+126951	sjukeleg	sjukeleg	adj pos m/f ub eint normert	510	1
+126951	sjukeleg	sjukelege	adj pos fl normert	510	2
+126951	sjukeleg	sjukelege	adj pos bu eint normert	510	3
+126951	sjukeleg	sjukeleg	adj pos nøyt ub eint normert	510	4
+126951	sjukeleg	sjukelegare	adj komp normert	510	5
+126951	sjukeleg	sjukelegast	adj sup ub normert	510	6
+126951	sjukeleg	sjukelegaste	adj sup bu normert	510	7
+126952	opphaveleg	opphaveleg	adj pos m/f ub eint normert	510	1
+126952	opphaveleg	opphavelege	adj pos fl normert	510	2
+126952	opphaveleg	opphavelege	adj pos bu eint normert	510	3
+126952	opphaveleg	opphaveleg	adj pos nøyt ub eint normert	510	4
+126952	opphaveleg	opphavelegare	adj komp normert	510	5
+126952	opphaveleg	opphavelegast	adj sup ub normert	510	6
+126952	opphaveleg	opphavelegaste	adj sup bu normert	510	7
+126953	appetitteleg	appetitteleg	adj pos m/f ub eint normert	510	1
+126953	appetitteleg	appetittelege	adj pos fl normert	510	2
+126953	appetitteleg	appetittelege	adj pos bu eint normert	510	3
+126953	appetitteleg	appetitteleg	adj pos nøyt ub eint normert	510	4
+126953	appetitteleg	appetittelegare	adj komp normert	510	5
+126953	appetitteleg	appetittelegast	adj sup ub normert	510	6
+126953	appetitteleg	appetittelegaste	adj sup bu normert	510	7
+126954	makleg	makleg	adj pos m/f ub eint normert	510	1
+126954	makleg	maklege	adj pos fl normert	510	2
+126954	makleg	maklege	adj pos bu eint normert	510	3
+126954	makleg	makleg	adj pos nøyt ub eint normert	510	4
+126954	makleg	maklegare	adj komp normert	510	5
+126954	makleg	maklegast	adj sup ub normert	510	6
+126954	makleg	maklegaste	adj sup bu normert	510	7

@@ -91,13 +91,13 @@
 11	-aktig	-aktigere	adj komp normert	508	5
 11	-aktig	-aktigst	adj sup ub normert	508	6
 11	-aktig	-aktigste	adj sup be normert	508	7
-12	-al	-alere	adj komp normert	000	0
-12	-al	-ale	adj pos be ent normert	000	0
-12	-al	-ale	adj pos fl normert	000	0
-12	-al	-al	adj pos m/f ub ent normert	000	0
-12	-al	-alt	adj pos nøyt ub ent normert	000	0
-12	-al	-aleste	adj sup be normert	000	0
-12	-al	-alest	adj sup ub normert	000	0
+12	-al	-al	adj pos m/f ub ent normert	500	1
+12	-al	-ale	adj pos fl normert	500	2
+12	-al	-ale	adj pos be ent normert	500	3
+12	-al	-alt	adj pos nøyt ub ent normert	500	4
+12	-al	-alere	adj komp normert	500	5
+12	-al	-alest	adj sup ub normert	500	6
+12	-al	-aleste	adj sup be normert	500	7
 13	-al	-al	subst normert	000	0
 14	-an	-an	adj pos m/f ub ent normert	500	1
 14	-an	-ane	adj pos fl normert	500	2
@@ -182095,6 +182095,7 @@
 23393	gjørs	gjørser	subst mask appell fl ub normert	700	3
 23393	gjørs	gjørsene	subst mask appell fl be normert	700	4
 23394	gjørs	gjørs	subst normert	000	0
+23394	gjørs	gjørs	subst appell ubøy normert	999	0
 23395	gjørs	gjørs	verb <part5/på> normert	000	0
 23395	gjørs	gjors	verb  pret  <part5/på> normert	000	0
 23396	gjørtler	gjørtler	subst mask appell ent ub unormert	711	1
@@ -650540,7 +650541,6 @@
 83507	vifterem	vifteremmene	subst fem appell fl be normert	930	4
 83508	vilden	vilden	henv normert	000	0
 83509	villen	villen	henv normert	000	0
-83510	villen	villen	henv normert	000	0
 83511	vilden	vilden	henv normert	000	0
 83512	vindstille	vindstille	subst mask appell ent ub normert	702	1
 83512	vindstille	vindstillen	subst mask appell ent be normert	702	2
