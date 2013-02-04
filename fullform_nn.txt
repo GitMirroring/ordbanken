@@ -15614,6 +15614,7 @@
 2146	annleistenkjande	annleistenkjande	adj pos fl normert	532	2
 2146	annleistenkjande	annleistenkjande	adj pos bu eint normert	532	3
 2146	annleistenkjande	annleistenkjande	adj pos nøyt ub eint normert	532	4
+2147	anno	anno	prep normert	686	1
 2148	annonse	annonse	subst mask appell eint ub normert	702	1
 2148	annonse	annonsen	subst mask appell eint bu normert	702	2
 2148	annonse	annonsar	subst mask appell fl ub normert	702	3
@@ -25845,10 +25846,10 @@
 3518	attlagd	attlagde	adj pos fl normert	609	2
 3518	attlagd	attlagde	adj pos bu eint normert	609	3
 3518	attlagd	attlagt	adj pos nøyt ub eint normert	609	4
-3519	attlagt	attlagt	adj pos m/f ub eint normert	511	1
-3519	attlagt	attlagte	adj pos fl normert	511	2
-3519	attlagt	attlagte	adj pos bu eint normert	511	3
-3519	attlagt	attlagt	adj pos nøyt ub eint normert	511	4
+3519	attlagt	attlagt	adj pos m/f ub eint unormert	511	1
+3519	attlagt	attlagte	adj pos fl unormert	511	2
+3519	attlagt	attlagte	adj pos bu eint unormert	511	3
+3519	attlagt	attlagt	adj pos nøyt ub eint unormert	511	4
 3520	attlaten	attlaten	adj pos mask ub eint unormert	66S	1
 3520	attlaten	attlaten	adj pos mask ub eint unormert	66T	1
 3520	attlaten	attlati	adj pos fem ub eint unormert	66S	2
@@ -31700,10 +31701,10 @@
 4135	avgjord	avgjorde	adj pos fl unormert	609	2
 4135	avgjord	avgjorde	adj pos bu eint unormert	609	3
 4135	avgjord	avgjort	adj pos nøyt ub eint unormert	609	4
-4136	avgjort	avgjort	adj pos m/f ub eint normert	511	1
-4136	avgjort	avgjorte	adj pos fl normert	511	2
-4136	avgjort	avgjorte	adj pos bu eint normert	511	3
-4136	avgjort	avgjort	adj pos nøyt ub eint normert	511	4
+4136	avgjort	avgjort	adj pos m/f ub eint unormert	511	1
+4136	avgjort	avgjorte	adj pos fl unormert	511	2
+4136	avgjort	avgjorte	adj pos bu eint unormert	511	3
+4136	avgjort	avgjort	adj pos nøyt ub eint unormert	511	4
 4137	avglans	avglans	subst mask appell eint ub normert	700	1
 4137	avglans	avglansen	subst mask appell eint bu normert	700	2
 4137	avglans	avglansar	subst mask appell fl ub normert	700	3
@@ -32164,54 +32165,54 @@
 4169	avhenge	avheng	verb imp <trans12/av> unormert	289K1	13
 4169	avhenge	avheng	verb imp <trans12/av> unormert	289K2	13
 4169	avhenge	avheng	verb imp <trans12/av> unormert	289KL	13
-4169	avhenge	avhenge	verb inf <trans12/av> normert	290	1
+4169	avhenge	avhenge	verb inf <trans12/av> unormert	290	1
 4169	avhenge	avhenge	verb inf <trans12/av> unormert	290K1	1
 4169	avhenge	avhenge	verb inf <trans12/av> unormert	290K2	1
 4169	avhenge	avhenge	verb inf <trans12/av> unormert	290KL	1
-4169	avhenge	avhenga	verb inf <trans12/av> normert	290	2
+4169	avhenge	avhenga	verb inf <trans12/av> unormert	290	2
 4169	avhenge	avhenga	verb inf <trans12/av> unormert	290K1	2
 4169	avhenge	avhenga	verb inf <trans12/av> unormert	290K2	2
 4169	avhenge	avhenga	verb inf <trans12/av> unormert	290KL	2
-4169	avhenge	avheng	verb pres <trans12/av> normert	290	3
+4169	avhenge	avheng	verb pres <trans12/av> unormert	290	3
 4169	avhenge	avheng	verb pres <trans12/av> unormert	290K1	3
 4169	avhenge	avhenger	verb pres <trans12/av> unormert	290K2	3
 4169	avhenge	avhenger	verb pres <trans12/av> unormert	290KL	3
-4169	avhenge	avhengast	verb  <trans12/av> normert	290	4
 4169	avhenge	avhengas	verb  <trans12/av> unormert	290K1	4
 4169	avhenge	avhengas	verb  <trans12/av> unormert	290K2	4
+4169	avhenge	avhengast	verb  <trans12/av> unormert	290	4
 4169	avhenge	avhengast	verb  <trans12/av> unormert	290KL	4
-4169	avhenge	avhekk	verb pret <trans12/av> normert	290	5
+4169	avhenge	avhekk	verb pret <trans12/av> unormert	290	5
 4169	avhenge	avhekk	verb pret <trans12/av> unormert	290K1	5
 4169	avhenge	avhekk	verb pret <trans12/av> unormert	290K2	5
 4169	avhenge	avhekk	verb pret <trans12/av> unormert	290KL	5
-4169	avhenge	avhangi	verb perf-part <trans12/av> normert	290	6
+4169	avhenge	avhangi	verb perf-part <trans12/av> unormert	290	6
 4169	avhenge	avhangi	verb perf-part <trans12/av> unormert	290K1	6
 4169	avhenge	avhangi	verb perf-part <trans12/av> unormert	290K2	6
 4169	avhenge	avhangi	verb perf-part <trans12/av> unormert	290KL	6
-4169	avhenge	avhangi	adj <perf-part> nøyt ub eint <trans12/av> normert	290	7
+4169	avhenge	avhangi	adj <perf-part> nøyt ub eint <trans12/av> unormert	290	7
 4169	avhenge	avhangi	adj <perf-part> nøyt ub eint <trans12/av> unormert	290K1	7
 4169	avhenge	avhangi	adj <perf-part> nøyt ub eint <trans12/av> unormert	290K2	7
 4169	avhenge	avhangi	adj <perf-part> nøyt ub eint <trans12/av> unormert	290KL	7
-4169	avhenge	avhangen	adj <perf-part> m/f ub eint <trans12/av> normert	290	8
+4169	avhenge	avhangen	adj <perf-part> m/f ub eint <trans12/av> unormert	290	8
 4169	avhenge	avhangen	adj <perf-part> m/f ub eint <trans12/av> unormert	290K1	8
 4169	avhenge	avhangen	adj <perf-part> m/f ub eint <trans12/av> unormert	290K2	8
 4169	avhenge	avhangen	adj <perf-part> m/f ub eint <trans12/av> unormert	290KL	8
 4169	avhenge	avhangi	adj <perf-part> fem ub eint <trans12/av> unormert	290K1	9
 4169	avhenge	avhangi	adj <perf-part> fem ub eint <trans12/av> unormert	290K2	9
 4169	avhenge	avhangi	adj <perf-part> fem ub eint <trans12/av> unormert	290KL	9
-4169	avhenge	avhangne	adj <perf-part> bu eint <trans12/av> normert	290	10
+4169	avhenge	avhangne	adj <perf-part> bu eint <trans12/av> unormert	290	10
 4169	avhenge	avhangne	adj <perf-part> bu eint <trans12/av> unormert	290K1	10
 4169	avhenge	avhangne	adj <perf-part> bu eint <trans12/av> unormert	290K2	10
 4169	avhenge	avhangne	adj <perf-part> bu eint <trans12/av> unormert	290KL	10
-4169	avhenge	avhangne	adj <perf-part> fl <trans12/av> normert	290	11
+4169	avhenge	avhangne	adj <perf-part> fl <trans12/av> unormert	290	11
 4169	avhenge	avhangne	adj <perf-part> fl <trans12/av> unormert	290K1	11
 4169	avhenge	avhangne	adj <perf-part> fl <trans12/av> unormert	290K2	11
 4169	avhenge	avhangne	adj <perf-part> fl <trans12/av> unormert	290KL	11
-4169	avhenge	avhengande	adj <pres-part> <trans12/av> normert	290	12
+4169	avhenge	avhengande	adj <pres-part> <trans12/av> unormert	290	12
 4169	avhenge	avhengande	adj <pres-part> <trans12/av> unormert	290K1	12
 4169	avhenge	avhengande	adj <pres-part> <trans12/av> unormert	290K2	12
 4169	avhenge	avhengande	adj <pres-part> <trans12/av> unormert	290KL	12
-4169	avhenge	avheng	verb imp <trans12/av> normert	290	13
+4169	avhenge	avheng	verb imp <trans12/av> unormert	290	13
 4169	avhenge	avheng	verb imp <trans12/av> unormert	290K1	13
 4169	avhenge	avheng	verb imp <trans12/av> unormert	290K2	13
 4169	avhenge	avheng	verb imp <trans12/av> unormert	290KL	13
@@ -33617,10 +33618,10 @@
 4277	avlagd	avlagde	adj pos fl normert	609	2
 4277	avlagd	avlagde	adj pos bu eint normert	609	3
 4277	avlagd	avlagt	adj pos nøyt ub eint normert	609	4
-4278	avlagt	avlagt	adj pos m/f ub eint normert	511	1
-4278	avlagt	avlagte	adj pos fl normert	511	2
-4278	avlagt	avlagte	adj pos bu eint normert	511	3
-4278	avlagt	avlagt	adj pos nøyt ub eint normert	511	4
+4278	avlagt	avlagt	adj pos m/f ub eint unormert	511	1
+4278	avlagt	avlagte	adj pos fl unormert	511	2
+4278	avlagt	avlagte	adj pos bu eint unormert	511	3
+4278	avlagt	avlagt	adj pos nøyt ub eint unormert	511	4
 4279	avlage	avlage	verb inf <trans1> <refl4> normert	001	1
 4279	avlage	avlage	verb inf <trans1> <refl4> unormert	001K1	1
 4279	avlage	avlaga	verb inf <trans1> <refl4> normert	001	2
@@ -90630,6 +90631,20 @@
 10963	brøyte	brøytet	subst nøyt appell eint bu unormert	811	2
 10963	brøyte	brøyte	subst nøyt appell fl ub unormert	811	3
 10963	brøyte	brøyti	subst nøyt appell fl bu unormert	811	4
+10964	brøyte	brøyte	verb inf <trans1> <adv8> <trans1> <refl6> normert	001	1
+10964	brøyte	brøyta	verb inf <trans1> <adv8> <trans1> <refl6> normert	001	2
+10964	brøyte	brøytar	verb pres <trans1> <adv8> <trans1> <refl6> normert	001	3
+10964	brøyte	brøytast	verb  <trans1> <adv8> <trans1> <refl6> normert	001	4
+10964	brøyte	brøyta	verb pret <trans1> <adv8> <trans1> <refl6> normert	001	5
+10964	brøyte	brøyta	verb perf-part <trans1> <adv8> <trans1> <refl6> normert	001	6
+10964	brøyte	brøyta	adj <perf-part> nøyt ub eint <trans1> <adv8> <trans1> <refl6> normert	001	7
+10964	brøyte	brøyta	adj <perf-part> m/f ub eint <trans1> <adv8> <trans1> <refl6> normert	001	8
+10964	brøyte	brøyta	adj <perf-part> bu eint <trans1> <adv8> <trans1> <refl6> normert	001	10
+10964	brøyte	brøyta	adj <perf-part> fl <trans1> <adv8> <trans1> <refl6> normert	001	11
+10964	brøyte	brøytande	adj <pres-part> <trans1> <adv8> <trans1> <refl6> normert	001	12
+10964	brøyte	brøyt	verb imp <trans1> <adv8> <trans1> <refl6> normert	001	13
+10964	brøyte	brøyte	verb imp <trans1> <adv8> <trans1> <refl6> normert	001	14
+10964	brøyte	brøyta	verb imp <trans1> <adv8> <trans1> <refl6> normert	001	15
 10964	brøyte	brøyte	verb inf <trans1> <adv8> <trans1> <refl6> normert	037	1
 10964	brøyte	brøyte	verb inf <trans1> <adv8> <trans1> <refl6> unormert	037K1	1
 10964	brøyte	brøyta	verb inf <trans1> <adv8> <trans1> <refl6> normert	037	2
@@ -129413,6 +129428,20 @@
 15448	drylert	drylerten	subst mask appell eint bu normert	700	2
 15448	drylert	drylertar	subst mask appell fl ub normert	700	3
 15448	drylert	drylertane	subst mask appell fl bu normert	700	4
+15449	drønne	drønne	verb inf <nullv> <intrans2> <intrans1> normert	001	1
+15449	drønne	drønna	verb inf <nullv> <intrans2> <intrans1> normert	001	2
+15449	drønne	drønnar	verb pres <nullv> <intrans2> <intrans1> normert	001	3
+15449	drønne	drønnast	verb  <nullv> <intrans2> <intrans1> normert	001	4
+15449	drønne	drønna	verb pret <nullv> <intrans2> <intrans1> normert	001	5
+15449	drønne	drønna	verb perf-part <nullv> <intrans2> <intrans1> normert	001	6
+15449	drønne	drønna	adj <perf-part> nøyt ub eint <nullv> <intrans2> <intrans1> normert	001	7
+15449	drønne	drønna	adj <perf-part> m/f ub eint <nullv> <intrans2> <intrans1> normert	001	8
+15449	drønne	drønna	adj <perf-part> bu eint <nullv> <intrans2> <intrans1> normert	001	10
+15449	drønne	drønna	adj <perf-part> fl <nullv> <intrans2> <intrans1> normert	001	11
+15449	drønne	drønnande	adj <pres-part> <nullv> <intrans2> <intrans1> normert	001	12
+15449	drønne	drønn	verb imp <nullv> <intrans2> <intrans1> normert	001	13
+15449	drønne	drønne	verb imp <nullv> <intrans2> <intrans1> normert	001	14
+15449	drønne	drønna	verb imp <nullv> <intrans2> <intrans1> normert	001	15
 15449	drønne	drønne	verb inf <nullv> <intrans2> <intrans1> normert	041	1
 15449	drønne	drønne	verb inf <nullv> <intrans2> <intrans1> unormert	041K1	1
 15449	drønne	drønna	verb inf <nullv> <intrans2> <intrans1> normert	041	2
@@ -135149,6 +135178,20 @@
 16021	dyngjevåt	dyngjevåtare	adj komp normert	500	5
 16021	dyngjevåt	dyngjevåtast	adj sup ub normert	500	6
 16021	dyngjevåt	dyngjevåtaste	adj sup bu normert	500	7
+16022	dønne	dønne	verb inf <intrans2> <nullv> normert	001	1
+16022	dønne	dønna	verb inf <intrans2> <nullv> normert	001	2
+16022	dønne	dønnar	verb pres <intrans2> <nullv> normert	001	3
+16022	dønne	dønnast	verb  <intrans2> <nullv> normert	001	4
+16022	dønne	dønna	verb pret <intrans2> <nullv> normert	001	5
+16022	dønne	dønna	verb perf-part <intrans2> <nullv> normert	001	6
+16022	dønne	dønna	adj <perf-part> nøyt ub eint <intrans2> <nullv> normert	001	7
+16022	dønne	dønna	adj <perf-part> m/f ub eint <intrans2> <nullv> normert	001	8
+16022	dønne	dønna	adj <perf-part> bu eint <intrans2> <nullv> normert	001	10
+16022	dønne	dønna	adj <perf-part> fl <intrans2> <nullv> normert	001	11
+16022	dønne	dønnande	adj <pres-part> <intrans2> <nullv> normert	001	12
+16022	dønne	dønn	verb imp <intrans2> <nullv> normert	001	13
+16022	dønne	dønne	verb imp <intrans2> <nullv> normert	001	14
+16022	dønne	dønna	verb imp <intrans2> <nullv> normert	001	15
 16022	dønne	dønne	verb inf <intrans2> <nullv> normert	041	1
 16022	dønne	dønne	verb inf <intrans2> <nullv> unormert	041K1	1
 16022	dønne	dønna	verb inf <intrans2> <nullv> normert	041	2
@@ -144759,10 +144802,10 @@
 17297	eirlagd	eirlagde	adj pos fl normert	609	2
 17297	eirlagd	eirlagde	adj pos bu eint normert	609	3
 17297	eirlagd	eirlagt	adj pos nøyt ub eint normert	609	4
-17298	eirlagt	eirlagt	adj pos m/f ub eint normert	511	1
-17298	eirlagt	eirlagte	adj pos fl normert	511	2
-17298	eirlagt	eirlagte	adj pos bu eint normert	511	3
-17298	eirlagt	eirlagt	adj pos nøyt ub eint normert	511	4
+17298	eirlagt	eirlagt	adj pos m/f ub eint unormert	511	1
+17298	eirlagt	eirlagte	adj pos fl unormert	511	2
+17298	eirlagt	eirlagte	adj pos bu eint unormert	511	3
+17298	eirlagt	eirlagt	adj pos nøyt ub eint unormert	511	4
 17299	eirsmak	eirsmak	subst mask appell eint ub normert	700	1
 17299	eirsmak	eirsmaken	subst mask appell eint bu normert	700	2
 17299	eirsmak	eirsmakar	subst mask appell fl ub normert	700	3
@@ -160038,10 +160081,10 @@
 19178	etterspurd	etterspurde	adj pos fl unormert	609	2
 19178	etterspurd	etterspurde	adj pos bu eint unormert	609	3
 19178	etterspurd	etterspurt	adj pos nøyt ub eint unormert	609	4
-19179	etterspurt	etterspurt	adj pos m/f ub eint normert	511	1
-19179	etterspurt	etterspurte	adj pos fl normert	511	2
-19179	etterspurt	etterspurte	adj pos bu eint normert	511	3
-19179	etterspurt	etterspurt	adj pos nøyt ub eint normert	511	4
+19179	etterspurt	etterspurt	adj pos m/f ub eint unormert	511	1
+19179	etterspurt	etterspurte	adj pos fl unormert	511	2
+19179	etterspurt	etterspurte	adj pos bu eint unormert	511	3
+19179	etterspurt	etterspurt	adj pos nøyt ub eint unormert	511	4
 19180	etterspurnad	etterspurnad	subst mask appell eint ub normert	700	1
 19180	etterspurnad	etterspurnaden	subst mask appell eint bu normert	700	2
 19180	etterspurnad	etterspurnadar	subst mask appell fl ub normert	700	3
@@ -168176,10 +168219,10 @@
 20103	fastgjord	fastgjorde	adj pos fl unormert	609	2
 20103	fastgjord	fastgjorde	adj pos bu eint unormert	609	3
 20103	fastgjord	fastgjort	adj pos nøyt ub eint unormert	609	4
-20104	fastgjort	fastgjort	adj pos m/f ub eint normert	511	1
-20104	fastgjort	fastgjorte	adj pos fl normert	511	2
-20104	fastgjort	fastgjorte	adj pos bu eint normert	511	3
-20104	fastgjort	fastgjort	adj pos nøyt ub eint normert	511	4
+20104	fastgjort	fastgjort	adj pos m/f ub eint unormert	511	1
+20104	fastgjort	fastgjorte	adj pos fl unormert	511	2
+20104	fastgjort	fastgjorte	adj pos bu eint unormert	511	3
+20104	fastgjort	fastgjort	adj pos nøyt ub eint unormert	511	4
 20105	fastgrodd	fastgrodd	adj pos m/f ub eint normert	511	1
 20105	fastgrodd	fastgrodde	adj pos fl normert	511	2
 20105	fastgrodd	fastgrodde	adj pos bu eint normert	511	3
@@ -168192,10 +168235,10 @@
 20106	fastlagd	fastlagde	adj pos fl normert	609	2
 20106	fastlagd	fastlagde	adj pos bu eint normert	609	3
 20106	fastlagd	fastlagt	adj pos nøyt ub eint normert	609	4
-20107	fastlagt	fastlagt	adj pos m/f ub eint normert	511	1
-20107	fastlagt	fastlagte	adj pos fl normert	511	2
-20107	fastlagt	fastlagte	adj pos bu eint normert	511	3
-20107	fastlagt	fastlagt	adj pos nøyt ub eint normert	511	4
+20107	fastlagt	fastlagt	adj pos m/f ub eint unormert	511	1
+20107	fastlagt	fastlagte	adj pos fl unormert	511	2
+20107	fastlagt	fastlagte	adj pos bu eint unormert	511	3
+20107	fastlagt	fastlagt	adj pos nøyt ub eint unormert	511	4
 20108	fastland	fastland	subst nøyt appell eint ub normert	800	1
 20108	fastland	fastlandet	subst nøyt appell eint bu normert	800	2
 20108	fastland	fastland	subst nøyt appell fl ub normert	800	3
@@ -170933,10 +170976,10 @@
 20408	feitlagd	feitlagde	adj pos fl normert	609	2
 20408	feitlagd	feitlagde	adj pos bu eint normert	609	3
 20408	feitlagd	feitlagt	adj pos nøyt ub eint normert	609	4
-20409	feitlagt	feitlagt	adj pos m/f ub eint normert	511	1
-20409	feitlagt	feitlagte	adj pos fl normert	511	2
-20409	feitlagt	feitlagte	adj pos bu eint normert	511	3
-20409	feitlagt	feitlagt	adj pos nøyt ub eint normert	511	4
+20409	feitlagt	feitlagt	adj pos m/f ub eint unormert	511	1
+20409	feitlagt	feitlagte	adj pos fl unormert	511	2
+20409	feitlagt	feitlagte	adj pos bu eint unormert	511	3
+20409	feitlagt	feitlagt	adj pos nøyt ub eint unormert	511	4
 20410	feitleik	feitleik	subst mask appell eint ub normert	700	1
 20410	feitleik	feitleiken	subst mask appell eint bu normert	700	2
 20410	feitleik	feitleikar	subst mask appell fl ub normert	700	3
@@ -178593,10 +178636,10 @@
 21400	fingjord	fingjorde	adj pos fl unormert	609	2
 21400	fingjord	fingjorde	adj pos bu eint unormert	609	3
 21400	fingjord	fingjort	adj pos nøyt ub eint unormert	609	4
-21401	fingjort	fingjort	adj pos m/f ub eint normert	511	1
-21401	fingjort	fingjorte	adj pos fl normert	511	2
-21401	fingjort	fingjorte	adj pos bu eint normert	511	3
-21401	fingjort	fingjort	adj pos nøyt ub eint normert	511	4
+21401	fingjort	fingjort	adj pos m/f ub eint unormert	511	1
+21401	fingjort	fingjorte	adj pos fl unormert	511	2
+21401	fingjort	fingjorte	adj pos bu eint unormert	511	3
+21401	fingjort	fingjort	adj pos nøyt ub eint unormert	511	4
 21402	fingle	fingle	verb inf <trans11/med> <trans11/på> <intrans1> normert	001	1
 21402	fingle	fingle	verb inf <trans11/med> <trans11/på> <intrans1> unormert	001K1	1
 21402	fingle	fingla	verb inf <trans11/med> <trans11/på> <intrans1> normert	001	2
@@ -181602,10 +181645,10 @@
 21730	firlagd	firlagde	adj pos fl normert	609	2
 21730	firlagd	firlagde	adj pos bu eint normert	609	3
 21730	firlagd	firlagt	adj pos nøyt ub eint normert	609	4
-21731	firlagt	firlagt	adj pos m/f ub eint normert	511	1
-21731	firlagt	firlagte	adj pos fl normert	511	2
-21731	firlagt	firlagte	adj pos bu eint normert	511	3
-21731	firlagt	firlagt	adj pos nøyt ub eint normert	511	4
+21731	firlagt	firlagt	adj pos m/f ub eint unormert	511	1
+21731	firlagt	firlagte	adj pos fl unormert	511	2
+21731	firlagt	firlagte	adj pos bu eint unormert	511	3
+21731	firlagt	firlagt	adj pos nøyt ub eint unormert	511	4
 21734	firling	firling	subst mask appell eint ub normert	700	1
 21734	firling	firlingen	subst mask appell eint bu normert	700	2
 21734	firling	firlingar	subst mask appell fl ub normert	700	3
@@ -197288,10 +197331,10 @@
 23596	foldelagd	foldelagde	adj pos fl normert	609	2
 23596	foldelagd	foldelagde	adj pos bu eint normert	609	3
 23596	foldelagd	foldelagt	adj pos nøyt ub eint normert	609	4
-23597	foldelagt	foldelagt	adj pos m/f ub eint normert	511	1
-23597	foldelagt	foldelagte	adj pos fl normert	511	2
-23597	foldelagt	foldelagte	adj pos bu eint normert	511	3
-23597	foldelagt	foldelagt	adj pos nøyt ub eint normert	511	4
+23597	foldelagt	foldelagt	adj pos m/f ub eint unormert	511	1
+23597	foldelagt	foldelagte	adj pos fl unormert	511	2
+23597	foldelagt	foldelagte	adj pos bu eint unormert	511	3
+23597	foldelagt	foldelagt	adj pos nøyt ub eint unormert	511	4
 23598	foldeskjørt	foldeskjørt	subst nøyt appell eint ub normert	800	1
 23598	foldeskjørt	foldeskjørtet	subst nøyt appell eint bu normert	800	2
 23598	foldeskjørt	foldeskjørt	subst nøyt appell fl ub normert	800	3
@@ -207248,10 +207291,10 @@
 24340	forgjord	forgjordi	subst fem appell eint bu unormert	911	2
 24340	forgjord	forgjorder	subst fem appell fl ub unormert	911	3
 24340	forgjord	forgjordene	subst fem appell fl bu unormert	911	4
-24341	forgjort	forgjort	adj pos m/f ub eint normert	511	1
-24341	forgjort	forgjorte	adj pos fl normert	511	2
-24341	forgjort	forgjorte	adj pos bu eint normert	511	3
-24341	forgjort	forgjort	adj pos nøyt ub eint normert	511	4
+24341	forgjort	forgjort	adj pos m/f ub eint unormert	511	1
+24341	forgjort	forgjorte	adj pos fl unormert	511	2
+24341	forgjort	forgjorte	adj pos bu eint unormert	511	3
+24341	forgjort	forgjort	adj pos nøyt ub eint unormert	511	4
 24342	forgjorden	forgjorden	adj pos mask ub eint unormert	66M	1
 24342	forgjorden	forgjordi	adj pos fem ub eint unormert	66M	2
 24342	forgjorden	forgjordent	adj pos nøyt ub eint unormert	66M	3
@@ -214255,10 +214298,10 @@
 24893	forråe	forråe	verb imp <trans1> unormert	001K1	14
 24893	forråe	forråa	verb imp <trans1> normert	001	15
 24893	forråe	forråa	verb imp <trans1> unormert	001K1	15
-24894	forsagd	forsagd	adj pos m/f ub eint unormert	609	1
-24894	forsagd	forsagde	adj pos fl unormert	609	2
-24894	forsagd	forsagde	adj pos bu eint unormert	609	3
-24894	forsagd	forsagt	adj pos nøyt ub eint unormert	609	4
+24894	forsagd	forsagd	adj pos m/f ub eint normert	609	1
+24894	forsagd	forsagde	adj pos fl normert	609	2
+24894	forsagd	forsagde	adj pos bu eint normert	609	3
+24894	forsagd	forsagt	adj pos nøyt ub eint normert	609	4
 24895	forsagt	forsagt	subst mask appell eint ub normert	700	1
 24895	forsagt	forsagten	subst mask appell eint bu normert	700	2
 24895	forsagt	forsagtar	subst mask appell fl ub normert	700	3
@@ -214271,10 +214314,10 @@
 24895	forsagt	forsagtet	subst nøyt appell eint bu unormert	810	2
 24895	forsagt	forsagt	subst nøyt appell fl ub unormert	810	3
 24895	forsagt	forsagti	subst nøyt appell fl bu unormert	810	4
-24897	forsagt	forsagt	adj pos m/f ub eint normert	511	1
-24897	forsagt	forsagte	adj pos fl normert	511	2
-24897	forsagt	forsagte	adj pos bu eint normert	511	3
-24897	forsagt	forsagt	adj pos nøyt ub eint normert	511	4
+24897	forsagt	forsagt	adj pos m/f ub eint unormert	511	1
+24897	forsagt	forsagte	adj pos fl unormert	511	2
+24897	forsagt	forsagte	adj pos bu eint unormert	511	3
+24897	forsagt	forsagt	adj pos nøyt ub eint unormert	511	4
 24901	forsake	forsake	verb inf <trans5> normert	001	1
 24901	forsake	forsake	verb inf <trans5> unormert	001K1	1
 24901	forsake	forsaka	verb inf <trans5> normert	001	2
@@ -214395,10 +214438,10 @@
 24911	forseggjord	forseggjorde	adj pos fl unormert	609	2
 24911	forseggjord	forseggjorde	adj pos bu eint unormert	609	3
 24911	forseggjord	forseggjort	adj pos nøyt ub eint unormert	609	4
-24912	forseggjort	forseggjort	adj pos m/f ub eint normert	511	1
-24912	forseggjort	forseggjorte	adj pos fl normert	511	2
-24912	forseggjort	forseggjorte	adj pos bu eint normert	511	3
-24912	forseggjort	forseggjort	adj pos nøyt ub eint normert	511	4
+24912	forseggjort	forseggjort	adj pos m/f ub eint unormert	511	1
+24912	forseggjort	forseggjorte	adj pos fl unormert	511	2
+24912	forseggjort	forseggjorte	adj pos bu eint unormert	511	3
+24912	forseggjort	forseggjort	adj pos nøyt ub eint unormert	511	4
 24913	forsegle	forsegle	verb inf <trans1> normert	001	1
 24913	forsegle	forsegle	verb inf <trans1> unormert	001K1	1
 24913	forsegle	forsegla	verb inf <trans1> normert	001	2
@@ -232633,10 +232676,10 @@
 26598	frigjord	frigjorde	adj pos fl unormert	609	2
 26598	frigjord	frigjorde	adj pos bu eint unormert	609	3
 26598	frigjord	frigjort	adj pos nøyt ub eint unormert	609	4
-26599	frigjort	frigjort	adj pos m/f ub eint normert	511	1
-26599	frigjort	frigjorte	adj pos fl normert	511	2
-26599	frigjort	frigjorte	adj pos bu eint normert	511	3
-26599	frigjort	frigjort	adj pos nøyt ub eint normert	511	4
+26599	frigjort	frigjort	adj pos m/f ub eint unormert	511	1
+26599	frigjort	frigjorte	adj pos fl unormert	511	2
+26599	frigjort	frigjorte	adj pos bu eint unormert	511	3
+26599	frigjort	frigjort	adj pos nøyt ub eint unormert	511	4
 26600	frihamn	frihamn	subst fem appell eint ub normert	900	1
 26600	frihamn	frihamna	subst fem appell eint bu normert	900	2
 26600	frihamn	frihamner	subst fem appell fl ub normert	900	3
@@ -238012,10 +238055,10 @@
 27196	fråseggjord	fråseggjorde	adj pos fl unormert	609	2
 27196	fråseggjord	fråseggjorde	adj pos bu eint unormert	609	3
 27196	fråseggjord	fråseggjort	adj pos nøyt ub eint unormert	609	4
-27197	fråseggjort	fråseggjort	adj pos m/f ub eint normert	511	1
-27197	fråseggjort	fråseggjorte	adj pos fl normert	511	2
-27197	fråseggjort	fråseggjorte	adj pos bu eint normert	511	3
-27197	fråseggjort	fråseggjort	adj pos nøyt ub eint normert	511	4
+27197	fråseggjort	fråseggjort	adj pos m/f ub eint unormert	511	1
+27197	fråseggjort	fråseggjorte	adj pos fl unormert	511	2
+27197	fråseggjort	fråseggjorte	adj pos bu eint unormert	511	3
+27197	fråseggjort	fråseggjort	adj pos nøyt ub eint unormert	511	4
 27198	fråsegn	fråsegn	subst fem appell eint ub normert	900	1
 27198	fråsegn	fråsegna	subst fem appell eint bu normert	900	2
 27198	fråsegn	fråsegner	subst fem appell fl ub normert	900	3
@@ -247787,10 +247830,10 @@
 28422	førlagd	førlagde	adj pos fl normert	609	2
 28422	førlagd	førlagde	adj pos bu eint normert	609	3
 28422	førlagd	førlagt	adj pos nøyt ub eint normert	609	4
-28423	førlagt	førlagt	adj pos m/f ub eint normert	511	1
-28423	førlagt	førlagte	adj pos fl normert	511	2
-28423	førlagt	førlagte	adj pos bu eint normert	511	3
-28423	førlagt	førlagt	adj pos nøyt ub eint normert	511	4
+28423	førlagt	førlagt	adj pos m/f ub eint unormert	511	1
+28423	førlagt	førlagte	adj pos fl unormert	511	2
+28423	førlagt	førlagte	adj pos bu eint unormert	511	3
+28423	førlagt	førlagt	adj pos nøyt ub eint unormert	511	4
 28424	førleg	førleg	adj pos m/f ub eint normert	510	1
 28424	førleg	førlege	adj pos fl normert	510	2
 28424	førleg	førlege	adj pos bu eint normert	510	3
@@ -266594,10 +266637,10 @@
 30738	gjord	gjorde	adj pos fl unormert	609	2
 30738	gjord	gjorde	adj pos bu eint unormert	609	3
 30738	gjord	gjort	adj pos nøyt ub eint unormert	609	4
-30739	gjort	gjort	adj pos m/f ub eint normert	511	1
-30739	gjort	gjorte	adj pos fl normert	511	2
-30739	gjort	gjorte	adj pos bu eint normert	511	3
-30739	gjort	gjort	adj pos nøyt ub eint normert	511	4
+30739	gjort	gjort	adj pos m/f ub eint unormert	511	1
+30739	gjort	gjorte	adj pos fl unormert	511	2
+30739	gjort	gjorte	adj pos bu eint unormert	511	3
+30739	gjort	gjort	adj pos nøyt ub eint unormert	511	4
 30740	gjorde	gjorde	verb inf <trans1> <part1/fast> normert	001	1
 30740	gjorde	gjorde	verb inf <trans1> <part1/fast> unormert	001K1	1
 30740	gjorde	gjorda	verb inf <trans1> <part1/fast> normert	001	2
@@ -282418,10 +282461,10 @@
 32111	grannlagd	grannlagde	adj pos fl normert	609	2
 32111	grannlagd	grannlagde	adj pos bu eint normert	609	3
 32111	grannlagd	grannlagt	adj pos nøyt ub eint normert	609	4
-32112	grannlagt	grannlagt	adj pos m/f ub eint normert	511	1
-32112	grannlagt	grannlagte	adj pos fl normert	511	2
-32112	grannlagt	grannlagte	adj pos bu eint normert	511	3
-32112	grannlagt	grannlagt	adj pos nøyt ub eint normert	511	4
+32112	grannlagt	grannlagt	adj pos m/f ub eint unormert	511	1
+32112	grannlagt	grannlagte	adj pos fl unormert	511	2
+32112	grannlagt	grannlagte	adj pos bu eint unormert	511	3
+32112	grannlagt	grannlagt	adj pos nøyt ub eint unormert	511	4
 32113	grannleg	grannleg	adj pos m/f ub eint normert	510	1
 32113	grannleg	grannlege	adj pos fl normert	510	2
 32113	grannleg	grannlege	adj pos bu eint normert	510	3
@@ -285273,6 +285316,20 @@
 32407	gremje	gremjande	adj <pres-part> <refl1> <reefl12/for> <reefl12/over> unormert	428K1	12
 32407	gremje	grem	verb imp <refl1> <reefl12/for> <reefl12/over> unormert	428	13
 32407	gremje	grem	verb imp <refl1> <reefl12/for> <reefl12/over> unormert	428K1	13
+32408	gremme	gremme	verb inf <refl1> <reefl12/for> <reefl12/over> normert	001	1
+32408	gremme	gremma	verb inf <refl1> <reefl12/for> <reefl12/over> normert	001	2
+32408	gremme	gremmar	verb pres <refl1> <reefl12/for> <reefl12/over> normert	001	3
+32408	gremme	gremmast	verb  <refl1> <reefl12/for> <reefl12/over> normert	001	4
+32408	gremme	gremma	verb pret <refl1> <reefl12/for> <reefl12/over> normert	001	5
+32408	gremme	gremma	verb perf-part <refl1> <reefl12/for> <reefl12/over> normert	001	6
+32408	gremme	gremma	adj <perf-part> nøyt ub eint <refl1> <reefl12/for> <reefl12/over> normert	001	7
+32408	gremme	gremma	adj <perf-part> m/f ub eint <refl1> <reefl12/for> <reefl12/over> normert	001	8
+32408	gremme	gremma	adj <perf-part> bu eint <refl1> <reefl12/for> <reefl12/over> normert	001	10
+32408	gremme	gremma	adj <perf-part> fl <refl1> <reefl12/for> <reefl12/over> normert	001	11
+32408	gremme	gremmande	adj <pres-part> <refl1> <reefl12/for> <reefl12/over> normert	001	12
+32408	gremme	gremm	verb imp <refl1> <reefl12/for> <reefl12/over> normert	001	13
+32408	gremme	gremme	verb imp <refl1> <reefl12/for> <reefl12/over> normert	001	14
+32408	gremme	gremma	verb imp <refl1> <reefl12/for> <reefl12/over> normert	001	15
 32408	gremme	gremme	verb inf <refl1> <reefl12/for> <reefl12/over> normert	023	1
 32408	gremme	gremme	verb inf <refl1> <reefl12/for> <reefl12/over> unormert	023K1	1
 32408	gremme	gremma	verb inf <refl1> <reefl12/for> <reefl12/over> normert	023	2
@@ -288054,10 +288111,10 @@
 32742	grovgjord	grovgjorde	adj pos fl unormert	609	2
 32742	grovgjord	grovgjorde	adj pos bu eint unormert	609	3
 32742	grovgjord	grovgjort	adj pos nøyt ub eint unormert	609	4
-32743	grovgjort	grovgjort	adj pos m/f ub eint normert	511	1
-32743	grovgjort	grovgjorte	adj pos fl normert	511	2
-32743	grovgjort	grovgjorte	adj pos bu eint normert	511	3
-32743	grovgjort	grovgjort	adj pos nøyt ub eint normert	511	4
+32743	grovgjort	grovgjort	adj pos m/f ub eint unormert	511	1
+32743	grovgjort	grovgjorte	adj pos fl unormert	511	2
+32743	grovgjort	grovgjorte	adj pos bu eint unormert	511	3
+32743	grovgjort	grovgjort	adj pos nøyt ub eint unormert	511	4
 32744	grovgreina	grovgreina	adj pos m/f ub eint normert	532	1
 32744	grovgreina	grovgreina	adj pos fl normert	532	2
 32744	grovgreina	grovgreina	adj pos bu eint normert	532	3
@@ -288331,10 +288388,10 @@
 32756	grovlagd	grovlagde	adj pos fl normert	609	2
 32756	grovlagd	grovlagde	adj pos bu eint normert	609	3
 32756	grovlagd	grovlagt	adj pos nøyt ub eint normert	609	4
-32757	grovlagt	grovlagt	adj pos m/f ub eint normert	511	1
-32757	grovlagt	grovlagte	adj pos fl normert	511	2
-32757	grovlagt	grovlagte	adj pos bu eint normert	511	3
-32757	grovlagt	grovlagt	adj pos nøyt ub eint normert	511	4
+32757	grovlagt	grovlagt	adj pos m/f ub eint unormert	511	1
+32757	grovlagt	grovlagte	adj pos fl unormert	511	2
+32757	grovlagt	grovlagte	adj pos bu eint unormert	511	3
+32757	grovlagt	grovlagt	adj pos nøyt ub eint unormert	511	4
 32758	grovleik	grovleik	subst mask appell eint ub normert	700	1
 32758	grovleik	grovleiken	subst mask appell eint bu normert	700	2
 32758	grovleik	grovleikar	subst mask appell fl ub normert	700	3
@@ -291495,10 +291552,10 @@
 33029	gruslagd	gruslagde	adj pos fl normert	609	2
 33029	gruslagd	gruslagde	adj pos bu eint normert	609	3
 33029	gruslagd	gruslagt	adj pos nøyt ub eint normert	609	4
-33030	gruslagt	gruslagt	adj pos m/f ub eint normert	511	1
-33030	gruslagt	gruslagte	adj pos fl normert	511	2
-33030	gruslagt	gruslagte	adj pos bu eint normert	511	3
-33030	gruslagt	gruslagt	adj pos nøyt ub eint normert	511	4
+33030	gruslagt	gruslagt	adj pos m/f ub eint unormert	511	1
+33030	gruslagt	gruslagte	adj pos fl unormert	511	2
+33030	gruslagt	gruslagte	adj pos bu eint unormert	511	3
+33030	gruslagt	gruslagt	adj pos nøyt ub eint unormert	511	4
 33031	gruslegge	gruslegge	verb inf <trans1> normert	111	1
 33031	gruslegge	gruslegge	verb inf <trans1> unormert	111K1	1
 33031	gruslegge	gruslegga	verb inf <trans1> normert	111	2
@@ -303625,10 +303682,10 @@
 34510	halvgjord	halvgjorde	adj pos fl unormert	609	2
 34510	halvgjord	halvgjorde	adj pos bu eint unormert	609	3
 34510	halvgjord	halvgjort	adj pos nøyt ub eint unormert	609	4
-34511	halvgjort	halvgjort	adj pos m/f ub eint normert	511	1
-34511	halvgjort	halvgjorte	adj pos fl normert	511	2
-34511	halvgjort	halvgjorte	adj pos bu eint normert	511	3
-34511	halvgjort	halvgjort	adj pos nøyt ub eint normert	511	4
+34511	halvgjort	halvgjort	adj pos m/f ub eint unormert	511	1
+34511	halvgjort	halvgjorte	adj pos fl unormert	511	2
+34511	halvgjort	halvgjorte	adj pos bu eint unormert	511	3
+34511	halvgjort	halvgjort	adj pos nøyt ub eint unormert	511	4
 34512	halvglømt	halvglømt	adj pos m/f ub eint unormert	511	1
 34512	halvglømt	halvglømte	adj pos fl unormert	511	2
 34512	halvglømt	halvglømte	adj pos bu eint unormert	511	3
@@ -307942,10 +307999,10 @@
 34982	handgjord	handgjorde	adj pos fl unormert	609	2
 34982	handgjord	handgjorde	adj pos bu eint unormert	609	3
 34982	handgjord	handgjort	adj pos nøyt ub eint unormert	609	4
-34983	handgjort	handgjort	adj pos m/f ub eint normert	511	1
-34983	handgjort	handgjorte	adj pos fl normert	511	2
-34983	handgjort	handgjorte	adj pos bu eint normert	511	3
-34983	handgjort	handgjort	adj pos nøyt ub eint normert	511	4
+34983	handgjort	handgjort	adj pos m/f ub eint unormert	511	1
+34983	handgjort	handgjorte	adj pos fl unormert	511	2
+34983	handgjort	handgjorte	adj pos bu eint unormert	511	3
+34983	handgjort	handgjort	adj pos nøyt ub eint unormert	511	4
 34984	handgranat	handgranat	subst mask appell eint ub normert	700	1
 34984	handgranat	handgranaten	subst mask appell eint bu normert	700	2
 34984	handgranat	handgranatar	subst mask appell fl ub normert	700	3
@@ -309630,54 +309687,54 @@
 35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	289K1	13
 35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	289K2	13
 35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	289KL	13
-35155	henge	henge	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	1
+35155	henge	henge	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	1
 35155	henge	henge	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	1
 35155	henge	henge	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	1
 35155	henge	henge	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	1
-35155	henge	henga	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	2
+35155	henge	henga	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	2
 35155	henge	henga	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	2
 35155	henge	henga	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	2
 35155	henge	henga	verb inf <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	2
-35155	henge	heng	verb pres <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	3
+35155	henge	heng	verb pres <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	3
 35155	henge	heng	verb pres <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	3
 35155	henge	henger	verb pres <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	3
 35155	henge	henger	verb pres <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	3
-35155	henge	hengast	verb  <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	4
 35155	henge	hengas	verb  <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	4
 35155	henge	hengas	verb  <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	4
+35155	henge	hengast	verb  <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	4
 35155	henge	hengast	verb  <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	4
-35155	henge	hekk	verb pret <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	5
+35155	henge	hekk	verb pret <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	5
 35155	henge	hekk	verb pret <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	5
 35155	henge	hekk	verb pret <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	5
 35155	henge	hekk	verb pret <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	5
-35155	henge	hangi	verb perf-part <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	6
+35155	henge	hangi	verb perf-part <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	6
 35155	henge	hangi	verb perf-part <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	6
 35155	henge	hangi	verb perf-part <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	6
 35155	henge	hangi	verb perf-part <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	6
-35155	henge	hangi	adj <perf-part> nøyt ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	7
+35155	henge	hangi	adj <perf-part> nøyt ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	7
 35155	henge	hangi	adj <perf-part> nøyt ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	7
 35155	henge	hangi	adj <perf-part> nøyt ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	7
 35155	henge	hangi	adj <perf-part> nøyt ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	7
-35155	henge	hangen	adj <perf-part> m/f ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	8
+35155	henge	hangen	adj <perf-part> m/f ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	8
 35155	henge	hangen	adj <perf-part> m/f ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	8
 35155	henge	hangen	adj <perf-part> m/f ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	8
 35155	henge	hangen	adj <perf-part> m/f ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	8
 35155	henge	hangi	adj <perf-part> fem ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	9
 35155	henge	hangi	adj <perf-part> fem ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	9
 35155	henge	hangi	adj <perf-part> fem ub eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	9
-35155	henge	hangne	adj <perf-part> bu eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	10
+35155	henge	hangne	adj <perf-part> bu eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	10
 35155	henge	hangne	adj <perf-part> bu eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	10
 35155	henge	hangne	adj <perf-part> bu eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	10
 35155	henge	hangne	adj <perf-part> bu eint <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	10
-35155	henge	hangne	adj <perf-part> fl <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	11
+35155	henge	hangne	adj <perf-part> fl <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	11
 35155	henge	hangne	adj <perf-part> fl <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	11
 35155	henge	hangne	adj <perf-part> fl <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	11
 35155	henge	hangne	adj <perf-part> fl <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	11
-35155	henge	hengande	adj <pres-part> <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	12
+35155	henge	hengande	adj <pres-part> <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	12
 35155	henge	hengande	adj <pres-part> <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	12
 35155	henge	hengande	adj <pres-part> <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	12
 35155	henge	hengande	adj <pres-part> <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	12
-35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> normert	290	13
+35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290	13
 35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K1	13
 35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290K2	13
 35155	henge	heng	verb imp <adv5> <intrans2> <part5/i> <trans12/etter> <trans12/fast+i> <trans12/saman> <trans12/ved> <part4/att> <part4/fast> unormert	290KL	13
@@ -316803,10 +316860,10 @@
 36022	heimangjord	heimangjorde	adj pos fl unormert	609	2
 36022	heimangjord	heimangjorde	adj pos bu eint unormert	609	3
 36022	heimangjord	heimangjort	adj pos nøyt ub eint unormert	609	4
-36023	heimangjort	heimangjort	adj pos m/f ub eint normert	511	1
-36023	heimangjort	heimangjorte	adj pos fl normert	511	2
-36023	heimangjort	heimangjorte	adj pos bu eint normert	511	3
-36023	heimangjort	heimangjort	adj pos nøyt ub eint normert	511	4
+36023	heimangjort	heimangjort	adj pos m/f ub eint unormert	511	1
+36023	heimangjort	heimangjorte	adj pos fl unormert	511	2
+36023	heimangjort	heimangjorte	adj pos bu eint unormert	511	3
+36023	heimangjort	heimangjort	adj pos nøyt ub eint unormert	511	4
 36024	heimalen	heimalen	adj pos mask ub eint unormert	66S	1
 36024	heimalen	heimalen	adj pos mask ub eint unormert	66T	1
 36024	heimalen	heimali	adj pos fem ub eint unormert	66S	2
@@ -317176,10 +317233,10 @@
 36072	heimegjord	heimegjorde	adj pos fl unormert	609	2
 36072	heimegjord	heimegjorde	adj pos bu eint unormert	609	3
 36072	heimegjord	heimegjort	adj pos nøyt ub eint unormert	609	4
-36073	heimegjort	heimegjort	adj pos m/f ub eint normert	511	1
-36073	heimegjort	heimegjorte	adj pos fl normert	511	2
-36073	heimegjort	heimegjorte	adj pos bu eint normert	511	3
-36073	heimegjort	heimegjort	adj pos nøyt ub eint normert	511	4
+36073	heimegjort	heimegjort	adj pos m/f ub eint unormert	511	1
+36073	heimegjort	heimegjorte	adj pos fl unormert	511	2
+36073	heimegjort	heimegjorte	adj pos bu eint unormert	511	3
+36073	heimegjort	heimegjort	adj pos nøyt ub eint unormert	511	4
 36074	heimehage	heimehage	subst mask appell eint ub normert	702	1
 36074	heimehage	heimehagen	subst mask appell eint bu normert	702	2
 36074	heimehage	heimehagar	subst mask appell fl ub normert	702	3
@@ -346257,10 +346314,10 @@
 39467	høglagd	høglagde	adj pos fl normert	609	2
 39467	høglagd	høglagde	adj pos bu eint normert	609	3
 39467	høglagd	høglagt	adj pos nøyt ub eint normert	609	4
-39468	høglagt	høglagt	adj pos m/f ub eint normert	511	1
-39468	høglagt	høglagte	adj pos fl normert	511	2
-39468	høglagt	høglagte	adj pos bu eint normert	511	3
-39468	høglagt	høglagt	adj pos nøyt ub eint normert	511	4
+39468	høglagt	høglagt	adj pos m/f ub eint unormert	511	1
+39468	høglagt	høglagte	adj pos fl unormert	511	2
+39468	høglagt	høglagte	adj pos bu eint unormert	511	3
+39468	høglagt	høglagt	adj pos nøyt ub eint unormert	511	4
 39469	høgland	høgland	subst nøyt appell eint ub normert	800	1
 39469	høgland	høglandet	subst nøyt appell eint bu normert	800	2
 39469	høgland	høgland	subst nøyt appell fl ub normert	800	3
@@ -352049,13 +352106,13 @@
 40311	idétevling	idétevlingi	subst fem appell eint bu unormert	912	2
 40311	idétevling	idétevlingar	subst fem appell fl ub unormert	912	3
 40311	idétevling	idétevlingane	subst fem appell fl bu unormert	912	4
-40312	idig	idig	adj pos m/f ub eint unormert	510	1
-40312	idig	idige	adj pos fl unormert	510	2
-40312	idig	idige	adj pos bu eint unormert	510	3
-40312	idig	idig	adj pos nøyt ub eint unormert	510	4
-40312	idig	idigare	adj komp unormert	510	5
-40312	idig	idigast	adj sup ub unormert	510	6
-40312	idig	idigaste	adj sup bu unormert	510	7
+40312	idig	idig	adj pos m/f ub eint normert	510	1
+40312	idig	idige	adj pos fl normert	510	2
+40312	idig	idige	adj pos bu eint normert	510	3
+40312	idig	idig	adj pos nøyt ub eint normert	510	4
+40312	idig	idigare	adj komp normert	510	5
+40312	idig	idigast	adj sup ub normert	510	6
+40312	idig	idigaste	adj sup bu normert	510	7
 40313	idigskap	idigskap	subst mask appell eint ub normert	700	1
 40313	idigskap	idigskapen	subst mask appell eint bu normert	700	2
 40313	idigskap	idigskapar	subst mask appell fl ub normert	700	3
@@ -353265,10 +353322,10 @@
 40454	ihoplagd	ihoplagde	adj pos fl normert	609	2
 40454	ihoplagd	ihoplagde	adj pos bu eint normert	609	3
 40454	ihoplagd	ihoplagt	adj pos nøyt ub eint normert	609	4
-40455	ihoplagt	ihoplagt	adj pos m/f ub eint normert	511	1
-40455	ihoplagt	ihoplagte	adj pos fl normert	511	2
-40455	ihoplagt	ihoplagte	adj pos bu eint normert	511	3
-40455	ihoplagt	ihoplagt	adj pos nøyt ub eint normert	511	4
+40455	ihoplagt	ihoplagt	adj pos m/f ub eint unormert	511	1
+40455	ihoplagt	ihoplagte	adj pos fl unormert	511	2
+40455	ihoplagt	ihoplagte	adj pos bu eint unormert	511	3
+40455	ihoplagt	ihoplagt	adj pos nøyt ub eint unormert	511	4
 40456	ihopsett	ihopsett	adj pos m/f ub eint normert	511	1
 40456	ihopsett	ihopsette	adj pos fl normert	511	2
 40456	ihopsett	ihopsette	adj pos bu eint normert	511	3
@@ -355842,10 +355899,10 @@
 40686	imet	imete	adj pos fl unormert	511	2
 40686	imet	imete	adj pos bu eint unormert	511	3
 40686	imet	imet	adj pos nøyt ub eint unormert	511	4
-40687	imete	imete	adj pos m/f ub eint unormert	532	1
-40687	imete	imete	adj pos fl unormert	532	2
-40687	imete	imete	adj pos bu eint unormert	532	3
-40687	imete	imete	adj pos nøyt ub eint unormert	532	4
+40687	imete	imete	adj pos m/f ub eint normert	532	1
+40687	imete	imete	adj pos fl normert	532	2
+40687	imete	imete	adj pos bu eint normert	532	3
+40687	imete	imete	adj pos nøyt ub eint normert	532	4
 40687	imete	imete	adj pos m/f ub eint unormert	533	1
 40687	imete	imete	adj pos fl unormert	533	2
 40687	imete	imete	adj pos bu eint unormert	533	3
@@ -362967,10 +363024,10 @@
 41529	innlagd	innlagde	adj pos fl normert	609	2
 41529	innlagd	innlagde	adj pos bu eint normert	609	3
 41529	innlagd	innlagt	adj pos nøyt ub eint normert	609	4
-41530	innlagt	innlagt	adj pos m/f ub eint normert	511	1
-41530	innlagt	innlagte	adj pos fl normert	511	2
-41530	innlagt	innlagte	adj pos bu eint normert	511	3
-41530	innlagt	innlagt	adj pos nøyt ub eint normert	511	4
+41530	innlagt	innlagt	adj pos m/f ub eint unormert	511	1
+41530	innlagt	innlagte	adj pos fl unormert	511	2
+41530	innlagt	innlagte	adj pos bu eint unormert	511	3
+41530	innlagt	innlagt	adj pos nøyt ub eint unormert	511	4
 41531	innland	innland	subst nøyt appell eint ub normert	800	1
 41531	innland	innlandet	subst nøyt appell eint bu normert	800	2
 41531	innland	innland	subst nøyt appell fl ub normert	800	3
@@ -370169,10 +370226,10 @@
 42318	islagd	islagde	adj pos fl normert	609	2
 42318	islagd	islagde	adj pos bu eint normert	609	3
 42318	islagd	islagt	adj pos nøyt ub eint normert	609	4
-42319	islagt	islagt	adj pos m/f ub eint normert	511	1
-42319	islagt	islagte	adj pos fl normert	511	2
-42319	islagt	islagte	adj pos bu eint normert	511	3
-42319	islagt	islagt	adj pos nøyt ub eint normert	511	4
+42319	islagt	islagt	adj pos m/f ub eint unormert	511	1
+42319	islagt	islagte	adj pos fl unormert	511	2
+42319	islagt	islagte	adj pos bu eint unormert	511	3
+42319	islagt	islagt	adj pos nøyt ub eint unormert	511	4
 42320	islam	islam	subst appell normert	990	1
 42321	islamitt	islamitt	subst mask appell eint ub normert	700	1
 42321	islamitt	islamitten	subst mask appell eint bu normert	700	2
@@ -439290,29 +439347,29 @@
 50831	krevje	krevjande	adj <pres-part> <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	411K1	12
 50831	krevje	krev	verb imp <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	411	13
 50831	krevje	krev	verb imp <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	411K1	13
-50831	krevje	krevje	verb inf <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	1
+50831	krevje	krevje	verb inf <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	1
 50831	krevje	krevje	verb inf <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	1
-50831	krevje	krevja	verb inf <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	2
+50831	krevje	krevja	verb inf <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	2
 50831	krevje	krevja	verb inf <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	2
-50831	krevje	krev	verb pres <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	3
+50831	krevje	krev	verb pres <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	3
 50831	krevje	krev	verb pres <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	3
-50831	krevje	krevjast	verb  <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	4
 50831	krevje	krevjas	verb  <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	4
-50831	krevje	kravte	verb pret <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	5
+50831	krevje	krevjast	verb  <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	4
+50831	krevje	kravte	verb pret <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	5
 50831	krevje	kravte	verb pret <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	5
-50831	krevje	kravd	verb perf-part <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	6
+50831	krevje	kravd	verb perf-part <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	6
 50831	krevje	kravd	verb perf-part <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	6
-50831	krevje	kravd	adj <perf-part> nøyt ub eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	7
+50831	krevje	kravd	adj <perf-part> nøyt ub eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	7
 50831	krevje	kravd	adj <perf-part> nøyt ub eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	7
-50831	krevje	kravt	adj <perf-part> m/f ub eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	8
+50831	krevje	kravt	adj <perf-part> m/f ub eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	8
 50831	krevje	kravt	adj <perf-part> m/f ub eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	8
-50831	krevje	kravte	adj <perf-part> bu eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	10
+50831	krevje	kravte	adj <perf-part> bu eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	10
 50831	krevje	kravte	adj <perf-part> bu eint <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	10
-50831	krevje	kravte	adj <perf-part> fl <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	11
+50831	krevje	kravte	adj <perf-part> fl <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	11
 50831	krevje	kravte	adj <perf-part> fl <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	11
-50831	krevje	krevjande	adj <pres-part> <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	12
+50831	krevje	krevjande	adj <pres-part> <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	12
 50831	krevje	krevjande	adj <pres-part> <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	12
-50831	krevje	krev	verb imp <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> normert	428	13
+50831	krevje	krev	verb imp <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428	13
 50831	krevje	krev	verb imp <trans1> <ditrans4/av> <part1/inn> <part1/opp> <trans2> unormert	428K1	13
 50832	kri	kri	verb inf <trans15/etter> <trans11/for> normert	090	1
 50832	kri	kri	verb inf <trans15/etter> <trans11/for> unormert	090K1	1
@@ -441843,6 +441900,18 @@
 51100	kròken	kròknare	adj komp unormert	573	5
 51100	kròken	kròknast	adj sup ub unormert	573	6
 51100	kròken	kròknaste	adj sup bu unormert	573	7
+51101	krokere	krokere	verb inf <intrans1> <trans1> normert	037	1
+51101	krokere	krokera	verb inf <intrans1> <trans1> normert	037	2
+51101	krokere	krokerer	verb pres <intrans1> <trans1> normert	037	3
+51101	krokere	krokerast	verb  <intrans1> <trans1> normert	037	4
+51101	krokere	krokerte	verb pret <intrans1> <trans1> normert	037	5
+51101	krokere	krokert	verb perf-part <intrans1> <trans1> normert	037	6
+51101	krokere	krokert	adj <perf-part> nøyt ub eint <intrans1> <trans1> normert	037	7
+51101	krokere	krokert	adj <perf-part> m/f ub eint <intrans1> <trans1> normert	037	8
+51101	krokere	krokerte	adj <perf-part> bu eint <intrans1> <trans1> normert	037	10
+51101	krokere	krokerte	adj <perf-part> fl <intrans1> <trans1> normert	037	11
+51101	krokere	krokerande	adj <pres-part> <intrans1> <trans1> normert	037	12
+51101	krokere	kroker	verb imp <intrans1> <trans1> normert	037	13
 51102	kroket	kroket	adj pos m/f ub eint unormert	511	1
 51102	kroket	krokete	adj pos fl unormert	511	2
 51102	kroket	krokete	adj pos bu eint unormert	511	3
@@ -461488,6 +461557,20 @@
 53589	la	ladande	adj <pres-part> <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> unormert	099K1	12
 53589	la	la	verb imp <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	099	13
 53589	la	la	verb imp <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> unormert	099K1	13
+53590	lade	lade	verb inf <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	1
+53590	lade	lada	verb inf <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	2
+53590	lade	ladar	verb pres <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	3
+53590	lade	ladast	verb  <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	4
+53590	lade	lada	verb pret <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	5
+53590	lade	lada	verb perf-part <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	6
+53590	lade	lada	adj <perf-part> nøyt ub eint <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	7
+53590	lade	lada	adj <perf-part> m/f ub eint <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	8
+53590	lade	lada	adj <perf-part> bu eint <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	10
+53590	lade	lada	adj <perf-part> fl <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	11
+53590	lade	ladande	adj <pres-part> <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	12
+53590	lade	lad	verb imp <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	13
+53590	lade	lade	verb imp <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	14
+53590	lade	lada	verb imp <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	001	15
 53590	lade	lade	verb inf <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	015	1
 53590	lade	lade	verb inf <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> unormert	015K1	1
 53590	lade	lada	verb inf <trans1> <part5/opp> <part1/opp> <part1/ut> <part2/ut> normert	015	2
@@ -471680,33 +471763,33 @@
 54778	leie	leiet	subst nøyt appell eint bu unormert	811	2
 54778	leie	leie	subst nøyt appell fl ub unormert	811	3
 54778	leie	leii	subst nøyt appell fl bu unormert	811	4
-54779	leie	leie	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	1
+54779	leie	leie	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	1
 54779	leie	leie	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	1
-54779	leie	leia	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	2
+54779	leie	leia	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	2
 54779	leie	leia	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	2
-54779	leie	leiar	verb pres <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	3
+54779	leie	leiar	verb pres <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	3
 54779	leie	leiar	verb pres <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	3
+54779	leie	leiast	verb  <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	4
 54779	leie	leias	verb  <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	4
-54779	leie	leiast	verb  <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	4
-54779	leie	leia	verb pret <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	5
+54779	leie	leia	verb pret <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	5
 54779	leie	leia	verb pret <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	5
-54779	leie	leia	verb perf-part <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	6
+54779	leie	leia	verb perf-part <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	6
 54779	leie	leia	verb perf-part <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	6
-54779	leie	leia	adj <perf-part> nøyt ub eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	7
+54779	leie	leia	adj <perf-part> nøyt ub eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	7
 54779	leie	leia	adj <perf-part> nøyt ub eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	7
-54779	leie	leia	adj <perf-part> m/f ub eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	8
+54779	leie	leia	adj <perf-part> m/f ub eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	8
 54779	leie	leia	adj <perf-part> m/f ub eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	8
-54779	leie	leia	adj <perf-part> bu eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	10
+54779	leie	leia	adj <perf-part> bu eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	10
 54779	leie	leia	adj <perf-part> bu eint <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	10
-54779	leie	leia	adj <perf-part> fl <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	11
+54779	leie	leia	adj <perf-part> fl <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	11
 54779	leie	leia	adj <perf-part> fl <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	11
-54779	leie	leiande	adj <pres-part> <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	12
+54779	leie	leiande	adj <pres-part> <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	12
 54779	leie	leiande	adj <pres-part> <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	12
-54779	leie	lei	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	13
+54779	leie	lei	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	13
 54779	leie	lei	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	13
-54779	leie	leie	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	14
+54779	leie	leie	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	14
 54779	leie	leie	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	14
-54779	leie	leia	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001	15
+54779	leie	leia	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	001	15
 54779	leie	leia	verb imp <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	001K1	15
 54779	leie	leie	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> normert	094	1
 54779	leie	leie	verb inf <trans1> <adv7> <intrans1> <part1/inn> <part1/ut> unormert	094K1	1
@@ -478828,33 +478911,33 @@
 55572	lime	limen	subst mask appell eint bu normert	702	2
 55572	lime	limar	subst mask appell fl ub normert	702	3
 55572	lime	limane	subst mask appell fl bu normert	702	4
-55574	lime	lime	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	1
+55574	lime	lime	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	1
 55574	lime	lime	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	1
-55574	lime	lima	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	2
+55574	lime	lima	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	2
 55574	lime	lima	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	2
-55574	lime	limar	verb pres <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	3
+55574	lime	limar	verb pres <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	3
 55574	lime	limar	verb pres <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	3
-55574	lime	limast	verb  <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	4
 55574	lime	limas	verb  <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	4
-55574	lime	lima	verb pret <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	5
+55574	lime	limast	verb  <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	4
+55574	lime	lima	verb pret <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	5
 55574	lime	lima	verb pret <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	5
-55574	lime	lima	verb perf-part <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	6
+55574	lime	lima	verb perf-part <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	6
 55574	lime	lima	verb perf-part <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	6
-55574	lime	lima	adj <perf-part> nøyt ub eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	7
+55574	lime	lima	adj <perf-part> nøyt ub eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	7
 55574	lime	lima	adj <perf-part> nøyt ub eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	7
-55574	lime	lima	adj <perf-part> m/f ub eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	8
+55574	lime	lima	adj <perf-part> m/f ub eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	8
 55574	lime	lima	adj <perf-part> m/f ub eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	8
-55574	lime	lima	adj <perf-part> bu eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	10
+55574	lime	lima	adj <perf-part> bu eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	10
 55574	lime	lima	adj <perf-part> bu eint <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	10
-55574	lime	lima	adj <perf-part> fl <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	11
+55574	lime	lima	adj <perf-part> fl <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	11
 55574	lime	lima	adj <perf-part> fl <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	11
-55574	lime	limande	adj <pres-part> <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	12
+55574	lime	limande	adj <pres-part> <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	12
 55574	lime	limande	adj <pres-part> <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	12
-55574	lime	lim	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	13
+55574	lime	lim	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	13
 55574	lime	lim	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	13
-55574	lime	lime	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	14
+55574	lime	lime	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	14
 55574	lime	lime	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	14
-55574	lime	lima	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	001	15
+55574	lime	lima	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001	15
 55574	lime	lima	verb imp <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	001K1	15
 55574	lime	lime	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> normert	015	1
 55574	lime	lime	verb inf <adv6> <part1/att> <part1/fast> <part1/i+hop> <part1/inn> <part1/opp> <part1/saman> unormert	015K1	1
@@ -493057,13 +493140,13 @@
 57334	lydeapparat	lydeapparatet	subst nøyt appell eint bu unormert	810	2
 57334	lydeapparat	lydeapparat	subst nøyt appell fl ub unormert	810	3
 57334	lydeapparat	lydeapparati	subst nøyt appell fl bu unormert	810	4
-57351	lydhør	lydhør	adj pos m/f ub eint normert	500	1
-57351	lydhør	lydhøre	adj pos fl normert	500	2
-57351	lydhør	lydhøre	adj pos bu eint normert	500	3
-57351	lydhør	lydhørt	adj pos nøyt ub eint normert	500	4
-57351	lydhør	lydhørare	adj komp normert	500	5
-57351	lydhør	lydhørast	adj sup ub normert	500	6
-57351	lydhør	lydhøraste	adj sup bu normert	500	7
+57351	lydhør	lydhør	adj pos m/f ub eint unormert	500	1
+57351	lydhør	lydhøre	adj pos fl unormert	500	2
+57351	lydhør	lydhøre	adj pos bu eint unormert	500	3
+57351	lydhør	lydhørt	adj pos nøyt ub eint unormert	500	4
+57351	lydhør	lydhørare	adj komp unormert	500	5
+57351	lydhør	lydhørast	adj sup ub unormert	500	6
+57351	lydhør	lydhøraste	adj sup bu unormert	500	7
 57352	lydhøyr	lydhøyr	adj pos m/f ub eint normert	500	1
 57352	lydhøyr	lydhøyre	adj pos fl normert	500	2
 57352	lydhøyr	lydhøyre	adj pos bu eint normert	500	3
@@ -529676,10 +529759,10 @@
 62272	motstrøm	motstrømen	subst mask appell eint bu unormert	700	2
 62272	motstrøm	motstrømar	subst mask appell fl ub unormert	700	3
 62272	motstrøm	motstrømane	subst mask appell fl bu unormert	700	4
-62273	motstraum	motstraum	subst mask appell eint ub unormert	700	1
-62273	motstraum	motstraumen	subst mask appell eint bu unormert	700	2
-62273	motstraum	motstraumar	subst mask appell fl ub unormert	700	3
-62273	motstraum	motstraumane	subst mask appell fl bu unormert	700	4
+62273	motstraum	motstraum	subst mask appell eint ub normert	700	1
+62273	motstraum	motstraumen	subst mask appell eint bu normert	700	2
+62273	motstraum	motstraumar	subst mask appell fl ub normert	700	3
+62273	motstraum	motstraumane	subst mask appell fl bu normert	700	4
 62274	motstrev	motstrev	subst nøyt appell eint ub normert	800	1
 62274	motstrev	motstrevet	subst nøyt appell eint bu normert	800	2
 62274	motstrev	motstrev	subst nøyt appell fl ub normert	800	3
@@ -540058,10 +540141,10 @@
 63556	namnspurd	namnspurde	adj pos fl unormert	609	2
 63556	namnspurd	namnspurde	adj pos bu eint unormert	609	3
 63556	namnspurd	namnspurt	adj pos nøyt ub eint unormert	609	4
-63557	namnspurt	namnspurt	adj pos m/f ub eint normert	511	1
-63557	namnspurt	namnspurte	adj pos fl normert	511	2
-63557	namnspurt	namnspurte	adj pos bu eint normert	511	3
-63557	namnspurt	namnspurt	adj pos nøyt ub eint normert	511	4
+63557	namnspurt	namnspurt	adj pos m/f ub eint unormert	511	1
+63557	namnspurt	namnspurte	adj pos fl unormert	511	2
+63557	namnspurt	namnspurte	adj pos bu eint unormert	511	3
+63557	namnspurt	namnspurt	adj pos nøyt ub eint unormert	511	4
 63558	namsmakt	namsmakt	subst fem appell eint ub normert	900	1
 63558	namsmakt	namsmakta	subst fem appell eint bu normert	900	2
 63558	namsmakt	namsmakter	subst fem appell fl ub normert	900	3
@@ -545276,10 +545359,10 @@
 64179	nedlagd	nedlagde	adj pos fl normert	609	2
 64179	nedlagd	nedlagde	adj pos bu eint normert	609	3
 64179	nedlagd	nedlagt	adj pos nøyt ub eint normert	609	4
-64180	nedlagt	nedlagt	adj pos m/f ub eint normert	511	1
-64180	nedlagt	nedlagte	adj pos fl normert	511	2
-64180	nedlagt	nedlagte	adj pos bu eint normert	511	3
-64180	nedlagt	nedlagt	adj pos nøyt ub eint normert	511	4
+64180	nedlagt	nedlagt	adj pos m/f ub eint unormert	511	1
+64180	nedlagt	nedlagte	adj pos fl unormert	511	2
+64180	nedlagt	nedlagte	adj pos bu eint unormert	511	3
+64180	nedlagt	nedlagt	adj pos nøyt ub eint unormert	511	4
 64181	nedlatande	nedlatande	adj pos m/f ub eint normert	532	1
 64181	nedlatande	nedlatande	adj pos fl normert	532	2
 64181	nedlatande	nedlatande	adj pos bu eint normert	532	3
@@ -555425,10 +555508,10 @@
 65392	nylagd	nylagde	adj pos fl normert	609	2
 65392	nylagd	nylagde	adj pos bu eint normert	609	3
 65392	nylagd	nylagt	adj pos nøyt ub eint normert	609	4
-65393	nylagt	nylagt	adj pos m/f ub eint normert	511	1
-65393	nylagt	nylagte	adj pos fl normert	511	2
-65393	nylagt	nylagte	adj pos bu eint normert	511	3
-65393	nylagt	nylagt	adj pos nøyt ub eint normert	511	4
+65393	nylagt	nylagt	adj pos m/f ub eint unormert	511	1
+65393	nylagt	nylagte	adj pos fl unormert	511	2
+65393	nylagt	nylagte	adj pos bu eint unormert	511	3
+65393	nylagt	nylagt	adj pos nøyt ub eint unormert	511	4
 65394	nylaging	nylaging	subst fem appell eint ub unormert	900	1
 65394	nylaging	nylaginga	subst fem appell eint bu unormert	900	2
 65394	nylaging	nylaginger	subst fem appell fl ub unormert	900	3
@@ -556616,53 +556699,66 @@
 65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> unormert	197K2	13
 65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> unormert	197KL	13
 65491	nyte	nyte	verb inf <trans8> <trans17> <refl4> <trans1> normert	198	1
+65491	nyte	nyte	verb inf <trans8> <trans17> <refl4> <trans1> normert	198S	1
 65491	nyte	nyte	verb inf <trans8> <trans17> <refl4> <trans1> unormert	198K1	1
 65491	nyte	nyte	verb inf <trans8> <trans17> <refl4> <trans1> unormert	198K2	1
 65491	nyte	nyte	verb inf <trans8> <trans17> <refl4> <trans1> unormert	198KL	1
 65491	nyte	nyta	verb inf <trans8> <trans17> <refl4> <trans1> normert	198	2
+65491	nyte	nyta	verb inf <trans8> <trans17> <refl4> <trans1> normert	198S	2
 65491	nyte	nyta	verb inf <trans8> <trans17> <refl4> <trans1> unormert	198K1	2
 65491	nyte	nyta	verb inf <trans8> <trans17> <refl4> <trans1> unormert	198K2	2
 65491	nyte	nyta	verb inf <trans8> <trans17> <refl4> <trans1> unormert	198KL	2
 65491	nyte	nyt	verb pres <trans8> <trans17> <refl4> <trans1> normert	198	3
+65491	nyte	nyt	verb pres <trans8> <trans17> <refl4> <trans1> normert	198S	3
 65491	nyte	nyt	verb pres <trans8> <trans17> <refl4> <trans1> unormert	198K1	3
 65491	nyte	nyter	verb pres <trans8> <trans17> <refl4> <trans1> unormert	198K2	3
 65491	nyte	nyter	verb pres <trans8> <trans17> <refl4> <trans1> unormert	198KL	3
 65491	nyte	nytast	verb  <trans8> <trans17> <refl4> <trans1> normert	198	4
+65491	nyte	nytast	verb  <trans8> <trans17> <refl4> <trans1> normert	198S	4
 65491	nyte	nytas	verb  <trans8> <trans17> <refl4> <trans1> unormert	198K1	4
 65491	nyte	nytas	verb  <trans8> <trans17> <refl4> <trans1> unormert	198K2	4
 65491	nyte	nytast	verb  <trans8> <trans17> <refl4> <trans1> unormert	198KL	4
 65491	nyte	naut	verb pret <trans8> <trans17> <refl4> <trans1> normert	198	5
+65491	nyte	naut	verb pret <trans8> <trans17> <refl4> <trans1> normert	198S	5
 65491	nyte	naut	verb pret <trans8> <trans17> <refl4> <trans1> unormert	198K1	5
 65491	nyte	naut	verb pret <trans8> <trans17> <refl4> <trans1> unormert	198K2	5
 65491	nyte	naut	verb pret <trans8> <trans17> <refl4> <trans1> unormert	198KL	5
 65491	nyte	note	verb perf-part <trans8> <trans17> <refl4> <trans1> normert	198	6
+65491	nyte	nytt	verb perf-part <trans8> <trans17> <refl4> <trans1> normert	198S	6
 65491	nyte	note	verb perf-part <trans8> <trans17> <refl4> <trans1> unormert	198K1	6
 65491	nyte	note	verb perf-part <trans8> <trans17> <refl4> <trans1> unormert	198K2	6
 65491	nyte	note	verb perf-part <trans8> <trans17> <refl4> <trans1> unormert	198KL	6
 65491	nyte	note	adj <perf-part> nøyt ub eint <trans8> <trans17> <refl4> <trans1> normert	198	7
+65491	nyte	nytt	adj <perf-part> nøyt ub eint <trans8> <trans17> <refl4> <trans1> normert	198S	7
 65491	nyte	note	adj <perf-part> nøyt ub eint <trans8> <trans17> <refl4> <trans1> unormert	198K1	7
 65491	nyte	note	adj <perf-part> nøyt ub eint <trans8> <trans17> <refl4> <trans1> unormert	198K2	7
 65491	nyte	note	adj <perf-part> nøyt ub eint <trans8> <trans17> <refl4> <trans1> unormert	198KL	7
 65491	nyte	noten	adj <perf-part> m/f ub eint <trans8> <trans17> <refl4> <trans1> normert	198	8
+65491	nyte	nytt	adj <perf-part> m/f ub eint <trans8> <trans17> <refl4> <trans1> normert	198S	8
 65491	nyte	noten	adj <perf-part> m/f ub eint <trans8> <trans17> <refl4> <trans1> unormert	198K1	8
 65491	nyte	noten	adj <perf-part> m/f ub eint <trans8> <trans17> <refl4> <trans1> unormert	198K2	8
 65491	nyte	noten	adj <perf-part> m/f ub eint <trans8> <trans17> <refl4> <trans1> unormert	198KL	8
+65491	nyte	nytt	adj <perf-part> fem ub eint <trans8> <trans17> <refl4> <trans1> normert	198S	9
 65491	nyte	noti	adj <perf-part> fem ub eint <trans8> <trans17> <refl4> <trans1> unormert	198K1	9
 65491	nyte	noti	adj <perf-part> fem ub eint <trans8> <trans17> <refl4> <trans1> unormert	198K2	9
 65491	nyte	noti	adj <perf-part> fem ub eint <trans8> <trans17> <refl4> <trans1> unormert	198KL	9
 65491	nyte	notne	adj <perf-part> bu eint <trans8> <trans17> <refl4> <trans1> normert	198	10
+65491	nyte	nytte	adj <perf-part> bu eint <trans8> <trans17> <refl4> <trans1> normert	198S	10
 65491	nyte	notne	adj <perf-part> bu eint <trans8> <trans17> <refl4> <trans1> unormert	198K1	10
 65491	nyte	notne	adj <perf-part> bu eint <trans8> <trans17> <refl4> <trans1> unormert	198K2	10
 65491	nyte	notne	adj <perf-part> bu eint <trans8> <trans17> <refl4> <trans1> unormert	198KL	10
 65491	nyte	notne	adj <perf-part> fl <trans8> <trans17> <refl4> <trans1> normert	198	11
+65491	nyte	nytte	adj <perf-part> fl <trans8> <trans17> <refl4> <trans1> normert	198S	11
 65491	nyte	notne	adj <perf-part> fl <trans8> <trans17> <refl4> <trans1> unormert	198K1	11
 65491	nyte	notne	adj <perf-part> fl <trans8> <trans17> <refl4> <trans1> unormert	198K2	11
 65491	nyte	notne	adj <perf-part> fl <trans8> <trans17> <refl4> <trans1> unormert	198KL	11
 65491	nyte	nytande	adj <pres-part> <trans8> <trans17> <refl4> <trans1> normert	198	12
+65491	nyte	nytande	adj <pres-part> <trans8> <trans17> <refl4> <trans1> normert	198S	12
 65491	nyte	nytande	adj <pres-part> <trans8> <trans17> <refl4> <trans1> unormert	198K1	12
 65491	nyte	nytande	adj <pres-part> <trans8> <trans17> <refl4> <trans1> unormert	198K2	12
 65491	nyte	nytande	adj <pres-part> <trans8> <trans17> <refl4> <trans1> unormert	198KL	12
 65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> normert	198	13
+65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> normert	198S	13
 65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> unormert	198K1	13
 65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> unormert	198K2	13
 65491	nyte	nyt	verb imp <trans8> <trans17> <refl4> <trans1> unormert	198KL	13
@@ -566813,10 +566909,10 @@
 66726	omspurd	omspurde	adj pos fl unormert	609	2
 66726	omspurd	omspurde	adj pos bu eint unormert	609	3
 66726	omspurd	omspurt	adj pos nøyt ub eint unormert	609	4
-66727	omspurt	omspurt	adj pos m/f ub eint normert	511	1
-66727	omspurt	omspurte	adj pos fl normert	511	2
-66727	omspurt	omspurte	adj pos bu eint normert	511	3
-66727	omspurt	omspurt	adj pos nøyt ub eint normert	511	4
+66727	omspurt	omspurt	adj pos m/f ub eint unormert	511	1
+66727	omspurt	omspurte	adj pos fl unormert	511	2
+66727	omspurt	omspurte	adj pos bu eint unormert	511	3
+66727	omspurt	omspurt	adj pos nøyt ub eint unormert	511	4
 66728	omstelle	omstelle	verb inf unormert	041	1
 66728	omstelle	omstelle	verb inf unormert	041K1	1
 66728	omstelle	omstella	verb inf unormert	041	2
@@ -570082,10 +570178,10 @@
 67048	oppgjord	oppgjorde	adj pos fl unormert	609	2
 67048	oppgjord	oppgjorde	adj pos bu eint unormert	609	3
 67048	oppgjord	oppgjort	adj pos nøyt ub eint unormert	609	4
-67049	oppgjort	oppgjort	adj pos m/f ub eint normert	511	1
-67049	oppgjort	oppgjorte	adj pos fl normert	511	2
-67049	oppgjort	oppgjorte	adj pos bu eint normert	511	3
-67049	oppgjort	oppgjort	adj pos nøyt ub eint normert	511	4
+67049	oppgjort	oppgjort	adj pos m/f ub eint unormert	511	1
+67049	oppgjort	oppgjorte	adj pos fl unormert	511	2
+67049	oppgjort	oppgjorte	adj pos bu eint unormert	511	3
+67049	oppgjort	oppgjort	adj pos nøyt ub eint unormert	511	4
 67050	oppgjæv	oppgjæv	adj pos m/f ub eint normert	500	1
 67050	oppgjæv	oppgjæve	adj pos fl normert	500	2
 67050	oppgjæv	oppgjæve	adj pos bu eint normert	500	3
@@ -571019,10 +571115,10 @@
 67147	opplagd	opplagde	adj pos fl normert	609	2
 67147	opplagd	opplagde	adj pos bu eint normert	609	3
 67147	opplagd	opplagt	adj pos nøyt ub eint normert	609	4
-67148	opplagt	opplagt	adj pos m/f ub eint normert	511	1
-67148	opplagt	opplagte	adj pos fl normert	511	2
-67148	opplagt	opplagte	adj pos bu eint normert	511	3
-67148	opplagt	opplagt	adj pos nøyt ub eint normert	511	4
+67148	opplagt	opplagt	adj pos m/f ub eint unormert	511	1
+67148	opplagt	opplagte	adj pos fl unormert	511	2
+67148	opplagt	opplagte	adj pos bu eint unormert	511	3
+67148	opplagt	opplagt	adj pos nøyt ub eint unormert	511	4
 67149	opplagsbøye	opplagsbøye	subst mask appell eint ub normert	702	1
 67149	opplagsbøye	opplagsbøyen	subst mask appell eint bu normert	702	2
 67149	opplagsbøye	opplagsbøyar	subst mask appell fl ub normert	702	3
@@ -572390,10 +572486,10 @@
 67296	oppsagd	oppsagde	adj pos fl normert	609	2
 67296	oppsagd	oppsagde	adj pos bu eint normert	609	3
 67296	oppsagd	oppsagt	adj pos nøyt ub eint normert	609	4
-67297	oppsagt	oppsagt	adj pos m/f ub eint normert	511	1
-67297	oppsagt	oppsagte	adj pos fl normert	511	2
-67297	oppsagt	oppsagte	adj pos bu eint normert	511	3
-67297	oppsagt	oppsagt	adj pos nøyt ub eint normert	511	4
+67297	oppsagt	oppsagt	adj pos m/f ub eint unormert	511	1
+67297	oppsagt	oppsagte	adj pos fl unormert	511	2
+67297	oppsagt	oppsagte	adj pos bu eint unormert	511	3
+67297	oppsagt	oppsagt	adj pos nøyt ub eint unormert	511	4
 67298	oppsamlar	oppsamlar	subst mask appell eint ub normert	700	1
 67298	oppsamlar	oppsamlaren	subst mask appell eint bu normert	700	2
 67298	oppsamlar	oppsamlarar	subst mask appell fl ub normert	700	3
@@ -581297,10 +581393,10 @@
 68209	overlagd	overlagde	adj pos fl normert	609	2
 68209	overlagd	overlagde	adj pos bu eint normert	609	3
 68209	overlagd	overlagt	adj pos nøyt ub eint normert	609	4
-68210	overlagt	overlagt	adj pos m/f ub eint normert	511	1
-68210	overlagt	overlagte	adj pos fl normert	511	2
-68210	overlagt	overlagte	adj pos bu eint normert	511	3
-68210	overlagt	overlagt	adj pos nøyt ub eint normert	511	4
+68210	overlagt	overlagt	adj pos m/f ub eint unormert	511	1
+68210	overlagt	overlagte	adj pos fl unormert	511	2
+68210	overlagt	overlagte	adj pos bu eint unormert	511	3
+68210	overlagt	overlagt	adj pos nøyt ub eint unormert	511	4
 68211	overlakan	overlakan	subst nøyt appell eint ub unormert	800	1
 68211	overlakan	overlakanet	subst nøyt appell eint bu unormert	800	2
 68211	overlakan	overlakan	subst nøyt appell fl ub unormert	800	3
@@ -619856,10 +619952,10 @@
 72700	pålagd	pålagde	adj pos fl normert	609	2
 72700	pålagd	pålagde	adj pos bu eint normert	609	3
 72700	pålagd	pålagt	adj pos nøyt ub eint normert	609	4
-72701	pålagt	pålagt	adj pos m/f ub eint normert	511	1
-72701	pålagt	pålagte	adj pos fl normert	511	2
-72701	pålagt	pålagte	adj pos bu eint normert	511	3
-72701	pålagt	pålagt	adj pos nøyt ub eint normert	511	4
+72701	pålagt	pålagt	adj pos m/f ub eint unormert	511	1
+72701	pålagt	pålagte	adj pos fl unormert	511	2
+72701	pålagt	pålagte	adj pos bu eint unormert	511	3
+72701	pålagt	pålagt	adj pos nøyt ub eint unormert	511	4
 72702	pålandsvind	pålandsvind	subst mask appell eint ub normert	700	1
 72702	pålandsvind	pålandsvinden	subst mask appell eint bu normert	700	2
 72702	pålandsvind	pålandsvindar	subst mask appell fl ub normert	700	3
@@ -620897,10 +620993,10 @@
 72795	påsmurd	påsmurde	adj pos fl unormert	609	2
 72795	påsmurd	påsmurde	adj pos bu eint unormert	609	3
 72795	påsmurd	påsmurt	adj pos nøyt ub eint unormert	609	4
-72796	påsmurt	påsmurt	adj pos m/f ub eint normert	511	1
-72796	påsmurt	påsmurte	adj pos fl normert	511	2
-72796	påsmurt	påsmurte	adj pos bu eint normert	511	3
-72796	påsmurt	påsmurt	adj pos nøyt ub eint normert	511	4
+72796	påsmurt	påsmurt	adj pos m/f ub eint unormert	511	1
+72796	påsmurt	påsmurte	adj pos fl unormert	511	2
+72796	påsmurt	påsmurte	adj pos bu eint unormert	511	3
+72796	påsmurt	påsmurt	adj pos nøyt ub eint unormert	511	4
 72797	påstand	påstand	subst mask appell eint ub normert	700	1
 72797	påstand	påstanden	subst mask appell eint bu normert	700	2
 72797	påstand	påstandar	subst mask appell fl ub normert	700	3
@@ -641903,10 +641999,10 @@
 75151	rimlagd	rimlagde	adj pos fl normert	609	2
 75151	rimlagd	rimlagde	adj pos bu eint normert	609	3
 75151	rimlagd	rimlagt	adj pos nøyt ub eint normert	609	4
-75152	rimlagt	rimlagt	adj pos m/f ub eint normert	511	1
-75152	rimlagt	rimlagte	adj pos fl normert	511	2
-75152	rimlagt	rimlagte	adj pos bu eint normert	511	3
-75152	rimlagt	rimlagt	adj pos nøyt ub eint normert	511	4
+75152	rimlagt	rimlagt	adj pos m/f ub eint unormert	511	1
+75152	rimlagt	rimlagte	adj pos fl unormert	511	2
+75152	rimlagt	rimlagte	adj pos bu eint unormert	511	3
+75152	rimlagt	rimlagt	adj pos nøyt ub eint unormert	511	4
 75153	rimmegolv	rimmegolv	subst nøyt appell eint ub normert	800	1
 75153	rimmegolv	rimmegolvet	subst nøyt appell eint bu normert	800	2
 75153	rimmegolv	rimmegolv	subst nøyt appell fl ub normert	800	3
@@ -642306,10 +642402,10 @@
 75211	ringlagd	ringlagde	adj pos fl normert	609	2
 75211	ringlagd	ringlagde	adj pos bu eint normert	609	3
 75211	ringlagd	ringlagt	adj pos nøyt ub eint normert	609	4
-75212	ringlagt	ringlagt	adj pos m/f ub eint normert	511	1
-75212	ringlagt	ringlagte	adj pos fl normert	511	2
-75212	ringlagt	ringlagte	adj pos bu eint normert	511	3
-75212	ringlagt	ringlagt	adj pos nøyt ub eint normert	511	4
+75212	ringlagt	ringlagt	adj pos m/f ub eint unormert	511	1
+75212	ringlagt	ringlagte	adj pos fl unormert	511	2
+75212	ringlagt	ringlagte	adj pos bu eint unormert	511	3
+75212	ringlagt	ringlagt	adj pos nøyt ub eint unormert	511	4
 75213	ringle	ringle	subst fem appell eint ub normert	905	1
 75213	ringle	ringla	subst fem appell eint ub unormert	905B	1
 75213	ringle	ringla	subst fem appell eint bu normert	905	2
@@ -650462,10 +650558,10 @@
 76113	rygging	ryggingi	subst fem appell eint bu unormert	912	2
 76113	rygging	ryggingar	subst fem appell fl ub unormert	912	3
 76113	rygging	ryggingane	subst fem appell fl bu unormert	912	4
-76114	-rygga	-rygga	adj pos m/f ub eint unormert	532	1
-76114	-rygga	-rygga	adj pos fl unormert	532	2
-76114	-rygga	-rygga	adj pos bu eint unormert	532	3
-76114	-rygga	-rygga	adj pos nøyt ub eint unormert	532	4
+76114	-rygga	-rygga	adj pos m/f ub eint normert	532	1
+76114	-rygga	-rygga	adj pos fl normert	532	2
+76114	-rygga	-rygga	adj pos bu eint normert	532	3
+76114	-rygga	-rygga	adj pos nøyt ub eint normert	532	4
 76115	-ryggja	-ryggja	adj pos m/f ub eint unormert	532	1
 76115	-ryggja	-ryggja	adj pos fl unormert	532	2
 76115	-ryggja	-ryggja	adj pos bu eint unormert	532	3
@@ -659741,10 +659837,10 @@
 77250	samanlagd	samanlagde	adj pos fl normert	609	2
 77250	samanlagd	samanlagde	adj pos bu eint normert	609	3
 77250	samanlagd	samanlagt	adj pos nøyt ub eint normert	609	4
-77251	samanlagt	samanlagt	adj pos m/f ub eint normert	511	1
-77251	samanlagt	samanlagte	adj pos fl normert	511	2
-77251	samanlagt	samanlagte	adj pos bu eint normert	511	3
-77251	samanlagt	samanlagt	adj pos nøyt ub eint normert	511	4
+77251	samanlagt	samanlagt	adj pos m/f ub eint unormert	511	1
+77251	samanlagt	samanlagte	adj pos fl unormert	511	2
+77251	samanlagt	samanlagte	adj pos bu eint unormert	511	3
+77251	samanlagt	samanlagt	adj pos nøyt ub eint unormert	511	4
 77252	samanlikne	samanlikne	verb inf <trans1> <ditrans5/med> <refl9/med> normert	001	1
 77252	samanlikne	samanlikne	verb inf <trans1> <ditrans5/med> <refl9/med> unormert	001K1	1
 77252	samanlikne	samanlikna	verb inf <trans1> <ditrans5/med> <refl9/med> normert	001	2
@@ -666220,10 +666316,10 @@
 77878	sannsagd	sannsagde	adj pos fl normert	609	2
 77878	sannsagd	sannsagde	adj pos bu eint normert	609	3
 77878	sannsagd	sannsagt	adj pos nøyt ub eint normert	609	4
-77879	sannsagt	sannsagt	adj pos m/f ub eint normert	511	1
-77879	sannsagt	sannsagte	adj pos fl normert	511	2
-77879	sannsagt	sannsagte	adj pos bu eint normert	511	3
-77879	sannsagt	sannsagt	adj pos nøyt ub eint normert	511	4
+77879	sannsagt	sannsagt	adj pos m/f ub eint unormert	511	1
+77879	sannsagt	sannsagte	adj pos fl unormert	511	2
+77879	sannsagt	sannsagte	adj pos bu eint unormert	511	3
+77879	sannsagt	sannsagt	adj pos nøyt ub eint unormert	511	4
 77880	sannsegn	sannsegn	subst fem appell eint ub normert	900	1
 77880	sannsegn	sannsegna	subst fem appell eint bu normert	900	2
 77880	sannsegn	sannsegner	subst fem appell fl ub normert	900	3
@@ -686598,10 +686694,10 @@
 80413	sjeldspurd	sjeldspurde	adj pos fl unormert	609	2
 80413	sjeldspurd	sjeldspurde	adj pos bu eint unormert	609	3
 80413	sjeldspurd	sjeldspurt	adj pos nøyt ub eint unormert	609	4
-80414	sjeldspurt	sjeldspurt	adj pos m/f ub eint normert	511	1
-80414	sjeldspurt	sjeldspurte	adj pos fl normert	511	2
-80414	sjeldspurt	sjeldspurte	adj pos bu eint normert	511	3
-80414	sjeldspurt	sjeldspurt	adj pos nøyt ub eint normert	511	4
+80414	sjeldspurt	sjeldspurt	adj pos m/f ub eint unormert	511	1
+80414	sjeldspurt	sjeldspurte	adj pos fl unormert	511	2
+80414	sjeldspurt	sjeldspurte	adj pos bu eint unormert	511	3
+80414	sjeldspurt	sjeldspurt	adj pos nøyt ub eint unormert	511	4
 80415	sjeldsynt	sjeldsynt	adj pos m/f ub eint normert	511	1
 80415	sjeldsynt	sjeldsynte	adj pos fl normert	511	2
 80415	sjeldsynt	sjeldsynte	adj pos bu eint normert	511	3
@@ -688412,13 +688508,10 @@
 80610	sjukmeld	sjukmeldare	adj komp unormert	510	5
 80610	sjukmeld	sjukmeldast	adj sup ub unormert	510	6
 80610	sjukmeld	sjukmeldaste	adj sup bu unormert	510	7
-80611	sjukmeldt	sjukmeldt	adj pos m/f ub eint normert	510	1
-80611	sjukmeldt	sjukmeldte	adj pos fl normert	510	2
-80611	sjukmeldt	sjukmeldte	adj pos bu eint normert	510	3
-80611	sjukmeldt	sjukmeldt	adj pos nøyt ub eint normert	510	4
-80611	sjukmeldt	sjukmeldtare	adj komp normert	510	5
-80611	sjukmeldt	sjukmeldtast	adj sup ub normert	510	6
-80611	sjukmeldt	sjukmeldtaste	adj sup bu normert	510	7
+80611	sjukmeldt	sjukmeldt	adj pos m/f ub eint unormert	511	1
+80611	sjukmeldt	sjukmeldte	adj pos fl unormert	511	2
+80611	sjukmeldt	sjukmeldte	adj pos bu eint unormert	511	3
+80611	sjukmeldt	sjukmeldt	adj pos nøyt ub eint unormert	511	4
 80612	sjukmelde	sjukmelde	verb inf <trans1> <refl4> unormert	037	1
 80612	sjukmelde	sjukmelde	verb inf <trans1> <refl4> unormert	037K1	1
 80612	sjukmelde	sjukmelda	verb inf <trans1> <refl4> unormert	037	2
@@ -690002,10 +690095,10 @@
 80806	sjølvgjord	sjølvgjorde	adj pos fl unormert	609	2
 80806	sjølvgjord	sjølvgjorde	adj pos bu eint unormert	609	3
 80806	sjølvgjord	sjølvgjort	adj pos nøyt ub eint unormert	609	4
-80807	sjølvgjort	sjølvgjort	adj pos m/f ub eint normert	511	1
-80807	sjølvgjort	sjølvgjorte	adj pos fl normert	511	2
-80807	sjølvgjort	sjølvgjorte	adj pos bu eint normert	511	3
-80807	sjølvgjort	sjølvgjort	adj pos nøyt ub eint normert	511	4
+80807	sjølvgjort	sjølvgjort	adj pos m/f ub eint unormert	511	1
+80807	sjølvgjort	sjølvgjorte	adj pos fl unormert	511	2
+80807	sjølvgjort	sjølvgjorte	adj pos bu eint unormert	511	3
+80807	sjølvgjort	sjølvgjort	adj pos nøyt ub eint unormert	511	4
 80808	sjølvglømmande	sjølvglømmande	adj pos m/f ub eint unormert	532	1
 80808	sjølvglømmande	sjølvglømmande	adj pos fl unormert	532	2
 80808	sjølvglømmande	sjølvglømmande	adj pos bu eint unormert	532	3
@@ -690894,10 +690987,10 @@
 80912	sjølvsagd	sjølvsagde	adj pos fl normert	609	2
 80912	sjølvsagd	sjølvsagde	adj pos bu eint normert	609	3
 80912	sjølvsagd	sjølvsagt	adj pos nøyt ub eint normert	609	4
-80913	sjølvsagt	sjølvsagt	adj pos m/f ub eint normert	511	1
-80913	sjølvsagt	sjølvsagte	adj pos fl normert	511	2
-80913	sjølvsagt	sjølvsagte	adj pos bu eint normert	511	3
-80913	sjølvsagt	sjølvsagt	adj pos nøyt ub eint normert	511	4
+80913	sjølvsagt	sjølvsagt	adj pos m/f ub eint unormert	511	1
+80913	sjølvsagt	sjølvsagte	adj pos fl unormert	511	2
+80913	sjølvsagt	sjølvsagte	adj pos bu eint unormert	511	3
+80913	sjølvsagt	sjølvsagt	adj pos nøyt ub eint unormert	511	4
 80914	sjølvsensur	sjølvsensur	subst mask appell eint ub normert	700	1
 80914	sjølvsensur	sjølvsensuren	subst mask appell eint bu normert	700	2
 80914	sjølvsensur	sjølvsensurar	subst mask appell fl ub normert	700	3
@@ -692329,6 +692422,20 @@
 81088	ska	skadande	adj <pres-part> <trans1> <refl4> unormert	099K1	12
 81088	ska	ska	verb imp <trans1> <refl4> normert	099	13
 81088	ska	ska	verb imp <trans1> <refl4> unormert	099K1	13
+81089	skade	skade	verb inf <trans1> <refl4> normert	001	1
+81089	skade	skada	verb inf <trans1> <refl4> normert	001	2
+81089	skade	skadar	verb pres <trans1> <refl4> normert	001	3
+81089	skade	skadast	verb  <trans1> <refl4> normert	001	4
+81089	skade	skada	verb pret <trans1> <refl4> normert	001	5
+81089	skade	skada	verb perf-part <trans1> <refl4> normert	001	6
+81089	skade	skada	adj <perf-part> nøyt ub eint <trans1> <refl4> normert	001	7
+81089	skade	skada	adj <perf-part> m/f ub eint <trans1> <refl4> normert	001	8
+81089	skade	skada	adj <perf-part> bu eint <trans1> <refl4> normert	001	10
+81089	skade	skada	adj <perf-part> fl <trans1> <refl4> normert	001	11
+81089	skade	skadande	adj <pres-part> <trans1> <refl4> normert	001	12
+81089	skade	skad	verb imp <trans1> <refl4> normert	001	13
+81089	skade	skade	verb imp <trans1> <refl4> normert	001	14
+81089	skade	skada	verb imp <trans1> <refl4> normert	001	15
 81089	skade	skade	verb inf <trans1> <refl4> normert	015	1
 81089	skade	skade	verb inf <trans1> <refl4> unormert	015K1	1
 81089	skade	skada	verb inf <trans1> <refl4> normert	015	2
@@ -702213,10 +702320,10 @@
 82029	skirlagd	skirlagde	adj pos fl normert	609	2
 82029	skirlagd	skirlagde	adj pos bu eint normert	609	3
 82029	skirlagd	skirlagt	adj pos nøyt ub eint normert	609	4
-82030	skirlagt	skirlagt	adj pos m/f ub eint normert	511	1
-82030	skirlagt	skirlagte	adj pos fl normert	511	2
-82030	skirlagt	skirlagte	adj pos bu eint normert	511	3
-82030	skirlagt	skirlagt	adj pos nøyt ub eint normert	511	4
+82030	skirlagt	skirlagt	adj pos m/f ub eint unormert	511	1
+82030	skirlagt	skirlagte	adj pos fl unormert	511	2
+82030	skirlagt	skirlagte	adj pos bu eint unormert	511	3
+82030	skirlagt	skirlagt	adj pos nøyt ub eint unormert	511	4
 82031	skirleik	skirleik	subst mask appell eint ub normert	700	1
 82031	skirleik	skirleiken	subst mask appell eint bu normert	700	2
 82031	skirleik	skirleikar	subst mask appell fl ub normert	700	3
@@ -703932,10 +704039,10 @@
 82300	skjegg	skjegget	subst nøyt appell eint bu unormert	810	2
 82300	skjegg	skjegg	subst nøyt appell fl ub unormert	810	3
 82300	skjegg	skjeggi	subst nøyt appell fl bu unormert	810	4
-82301	-skjegga	-skjegga	adj pos m/f ub eint unormert	532	1
-82301	-skjegga	-skjegga	adj pos fl unormert	532	2
-82301	-skjegga	-skjegga	adj pos bu eint unormert	532	3
-82301	-skjegga	-skjegga	adj pos nøyt ub eint unormert	532	4
+82301	-skjegga	-skjegga	adj pos m/f ub eint normert	532	1
+82301	-skjegga	-skjegga	adj pos fl normert	532	2
+82301	-skjegga	-skjegga	adj pos bu eint normert	532	3
+82301	-skjegga	-skjegga	adj pos nøyt ub eint normert	532	4
 82302	skjeggape	skjeggape	subst mask appell eint ub normert	702	1
 82302	skjeggape	skjeggapen	subst mask appell eint bu normert	702	2
 82302	skjeggape	skjeggapar	subst mask appell fl ub normert	702	3
@@ -745863,10 +745970,10 @@
 86685	snargjord	snargjorde	adj pos fl unormert	609	2
 86685	snargjord	snargjorde	adj pos bu eint unormert	609	3
 86685	snargjord	snargjort	adj pos nøyt ub eint unormert	609	4
-86686	snargjort	snargjort	adj pos m/f ub eint normert	511	1
-86686	snargjort	snargjorte	adj pos fl normert	511	2
-86686	snargjort	snargjorte	adj pos bu eint normert	511	3
-86686	snargjort	snargjort	adj pos nøyt ub eint normert	511	4
+86686	snargjort	snargjort	adj pos m/f ub eint unormert	511	1
+86686	snargjort	snargjorte	adj pos fl unormert	511	2
+86686	snargjort	snargjorte	adj pos bu eint unormert	511	3
+86686	snargjort	snargjort	adj pos nøyt ub eint unormert	511	4
 86687	snarhendt	snarhendt	adj pos m/f ub eint normert	511	1
 86687	snarhendt	snarhendte	adj pos fl normert	511	2
 86687	snarhendt	snarhendte	adj pos bu eint normert	511	3
@@ -761193,6 +761300,18 @@
 88252	spenne	spennet	subst nøyt appell eint bu unormert	811	2
 88252	spenne	spenne	subst nøyt appell fl ub unormert	811	3
 88252	spenne	spenni	subst nøyt appell fl bu unormert	811	4
+88253	spenne	spenne	verb inf <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	1
+88253	spenne	spenna	verb inf <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	2
+88253	spenne	spenner	verb pres <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	3
+88253	spenne	spennast	verb  <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	4
+88253	spenne	spende	verb pret <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	5
+88253	spenne	spent	verb perf-part <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	6
+88253	spenne	spent	adj <perf-part> nøyt ub eint <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	7
+88253	spenne	spend	adj <perf-part> m/f ub eint <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	8
+88253	spenne	spende	adj <perf-part> bu eint <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	10
+88253	spenne	spende	adj <perf-part> fl <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	11
+88253	spenne	spennande	adj <pres-part> <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	12
+88253	spenne	spenn	verb imp <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	019	13
 88253	spenne	spenne	verb inf <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	041	1
 88253	spenne	spenne	verb inf <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> unormert	041K1	1
 88253	spenne	spenna	verb inf <trans1> <part1/fast> <part1/inn> <part1/opp> <part1/ut> <part1/utover> <adv6> <trans12/om> <trans12/over> <trans12/rundt> <refl13/av> <refl13/på> <refl14/av> <refl14/på> normert	041	2
@@ -781276,10 +781395,10 @@
 90344	storlagd	storlagde	adj pos fl normert	609	2
 90344	storlagd	storlagde	adj pos bu eint normert	609	3
 90344	storlagd	storlagt	adj pos nøyt ub eint normert	609	4
-90345	storlagt	storlagt	adj pos m/f ub eint normert	511	1
-90345	storlagt	storlagte	adj pos fl normert	511	2
-90345	storlagt	storlagte	adj pos bu eint normert	511	3
-90345	storlagt	storlagt	adj pos nøyt ub eint normert	511	4
+90345	storlagt	storlagt	adj pos m/f ub eint unormert	511	1
+90345	storlagt	storlagte	adj pos fl unormert	511	2
+90345	storlagt	storlagte	adj pos bu eint unormert	511	3
+90345	storlagt	storlagt	adj pos nøyt ub eint unormert	511	4
 90346	storle	storle	verb inf <intrans1> normert	359	1
 90346	storle	storle	verb inf <intrans1> unormert	359K1	1
 90346	storle	storler	verb pres <intrans1> normert	359	3
@@ -783783,10 +783902,10 @@
 90598	strafflagd	strafflagde	adj pos fl normert	609	2
 90598	strafflagd	strafflagde	adj pos bu eint normert	609	3
 90598	strafflagd	strafflagt	adj pos nøyt ub eint normert	609	4
-90599	strafflagt	strafflagt	adj pos m/f ub eint normert	511	1
-90599	strafflagt	strafflagte	adj pos fl normert	511	2
-90599	strafflagt	strafflagte	adj pos bu eint normert	511	3
-90599	strafflagt	strafflagt	adj pos nøyt ub eint normert	511	4
+90599	strafflagt	strafflagt	adj pos m/f ub eint unormert	511	1
+90599	strafflagt	strafflagte	adj pos fl unormert	511	2
+90599	strafflagt	strafflagte	adj pos bu eint unormert	511	3
+90599	strafflagt	strafflagt	adj pos nøyt ub eint unormert	511	4
 90600	straffskuld	straffskuld	subst fem appell eint ub normert	900	1
 90600	straffskuld	straffskulda	subst fem appell eint bu normert	900	2
 90600	straffskuld	straffskulder	subst fem appell fl ub normert	900	3
@@ -789483,10 +789602,10 @@
 91167	strålagd	strålagde	adj pos fl normert	609	2
 91167	strålagd	strålagde	adj pos bu eint normert	609	3
 91167	strålagd	strålagt	adj pos nøyt ub eint normert	609	4
-91168	strålagt	strålagt	adj pos m/f ub eint normert	511	1
-91168	strålagt	strålagte	adj pos fl normert	511	2
-91168	strålagt	strålagte	adj pos bu eint normert	511	3
-91168	strålagt	strålagt	adj pos nøyt ub eint normert	511	4
+91168	strålagt	strålagt	adj pos m/f ub eint unormert	511	1
+91168	strålagt	strålagte	adj pos fl unormert	511	2
+91168	strålagt	strålagte	adj pos bu eint unormert	511	3
+91168	strålagt	strålagt	adj pos nøyt ub eint unormert	511	4
 91169	stråle	stråle	subst mask appell eint ub normert	702	1
 91169	stråle	strålen	subst mask appell eint bu normert	702	2
 91169	stråle	strålar	subst mask appell fl ub normert	702	3
@@ -811224,10 +811343,10 @@
 93411	søster	søstera	subst fem appell eint bu normert	923	2
 93411	søster	søstrer	subst fem appell fl ub normert	923	3
 93411	søster	søstrene	subst fem appell fl bu normert	923	4
-93411	søster	søster	subst fem appell eint ub normert	957	1
-93411	søster	søsteri	subst fem appell eint bu normert	957	2
-93411	søster	søstrer	subst fem appell fl ub normert	957	3
-93411	søster	søstrene	subst fem appell fl bu normert	957	4
+93411	søster	søster	subst fem appell eint ub unormert	957	1
+93411	søster	søsteri	subst fem appell eint bu unormert	957	2
+93411	søster	søstrer	subst fem appell fl ub unormert	957	3
+93411	søster	søstrene	subst fem appell fl bu unormert	957	4
 93412	syster	syster	subst fem appell eint ub normert	923	1
 93412	syster	systera	subst fem appell eint bu normert	923	2
 93412	syster	systrer	subst fem appell fl ub normert	923	3
@@ -817603,10 +817722,10 @@
 94296	taklagd	taklagde	adj pos fl normert	609	2
 94296	taklagd	taklagde	adj pos bu eint normert	609	3
 94296	taklagd	taklagt	adj pos nøyt ub eint normert	609	4
-94297	taklagt	taklagt	adj pos m/f ub eint normert	511	1
-94297	taklagt	taklagte	adj pos fl normert	511	2
-94297	taklagt	taklagte	adj pos bu eint normert	511	3
-94297	taklagt	taklagt	adj pos nøyt ub eint normert	511	4
+94297	taklagt	taklagt	adj pos m/f ub eint unormert	511	1
+94297	taklagt	taklagte	adj pos fl unormert	511	2
+94297	taklagt	taklagte	adj pos bu eint unormert	511	3
+94297	taklagt	taklagt	adj pos nøyt ub eint unormert	511	4
 94298	takløk	takløk	subst mask appell eint ub normert	700	1
 94298	takløk	takløken	subst mask appell eint bu normert	700	2
 94298	takløk	takløkar	subst mask appell fl ub normert	700	3
@@ -818201,13 +818320,13 @@
 94374	taktfast	taktfastare	adj komp normert	510	5
 94374	taktfast	taktfastast	adj sup ub normert	510	6
 94374	taktfast	taktfastaste	adj sup bu normert	510	7
-94375	taktfull	taktfull	adj pos m/f ub eint normert	540	1
-94375	taktfull	taktfulle	adj pos fl normert	540	2
-94375	taktfull	taktfulle	adj pos bu eint normert	540	3
-94375	taktfull	taktfult	adj pos nøyt ub eint normert	540	4
-94375	taktfull	taktfullare	adj komp normert	540	5
-94375	taktfull	taktfullast	adj sup ub normert	540	6
-94375	taktfull	taktfullaste	adj sup bu normert	540	7
+94375	taktfull	taktfull	adj pos m/f ub eint normert	500	1
+94375	taktfull	taktfulle	adj pos fl normert	500	2
+94375	taktfull	taktfulle	adj pos bu eint normert	500	3
+94375	taktfull	taktfullt	adj pos nøyt ub eint normert	500	4
+94375	taktfull	taktfullare	adj komp normert	500	5
+94375	taktfull	taktfullast	adj sup ub normert	500	6
+94375	taktfull	taktfullaste	adj sup bu normert	500	7
 94376	taktikar	taktikar	subst mask appell eint ub normert	700	1
 94376	taktikar	taktikaren	subst mask appell eint bu normert	700	2
 94376	taktikar	taktikarar	subst mask appell fl ub normert	700	3
@@ -823617,10 +823736,10 @@
 95048	tegllagd	tegllagde	adj pos fl normert	609	2
 95048	tegllagd	tegllagde	adj pos bu eint normert	609	3
 95048	tegllagd	tegllagt	adj pos nøyt ub eint normert	609	4
-95049	tegllagt	tegllagt	adj pos m/f ub eint normert	511	1
-95049	tegllagt	tegllagte	adj pos fl normert	511	2
-95049	tegllagt	tegllagte	adj pos bu eint normert	511	3
-95049	tegllagt	tegllagt	adj pos nøyt ub eint normert	511	4
+95049	tegllagt	tegllagt	adj pos m/f ub eint unormert	511	1
+95049	tegllagt	tegllagte	adj pos fl unormert	511	2
+95049	tegllagt	tegllagte	adj pos bu eint unormert	511	3
+95049	tegllagt	tegllagt	adj pos nøyt ub eint unormert	511	4
 95050	teglleire	teglleire	subst fem appell eint ub normert	905	1
 95050	teglleire	teglleira	subst fem appell eint ub unormert	905B	1
 95050	teglleire	teglleira	subst fem appell eint bu normert	905	2
@@ -825163,10 +825282,10 @@
 95246	tekstuttale	tekstuttalor	subst fem appell fl ub unormert	905B	3
 95246	tekstuttale	tekstuttalene	subst fem appell fl bu normert	905	4
 95246	tekstuttale	tekstuttalone	subst fem appell fl bu unormert	905B	4
-95247	-tekt	-tekt	subst mask appell eint ub normert	700	1
-95247	-tekt	-tekten	subst mask appell eint bu normert	700	2
-95247	-tekt	-tektar	subst mask appell fl ub normert	700	3
-95247	-tekt	-tektane	subst mask appell fl bu normert	700	4
+95247	-tekt	-tekt	subst fem appell eint ub normert	900	1
+95247	-tekt	-tekta	subst fem appell eint bu normert	900	2
+95247	-tekt	-tekter	subst fem appell fl ub normert	900	3
+95247	-tekt	-tektene	subst fem appell fl bu normert	900	4
 95248	tektedag	tektedag	subst mask appell eint ub normert	700	1
 95248	tektedag	tektedagen	subst mask appell eint bu normert	700	2
 95248	tektedag	tektedagar	subst mask appell fl ub normert	700	3
@@ -835042,10 +835161,10 @@
 96394	tilgjord	tilgjorde	adj pos fl unormert	609	2
 96394	tilgjord	tilgjorde	adj pos bu eint unormert	609	3
 96394	tilgjord	tilgjort	adj pos nøyt ub eint unormert	609	4
-96395	tilgjort	tilgjort	adj pos m/f ub eint normert	511	1
-96395	tilgjort	tilgjorte	adj pos fl normert	511	2
-96395	tilgjort	tilgjorte	adj pos bu eint normert	511	3
-96395	tilgjort	tilgjort	adj pos nøyt ub eint normert	511	4
+96395	tilgjort	tilgjort	adj pos m/f ub eint unormert	511	1
+96395	tilgjort	tilgjorte	adj pos fl unormert	511	2
+96395	tilgjort	tilgjorte	adj pos bu eint unormert	511	3
+96395	tilgjort	tilgjort	adj pos nøyt ub eint unormert	511	4
 96397	tilgodehav	tilgodehav	subst nøyt appell eint ub normert	800	1
 96397	tilgodehav	tilgodehavet	subst nøyt appell eint bu normert	800	2
 96397	tilgodehav	tilgodehav	subst nøyt appell fl ub normert	800	3
@@ -852879,27 +852998,38 @@
 98398	tre	tredande	adj <pres-part> <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	098K1	12
 98398	tre	tre	verb imp <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	098	13
 98398	tre	tre	verb imp <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	098K1	13
-98398	tre	tre	verb inf <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	1
+98398	tre	tre	verb inf <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	1
+98398	tre	tre	verb inf <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	1
 98398	tre	tre	verb inf <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	1
-98398	tre	trer	verb pres <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	3
+98398	tre	trer	verb pres <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	3
+98398	tre	trer	verb pres <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	3
 98398	tre	trer	verb pres <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	3
-98398	tre	tredast	verb  <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	4
+98398	tre	tredast	verb  <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	4
 98398	tre	tredas	verb  <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	4
-98398	tre	tredde	verb pret <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	5
+98398	tre	tredast	verb  <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	4
+98398	tre	tredde	verb pret <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	5
+98398	tre	tredde	verb pret <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	5
 98398	tre	tredde	verb pret <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	5
-98398	tre	tredt	verb perf-part <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	6
+98398	tre	trett	verb perf-part <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	6
+98398	tre	tredt	verb perf-part <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	6
 98398	tre	tredt	verb perf-part <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	6
-98398	tre	tredt	adj <perf-part> nøyt ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	7
+98398	tre	trett	adj <perf-part> nøyt ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	7
+98398	tre	tredt	adj <perf-part> nøyt ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	7
 98398	tre	tredt	adj <perf-part> nøyt ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	7
-98398	tre	tredd	adj <perf-part> m/f ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	8
+98398	tre	trett	adj <perf-part> m/f ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	8
+98398	tre	tredd	adj <perf-part> m/f ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	8
 98398	tre	tredd	adj <perf-part> m/f ub eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	8
-98398	tre	tredde	adj <perf-part> bu eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	10
+98398	tre	trette	adj <perf-part> bu eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	10
+98398	tre	tredde	adj <perf-part> bu eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	10
 98398	tre	tredde	adj <perf-part> bu eint <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	10
-98398	tre	tredde	adj <perf-part> fl <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	11
+98398	tre	trette	adj <perf-part> fl <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	11
+98398	tre	tredde	adj <perf-part> fl <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	11
 98398	tre	tredde	adj <perf-part> fl <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	11
-98398	tre	tredande	adj <pres-part> <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	12
+98398	tre	tredande	adj <pres-part> <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	12
+98398	tre	tredande	adj <pres-part> <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	12
 98398	tre	tredande	adj <pres-part> <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	12
-98398	tre	tre	verb imp <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099	13
+98398	tre	tre	verb imp <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> normert	099T	13
+98398	tre	tre	verb imp <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099	13
 98398	tre	tre	verb imp <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	099K1	13
 98398	tre	tre	verb inf <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	337	1
 98398	tre	tre	verb inf <trans1> <trans11/i> <trans11/inn+i> <trans11/ut+av> <part5/attende> <part5/av> <part5/fram> <part5/inn> unormert	337K1	1
@@ -855791,6 +855921,18 @@
 98746	trene	trene	verb imp <intrans2> unormert	001K1	14
 98746	trene	trena	verb imp <intrans2> normert	001	15
 98746	trene	trena	verb imp <intrans2> unormert	001K1	15
+98746	trene	trene	verb inf <intrans2> normert	037	1
+98746	trene	trena	verb inf <intrans2> normert	037	2
+98746	trene	trener	verb pres <intrans2> normert	037	3
+98746	trene	trenast	verb  <intrans2> normert	037	4
+98746	trene	trente	verb pret <intrans2> normert	037	5
+98746	trene	trent	verb perf-part <intrans2> normert	037	6
+98746	trene	trent	adj <perf-part> nøyt ub eint <intrans2> normert	037	7
+98746	trene	trent	adj <perf-part> m/f ub eint <intrans2> normert	037	8
+98746	trene	trente	adj <perf-part> bu eint <intrans2> normert	037	10
+98746	trene	trente	adj <perf-part> fl <intrans2> normert	037	11
+98746	trene	trenande	adj <pres-part> <intrans2> normert	037	12
+98746	trene	tren	verb imp <intrans2> normert	037	13
 98748	trenere	trenere	verb inf <trans1> normert	037	1
 98748	trenere	trenere	verb inf <trans1> unormert	037K1	1
 98748	trenere	trenera	verb inf <trans1> normert	037	2
@@ -869687,10 +869829,10 @@
 100506	tungseld	tungselde	adj pos fl normert	609	2
 100506	tungseld	tungselde	adj pos bu eint normert	609	3
 100506	tungseld	tungselt	adj pos nøyt ub eint normert	609	4
-100507	tungselt	tungselt	adj pos m/f ub eint normert	511	1
-100507	tungselt	tungselte	adj pos fl normert	511	2
-100507	tungselt	tungselte	adj pos bu eint normert	511	3
-100507	tungselt	tungselt	adj pos nøyt ub eint normert	511	4
+100507	tungselt	tungselt	adj pos m/f ub eint unormert	511	1
+100507	tungselt	tungselte	adj pos fl unormert	511	2
+100507	tungselt	tungselte	adj pos bu eint unormert	511	3
+100507	tungselt	tungselt	adj pos nøyt ub eint unormert	511	4
 100508	tungsindig	tungsindig	adj pos m/f ub eint normert	510	1
 100508	tungsindig	tungsindige	adj pos fl normert	510	2
 100508	tungsindig	tungsindige	adj pos bu eint normert	510	3
@@ -876614,10 +876756,10 @@
 101281	tvilagd	tvilagde	adj pos fl normert	609	2
 101281	tvilagd	tvilagde	adj pos bu eint normert	609	3
 101281	tvilagd	tvilagt	adj pos nøyt ub eint normert	609	4
-101282	tvilagt	tvilagt	adj pos m/f ub eint normert	511	1
-101282	tvilagt	tvilagte	adj pos fl normert	511	2
-101282	tvilagt	tvilagte	adj pos bu eint normert	511	3
-101282	tvilagt	tvilagt	adj pos nøyt ub eint normert	511	4
+101282	tvilagt	tvilagt	adj pos m/f ub eint unormert	511	1
+101282	tvilagt	tvilagte	adj pos fl unormert	511	2
+101282	tvilagt	tvilagte	adj pos bu eint unormert	511	3
+101282	tvilagt	tvilagt	adj pos nøyt ub eint unormert	511	4
 101283	tvilar	tvilar	subst mask appell eint ub normert	700	1
 101283	tvilar	tvilaren	subst mask appell eint bu normert	700	2
 101283	tvilar	tvilarar	subst mask appell fl ub normert	700	3
@@ -880071,10 +880213,10 @@
 101588	tynnlagd	tynnlagde	adj pos fl normert	609	2
 101588	tynnlagd	tynnlagde	adj pos bu eint normert	609	3
 101588	tynnlagd	tynnlagt	adj pos nøyt ub eint normert	609	4
-101589	tynnlagt	tynnlagt	adj pos m/f ub eint normert	511	1
-101589	tynnlagt	tynnlagte	adj pos fl normert	511	2
-101589	tynnlagt	tynnlagte	adj pos bu eint normert	511	3
-101589	tynnlagt	tynnlagt	adj pos nøyt ub eint normert	511	4
+101589	tynnlagt	tynnlagt	adj pos m/f ub eint unormert	511	1
+101589	tynnlagt	tynnlagte	adj pos fl unormert	511	2
+101589	tynnlagt	tynnlagte	adj pos bu eint unormert	511	3
+101589	tynnlagt	tynnlagt	adj pos nøyt ub eint unormert	511	4
 101591	tynnleik	tynnleik	subst mask appell eint ub normert	700	1
 101591	tynnleik	tynnleiken	subst mask appell eint bu normert	700	2
 101591	tynnleik	tynnleikar	subst mask appell fl ub normert	700	3
@@ -886438,10 +886580,10 @@
 102511	uavgjord	uavgjorde	adj pos fl unormert	609	2
 102511	uavgjord	uavgjorde	adj pos bu eint unormert	609	3
 102511	uavgjord	uavgjort	adj pos nøyt ub eint unormert	609	4
-102512	uavgjort	uavgjort	adj pos m/f ub eint normert	511	1
-102512	uavgjort	uavgjorte	adj pos fl normert	511	2
-102512	uavgjort	uavgjorte	adj pos bu eint normert	511	3
-102512	uavgjort	uavgjort	adj pos nøyt ub eint normert	511	4
+102512	uavgjort	uavgjort	adj pos m/f ub eint unormert	511	1
+102512	uavgjort	uavgjorte	adj pos fl unormert	511	2
+102512	uavgjort	uavgjorte	adj pos bu eint unormert	511	3
+102512	uavgjort	uavgjort	adj pos nøyt ub eint unormert	511	4
 102513	uavgrensa	uavgrensa	adj pos m/f ub eint normert	532	1
 102513	uavgrensa	uavgrensa	adj pos fl normert	532	2
 102513	uavgrensa	uavgrensa	adj pos bu eint normert	532	3
@@ -890450,10 +890592,10 @@
 102970	ugjord	ugjorde	adj pos fl unormert	609	2
 102970	ugjord	ugjorde	adj pos bu eint unormert	609	3
 102970	ugjord	ugjort	adj pos nøyt ub eint unormert	609	4
-102971	ugjort	ugjort	adj pos m/f ub eint normert	511	1
-102971	ugjort	ugjorte	adj pos fl normert	511	2
-102971	ugjort	ugjorte	adj pos bu eint normert	511	3
-102971	ugjort	ugjort	adj pos nøyt ub eint normert	511	4
+102971	ugjort	ugjort	adj pos m/f ub eint unormert	511	1
+102971	ugjort	ugjorte	adj pos fl unormert	511	2
+102971	ugjort	ugjorte	adj pos bu eint unormert	511	3
+102971	ugjort	ugjort	adj pos nøyt ub eint unormert	511	4
 102972	ugjæv	ugjæv	adj pos m/f ub eint normert	500	1
 102972	ugjæv	ugjæve	adj pos fl normert	500	2
 102972	ugjæv	ugjæve	adj pos bu eint normert	500	3
@@ -892056,10 +892198,10 @@
 103166	uimotsagd	uimotsagde	adj pos fl normert	609	2
 103166	uimotsagd	uimotsagde	adj pos bu eint normert	609	3
 103166	uimotsagd	uimotsagt	adj pos nøyt ub eint normert	609	4
-103167	uimotsagt	uimotsagt	adj pos m/f ub eint normert	511	1
-103167	uimotsagt	uimotsagte	adj pos fl normert	511	2
-103167	uimotsagt	uimotsagte	adj pos bu eint normert	511	3
-103167	uimotsagt	uimotsagt	adj pos nøyt ub eint normert	511	4
+103167	uimotsagt	uimotsagt	adj pos m/f ub eint unormert	511	1
+103167	uimotsagt	uimotsagte	adj pos fl unormert	511	2
+103167	uimotsagt	uimotsagte	adj pos bu eint unormert	511	3
+103167	uimotsagt	uimotsagt	adj pos nøyt ub eint unormert	511	4
 103168	uimotseieleg	uimotseieleg	adj pos m/f ub eint normert	510	1
 103168	uimotseieleg	uimotseielege	adj pos fl normert	510	2
 103168	uimotseieleg	uimotseielege	adj pos bu eint normert	510	3
@@ -899272,10 +899414,10 @@
 104080	underlagd	underlagde	adj pos fl normert	609	2
 104080	underlagd	underlagde	adj pos bu eint normert	609	3
 104080	underlagd	underlagt	adj pos nøyt ub eint normert	609	4
-104081	underlagt	underlagt	adj pos m/f ub eint normert	511	1
-104081	underlagt	underlagte	adj pos fl normert	511	2
-104081	underlagt	underlagte	adj pos bu eint normert	511	3
-104081	underlagt	underlagt	adj pos nøyt ub eint normert	511	4
+104081	underlagt	underlagt	adj pos m/f ub eint unormert	511	1
+104081	underlagt	underlagte	adj pos fl unormert	511	2
+104081	underlagt	underlagte	adj pos bu eint unormert	511	3
+104081	underlagt	underlagt	adj pos nøyt ub eint unormert	511	4
 104082	underlagsmateriale	underlagsmateriale	subst nøyt appell eint ub normert	802	1
 104082	underlagsmateriale	underlagsmaterialet	subst nøyt appell eint bu normert	802	2
 104082	underlagsmateriale	underlagsmateriale	subst nøyt appell fl ub normert	802	3
@@ -903177,10 +903319,10 @@
 104548	unnagjord	unnagjorde	adj pos fl unormert	609	2
 104548	unnagjord	unnagjorde	adj pos bu eint unormert	609	3
 104548	unnagjord	unnagjort	adj pos nøyt ub eint unormert	609	4
-104549	unnagjort	unnagjort	adj pos m/f ub eint normert	511	1
-104549	unnagjort	unnagjorte	adj pos fl normert	511	2
-104549	unnagjort	unnagjorte	adj pos bu eint normert	511	3
-104549	unnagjort	unnagjort	adj pos nøyt ub eint normert	511	4
+104549	unnagjort	unnagjort	adj pos m/f ub eint unormert	511	1
+104549	unnagjort	unnagjorte	adj pos fl unormert	511	2
+104549	unnagjort	unnagjorte	adj pos bu eint unormert	511	3
+104549	unnagjort	unnagjort	adj pos nøyt ub eint unormert	511	4
 104550	unnagøymd	unnagøymd	adj pos m/f ub eint unormert	511	1
 104550	unnagøymd	unnagøymde	adj pos fl unormert	511	2
 104550	unnagøymd	unnagøymde	adj pos bu eint unormert	511	3
@@ -904563,10 +904705,10 @@
 104668	uoppgjord	uoppgjorde	adj pos fl unormert	609	2
 104668	uoppgjord	uoppgjorde	adj pos bu eint unormert	609	3
 104668	uoppgjord	uoppgjort	adj pos nøyt ub eint unormert	609	4
-104669	uoppgjort	uoppgjort	adj pos m/f ub eint normert	511	1
-104669	uoppgjort	uoppgjorte	adj pos fl normert	511	2
-104669	uoppgjort	uoppgjorte	adj pos bu eint normert	511	3
-104669	uoppgjort	uoppgjort	adj pos nøyt ub eint normert	511	4
+104669	uoppgjort	uoppgjort	adj pos m/f ub eint unormert	511	1
+104669	uoppgjort	uoppgjorte	adj pos fl unormert	511	2
+104669	uoppgjort	uoppgjorte	adj pos bu eint unormert	511	3
+104669	uoppgjort	uoppgjort	adj pos nøyt ub eint unormert	511	4
 104670	uoppklåra	uoppklåra	adj pos m/f ub eint normert	532	1
 104670	uoppklåra	uoppklåra	adj pos fl normert	532	2
 104670	uoppklåra	uoppklåra	adj pos bu eint normert	532	3
@@ -904621,10 +904763,10 @@
 104676	uopplagd	uopplagde	adj pos fl normert	609	2
 104676	uopplagd	uopplagde	adj pos bu eint normert	609	3
 104676	uopplagd	uopplagt	adj pos nøyt ub eint normert	609	4
-104677	uopplagt	uopplagt	adj pos m/f ub eint normert	511	1
-104677	uopplagt	uopplagte	adj pos fl normert	511	2
-104677	uopplagt	uopplagte	adj pos bu eint normert	511	3
-104677	uopplagt	uopplagt	adj pos nøyt ub eint normert	511	4
+104677	uopplagt	uopplagt	adj pos m/f ub eint unormert	511	1
+104677	uopplagt	uopplagte	adj pos fl unormert	511	2
+104677	uopplagt	uopplagte	adj pos bu eint unormert	511	3
+104677	uopplagt	uopplagt	adj pos nøyt ub eint unormert	511	4
 104678	uopplyst	uopplyst	adj pos m/f ub eint normert	511	1
 104678	uopplyst	uopplyste	adj pos fl normert	511	2
 104678	uopplyst	uopplyste	adj pos bu eint normert	511	3
@@ -907144,10 +907286,10 @@
 105014	usagd	usagde	adj pos fl normert	609	2
 105014	usagd	usagde	adj pos bu eint normert	609	3
 105014	usagd	usagt	adj pos nøyt ub eint normert	609	4
-105015	usagt	usagt	adj pos m/f ub eint normert	511	1
-105015	usagt	usagte	adj pos fl normert	511	2
-105015	usagt	usagte	adj pos bu eint normert	511	3
-105015	usagt	usagt	adj pos nøyt ub eint normert	511	4
+105015	usagt	usagt	adj pos m/f ub eint unormert	511	1
+105015	usagt	usagte	adj pos fl unormert	511	2
+105015	usagt	usagte	adj pos bu eint unormert	511	3
+105015	usagt	usagt	adj pos nøyt ub eint unormert	511	4
 105016	usaka	usaka	adj pos m/f ub eint normert	532	1
 105016	usaka	usaka	adj pos fl normert	532	2
 105016	usaka	usaka	adj pos bu eint normert	532	3
@@ -908582,10 +908724,10 @@
 105179	uspurd	uspurde	adj pos fl unormert	609	2
 105179	uspurd	uspurde	adj pos bu eint unormert	609	3
 105179	uspurd	uspurt	adj pos nøyt ub eint unormert	609	4
-105180	uspurt	uspurt	adj pos m/f ub eint normert	511	1
-105180	uspurt	uspurte	adj pos fl normert	511	2
-105180	uspurt	uspurte	adj pos bu eint normert	511	3
-105180	uspurt	uspurt	adj pos nøyt ub eint normert	511	4
+105180	uspurt	uspurt	adj pos m/f ub eint unormert	511	1
+105180	uspurt	uspurte	adj pos fl unormert	511	2
+105180	uspurt	uspurte	adj pos bu eint unormert	511	3
+105180	uspurt	uspurt	adj pos nøyt ub eint unormert	511	4
 105181	uss	uss	interj normert	690	1
 105182	ussa	ussa	interj normert	690	1
 105183	usse	usse	subst fem appell eint ub normert	905	1
@@ -910472,10 +910614,10 @@
 105542	utarming	utarmingi	subst fem appell eint bu unormert	912	2
 105542	utarming	utarmingar	subst fem appell fl ub unormert	912	3
 105542	utarming	utarmingane	subst fem appell fl bu unormert	912	4
-105543	utarst	utarst	adj pos m/f ub eint unormert	511	1
-105543	utarst	utarste	adj pos fl unormert	511	2
-105543	utarst	utarste	adj pos bu eint unormert	511	3
-105543	utarst	utarst	adj pos nøyt ub eint unormert	511	4
+105543	utarst	utarst	adj pos m/f ub eint normert	511	1
+105543	utarst	utarste	adj pos fl normert	511	2
+105543	utarst	utarste	adj pos bu eint normert	511	3
+105543	utarst	utarst	adj pos nøyt ub eint normert	511	4
 105544	utarte	utarte	verb inf <intrans2> <trans12/til> <refl10/til> normert	001	1
 105544	utarte	utarte	verb inf <intrans2> <trans12/til> <refl10/til> unormert	001K1	1
 105544	utarte	utarta	verb inf <intrans2> <trans12/til> <refl10/til> normert	001	2
@@ -913372,10 +913514,10 @@
 105860	utgjord	utgjorde	adj pos fl unormert	609	2
 105860	utgjord	utgjorde	adj pos bu eint unormert	609	3
 105860	utgjord	utgjort	adj pos nøyt ub eint unormert	609	4
-105861	utgjort	utgjort	adj pos m/f ub eint normert	511	1
-105861	utgjort	utgjorte	adj pos fl normert	511	2
-105861	utgjort	utgjorte	adj pos bu eint normert	511	3
-105861	utgjort	utgjort	adj pos nøyt ub eint normert	511	4
+105861	utgjort	utgjort	adj pos m/f ub eint unormert	511	1
+105861	utgjort	utgjorte	adj pos fl unormert	511	2
+105861	utgjort	utgjorte	adj pos bu eint unormert	511	3
+105861	utgjort	utgjort	adj pos nøyt ub eint unormert	511	4
 105862	utgliding	utgliding	subst fem appell eint ub unormert	900	1
 105862	utgliding	utglidinga	subst fem appell eint bu unormert	900	2
 105862	utgliding	utglidinger	subst fem appell fl ub unormert	900	3
@@ -915149,10 +915291,10 @@
 106061	utlagd	utlagde	adj pos fl normert	609	2
 106061	utlagd	utlagde	adj pos bu eint normert	609	3
 106061	utlagd	utlagt	adj pos nøyt ub eint normert	609	4
-106062	utlagt	utlagt	adj pos m/f ub eint normert	511	1
-106062	utlagt	utlagte	adj pos fl normert	511	2
-106062	utlagt	utlagte	adj pos bu eint normert	511	3
-106062	utlagt	utlagt	adj pos nøyt ub eint normert	511	4
+106062	utlagt	utlagt	adj pos m/f ub eint unormert	511	1
+106062	utlagt	utlagte	adj pos fl unormert	511	2
+106062	utlagt	utlagte	adj pos bu eint unormert	511	3
+106062	utlagt	utlagt	adj pos nøyt ub eint unormert	511	4
 106063	utland	utland	subst nøyt appell eint ub normert	800	1
 106063	utland	utlandet	subst nøyt appell eint bu normert	800	2
 106063	utland	utland	subst nøyt appell fl ub normert	800	3
@@ -917225,10 +917367,10 @@
 106272	utpågjord	utpågjorde	adj pos fl unormert	609	2
 106272	utpågjord	utpågjorde	adj pos bu eint unormert	609	3
 106272	utpågjord	utpågjort	adj pos nøyt ub eint unormert	609	4
-106273	utpågjort	utpågjort	adj pos m/f ub eint normert	511	1
-106273	utpågjort	utpågjorte	adj pos fl normert	511	2
-106273	utpågjort	utpågjorte	adj pos bu eint normert	511	3
-106273	utpågjort	utpågjort	adj pos nøyt ub eint normert	511	4
+106273	utpågjort	utpågjort	adj pos m/f ub eint unormert	511	1
+106273	utpågjort	utpågjorte	adj pos fl unormert	511	2
+106273	utpågjort	utpågjorte	adj pos bu eint unormert	511	3
+106273	utpågjort	utpågjort	adj pos nøyt ub eint unormert	511	4
 106274	utpågonge	utpågonge	subst fem appell eint ub normert	905	1
 106274	utpågonge	utpågonga	subst fem appell eint ub unormert	905B	1
 106274	utpågonge	utpågonga	subst fem appell eint bu normert	905	2
@@ -918408,10 +918550,10 @@
 106393	utseld	utselde	adj pos fl normert	609	2
 106393	utseld	utselde	adj pos bu eint normert	609	3
 106393	utseld	utselt	adj pos nøyt ub eint normert	609	4
-106394	utselt	utselt	adj pos m/f ub eint normert	511	1
-106394	utselt	utselte	adj pos fl normert	511	2
-106394	utselt	utselte	adj pos bu eint normert	511	3
-106394	utselt	utselt	adj pos nøyt ub eint normert	511	4
+106394	utselt	utselt	adj pos m/f ub eint unormert	511	1
+106394	utselt	utselte	adj pos fl unormert	511	2
+106394	utselt	utselte	adj pos bu eint unormert	511	3
+106394	utselt	utselt	adj pos nøyt ub eint unormert	511	4
 106395	utseljing	utseljing	subst fem appell eint ub unormert	900	1
 106395	utseljing	utseljinga	subst fem appell eint bu unormert	900	2
 106395	utseljing	utseljinger	subst fem appell fl ub unormert	900	3
@@ -937590,10 +937732,10 @@
 108496	vedlagd	vedlagde	adj pos fl normert	609	2
 108496	vedlagd	vedlagde	adj pos bu eint normert	609	3
 108496	vedlagd	vedlagt	adj pos nøyt ub eint normert	609	4
-108497	vedlagt	vedlagt	adj pos m/f ub eint normert	511	1
-108497	vedlagt	vedlagte	adj pos fl normert	511	2
-108497	vedlagt	vedlagte	adj pos bu eint normert	511	3
-108497	vedlagt	vedlagt	adj pos nøyt ub eint normert	511	4
+108497	vedlagt	vedlagt	adj pos m/f ub eint unormert	511	1
+108497	vedlagt	vedlagte	adj pos fl unormert	511	2
+108497	vedlagt	vedlagte	adj pos bu eint unormert	511	3
+108497	vedlagt	vedlagt	adj pos nøyt ub eint unormert	511	4
 108498	vedlass	vedlass	subst nøyt appell eint ub normert	800	1
 108498	vedlass	vedlasset	subst nøyt appell eint bu normert	800	2
 108498	vedlass	vedlass	subst nøyt appell fl ub normert	800	3
@@ -942574,10 +942716,10 @@
 109040	velgjord	velgjorde	adj pos fl unormert	609	2
 109040	velgjord	velgjorde	adj pos bu eint unormert	609	3
 109040	velgjord	velgjort	adj pos nøyt ub eint unormert	609	4
-109041	velgjort	velgjort	adj pos m/f ub eint normert	511	1
-109041	velgjort	velgjorte	adj pos fl normert	511	2
-109041	velgjort	velgjorte	adj pos bu eint normert	511	3
-109041	velgjort	velgjort	adj pos nøyt ub eint normert	511	4
+109041	velgjort	velgjort	adj pos m/f ub eint unormert	511	1
+109041	velgjort	velgjorte	adj pos fl unormert	511	2
+109041	velgjort	velgjorte	adj pos bu eint unormert	511	3
+109041	velgjort	velgjort	adj pos nøyt ub eint unormert	511	4
 109042	velgrunna	velgrunna	adj pos m/f ub eint normert	532	1
 109042	velgrunna	velgrunna	adj pos fl normert	532	2
 109042	velgrunna	velgrunna	adj pos bu eint normert	532	3
@@ -955451,10 +955593,10 @@
 110813	vidspurd	vidspurde	adj pos fl unormert	609	2
 110813	vidspurd	vidspurde	adj pos bu eint unormert	609	3
 110813	vidspurd	vidspurt	adj pos nøyt ub eint unormert	609	4
-110814	vidspurt	vidspurt	adj pos m/f ub eint normert	511	1
-110814	vidspurt	vidspurte	adj pos fl normert	511	2
-110814	vidspurt	vidspurte	adj pos bu eint normert	511	3
-110814	vidspurt	vidspurt	adj pos nøyt ub eint normert	511	4
+110814	vidspurt	vidspurt	adj pos m/f ub eint unormert	511	1
+110814	vidspurt	vidspurte	adj pos fl unormert	511	2
+110814	vidspurt	vidspurte	adj pos bu eint unormert	511	3
+110814	vidspurt	vidspurt	adj pos nøyt ub eint unormert	511	4
 110815	vidstrakt	vidstrakt	adj pos m/f ub eint unormert	511	1
 110815	vidstrakt	vidstrakte	adj pos fl unormert	511	2
 110815	vidstrakt	vidstrakte	adj pos bu eint unormert	511	3
@@ -988977,29 +989119,29 @@
 115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> unormert	030K1	12
 115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	030	13
 115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	030K1	13
-115376	tåle	tåle	verb inf <trans5> <trans18> <trans19> normert	037	1
+115376	tåle	tåle	verb inf <trans5> <trans18> <trans19> unormert	037	1
 115376	tåle	tåle	verb inf <trans5> <trans18> <trans19> unormert	037K1	1
-115376	tåle	tåla	verb inf <trans5> <trans18> <trans19> normert	037	2
+115376	tåle	tåla	verb inf <trans5> <trans18> <trans19> unormert	037	2
 115376	tåle	tåla	verb inf <trans5> <trans18> <trans19> unormert	037K1	2
-115376	tåle	tåler	verb pres <trans5> <trans18> <trans19> normert	037	3
+115376	tåle	tåler	verb pres <trans5> <trans18> <trans19> unormert	037	3
 115376	tåle	tåler	verb pres <trans5> <trans18> <trans19> unormert	037K1	3
-115376	tåle	tålast	verb  <trans5> <trans18> <trans19> normert	037	4
 115376	tåle	tålas	verb  <trans5> <trans18> <trans19> unormert	037K1	4
-115376	tåle	tålte	verb pret <trans5> <trans18> <trans19> normert	037	5
+115376	tåle	tålast	verb  <trans5> <trans18> <trans19> unormert	037	4
+115376	tåle	tålte	verb pret <trans5> <trans18> <trans19> unormert	037	5
 115376	tåle	tålte	verb pret <trans5> <trans18> <trans19> unormert	037K1	5
-115376	tåle	tålt	verb perf-part <trans5> <trans18> <trans19> normert	037	6
+115376	tåle	tålt	verb perf-part <trans5> <trans18> <trans19> unormert	037	6
 115376	tåle	tålt	verb perf-part <trans5> <trans18> <trans19> unormert	037K1	6
-115376	tåle	tålt	adj <perf-part> nøyt ub eint <trans5> <trans18> <trans19> normert	037	7
+115376	tåle	tålt	adj <perf-part> nøyt ub eint <trans5> <trans18> <trans19> unormert	037	7
 115376	tåle	tålt	adj <perf-part> nøyt ub eint <trans5> <trans18> <trans19> unormert	037K1	7
-115376	tåle	tålt	adj <perf-part> m/f ub eint <trans5> <trans18> <trans19> normert	037	8
+115376	tåle	tålt	adj <perf-part> m/f ub eint <trans5> <trans18> <trans19> unormert	037	8
 115376	tåle	tålt	adj <perf-part> m/f ub eint <trans5> <trans18> <trans19> unormert	037K1	8
-115376	tåle	tålte	adj <perf-part> bu eint <trans5> <trans18> <trans19> normert	037	10
+115376	tåle	tålte	adj <perf-part> bu eint <trans5> <trans18> <trans19> unormert	037	10
 115376	tåle	tålte	adj <perf-part> bu eint <trans5> <trans18> <trans19> unormert	037K1	10
-115376	tåle	tålte	adj <perf-part> fl <trans5> <trans18> <trans19> normert	037	11
+115376	tåle	tålte	adj <perf-part> fl <trans5> <trans18> <trans19> unormert	037	11
 115376	tåle	tålte	adj <perf-part> fl <trans5> <trans18> <trans19> unormert	037K1	11
-115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> normert	037	12
+115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> unormert	037	12
 115376	tåle	tålande	adj <pres-part> <trans5> <trans18> <trans19> unormert	037K1	12
-115376	tåle	tål	verb imp <trans5> <trans18> <trans19> normert	037	13
+115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	037	13
 115376	tåle	tål	verb imp <trans5> <trans18> <trans19> unormert	037K1	13
 115378	tosætes	tosætes	adj pos m/f ub eint unormert	533	1
 115378	tosætes	tosætes	adj pos fl unormert	533	2
@@ -989335,7 +989477,7 @@
 115480	andantino	andantino	adv normert	680	1
 115481	andbakkes	andbakkes	adv normert	680	1
 115482	-ande	-ande	adv normert	680	1
-115483	-ende	-ende	adv normert	680	1
+115483	-ende	-ende	adv unormert	680	1
 115484	andfares	andfares	adv normert	680	1
 115485	andføttes	andføttes	adv normert	680	1
 115486	andhæles	andhæles	adv normert	680	1
@@ -1010935,13 +1011077,10 @@
 124189	sjukemeld	sjukemeldare	adj komp unormert	510	5
 124189	sjukemeld	sjukemeldast	adj sup ub unormert	510	6
 124189	sjukemeld	sjukemeldaste	adj sup bu unormert	510	7
-124190	sjukemeldt	sjukemeldt	adj pos m/f ub eint normert	510	1
-124190	sjukemeldt	sjukemeldte	adj pos fl normert	510	2
-124190	sjukemeldt	sjukemeldte	adj pos bu eint normert	510	3
-124190	sjukemeldt	sjukemeldt	adj pos nøyt ub eint normert	510	4
-124190	sjukemeldt	sjukemeldtare	adj komp normert	510	5
-124190	sjukemeldt	sjukemeldtast	adj sup ub normert	510	6
-124190	sjukemeldt	sjukemeldtaste	adj sup bu normert	510	7
+124190	sjukemeldt	sjukemeldt	adj pos m/f ub eint unormert	511	1
+124190	sjukemeldt	sjukemeldte	adj pos fl unormert	511	2
+124190	sjukemeldt	sjukemeldte	adj pos bu eint unormert	511	3
+124190	sjukemeldt	sjukemeldt	adj pos nøyt ub eint unormert	511	4
 124191	sjukemelde	sjukemelde	verb inf unormert	037	1
 124191	sjukemelde	sjukemelde	verb inf unormert	037K1	1
 124191	sjukemelde	sjukemelda	verb inf unormert	037	2
@@ -1025022,10 +1025161,10 @@
 125855	eldfengt	eldfengte	adj pos fl unormert	511	2
 125855	eldfengt	eldfengte	adj pos bu eint unormert	511	3
 125855	eldfengt	eldfengt	adj pos nøyt ub eint unormert	511	4
-125856	ettergjort	ettergjort	adj pos m/f ub eint normert	511	1
-125856	ettergjort	ettergjorte	adj pos fl normert	511	2
-125856	ettergjort	ettergjorte	adj pos bu eint normert	511	3
-125856	ettergjort	ettergjort	adj pos nøyt ub eint normert	511	4
+125856	ettergjort	ettergjort	adj pos m/f ub eint unormert	511	1
+125856	ettergjort	ettergjorte	adj pos fl unormert	511	2
+125856	ettergjort	ettergjorte	adj pos bu eint unormert	511	3
+125856	ettergjort	ettergjort	adj pos nøyt ub eint unormert	511	4
 125857	feberfengt	feberfengt	adj pos m/f ub eint unormert	511	1
 125857	feberfengt	feberfengte	adj pos fl unormert	511	2
 125857	feberfengt	feberfengte	adj pos bu eint unormert	511	3
@@ -1032296,3 +1032435,8 @@
 126954	makleg	maklegare	adj komp normert	510	5
 126954	makleg	maklegast	adj sup ub normert	510	6
 126954	makleg	maklegaste	adj sup bu normert	510	7
+126955	skutel	skutel	subst mask appell eint ub normert	720	1
+126955	skutel	skutelen	subst mask appell eint bu normert	720	2
+126955	skutel	skutlar	subst mask appell fl ub normert	720	3
+126955	skutel	skutlane	subst mask appell fl bu normert	720	4
+126956	fælande	fælande	adv normert	680	1

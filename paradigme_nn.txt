@@ -2705,6 +2705,21 @@
 099K1	verb	svak på_rotvokal pret_DDE perf_DD/DT	kortform_av_099 fullst som 099, men med as-inf	rå -	13	imp	
 099K1	verb	svak på_rotvokal pret_DDE perf_DD/DT	kortform_av_099 fullst som 099, men med as-inf	rå -	14	imp	-
 099K1	verb	svak på_rotvokal pret_DDE perf_DD/DT	kortform_av_099 fullst som 099, men med as-inf	rå -	15	imp	-
+099T	verb				1	inf	
+099T	verb				2	inf	-
+099T	verb				3	pres	r
+099T	verb				4		dast
+099T	verb				5	pret	dde
+099T	verb				6	perf-part	tt
+099T	verb				7	adj <perf-part> nøyt ub eint	tt
+099T	verb				8	adj <perf-part> m/f ub eint	tt
+099T	verb				9	adj <perf-part> fem ub eint	-
+099T	verb				10	adj <perf-part> bu eint	tte
+099T	verb				11	adj <perf-part> fl	tte
+099T	verb				12	adj <pres-part>	dande
+099T	verb				13	imp	
+099T	verb				14	imp	-
+099T	verb				15	imp	-
 99A	subst fem prop	genitiv_S		Anna	1		
 99B	subst fem prop			Anna	1		
 104	verb	svak uten_attr	modalverb enkelttilfelle	burde	1	inf	burde
@@ -5542,6 +5557,21 @@
 198KL	verb	sterk vokalskifte_Y>AU>O	fullst	fryse -	13	imp	y+
 198KL	verb	sterk vokalskifte_Y>AU>O	fullst	fryse -	14	imp	-
 198KL	verb	sterk vokalskifte_Y>AU>O	fullst	fryse -	15	imp	-
+198S	verb	sterk vokalskifte_Y>AU>Y			1	inf	y+e
+198S	verb	sterk vokalskifte_Y>AU>Y			2	inf	y+a
+198S	verb	sterk vokalskifte_Y>AU>Y			3	pres	y+
+198S	verb	sterk vokalskifte_Y>AU>Y			4		y+ast
+198S	verb	sterk vokalskifte_Y>AU>Y			5	pret	au+
+198S	verb	sterk vokalskifte_Y>AU>Y			6	perf-part	y++
+198S	verb	sterk vokalskifte_Y>AU>Y			7	adj <perf-part> nøyt ub eint	y++
+198S	verb	sterk vokalskifte_Y>AU>Y			8	adj <perf-part> m/f ub eint	y++
+198S	verb	sterk vokalskifte_Y>AU>Y			9	adj <perf-part> fem ub eint	y++
+198S	verb	sterk vokalskifte_Y>AU>Y			10	adj <perf-part> bu eint	y++e
+198S	verb	sterk vokalskifte_Y>AU>Y			11	adj <perf-part> fl	y++e
+198S	verb	sterk vokalskifte_Y>AU>Y			12	adj <pres-part>	y+ande
+198S	verb	sterk vokalskifte_Y>AU>Y			13	imp	y+
+198S	verb	sterk vokalskifte_Y>AU>Y			14	imp	-
+198S	verb	sterk vokalskifte_Y>AU>Y			15	imp	-
 199	verb	sterk vokalskifte_Y>AU>Y på_rotvokal pres_0 pret_RK_DE perf_RK_D/T	kortform_av_206 fullst	by -	1	inf	y
 199	verb	sterk vokalskifte_Y>AU>Y på_rotvokal pres_0 pret_RK_DE perf_RK_D/T	kortform_av_206 fullst	by -	2	inf	-
 199	verb	sterk vokalskifte_Y>AU>Y på_rotvokal pres_0 pret_RK_DE perf_RK_D/T	kortform_av_206 fullst	by -	3	pres	yr
