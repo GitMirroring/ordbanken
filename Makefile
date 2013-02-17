@@ -103,6 +103,7 @@ install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents
 	@mkdir -p $(PLASMOID_PREFIX)/../../../../services
 	@ln -fs $(PLASMOID_PREFIX)/metadata.desktop $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
 	@echo 'ordbanken.desktop -> '$(INST_PREFIX)/share/applications/ordbanken.desktop
+	@mkdir -p $(INST_PREFIX)/share/applications
 	@cp -f ordbanken.desktop $(INST_PREFIX)/share/applications
 	@echo "Installerer ikon"
 	@mkdir -p $(INST_PREFIX)/share/icons/hicolor
