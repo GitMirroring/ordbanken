@@ -8,7 +8,7 @@ med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
 
-Versjon 2012-xx-yy
+Versjon 2013-02-17
 ──────────────────
 
 – Oppdatert fullformsordlistene til 2013-02-04-utgåva frå
