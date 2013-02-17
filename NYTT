@@ -33,7 +33,8 @@ Versjon 2013-02-17
   av søkjeresultata når ein slår opp ord som «bruke»/«bruka».
 
   Som standard vert oppslaga grupperte både på ord og bøyings-
-  paradigme, men ein kan velja å slå av éin eller begge grupperingane.
+  paradigme, men ein kan velja å slå av éin av eller begge
+  grupperingane.
 
 – Retta korleis oppslag på a-infinitiv vert gjorde, slik at 
   for eksempel oppslag på «ta» ikkje vil finna verbet «te». No
