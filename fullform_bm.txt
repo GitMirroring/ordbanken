@@ -93498,50 +93498,6 @@
 12500	dr.theol.	dr. theol	fork subst @TITTEL unormert	000	0
 12500	dr.theol.	dr. theol.	fork subst @TITTEL unormert	000	0
 12500	dr.theol.	dr.theol	fork subst @TITTEL unormert	000	0
-12501	dra	dra	verb inf <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	1
-12501	dra	drar	verb pres <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	2
-12501	dra	dras	verb inf pres pass <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	3
-12501	dra	drog	verb pret <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	4
-12501	dra	dradd	verb perf-part <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	5
-12501	dra	dradd	adj <perf-part> nøyt ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	6
-12501	dra	dradd	adj <perf-part> m/f ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	7
-12501	dra	dradde	adj <perf-part> be ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	8
-12501	dra	dradde	adj <perf-part> fl <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	9
-12501	dra	dragende	adj <pres-part> <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	10
-12501	dra	dra	verb imp <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	354	11
-12501	dra	dra	verb inf <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	1
-12501	dra	drar	verb pres <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	2
-12501	dra	dras	verb inf pres pass <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	3
-12501	dra	drog	verb pret <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	4
-12501	dra	dratt	verb perf-part <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	5
-12501	dra	dratt	adj <perf-part> nøyt ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	6
-12501	dra	dratt	adj <perf-part> m/f ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	7
-12501	dra	dratte	adj <perf-part> be ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	8
-12501	dra	dratte	adj <perf-part> fl <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	9
-12501	dra	dragende	adj <pres-part> <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	10
-12501	dra	dra	verb imp <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	355	11
-12501	dra	dra	verb inf <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	1
-12501	dra	drar	verb pres <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	2
-12501	dra	dras	verb inf pres pass <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	3
-12501	dra	dro	verb pret <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	4
-12501	dra	dradd	verb perf-part <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	5
-12501	dra	dradd	adj <perf-part> nøyt ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	6
-12501	dra	dradd	adj <perf-part> m/f ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	7
-12501	dra	dradde	adj <perf-part> be ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	8
-12501	dra	dradde	adj <perf-part> fl <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	9
-12501	dra	dragende	adj <pres-part> <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	10
-12501	dra	dra	verb imp <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	367	11
-12501	dra	dra	verb inf <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	1
-12501	dra	drar	verb pres <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	2
-12501	dra	dras	verb inf pres pass <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	3
-12501	dra	dro	verb pret <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	4
-12501	dra	dratt	verb perf-part <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	5
-12501	dra	dratt	adj <perf-part> nøyt ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	6
-12501	dra	dratt	adj <perf-part> m/f ub ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	7
-12501	dra	dratte	adj <perf-part> be ent <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	8
-12501	dra	dratte	adj <perf-part> fl <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	9
-12501	dra	dragende	adj <pres-part> <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	10
-12501	dra	dra	verb imp <intrans1> <trans1> <trans11/innpå> <trans11/opp> <trans11/på> <trans11/til> <refl5> <part1/for> <part1/opp> <adv7> <part5/innpå> <adv3> <adv9> normert	368	11
 12502	drabant	drabant	subst mask appell ent ub normert	700	1
 12502	drabant	drabanten	subst mask appell ent be normert	700	2
 12502	drabant	drabanter	subst mask appell fl ub normert	700	3
@@ -483486,72 +483442,6 @@
 62376	skår	skåret	subst nøyt appell ent be normert	810	2
 62376	skår	skår	subst nøyt appell fl ub normert	810	3
 62376	skår	skårene	subst nøyt appell fl be normert	810	4
-62378	skåre	skåre	verb inf <intrans1> normert	001	1
-62378	skåre	skårer	verb pres <intrans1> normert	001	2
-62378	skåre	skåres	verb inf pres pass <intrans1> normert	001	3
-62378	skåre	skåra	verb pret <intrans1> normert	001	4
-62378	skåre	skåra	verb perf-part <intrans1> normert	001	5
-62378	skåre	skåra	adj <perf-part> nøyt ub ent <intrans1> normert	001	6
-62378	skåre	skåra	adj <perf-part> m/f ub ent <intrans1> normert	001	7
-62378	skåre	skåra	adj <perf-part> be ent <intrans1> normert	001	8
-62378	skåre	skåra	adj <perf-part> fl <intrans1> normert	001	9
-62378	skåre	skårende	adj <pres-part> <intrans1> normert	001	10
-62378	skåre	skår	verb imp <intrans1> normert	001	11
-62378	skåre	skåre	verb inf <intrans1> normert	010	1
-62378	skåre	skårer	verb pres <intrans1> normert	010	2
-62378	skåre	skåres	verb inf pres pass <intrans1> normert	010	3
-62378	skåre	skåret	verb pret <intrans1> normert	010	4
-62378	skåre	skåret	verb perf-part <intrans1> normert	010	5
-62378	skåre	skåret	adj <perf-part> nøyt ub ent <intrans1> normert	010	6
-62378	skåre	skåret	adj <perf-part> m/f ub ent <intrans1> normert	010	7
-62378	skåre	skårete	adj <perf-part> be ent <intrans1> normert	010	8
-62378	skåre	skårete	adj <perf-part> fl <intrans1> normert	010	9
-62378	skåre	skårende	adj <pres-part> <intrans1> normert	010	10
-62378	skåre	skår	verb imp <intrans1> normert	010	11
-62378	skåre	skåre	verb inf <intrans1> normert	011	1
-62378	skåre	skårer	verb pres <intrans1> normert	011	2
-62378	skåre	skåres	verb inf pres pass <intrans1> normert	011	3
-62378	skåre	skåret	verb pret <intrans1> normert	011	4
-62378	skåre	skåret	verb perf-part <intrans1> normert	011	5
-62378	skåre	skåret	adj <perf-part> nøyt ub ent <intrans1> normert	011	6
-62378	skåre	skåret	adj <perf-part> m/f ub ent <intrans1> normert	011	7
-62378	skåre	skårede	adj <perf-part> be ent <intrans1> normert	011	8
-62378	skåre	skårede	adj <perf-part> fl <intrans1> normert	011	9
-62378	skåre	skårende	adj <pres-part> <intrans1> normert	011	10
-62378	skåre	skår	verb imp <intrans1> normert	011	11
-62379	skåre	skåre	verb inf <trans1> <intrans1> normert	001	1
-62379	skåre	skårer	verb pres <trans1> <intrans1> normert	001	2
-62379	skåre	skåres	verb inf pres pass <trans1> <intrans1> normert	001	3
-62379	skåre	skåra	verb pret <trans1> <intrans1> normert	001	4
-62379	skåre	skåra	verb perf-part <trans1> <intrans1> normert	001	5
-62379	skåre	skåra	adj <perf-part> nøyt ub ent <trans1> <intrans1> normert	001	6
-62379	skåre	skåra	adj <perf-part> m/f ub ent <trans1> <intrans1> normert	001	7
-62379	skåre	skåra	adj <perf-part> be ent <trans1> <intrans1> normert	001	8
-62379	skåre	skåra	adj <perf-part> fl <trans1> <intrans1> normert	001	9
-62379	skåre	skårende	adj <pres-part> <trans1> <intrans1> normert	001	10
-62379	skåre	skår	verb imp <trans1> <intrans1> normert	001	11
-62379	skåre	skåre	verb inf <trans1> <intrans1> normert	010	1
-62379	skåre	skårer	verb pres <trans1> <intrans1> normert	010	2
-62379	skåre	skåres	verb inf pres pass <trans1> <intrans1> normert	010	3
-62379	skåre	skåret	verb pret <trans1> <intrans1> normert	010	4
-62379	skåre	skåret	verb perf-part <trans1> <intrans1> normert	010	5
-62379	skåre	skåret	adj <perf-part> nøyt ub ent <trans1> <intrans1> normert	010	6
-62379	skåre	skåret	adj <perf-part> m/f ub ent <trans1> <intrans1> normert	010	7
-62379	skåre	skårete	adj <perf-part> be ent <trans1> <intrans1> normert	010	8
-62379	skåre	skårete	adj <perf-part> fl <trans1> <intrans1> normert	010	9
-62379	skåre	skårende	adj <pres-part> <trans1> <intrans1> normert	010	10
-62379	skåre	skår	verb imp <trans1> <intrans1> normert	010	11
-62379	skåre	skåre	verb inf <trans1> <intrans1> normert	011	1
-62379	skåre	skårer	verb pres <trans1> <intrans1> normert	011	2
-62379	skåre	skåres	verb inf pres pass <trans1> <intrans1> normert	011	3
-62379	skåre	skåret	verb pret <trans1> <intrans1> normert	011	4
-62379	skåre	skåret	verb perf-part <trans1> <intrans1> normert	011	5
-62379	skåre	skåret	adj <perf-part> nøyt ub ent <trans1> <intrans1> normert	011	6
-62379	skåre	skåret	adj <perf-part> m/f ub ent <trans1> <intrans1> normert	011	7
-62379	skåre	skårede	adj <perf-part> be ent <trans1> <intrans1> normert	011	8
-62379	skåre	skårede	adj <perf-part> fl <trans1> <intrans1> normert	011	9
-62379	skåre	skårende	adj <pres-part> <trans1> <intrans1> normert	011	10
-62379	skåre	skår	verb imp <trans1> <intrans1> normert	011	11
 62380	skåre	skåre	verb inf <trans11/ned> <trans11/på> normert	001	1
 62380	skåre	skårer	verb pres <trans11/ned> <trans11/på> normert	001	2
 62380	skåre	skåres	verb inf pres pass <trans11/ned> <trans11/på> normert	001	3

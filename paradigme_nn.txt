@@ -17265,3 +17265,7 @@
 994	subst prop gen			Jesu	1		
 997	subst prop			Oslo	1		
 998	subst prop	fl		Atlasfjella	1		
+1001	fork			NSB	1	fork	
+1002	pref			aero-	1	pref	
+1003	i sms			avls-	1	i sms	
+1004	symb			Al	1	symb	
