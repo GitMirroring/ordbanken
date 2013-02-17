@@ -136,6 +136,8 @@ uninstall:
 	@echo
 	@echo "Fjernar programfila $(INST_PREFIX)/bin/ordbanken"
 	@rm -f $(INST_PREFIX)/bin/ordbanken
+	@echo "Fjernar desktopfila $(INST_PREFIX)/share/applications/ordbanken.desktop"
+	@rm -f $(INST_PREFIX)/share/applications/ordbanken.desktop
 	@echo "Fjernar autofullføringsskriptet /etc/bash_completion.d/ordbanken"
 	@rm -f ${DESTDIR}/etc/bash_completion.d/ordbanken
 	@echo "Fjernar datafilene i $(DATA_PREFIX)"
