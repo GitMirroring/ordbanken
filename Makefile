@@ -101,7 +101,7 @@ install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents
 	@echo 'plasmoide/contents/code/main.py -> '$(PLASMOID_PREFIX)/contents/code/main.py
 	@cp -f plasmoide/contents/code/main.py $(PLASMOID_PREFIX)/contents/code
 	@mkdir -p $(PLASMOID_PREFIX)/../../../../services
-	@ln -fs $(PLASMOID_PREFIX)/metadata.desktop $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
+	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
 	@echo 'ordbanken.desktop -> '$(INST_PREFIX)/share/applications/ordbanken.desktop
 	@mkdir -p $(INST_PREFIX)/share/applications
 	@cp -f ordbanken.desktop $(INST_PREFIX)/share/applications
