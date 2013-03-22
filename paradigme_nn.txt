@@ -834,6 +834,21 @@
 037	verb	svak pret_TE	fullst	kvele	13	imp	
 037	verb	svak pret_TE	fullst	kvele	14	imp	-
 037	verb	svak pret_TE	fullst	kvele	15	imp	-
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	1	inf	e
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	2	inf	a
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	3	pres	ar
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	4		ast
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	5	pret	te
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	6	perf-part	t
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	7	adj <perf-part> nøyt ub eint	t
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	8	adj <perf-part> m/f ub eint	t
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	9	adj <perf-part> fem ub eint	-
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	10	adj <perf-part> bu eint	te
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	11	adj <perf-part> fl	te
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	12	adj <pres-part>	ande
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	13	imp	
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	14	imp	-
+037B	verb	svak pret_TE	fullst som 037, men med ar-pres	kvele	15	imp	-
 037K1	verb	svak pret_TE	fullst som 037, men med as-inf	kvele	1	inf	e
 037K1	verb	svak pret_TE	fullst som 037, men med as-inf	kvele	2	inf	a
 037K1	verb	svak pret_TE	fullst som 037, men med as-inf	kvele	3	pres	er
@@ -2710,12 +2725,12 @@
 099T	verb				3	pres	r
 099T	verb				4		dast
 099T	verb				5	pret	dde
-099T	verb				6	perf-part	tt
+099T	verb				6	perf-part	dd
 099T	verb				7	adj <perf-part> nøyt ub eint	tt
-099T	verb				8	adj <perf-part> m/f ub eint	tt
+099T	verb				8	adj <perf-part> m/f ub eint	dd
 099T	verb				9	adj <perf-part> fem ub eint	-
-099T	verb				10	adj <perf-part> bu eint	tte
-099T	verb				11	adj <perf-part> fl	tte
+099T	verb				10	adj <perf-part> bu eint	dde
+099T	verb				11	adj <perf-part> fl	dde
 099T	verb				12	adj <pres-part>	dande
 099T	verb				13	imp	
 099T	verb				14	imp	-
@@ -11320,7 +11335,7 @@
 328X	verb			ta	1	inf	ta
 328X	verb			ta	2	inf	ta
 328X	verb			ta	3	pres	tar
-328X	verb			ta	4		kast
+328X	verb			ta	4		takast
 328X	verb			ta	5	pret	tok
 328X	verb			ta	6	perf-part	tatt
 328X	verb			ta	7	adj <perf-part> nøyt ub eint	tatt
