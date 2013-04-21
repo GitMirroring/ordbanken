@@ -161998,14 +161998,6 @@
 20787	fremmedhat	fremmedhatet	subst nøyt appell ent be normert	810	2
 20787	fremmedhat	fremmedhat	subst nøyt appell fl ub normert	810	3
 20787	fremmedhat	fremmedhatene	subst nøyt appell fl be normert	810	4
-20788	fremmedhat	fremmedhat	subst nøyt appell ent ub normert	800	1
-20788	fremmedhat	fremmedhatet	subst nøyt appell ent be normert	800	2
-20788	fremmedhat	fremmedhat	subst nøyt appell fl ub normert	800	3
-20788	fremmedhat	fremmedhata	subst nøyt appell fl be normert	800	4
-20788	fremmedhat	fremmedhat	subst nøyt appell ent ub normert	810	1
-20788	fremmedhat	fremmedhatet	subst nøyt appell ent be normert	810	2
-20788	fremmedhat	fremmedhat	subst nøyt appell fl ub normert	810	3
-20788	fremmedhat	fremmedhatene	subst nøyt appell fl be normert	810	4
 20789	fremmedkapital	fremmedkapital	subst mask appell ent ub normert	700	1
 20789	fremmedkapital	fremmedkapitalen	subst mask appell ent be normert	700	2
 20789	fremmedkapital	fremmedkapitaler	subst mask appell fl ub normert	700	3

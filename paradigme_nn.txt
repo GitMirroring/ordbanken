@@ -1086,6 +1086,21 @@
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	13	imp	++
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	14	imp	-
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	15	imp	-
+041T	verb	svak forenkl pret_TE		stelle	1	inf	++e
+041T	verb	svak forenkl pret_TE		stelle	2	inf	++a
+041T	verb	svak forenkl pret_TE		stelle	3	pres	++ar
+041T	verb	svak forenkl pret_TE		stelle	4		++ast
+041T	verb	svak forenkl pret_TE		stelle	5	pret	+te
+041T	verb	svak forenkl pret_TE		stelle	6	perf-part	+t
+041T	verb	svak forenkl pret_TE		stelle	7	adj <perf-part> nøyt ub eint	+t
+041T	verb	svak forenkl pret_TE		stelle	8	adj <perf-part> m/f ub eint	+t
+041T	verb	svak forenkl pret_TE		stelle	9	adj <perf-part> fem ub eint	-
+041T	verb	svak forenkl pret_TE		stelle	10	adj <perf-part> bu eint	+te
+041T	verb	svak forenkl pret_TE		stelle	11	adj <perf-part> fl	+te
+041T	verb	svak forenkl pret_TE		stelle	12	adj <pres-part>	++ande
+041T	verb	svak forenkl pret_TE		stelle	13	imp	++
+041T	verb	svak forenkl pret_TE		stelle	14	imp	-
+041T	verb	svak forenkl pret_TE		stelle	15	imp	-
 41A	verb	på_s		forfaras -	1	inf <st-verb>	a+as|t
 41A	verb	på_s		forfaras -	2	pres <st-verb>	e+s
 41A	verb	på_s		forfaras -	3	pret <st-verb>	ó+s
@@ -14122,6 +14137,21 @@
 393K1	verb	svak på_T pres_AR/ER pret_A/E	som 395 men fullst som 393, men med as-inf	trøyste -	13	imp	
 393K1	verb	svak på_T pres_AR/ER pret_A/E	som 395 men fullst som 393, men med as-inf	trøyste -	14	imp	-
 393K1	verb	svak på_T pres_AR/ER pret_A/E	som 395 men fullst som 393, men med as-inf	trøyste -	15	imp	-
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	1	inf	e
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	2	inf	a
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	3	pres	ar
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	4		ast
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	5	pret	e
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	6	perf-part	
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	7	adj <perf-part> nøyt ub eint	
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	8	adj <perf-part> m/f ub eint	
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	9	adj <perf-part> fem ub eint	-
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	10	adj <perf-part> bu eint	e
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	11	adj <perf-part> fl	e
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	12	adj <pres-part>	ande
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	13	imp	
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	14	imp	-
+393T	verb	svak på_T pres_AR/ER pret_A/E		trøyste	15	imp	-
 394	verb	sterk vokalskifte_Y>O>O dobbeltkons_like uten_attr pres_0		tygge -	1	inf	y++e
 394	verb	sterk vokalskifte_Y>O>O dobbeltkons_like uten_attr pres_0		tygge -	2	inf	y++a
 394	verb	sterk vokalskifte_Y>O>O dobbeltkons_like uten_attr pres_0		tygge -	3	pres	y++
