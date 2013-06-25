@@ -3591,13 +3591,13 @@
 500	adj	nøytr_T	fullst	rik	5	komp	ere
 500	adj	nøytr_T	fullst	rik	6	sup ub	est
 500	adj	nøytr_T	fullst	rik	7	sup be	este
-501	adjektiv	nøytr_0	fullst	distré -	1	pos m/f ub ent	é
-501	adjektiv	nøytr_0	fullst	distré -	2	pos fl	ee
-501	adjektiv	nøytr_0	fullst	distré -	3	pos be ent	ee
-501	adjektiv	nøytr_0	fullst	distré -	4	pos nøyt ub ent	é
-501	adjektiv	nøytr_0	fullst	distré -	5	komp	eere
-501	adjektiv	nøytr_0	fullst	distré -	6	sup ub	eest
-501	adjektiv	nøytr_0	fullst	distré -	7	sup be	eeste
+501	adj	nøytr_0	fullst	distré -	1	pos m/f ub ent	é
+501	adj	nøytr_0	fullst	distré -	2	pos fl	ee
+501	adj	nøytr_0	fullst	distré -	3	pos be ent	ee
+501	adj	nøytr_0	fullst	distré -	4	pos nøyt ub ent	é
+501	adj	nøytr_0	fullst	distré -	5	komp	eere
+501	adj	nøytr_0	fullst	distré -	6	sup ub	eest
+501	adj	nøytr_0	fullst	distré -	7	sup be	eeste
 502	adj	nøytr_TT	fullst	fri	1	pos m/f ub ent	
 502	adj	nøytr_TT	fullst	fri	2	pos fl	e
 502	adj	nøytr_TT	fullst	fri	3	pos be ent	e
@@ -3605,13 +3605,13 @@
 502	adj	nøytr_TT	fullst	fri	5	komp	ere
 502	adj	nøytr_TT	fullst	fri	6	sup ub	est
 502	adj	nøytr_TT	fullst	fri	7	sup be	este
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	1	pos m/f ub ent	é
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	2	pos fl	é
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	3	pos be ent	é
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	4	pos nøyt ub ent	é
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	5	komp	eere
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	6	sup ub	eest
-503	adjektiv	nøytr_0 fl_0 be_0	fullst	distré -	7	sup be	eeste
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	1	pos m/f ub ent	é
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	2	pos fl	é
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	3	pos be ent	é
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	4	pos nøyt ub ent	é
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	5	komp	eere
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	6	sup ub	eest
+503	adj	nøytr_0 fl_0 be_0	fullst	distré -	7	sup be	eeste
 504	adj	nøytr_0	fullst	skjelmsk -	1	pos m/f ub ent	
 504	adj	nøytr_0	fullst	skjelmsk -	2	pos fl	e
 504	adj	nøytr_0	fullst	skjelmsk -	3	pos be ent	e
@@ -3626,6 +3626,13 @@
 506	adj	nøytr_TT fl_0 be_0	fullst	rå -	5	komp	ere
 506	adj	nøytr_TT fl_0 be_0	fullst	rå -	6	sup ub	est
 506	adj	nøytr_TT fl_0 be_0	fullst	rå -	7	sup be	este
+507	adj	nøytr_T	fullst	nøktern	1	pos m/f ub ent	
+507	adj	nøytr_T	fullst	nøktern	2	pos fl	e
+507	adj	nøytr_T	fullst	nøktern	3	pos be ent	e
+507	adj	nøytr_T	fullst	nøktern	4	pos nøyt ub ent	t
+507	adj	nøytr_T	fullst	nøktern	5	komp	-
+507	adj	nøytr_T	fullst	nøktern	6	sup ub	-
+507	adj	nøytr_T	fullst	nøktern	7	sup be	-
 508	adj	nøytr_0 redusertend_sup	fullst på_IG	kraftig	1	pos m/f ub ent	
 508	adj	nøytr_0 redusertend_sup	fullst på_IG	kraftig	2	pos fl	e
 508	adj	nøytr_0 redusertend_sup	fullst på_IG	kraftig	3	pos be ent	e
@@ -3633,6 +3640,13 @@
 508	adj	nøytr_0 redusertend_sup	fullst på_IG	kraftig	5	komp	ere
 508	adj	nøytr_0 redusertend_sup	fullst på_IG	kraftig	6	sup ub	st
 508	adj	nøytr_0 redusertend_sup	fullst på_IG	kraftig	7	sup be	ste
+509	adj	nøytr_0		diskré -	1	pos m/f ub ent	é
+509	adj	nøytr_0		diskré -	2	pos fl	ee
+509	adj	nøytr_0		diskré -	3	pos be ent	ee
+509	adj	nøytr_0		diskré -	4	pos nøyt ub ent	é
+509	adj	nøytr_0		diskré -	5	komp	-
+509	adj	nøytr_0		diskré -	6	sup ub	-
+509	adj	nøytr_0		diskré -	7	sup be	-
 510	adj	nøytr_T redusertend_komp_sup	fullst	høg -	1	pos m/f ub ent	
 510	adj	nøytr_T redusertend_komp_sup	fullst	høg -	2	pos fl	e
 510	adj	nøytr_T redusertend_komp_sup	fullst	høg -	3	pos be ent	e
@@ -3640,6 +3654,13 @@
 510	adj	nøytr_T redusertend_komp_sup	fullst	høg -	5	komp	re
 510	adj	nøytr_T redusertend_komp_sup	fullst	høg -	6	sup ub	st
 510	adj	nøytr_T redusertend_komp_sup	fullst	høg -	7	sup be	ste
+511	adj	nøytr_TT		valgfri	1	pos m/f ub ent	
+511	adj	nøytr_TT		valgfri	2	pos fl	e
+511	adj	nøytr_TT		valgfri	3	pos be ent	e
+511	adj	nøytr_TT		valgfri	4	pos nøyt ub ent	tt
+511	adj	nøytr_TT		valgfri	5	komp	-
+511	adj	nøytr_TT		valgfri	6	sup ub	-
+511	adj	nøytr_TT		valgfri	7	sup be	-
 512	adj	nøytr_0 fl_0 be_0	fullst	ru -	1	pos m/f ub ent	
 512	adj	nøytr_0 fl_0 be_0	fullst	ru -	2	pos fl	
 512	adj	nøytr_0 fl_0 be_0	fullst	ru -	3	pos be ent	
@@ -3675,6 +3696,20 @@
 516	adj	nøytr_0 	uten_komp_sup	akterst	5	komp	-
 516	adj	nøytr_0 	uten_komp_sup	akterst	6	sup ub	-
 516	adj	nøytr_0 	uten_komp_sup	akterst	7	sup be	-
+517	adj	nøytr_0 fl_0 be_0		diskré	1	pos m/f ub ent	é
+517	adj	nøytr_0 fl_0 be_0		diskré	2	pos fl	é
+517	adj	nøytr_0 fl_0 be_0		diskré	3	pos be ent	é
+517	adj	nøytr_0 fl_0 be_0		diskré	4	pos nøyt ub ent	é
+517	adj	nøytr_0 fl_0 be_0		diskré	5	komp	-
+517	adj	nøytr_0 fl_0 be_0		diskré	6	sup ub	-
+517	adj	nøytr_0 fl_0 be_0		diskré	7	sup be	-
+518	adj	nøytr_0		forbundsvis	1	pos m/f ub ent	
+518	adj	nøytr_0		forbundsvis	2	pos fl	e
+518	adj	nøytr_0		forbundsvis	3	pos be ent	e
+518	adj	nøytr_0		forbundsvis	4	pos nøyt ub ent	
+518	adj	nøytr_0		forbundsvis	5	komp	-
+518	adj	nøytr_0		forbundsvis	6	sup ub	-
+518	adj	nøytr_0		forbundsvis	7	sup be	-
 519	adj		enkelttilfelle	verre	1	pos m/f ub ent	-
 519	adj		enkelttilfelle	verre	2	pos fl	-
 519	adj		enkelttilfelle	verre	3	pos be ent	-
@@ -3689,6 +3724,13 @@
 520	adj	nøytr_-T	fullst	øde -	5	komp	ere
 520	adj	nøytr_-T	fullst	øde -	6	sup ub	est
 520	adj	nøytr_-T	fullst	øde -	7	sup be	este
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	1	pos m/f ub ent	
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	2	pos fl	
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	3	pos be ent	
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	4	pos nøyt ub ent	tt
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	5	komp	-
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	6	sup ub	-
+521	adj	nøytr_TT fl_0 be_0		mørkeblå	7	sup be	-
 522	adj		enkelttilfelle	jamn	1	pos m/f ub ent	+
 522	adj		enkelttilfelle	jamn	2	pos fl	+e
 522	adj		enkelttilfelle	jamn	3	pos be ent	+e
@@ -3696,6 +3738,13 @@
 522	adj		enkelttilfelle	jamn	5	komp	+ere
 522	adj		enkelttilfelle	jamn	6	sup ub	+est
 522	adj		enkelttilfelle	jamn	7	sup be	+este
+523	adj			mannjamn	1	pos m/f ub ent	+
+523	adj			mannjamn	2	pos fl	+e
+523	adj			mannjamn	3	pos be ent	+e
+523	adj			mannjamn	4	pos nøyt ub ent	t
+523	adj			mannjamn	5	komp	-
+523	adj			mannjamn	6	sup ub	-
+523	adj			mannjamn	7	sup be	-
 524	adj	nøytr_-T	fullst	frekk	1	pos m/f ub ent	++
 524	adj	nøytr_-T	fullst	frekk	2	pos fl	++e
 524	adj	nøytr_-T	fullst	frekk	3	pos be ent	++e
@@ -3710,6 +3759,27 @@
 526	adj	vokalskifte_nøytr nøytr_T	fullst	feit -	5	komp	i+ere
 526	adj	vokalskifte_nøytr nøytr_T	fullst	feit -	6	sup ub	i+est
 526	adj	vokalskifte_nøytr nøytr_T	fullst	feit -	7	sup be	i+este
+527	adj	nøytr_-T		øde	1	pos m/f ub ent	e
+527	adj	nøytr_-T		øde	2	pos fl	e
+527	adj	nøytr_-T		øde	3	pos be ent	e
+527	adj	nøytr_-T		øde	4	pos nøyt ub ent	t
+527	adj	nøytr_-T		øde	5	komp	-
+527	adj	nøytr_-T		øde	6	sup ub	-
+527	adj	nøytr_-T		øde	7	sup be	-
+528	adj	nøytr_-T		kriminell	1	pos m/f ub ent	++
+528	adj	nøytr_-T		kriminell	2	pos fl	++e
+528	adj	nøytr_-T		kriminell	3	pos be ent	++e
+528	adj	nøytr_-T		kriminell	4	pos nøyt ub ent	+t
+528	adj	nøytr_-T		kriminell	5	komp	-
+528	adj	nøytr_-T		kriminell	6	sup ub	-
+528	adj	nøytr_-T		kriminell	7	sup be	-
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	1	pos m/f ub ent	i+
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	2	pos fl	i+e
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	3	pos be ent	i+e
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	4	pos nøyt ub ent	++
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	5	komp	-
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	6	sup ub	-
+529	adj	vokalskifte_nøytr nøytr_T		smellfeit	7	sup be	-
 530	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	tettskrevet	1	pos m/f ub ent	et
 530	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	tettskrevet	2	pos fl	ne
 530	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	tettskrevet	3	pos be ent	ne
@@ -3717,6 +3787,13 @@
 530	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	tettskrevet	5	komp	nere
 530	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	tettskrevet	6	sup ub	nest
 530	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	tettskrevet	7	sup be	neste
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	1	pos m/f ub ent	et
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	2	pos fl	ne
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	3	pos be ent	ne
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	4	pos nøyt ub ent	et
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	5	komp	-
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	6	sup ub	-
+531	adj	på_ET utskyt_fl  utskyt_be fl_NE be_NE		nedskrevet	7	sup be	-
 532	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	nedfrosset	1	pos m/f ub ent	++et
 532	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	nedfrosset	2	pos fl	+ne
 532	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	nedfrosset	3	pos be ent	+ne
@@ -3724,6 +3801,13 @@
 532	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	nedfrosset	5	komp	+nere
 532	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	nedfrosset	6	sup ub	+nest
 532	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på ET	nedfrosset	7	sup be	+neste
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	1	pos m/f ub ent	++et
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	2	pos fl	+ne
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	3	pos be ent	+ne
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	4	pos nøyt ub ent	++et
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	5	komp	-
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	6	sup ub	-
+533	adj	på_ET forenkl utskyt_fl  utskyt_be fl_NE		nedfrosset	7	sup be	-
 534	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE	fullst	helhjertet -	1	pos m/f ub ent	et
 534	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE	fullst	helhjertet -	2	pos fl	ede
 534	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE	fullst	helhjertet -	3	pos be ent	ede
@@ -3731,6 +3815,13 @@
 534	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE	fullst	helhjertet -	5	komp	etere
 534	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE	fullst	helhjertet -	6	sup ub	etest
 534	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE	fullst	helhjertet -	7	sup be	eteste
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	1	pos m/f ub ent	et
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	2	pos fl	ede
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	3	pos be ent	ede
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	4	pos nøyt ub ent	et
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	5	komp	-
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	6	sup ub	-
+535	adj	på_ET utskyt_fl  utskyt_be fl_DE be_DE		helhjertet	7	sup be	-
 540	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE	fullst	uskreven	1	pos m/f ub ent	en
 540	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE	fullst	uskreven	2	pos fl	ne
 540	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE	fullst	uskreven	3	pos be ent	ne
@@ -3738,6 +3829,13 @@
 540	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE	fullst	uskreven	5	komp	nere
 540	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE	fullst	uskreven	6	sup ub	nest
 540	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE	fullst	uskreven	7	sup be	neste
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	1	pos m/f ub ent	en
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	2	pos fl	ne
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	3	pos be ent	ne
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	4	pos nøyt ub ent	et
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	5	komp	-
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	6	sup ub	-
+541	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE		uskreven	7	sup be	-
 542	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE	fullst	bortløpen -	1	pos m/f ub ent	en
 542	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE	fullst	bortløpen -	2	pos fl	te
 542	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE	fullst	bortløpen -	3	pos be ent	te
@@ -3745,6 +3843,13 @@
 542	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE	fullst	bortløpen -	5	komp	nere
 542	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE	fullst	bortløpen -	6	sup ub	nest
 542	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE	fullst	bortløpen -	7	sup be	neste
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	1	pos m/f ub ent	en
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	2	pos fl	te
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	3	pos be ent	te
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	4	pos nøyt ub ent	et
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	5	komp	-
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	6	sup ub	-
+543	adj	på_EN utskyt_fl  utskyt_be fl_TE be_TE		bortløpen	7	sup be	-
 544	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT	fullst	vrien -	1	pos m/f ub ent	en
 544	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT	fullst	vrien -	2	pos fl	ne
 544	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT	fullst	vrien -	3	pos be ent	ne
@@ -3752,6 +3857,13 @@
 544	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT	fullst	vrien -	5	komp	nere
 544	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT	fullst	vrien -	6	sup ub	nest
 544	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT	fullst	vrien -	7	sup be	neste
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	1	pos m/f ub ent	en
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	2	pos fl	ne
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	3	pos be ent	ne
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	4	pos nøyt ub ent	ent
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	5	komp	-
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	6	sup ub	-
+545	adj	på_EN utskyt_fl  utskyt_be fl_NE be_NE nøyt_ENT		vrien	7	sup be	-
 546	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på EN	viderekommen	1	pos m/f ub ent	++en
 546	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på EN	viderekommen	2	pos fl	+ne
 546	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på EN	viderekommen	3	pos be ent	+ne
@@ -3759,6 +3871,13 @@
 546	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på EN	viderekommen	5	komp	+nere
 546	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på EN	viderekommen	6	sup ub	+nest
 546	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE	fullst av partisipp på EN	viderekommen	7	sup be	+neste
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	1	pos m/f ub ent	++en
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	2	pos fl	+ne
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	3	pos be ent	+ne
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	4	pos nøyt ub ent	++et
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	5	komp	-
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	6	sup ub	-
+547	adj	på_EN forenkl utskyt_fl  utskyt_be fl_NE be_NE		viderekommen	7	sup be	-
 548	adj		enkelttilfelle	maken -	1	pos m/f ub ent	en
 548	adj		enkelttilfelle	maken -	2	pos fl	ne
 548	adj		enkelttilfelle	maken -	3	pos be ent	ne
@@ -3766,6 +3885,13 @@
 548	adj		enkelttilfelle	maken -	5	komp	nere
 548	adj		enkelttilfelle	maken -	6	sup ub	nest
 548	adj		enkelttilfelle	maken -	7	sup be	neste
+549	adj		enkelttilfelle	maken	1	pos m/f ub ent	en
+549	adj		enkelttilfelle	maken	2	pos fl	ne
+549	adj		enkelttilfelle	maken	3	pos be ent	ne
+549	adj		enkelttilfelle	maken	4	pos nøyt ub ent	en
+549	adj		enkelttilfelle	maken	5	komp	-
+549	adj		enkelttilfelle	maken	6	sup ub	-
+549	adj		enkelttilfelle	maken	7	sup be	-
 560	adj	på_EL_EN_ER utskyt	fullst	simpel	1	pos m/f ub ent	e%
 560	adj	på_EL_EN_ER utskyt	fullst	simpel	2	pos fl	%e
 560	adj	på_EL_EN_ER utskyt	fullst	simpel	3	pos be ent	%e
@@ -3773,6 +3899,13 @@
 560	adj	på_EL_EN_ER utskyt	fullst	simpel	5	komp	%ere
 560	adj	på_EL_EN_ER utskyt	fullst	simpel	6	sup ub	%est
 560	adj	på_EL_EN_ER utskyt	fullst	simpel	7	sup be	%este
+561	adj	på_EL_EN_ER utskyt		singel	1	pos m/f ub ent	e%
+561	adj	på_EL_EN_ER utskyt		singel	2	pos fl	%e
+561	adj	på_EL_EN_ER utskyt		singel	3	pos be ent	%e
+561	adj	på_EL_EN_ER utskyt		singel	4	pos nøyt ub ent	e%t
+561	adj	på_EL_EN_ER utskyt		singel	5	komp	-
+561	adj	på_EL_EN_ER utskyt		singel	6	sup ub	-
+561	adj	på_EL_EN_ER utskyt		singel	7	sup be	-
 562	adj	på_EL_EN_ER utskyt forenkl	fullst	ekkel	1	pos m/f ub ent	++e%
 562	adj	på_EL_EN_ER utskyt forenkl	fullst	ekkel	2	pos fl	+%e
 562	adj	på_EL_EN_ER utskyt forenkl	fullst	ekkel	3	pos be ent	+%e
@@ -3780,6 +3913,13 @@
 562	adj	på_EL_EN_ER utskyt forenkl	fullst	ekkel	5	komp	+%ere
 562	adj	på_EL_EN_ER utskyt forenkl	fullst	ekkel	6	sup ub	+%est
 562	adj	på_EL_EN_ER utskyt forenkl	fullst	ekkel	7	sup be	+%este
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	1	pos m/f ub ent	++e%
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	2	pos fl	+%e
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	3	pos be ent	+%e
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	4	pos nøyt ub ent	++e%t
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	5	komp	-
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	6	sup ub	-
+563	adj	på_EL_EN_ER utskyt forenkl		dobbel	7	sup be	-
 570	adj	MM	fullst også for liketil og likedan	tam	1	pos m/f ub ent	+
 570	adj	MM	fullst også for liketil og likedan	tam	2	pos fl	++e
 570	adj	MM	fullst også for liketil og likedan	tam	3	pos be ent	++e
@@ -3787,6 +3927,13 @@
 570	adj	MM	fullst også for liketil og likedan	tam	5	komp	++ere
 570	adj	MM	fullst også for liketil og likedan	tam	6	sup ub	++est
 570	adj	MM	fullst også for liketil og likedan	tam	7	sup be	++este
+571	adj	MM		hestedum	1	pos m/f ub ent	+
+571	adj	MM		hestedum	2	pos fl	++e
+571	adj	MM		hestedum	3	pos be ent	++e
+571	adj	MM		hestedum	4	pos nøyt ub ent	+t
+571	adj	MM		hestedum	5	komp	-
+571	adj	MM		hestedum	6	sup ub	-
+571	adj	MM		hestedum	7	sup be	-
 572	adj	nøytr_0 konsfordobling_NN	fullst	likedan -	1	pos m/f ub ent	+
 572	adj	nøytr_0 konsfordobling_NN	fullst	likedan -	2	pos fl	++e
 572	adj	nøytr_0 konsfordobling_NN	fullst	likedan -	3	pos be ent	++e
@@ -3794,6 +3941,13 @@
 572	adj	nøytr_0 konsfordobling_NN	fullst	likedan -	5	komp	++ere
 572	adj	nøytr_0 konsfordobling_NN	fullst	likedan -	6	sup ub	++est
 572	adj	nøytr_0 konsfordobling_NN	fullst	likedan -	7	sup be	++este
+573	adj	nøytr_0 konsfordobling_NN		likedan	1	pos m/f ub ent	+
+573	adj	nøytr_0 konsfordobling_NN		likedan	2	pos fl	++e
+573	adj	nøytr_0 konsfordobling_NN		likedan	3	pos be ent	++e
+573	adj	nøytr_0 konsfordobling_NN		likedan	4	pos nøyt ub ent	+
+573	adj	nøytr_0 konsfordobling_NN		likedan	5	komp	-
+573	adj	nøytr_0 konsfordobling_NN		likedan	6	sup ub	-
+573	adj	nøytr_0 konsfordobling_NN		likedan	7	sup be	-
 574	adj	på_SOM redusertend_sup	fullst	tvilsom	1	pos m/f ub ent	+
 574	adj	på_SOM redusertend_sup	fullst	tvilsom	2	pos fl	++e
 574	adj	på_SOM redusertend_sup	fullst	tvilsom	3	pos be ent	++e
@@ -3808,6 +3962,13 @@
 575	adj	på_IS utskyt_fl utskyt_be	fullst	ymis	5	komp	isere
 575	adj	på_IS utskyt_fl utskyt_be	fullst	ymis	6	sup ub	isest
 575	adj	på_IS utskyt_fl utskyt_be	fullst	ymis	7	sup be	iseste
+576	adj	på_IS utskyt_fl utskyt_be		ymis	1	pos m/f ub ent	is
+576	adj	på_IS utskyt_fl utskyt_be		ymis	2	pos fl	se
+576	adj	på_IS utskyt_fl utskyt_be		ymis	3	pos be ent	se
+576	adj	på_IS utskyt_fl utskyt_be		ymis	4	pos nøyt ub ent	ist
+576	adj	på_IS utskyt_fl utskyt_be		ymis	5	komp	-
+576	adj	på_IS utskyt_fl utskyt_be		ymis	6	sup ub	-
+576	adj	på_IS utskyt_fl utskyt_be		ymis	7	sup be	-
 600	adj	omlyd_A>E	fullst enkelttilfelle	lang	1	pos m/f ub ent	lang
 600	adj	omlyd_A>E	fullst enkelttilfelle	lang	2	pos fl	lange
 600	adj	omlyd_A>E	fullst enkelttilfelle	lang	3	pos be ent	lange
@@ -3899,6 +4060,20 @@
 622	adj		enkelttilfelle	nær -	5	komp	mere
 622	adj		enkelttilfelle	nær -	6	sup ub	mest
 622	adj		enkelttilfelle	nær -	7	sup be	meste
+623	adj	uten gradbøy		eldgammal	1	pos m/f ub ent	gammal
+623	adj	uten gradbøy		eldgammal	2	pos fl	gamle
+623	adj	uten gradbøy		eldgammal	3	pos be ent	gamle
+623	adj	uten gradbøy		eldgammal	4	pos nøyt ub ent	gammalt
+623	adj	uten gradbøy		eldgammal	5	komp	-
+623	adj	uten gradbøy		eldgammal	6	sup ub	-
+623	adj	uten gradbøy		eldgammal	7	sup be	-
+624	adj	uten gradbøy		eldgammel	1	pos m/f ub ent	gammel
+624	adj	uten gradbøy		eldgammel	2	pos fl	gamle
+624	adj	uten gradbøy		eldgammel	3	pos be ent	gamle
+624	adj	uten gradbøy		eldgammel	4	pos nøyt ub ent	gammelt
+624	adj	uten gradbøy		eldgammel	5	komp	-
+624	adj	uten gradbøy		eldgammel	6	sup ub	-
+624	adj	uten gradbøy		eldgammel	7	sup be	-
 630	adj	suppletiv	fullst enkelttilfelle	mye	1	pos m/f ub ent	mye
 630	adj	suppletiv	fullst enkelttilfelle	mye	2	pos fl	mye
 630	adj	suppletiv	fullst enkelttilfelle	mye	3	pos be ent	mye
@@ -3971,6 +4146,22 @@
 666	adj	suppletiv	fullst enkelttilfelle	liten -	6	komp	mindre
 666	adj	suppletiv	fullst enkelttilfelle	liten -	7	sup ub	minst
 666	adj	suppletiv	fullst enkelttilfelle	liten -	8	sup be	minste
+667	adj	uten gradbøy		ørliten	1	pos m/f ub ent	liten
+667	adj	uten gradbøy		ørliten	2	pos fem ub ent	lita
+667	adj	uten gradbøy		ørliten	3	pos nøyt ub ent	lite
+667	adj	uten gradbøy		ørliten	4	pos be ent	lille
+667	adj	uten gradbøy		ørliten	5	pos fl	små
+667	adj	uten gradbøy		ørliten	6	komp	-
+667	adj	uten gradbøy		ørliten	7	sup ub	-
+667	adj	uten gradbøy		ørliten	8	sup be	-
+668	adj	uten gradbøy		ørliten	1	pos m/f ub ent	liten
+668	adj	uten gradbøy		ørliten	2	pos fem ub ent	-
+668	adj	uten gradbøy		ørliten	3	pos nøyt ub ent	smått
+668	adj	uten gradbøy		ørliten	4	pos be ent	vesle
+668	adj	uten gradbøy		ørliten	5	pos fl	små
+668	adj	uten gradbøy		ørliten	6	komp	-
+668	adj	uten gradbøy		ørliten	7	sup ub	-
+668	adj	uten gradbøy		ørliten	8	sup be	-
 674	adj <adv>		enkelttilfelle	lenge -	1	pos	lenge
 674	adj <adv>		enkelttilfelle	lenge -	2	komp	lengre
 674	adj <adv>		enkelttilfelle	lenge -	3	sup	lengst

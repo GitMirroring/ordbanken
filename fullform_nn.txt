@@ -27766,6 +27766,10 @@
 3697	augnepål	augnepålen	subst mask appell eint bu normert	700	2
 3697	augnepål	augnepålar	subst mask appell fl ub normert	700	3
 3697	augnepål	augnepålane	subst mask appell fl bu normert	700	4
+3697	augnepål	augnepål	subst fem appell eint ub normert	900	1
+3697	augnepål	augnepåla	subst fem appell eint bu normert	900	2
+3697	augnepål	augnepåler	subst fem appell fl ub normert	900	3
+3697	augnepål	augnepålene	subst fem appell fl bu normert	900	4
 3698	augnepale	augnepale	subst mask appell eint ub normert	702	1
 3698	augnepale	augnepalen	subst mask appell eint bu normert	702	2
 3698	augnepale	augnepalar	subst mask appell fl ub normert	702	3
@@ -81409,29 +81413,29 @@
 9655	bregde	bregd	verb imp <intrans1> <trans1> <trans9> normert	393	13
 9655	bregde	bregd	verb imp <intrans1> <trans1> <trans9> normert	393T	13
 9655	bregde	bregd	verb imp <intrans1> <trans1> <trans9> unormert	393K1	13
-9655	bregde	bregde	verb inf <intrans1> <trans1> <trans9> unormert	402	1
+9655	bregde	bregde	verb inf <intrans1> <trans1> <trans9> normert	402	1
 9655	bregde	bregde	verb inf <intrans1> <trans1> <trans9> unormert	402K1	1
-9655	bregde	bregda	verb inf <intrans1> <trans1> <trans9> unormert	402	2
+9655	bregde	bregda	verb inf <intrans1> <trans1> <trans9> normert	402	2
 9655	bregde	bregda	verb inf <intrans1> <trans1> <trans9> unormert	402K1	2
-9655	bregde	bregder	verb pres <intrans1> <trans1> <trans9> unormert	402	3
+9655	bregde	bregder	verb pres <intrans1> <trans1> <trans9> normert	402	3
 9655	bregde	bregder	verb pres <intrans1> <trans1> <trans9> unormert	402K1	3
+9655	bregde	bregdast	verb inf pass <intrans1> <trans1> <trans9> normert	402	4
 9655	bregde	bregdas	verb inf pass <intrans1> <trans1> <trans9> unormert	402K1	4
-9655	bregde	bregdast	verb inf pass <intrans1> <trans1> <trans9> unormert	402	4
-9655	bregde	bregde	verb pret <intrans1> <trans1> <trans9> unormert	402	5
+9655	bregde	bregde	verb pret <intrans1> <trans1> <trans9> normert	402	5
 9655	bregde	bregde	verb pret <intrans1> <trans1> <trans9> unormert	402K1	5
-9655	bregde	bregt	verb perf-part <intrans1> <trans1> <trans9> unormert	402	6
+9655	bregde	bregt	verb perf-part <intrans1> <trans1> <trans9> normert	402	6
 9655	bregde	bregt	verb perf-part <intrans1> <trans1> <trans9> unormert	402K1	6
-9655	bregde	bregt	adj <perf-part> nøyt ub eint <intrans1> <trans1> <trans9> unormert	402	7
+9655	bregde	bregt	adj <perf-part> nøyt ub eint <intrans1> <trans1> <trans9> normert	402	7
 9655	bregde	bregt	adj <perf-part> nøyt ub eint <intrans1> <trans1> <trans9> unormert	402K1	7
-9655	bregde	bregd	adj <perf-part> m/f ub eint <intrans1> <trans1> <trans9> unormert	402	8
+9655	bregde	bregd	adj <perf-part> m/f ub eint <intrans1> <trans1> <trans9> normert	402	8
 9655	bregde	bregt	adj <perf-part> m/f ub eint <intrans1> <trans1> <trans9> unormert	402K1	8
-9655	bregde	bregde	adj <perf-part> bu eint <intrans1> <trans1> <trans9> unormert	402	10
+9655	bregde	bregde	adj <perf-part> bu eint <intrans1> <trans1> <trans9> normert	402	10
 9655	bregde	bregde	adj <perf-part> bu eint <intrans1> <trans1> <trans9> unormert	402K1	10
-9655	bregde	bregde	adj <perf-part> fl <intrans1> <trans1> <trans9> unormert	402	11
+9655	bregde	bregde	adj <perf-part> fl <intrans1> <trans1> <trans9> normert	402	11
 9655	bregde	bregde	adj <perf-part> fl <intrans1> <trans1> <trans9> unormert	402K1	11
-9655	bregde	bregdande	adj <pres-part> <intrans1> <trans1> <trans9> unormert	402	12
+9655	bregde	bregdande	adj <pres-part> <intrans1> <trans1> <trans9> normert	402	12
 9655	bregde	bregdande	adj <pres-part> <intrans1> <trans1> <trans9> unormert	402K1	12
-9655	bregde	bregd	verb imp <intrans1> <trans1> <trans9> unormert	402	13
+9655	bregde	bregd	verb imp <intrans1> <trans1> <trans9> normert	402	13
 9655	bregde	bregd	verb imp <intrans1> <trans1> <trans9> unormert	402K1	13
 9656	bregne	bregne	subst mask appell eint ub normert	702	1
 9656	bregne	bregnen	subst mask appell eint bu normert	702	2
@@ -106715,13 +106719,13 @@
 13006	dagfivrelde	dagfivreldet	subst nøyt appell eint bu unormert	811	2
 13006	dagfivrelde	dagfivrelde	subst nøyt appell fl ub unormert	811	3
 13006	dagfivrelde	dagfivreldi	subst nøyt appell fl bu unormert	811	4
-13007	daggamal	daggamal	adj pos m/f ub eint normert	500	1
-13007	daggamal	daggamale	adj pos fl normert	500	2
-13007	daggamal	daggamale	adj pos bu eint normert	500	3
-13007	daggamal	daggamalt	adj pos nøyt ub eint normert	500	4
-13007	daggamal	daggamalare	adj komp normert	500	5
-13007	daggamal	daggamalast	adj sup ub normert	500	6
-13007	daggamal	daggamalaste	adj sup bu normert	500	7
+13007	daggamal	daggamal	adj pos m/f ub eint normert	611	1
+13007	daggamal	daggamle	adj pos fl normert	611	2
+13007	daggamal	daggamle	adj pos bu eint normert	611	3
+13007	daggamal	daggamalt	adj pos nøyt ub eint normert	611	4
+13007	daggamal	dageldre	adj komp normert	611	5
+13007	daggamal	dageldst	adj sup ub normert	611	6
+13007	daggamal	dageldste	adj sup bu normert	611	7
 13008	daggammal	daggammal	adj pos m/f ub eint normert	610	1
 13008	daggammal	daggamle	adj pos fl normert	610	2
 13008	daggammal	daggamle	adj pos bu eint normert	610	3
@@ -623856,17 +623860,17 @@
 72794	påslag	påslaget	subst nøyt appell eint bu unormert	810	2
 72794	påslag	påslag	subst nøyt appell fl ub unormert	810	3
 72794	påslag	påslagi	subst nøyt appell fl bu unormert	810	4
-72795	påsmurd	påsmurd	adj pos m/f ub eint normert	510	1
-72795	påsmurd	påsmurde	adj pos fl normert	510	2
-72795	påsmurd	påsmurde	adj pos bu eint normert	510	3
-72795	påsmurd	påsmurd	adj pos nøyt ub eint normert	510	4
-72795	påsmurd	påsmurdare	adj komp normert	510	5
-72795	påsmurd	påsmurdast	adj sup ub normert	510	6
-72795	påsmurd	påsmurdaste	adj sup bu normert	510	7
-72795	påsmurd	påsmurd	adj pos m/f ub eint unormert	609	1
-72795	påsmurd	påsmurde	adj pos fl unormert	609	2
-72795	påsmurd	påsmurde	adj pos bu eint unormert	609	3
-72795	påsmurd	påsmurt	adj pos nøyt ub eint unormert	609	4
+72795	påsmurd	påsmurd	adj pos m/f ub eint unormert	510	1
+72795	påsmurd	påsmurde	adj pos fl unormert	510	2
+72795	påsmurd	påsmurde	adj pos bu eint unormert	510	3
+72795	påsmurd	påsmurd	adj pos nøyt ub eint unormert	510	4
+72795	påsmurd	påsmurdare	adj komp unormert	510	5
+72795	påsmurd	påsmurdast	adj sup ub unormert	510	6
+72795	påsmurd	påsmurdaste	adj sup bu unormert	510	7
+72795	påsmurd	påsmurd	adj pos m/f ub eint normert	609	1
+72795	påsmurd	påsmurde	adj pos fl normert	609	2
+72795	påsmurd	påsmurde	adj pos bu eint normert	609	3
+72795	påsmurd	påsmurt	adj pos nøyt ub eint normert	609	4
 72796	påsmurt	påsmurt	adj pos m/f ub eint unormert	511	1
 72796	påsmurt	påsmurte	adj pos fl unormert	511	2
 72796	påsmurt	påsmurte	adj pos bu eint unormert	511	3
@@ -654990,10 +654994,10 @@
 76265	rømme	rømmen	subst mask appell eint bu normert	702	2
 76265	rømme	rømmar	subst mask appell fl ub normert	702	3
 76265	rømme	rømmane	subst mask appell fl bu normert	702	4
-76266	rjome	rjome	subst mask appell eint ub unormert	702	1
-76266	rjome	rjomen	subst mask appell eint bu unormert	702	2
-76266	rjome	rjomar	subst mask appell fl ub unormert	702	3
-76266	rjome	rjomane	subst mask appell fl bu unormert	702	4
+76266	rjome	rjome	subst mask appell eint ub normert	702	1
+76266	rjome	rjomen	subst mask appell eint bu normert	702	2
+76266	rjome	rjomar	subst mask appell fl ub normert	702	3
+76266	rjome	rjomane	subst mask appell fl bu normert	702	4
 76267	rømme	rømme	verb inf <intrans1> <trans1> <trans11/frå> normert	023	1
 76267	rømme	rømme	verb inf <intrans1> <trans1> <trans11/frå> unormert	023K1	1
 76267	rømme	rømma	verb inf <intrans1> <trans1> <trans11/frå> normert	023	2
@@ -815826,29 +815830,29 @@
 93490	sælde	sældande	adj <pres-part> <trans1> unormert	037K1	12
 93490	sælde	sæld	verb imp <trans1> unormert	037	13
 93490	sælde	sæld	verb imp <trans1> unormert	037K1	13
-93490	sælde	sælde	verb inf <trans1> unormert	393	1
+93490	sælde	sælde	verb inf <trans1> normert	393	1
 93490	sælde	sælde	verb inf <trans1> unormert	393K1	1
-93490	sælde	sælda	verb inf <trans1> unormert	393	2
+93490	sælde	sælda	verb inf <trans1> normert	393	2
 93490	sælde	sælda	verb inf <trans1> unormert	393K1	2
-93490	sælde	sælder	verb pres <trans1> unormert	393	3
+93490	sælde	sælder	verb pres <trans1> normert	393	3
 93490	sælde	sælder	verb pres <trans1> unormert	393K1	3
+93490	sælde	sældast	verb inf pass <trans1> normert	393	4
 93490	sælde	sældas	verb inf pass <trans1> unormert	393K1	4
-93490	sælde	sældast	verb inf pass <trans1> unormert	393	4
-93490	sælde	sælde	verb pret <trans1> unormert	393	5
+93490	sælde	sælde	verb pret <trans1> normert	393	5
 93490	sælde	sælde	verb pret <trans1> unormert	393K1	5
-93490	sælde	sæld	verb perf-part <trans1> unormert	393	6
+93490	sælde	sæld	verb perf-part <trans1> normert	393	6
 93490	sælde	sæld	verb perf-part <trans1> unormert	393K1	6
-93490	sælde	sæld	adj <perf-part> nøyt ub eint <trans1> unormert	393	7
+93490	sælde	sæld	adj <perf-part> nøyt ub eint <trans1> normert	393	7
 93490	sælde	sæld	adj <perf-part> nøyt ub eint <trans1> unormert	393K1	7
-93490	sælde	sæld	adj <perf-part> m/f ub eint <trans1> unormert	393	8
+93490	sælde	sæld	adj <perf-part> m/f ub eint <trans1> normert	393	8
 93490	sælde	sæld	adj <perf-part> m/f ub eint <trans1> unormert	393K1	8
-93490	sælde	sælde	adj <perf-part> bu eint <trans1> unormert	393	10
+93490	sælde	sælde	adj <perf-part> bu eint <trans1> normert	393	10
 93490	sælde	sælde	adj <perf-part> bu eint <trans1> unormert	393K1	10
-93490	sælde	sælde	adj <perf-part> fl <trans1> unormert	393	11
+93490	sælde	sælde	adj <perf-part> fl <trans1> normert	393	11
 93490	sælde	sælde	adj <perf-part> fl <trans1> unormert	393K1	11
-93490	sælde	sældande	adj <pres-part> <trans1> unormert	393	12
+93490	sælde	sældande	adj <pres-part> <trans1> normert	393	12
 93490	sælde	sældande	adj <pres-part> <trans1> unormert	393K1	12
-93490	sælde	sæld	verb imp <trans1> unormert	393	13
+93490	sælde	sæld	verb imp <trans1> normert	393	13
 93490	sælde	sæld	verb imp <trans1> unormert	393K1	13
 93490	sælde	sælde	verb inf <trans1> normert	402	1
 93490	sælde	sælde	verb inf <trans1> unormert	402K1	1
@@ -842449,20 +842453,10 @@
 96676	tilvalsfag	tilvalsfaget	subst nøyt appell eint bu unormert	810	2
 96676	tilvalsfag	tilvalsfag	subst nøyt appell fl ub unormert	810	3
 96676	tilvalsfag	tilvalsfagi	subst nøyt appell fl bu unormert	810	4
-96677	tilvand	tilvand	adj pos m/f ub eint normert	500	1
-96677	tilvand	tilvande	adj pos fl normert	500	2
-96677	tilvand	tilvande	adj pos bu eint normert	500	3
-96677	tilvand	tilvandt	adj pos nøyt ub eint normert	500	4
-96677	tilvand	tilvandare	adj komp normert	500	5
-96677	tilvand	tilvandast	adj sup ub normert	500	6
-96677	tilvand	tilvandaste	adj sup bu normert	500	7
-96677	tilvand	tilvand	adj pos m/f ub eint unormert	510	1
-96677	tilvand	tilvande	adj pos fl unormert	510	2
-96677	tilvand	tilvande	adj pos bu eint unormert	510	3
-96677	tilvand	tilvand	adj pos nøyt ub eint unormert	510	4
-96677	tilvand	tilvandare	adj komp unormert	510	5
-96677	tilvand	tilvandast	adj sup ub unormert	510	6
-96677	tilvand	tilvandaste	adj sup bu unormert	510	7
+96677	tilvand	tilvand	adj pos m/f ub eint normert	609	1
+96677	tilvand	tilvande	adj pos fl normert	609	2
+96677	tilvand	tilvande	adj pos bu eint normert	609	3
+96677	tilvand	tilvant	adj pos nøyt ub eint normert	609	4
 96678	tilvant	tilvant	adj pos m/f ub eint unormert	511	1
 96678	tilvant	tilvante	adj pos fl unormert	511	2
 96678	tilvant	tilvante	adj pos bu eint unormert	511	3
@@ -932030,21 +932024,17 @@
 107410	vanarta	vanartaare	adj komp unormert	533	5
 107410	vanarta	vanartaast	adj sup ub unormert	533	6
 107410	vanarta	vanartaaste	adj sup bu unormert	533	7
-107411	vand	vand	adj pos m/f ub eint unormert	510	1
-107411	vand	vande	adj pos fl unormert	510	2
-107411	vand	vande	adj pos bu eint unormert	510	3
-107411	vand	vand	adj pos nøyt ub eint unormert	510	4
-107411	vand	vandare	adj komp unormert	510	5
-107411	vand	vandast	adj sup ub unormert	510	6
-107411	vand	vandaste	adj sup bu unormert	510	7
 107411	vand	vand	adj pos m/f ub eint normert	609	1
 107411	vand	vande	adj pos fl normert	609	2
 107411	vand	vande	adj pos bu eint normert	609	3
 107411	vand	vant	adj pos nøyt ub eint normert	609	4
-107412	vand	vand	adj pos m/f ub eint normert	609	1
-107412	vand	vande	adj pos fl normert	609	2
-107412	vand	vande	adj pos bu eint normert	609	3
-107412	vand	vant	adj pos nøyt ub eint normert	609	4
+107412	vand	vand	adj pos m/f ub eint normert	500	1
+107412	vand	vande	adj pos fl normert	500	2
+107412	vand	vande	adj pos bu eint normert	500	3
+107412	vand	vandt	adj pos nøyt ub eint normert	500	4
+107412	vand	vandare	adj komp normert	500	5
+107412	vand	vandast	adj sup ub normert	500	6
+107412	vand	vandaste	adj sup bu normert	500	7
 107413	vandal	vandal	subst mask appell eint ub normert	700	1
 107413	vandal	vandalen	subst mask appell eint bu normert	700	2
 107413	vandal	vandalar	subst mask appell fl ub normert	700	3
@@ -997310,8 +997300,8 @@
 118220	Barentshavet	Barentshavet	subst nøyt prop normert	89B	1
 118221	Barkald	Barkald	subst prop normert	997	1
 118222	Barkåker	Barkåker	subst prop normert	997	1
-118223	barne-TV	barne-TV	subst prop normert	997	1
-118224	barne-tv	barne-tv	subst prop normert	997	1
+118223	barne-TV	barne-TV	subst appell normert	990	1
+118224	barne-tv	barne-tv	subst appell normert	990	1
 118225	Barrabas	Barrabas	subst mask prop normert	79B	1
 118226	Barstad	Barstad	subst prop normert	997	1
 118227	Basel	Basel	subst prop normert	997	1
@@ -1002044,10 +1002034,6 @@
 122837	del	delen	subst mask appell eint bu unormert	705	2
 122837	del	deler	subst mask appell fl ub unormert	705	3
 122837	del	delene	subst mask appell fl bu unormert	705	4
-122838	fordel	fordel	subst mask appell eint ub unormert	705	1
-122838	fordel	fordelen	subst mask appell eint bu unormert	705	2
-122838	fordel	fordeler	subst mask appell fl ub unormert	705	3
-122838	fordel	fordelene	subst mask appell fl bu unormert	705	4
 122839	premiere	premiere	subst mask appell eint ub normert	702	1
 122839	premiere	premieren	subst mask appell eint bu normert	702	2
 122839	premiere	premierar	subst mask appell fl ub normert	702	3
@@ -1013522,13 +1013508,10 @@
 123904	alikvot	alikvoten	subst mask appell eint bu normert	700	2
 123904	alikvot	alikvotar	subst mask appell fl ub normert	700	3
 123904	alikvot	alikvotane	subst mask appell fl bu normert	700	4
-123905	alikvot	alikvot	adj pos m/f ub eint normert	510	1
-123905	alikvot	alikvote	adj pos fl normert	510	2
-123905	alikvot	alikvote	adj pos bu eint normert	510	3
-123905	alikvot	alikvot	adj pos nøyt ub eint normert	510	4
-123905	alikvot	alikvotare	adj komp normert	510	5
-123905	alikvot	alikvotast	adj sup ub normert	510	6
-123905	alikvot	alikvotaste	adj sup bu normert	510	7
+123905	alikvot	alikvot	adj pos m/f ub eint normert	511	1
+123905	alikvot	alikvote	adj pos fl normert	511	2
+123905	alikvot	alikvote	adj pos bu eint normert	511	3
+123905	alikvot	alikvot	adj pos nøyt ub eint normert	511	4
 123906	alikvottone	alikvottone	subst mask appell eint ub normert	702	1
 123906	alikvottone	alikvottonen	subst mask appell eint bu normert	702	2
 123906	alikvottone	alikvottonar	subst mask appell fl ub normert	702	3
@@ -1038859,3 +1038842,74 @@
 127482	attvinningsanlegg	attvinningsanlegg	subst nøyt appell fl ub normert	800	3
 127482	attvinningsanlegg	attvinningsanlegga	subst nøyt appell fl bu normert	800	4
 127483	attåt-	attåt-	i sms i sms normert	1003	1
+127484	appelsin-	appelsin-	i sms i sms normert	1003	1
+127485	voven	voven	adj pos m/f ub eint normert	572	1
+127485	voven	vovne	adj pos fl normert	572	2
+127485	voven	vovne	adj pos bu eint normert	572	3
+127485	voven	vove	adj pos nøyt ub eint normert	572	4
+127485	voven	vovnare	adj komp normert	572	5
+127485	voven	vovnast	adj sup ub normert	572	6
+127485	voven	vovnaste	adj sup bu normert	572	7
+127486	øydelagd	øydelagd	adj pos m/f ub eint normert	609	1
+127486	øydelagd	øydelagde	adj pos fl normert	609	2
+127486	øydelagd	øydelagde	adj pos bu eint normert	609	3
+127486	øydelagd	øydelagt	adj pos nøyt ub eint normert	609	4
+127487	send	send	adj pos m/f ub eint normert	500	1
+127487	send	sende	adj pos fl normert	500	2
+127487	send	sende	adj pos bu eint normert	500	3
+127487	send	sendt	adj pos nøyt ub eint normert	500	4
+127487	send	sendare	adj komp normert	500	5
+127487	send	sendast	adj sup ub normert	500	6
+127487	send	sendaste	adj sup bu normert	500	7
+127488	homozygot	homozygot	adj pos m/f ub eint normert	511	1
+127488	homozygot	homozygote	adj pos fl normert	511	2
+127488	homozygot	homozygote	adj pos bu eint normert	511	3
+127488	homozygot	homozygot	adj pos nøyt ub eint normert	511	4
+127489	sprungen	sprungen	adj pos m/f ub eint normert	572	1
+127489	sprungen	sprungne	adj pos fl normert	572	2
+127489	sprungen	sprungne	adj pos bu eint normert	572	3
+127489	sprungen	sprunge	adj pos nøyt ub eint normert	572	4
+127489	sprungen	sprungnare	adj komp normert	572	5
+127489	sprungen	sprungnast	adj sup ub normert	572	6
+127489	sprungen	sprungnaste	adj sup bu normert	572	7
+127490	gjødd	gjødd	adj pos m/f ub eint normert	511	1
+127490	gjødd	gjødde	adj pos fl normert	511	2
+127490	gjødd	gjødde	adj pos bu eint normert	511	3
+127490	gjødd	gjødd	adj pos nøyt ub eint normert	511	4
+127490	gjødd	gjødd	adj pos m/f ub eint normert	609	1
+127490	gjødd	gjødde	adj pos fl normert	609	2
+127490	gjødd	gjødde	adj pos bu eint normert	609	3
+127490	gjødd	gjødt	adj pos nøyt ub eint normert	609	4
+127491	auge-	auge-	i sms i sms normert	1003	1
+127492	augne-	augne-	i sms i sms normert	1003	1
+127493	attvinne	attvinne	verb inf normert	227	1
+127493	attvinne	attvinna	verb inf normert	227	2
+127493	attvinne	attvinn	verb pres normert	227	3
+127493	attvinne	attvinnast	verb inf pass normert	227	4
+127493	attvinne	attvann	verb pret normert	227	5
+127493	attvinne	attvunne	verb perf-part normert	227	6
+127493	attvinne	attvunne	adj <perf-part> nøyt ub eint normert	227	7
+127493	attvinne	attvunnen	adj <perf-part> m/f ub eint normert	227	8
+127493	attvinne	attvunne	adj <perf-part> bu eint normert	227	10
+127493	attvinne	attvunne	adj <perf-part> fl normert	227	11
+127493	attvinne	attvinnande	adj <pres-part> normert	227	12
+127493	attvinne	attvinn	verb imp normert	227	13
+127494	barne-	barne-	i sms i sms normert	1003	1
+127495	barndoms-	barndoms-	i sms i sms normert	1003	1
+127496	bs	bs	fork fork normert	1001	1
+127497	eklampsi	eklampsi	subst mask appell eint ub normert	700	1
+127497	eklampsi	eklampsien	subst mask appell eint bu normert	700	2
+127497	eklampsi	eklampsiar	subst mask appell fl ub normert	700	3
+127497	eklampsi	eklampsiane	subst mask appell fl bu normert	700	4
+127498	fødselspermisjon	fødselspermisjon	subst mask appell eint ub normert	700	1
+127498	fødselspermisjon	fødselspermisjonen	subst mask appell eint bu normert	700	2
+127498	fødselspermisjon	fødselspermisjonar	subst mask appell fl ub normert	700	3
+127498	fødselspermisjon	fødselspermisjonane	subst mask appell fl bu normert	700	4
+127499	barseltid	barseltid	subst fem appell eint ub normert	900	1
+127499	barseltid	barseltida	subst fem appell eint bu normert	900	2
+127499	barseltid	barseltider	subst fem appell fl ub normert	900	3
+127499	barseltid	barseltidene	subst fem appell fl bu normert	900	4
+127500	barselkvinne	barselkvinne	subst fem appell eint ub normert	902	1
+127500	barselkvinne	barselkvinna	subst fem appell eint bu normert	902	2
+127500	barselkvinne	barselkvinner	subst fem appell fl ub normert	902	3
+127500	barselkvinne	barselkvinnene	subst fem appell fl bu normert	902	4
