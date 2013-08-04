@@ -2481,7 +2481,7 @@
 085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	1	inf	y
 085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	2	inf	-
 085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	3	pres	yr
-085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	4	inf pass	ast
+085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	4	inf pass	yast
 085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	5	pret	aud
 085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	6	perf-part	ode
 085	verb	sterk vokalskifte_Y>AU>O på_rotvokal uten_attr pret_DDE perf_DD/TT		ry -	7	adj <perf-part> nøyt ub eint	ode
@@ -2543,7 +2543,7 @@
 089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	3	pres	r
 089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	4	inf pass	-
 089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	5	pret	
-089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	6	perf-part	-
+089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	6	perf-part	
 089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	7	adj <perf-part> nøyt ub eint	-
 089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	8	adj <perf-part> m/f ub eint	-
 089	verb	svak på_rotvokal uten_attr	enkelttilfelle	pla	9	adj <perf-part> fem ub eint	-

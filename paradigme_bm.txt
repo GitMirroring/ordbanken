@@ -630,6 +630,7 @@
 45A	pron pers 2 fl hum			I	2	akk	eder
 45B	pron pers 3 fl høflig			I	1	nom	I
 45B	pron pers 3 fl høflig			I	2	akk	Eder
+45C	pron pers 3 fl			disse	1		
 45D	pron pers 3 ent mask hum			' n	1	nom	
 45D	pron pers 3 ent mask hum			' n	2	akk	
 046	verb	pret_suffiks pret_GDE	fullst	vie -	1	inf	e
@@ -693,6 +694,7 @@
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	9	adj <perf-part> fl	tte
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	10	adj <pres-part>	ende
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	11	imp	
+48C	det dem nøyt ent			det	1		
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	1	inf	
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	2	pres	r
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	3	inf pres pass	es
@@ -850,6 +852,7 @@
 76P	subst mask appell	omlyd_Å>E	fullst	hånd -	2	ent be	å+%en
 76P	subst mask appell	omlyd_Å>E	fullst	hånd -	3	fl ub	e+%er
 76P	subst mask appell	omlyd_Å>E	fullst	hånd -	4	fl be	e+%ene
+090	verb ubøy			mon	1		
 101	verb	pret_suffiks vokalskifte_ING>AK>AK pret_TE	fullst enkelttilfelle	bringe	1	inf	inge
 101	verb	pret_suffiks vokalskifte_ING>AK>AK pret_TE	fullst enkelttilfelle	bringe	2	pres	inger
 101	verb	pret_suffiks vokalskifte_ING>AK>AK pret_TE	fullst enkelttilfelle	bringe	3	inf pres pass	inges
@@ -4088,6 +4091,33 @@
 632	adj	omlyd_Å>Æ	enkelttilfelle	få	5	komp	færre
 632	adj	omlyd_Å>Æ	enkelttilfelle	få	6	sup ub	færrest
 632	adj	omlyd_Å>Æ	enkelttilfelle	få	7	sup be	færreste
+640	adv		enkelttilfelle	lenge	1	pos	lenge
+640	adv		enkelttilfelle	lenge	2	komp	lengre
+640	adv		enkelttilfelle	lenge	3	sup	lengst
+641	adv	ordinær		fort	1	pos	
+641	adv	ordinær		fort	2	komp	ere
+641	adv	ordinær		fort	3	sup	est
+642	adv		enkelttilfelle	lenge	1	pos	lenge
+642	adv		enkelttilfelle	lenge	2	komp	lenger
+642	adv		enkelttilfelle	lenge	3	sup	lengst
+643	adv	på_E		ofte	1	pos	
+643	adv	på_E		ofte	2	komp	re
+643	adv	på_E		ofte	3	sup	st
+644	adv	suppletiv		gjerne	1	pos	gjerne
+644	adv	suppletiv		gjerne	2	komp	heller
+644	adv	suppletiv		gjerne	3	sup	helst
+645	adv		enkelttilfelle	titt	1	pos	titt
+645	adv		enkelttilfelle	titt	2	komp	tiere
+645	adv		enkelttilfelle	titt	3	sup	tiest
+646	adv		enkelttilfelle	nær	1	pos	
+646	adv		enkelttilfelle	nær	2	komp	mere
+646	adv		enkelttilfelle	nær	3	sup	mest
+647	adv		enkelttilfelle	langt	1	pos	langt
+647	adv		enkelttilfelle	langt	2	komp	lenger
+647	adv		enkelttilfelle	langt	3	sup	lengst
+648	adv	redusertend_sup	på_IG	nødig	1	pos	
+648	adv	redusertend_sup	på_IG	nødig	2	komp	ere
+648	adv	redusertend_sup	på_IG	nødig	3	sup	st
 650	adj	uten_positiv		undre	1	pos m/f ub ent	-
 650	adj	uten_positiv		undre	2	pos fl	-
 650	adj	uten_positiv		undre	3	pos be ent	-

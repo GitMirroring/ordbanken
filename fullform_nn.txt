@@ -908,6 +908,7 @@
 133	A.D.	a.D.	fork prep @ADV normert	000	0
 133	A.D.	aD	fork prep @ADV normert	000	0
 133	A.D.	ad	fork prep @ADV normert	000	0
+133	A.D.	A.D.	fork fork normert	1001	1
 134	a.D.	a.D.	fork fork normert	1001	1
 135	ad absurdum	ad absurdum	adv @ADV normert	000	0
 135	ad absurdum	ad absurdum	adv normert	680	1
@@ -7716,10 +7717,10 @@
 1054	ålmannveg	ålmannvegen	subst mask appell eint bu unormert	700	2
 1054	ålmannveg	ålmannvegar	subst mask appell fl ub unormert	700	3
 1054	ålmannveg	ålmannvegane	subst mask appell fl bu unormert	700	4
-1055	allmannveg	allmannveg	subst mask appell eint ub normert	700	1
-1055	allmannveg	allmannvegen	subst mask appell eint bu normert	700	2
-1055	allmannveg	allmannvegar	subst mask appell fl ub normert	700	3
-1055	allmannveg	allmannvegane	subst mask appell fl bu normert	700	4
+1055	allmannaveg	allmannaveg	subst mask appell eint ub normert	700	1
+1055	allmannaveg	allmannavegen	subst mask appell eint bu normert	700	2
+1055	allmannaveg	allmannavegar	subst mask appell fl ub normert	700	3
+1055	allmannaveg	allmannavegane	subst mask appell fl bu normert	700	4
 1056	allmektig	allmektig	adj pos m/f ub eint normert	510	1
 1056	allmektig	allmektige	adj pos fl normert	510	2
 1056	allmektig	allmektige	adj pos bu eint normert	510	3
@@ -8675,14 +8676,30 @@
 1169	allrom	allrommet	subst nøyt appell eint bu unormert	887	2
 1169	allrom	allrom	subst nøyt appell fl ub unormert	887	3
 1169	allrom	allrommi	subst nøyt appell fl bu unormert	887	4
-1170	all round	all round	adj pos m/f ub eint normert	532	1
-1170	all round	all round	adj pos fl normert	532	2
-1170	all round	all round	adj pos bu eint normert	532	3
-1170	all round	all round	adj pos nøyt ub eint normert	532	4
+1170	all round	all round	adj pos m/f ub eint unormert	532	1
+1170	all round	all round	adj pos fl unormert	532	2
+1170	all round	all round	adj pos bu eint unormert	532	3
+1170	all round	all round	adj pos nøyt ub eint unormert	532	4
 1171	allrounder	allrounder	subst mask appell eint ub normert	700	1
 1171	allrounder	allrounderen	subst mask appell eint bu normert	700	2
 1171	allrounder	allrounderar	subst mask appell fl ub normert	700	3
 1171	allrounder	allrounderane	subst mask appell fl bu normert	700	4
+1172	all round-klasse	all round-klasse	subst mask appell eint ub unormert	702	1
+1172	all round-klasse	all round-klassen	subst mask appell eint bu unormert	702	2
+1172	all round-klasse	all round-klassar	subst mask appell fl ub unormert	702	3
+1172	all round-klasse	all round-klassane	subst mask appell fl bu unormert	702	4
+1172	all round-klasse	all round-klasse	subst fem appell eint ub unormert	905	1
+1172	all round-klasse	all round-klassa	subst fem appell eint bu unormert	905	2
+1172	all round-klasse	all round-klasser	subst fem appell fl ub unormert	905	3
+1172	all round-klasse	all round-klassene	subst fem appell fl bu unormert	905	4
+1173	all round-løpar	all round-løpar	subst mask appell eint ub unormert	700	1
+1173	all round-løpar	all round-løparen	subst mask appell eint bu unormert	700	2
+1173	all round-løpar	all round-løparar	subst mask appell fl ub unormert	700	3
+1173	all round-løpar	all round-løparane	subst mask appell fl bu unormert	700	4
+1174	all round-laupar	all round-laupar	subst mask appell eint ub unormert	700	1
+1174	all round-laupar	all round-lauparen	subst mask appell eint bu unormert	700	2
+1174	all round-laupar	all round-lauparar	subst mask appell fl ub unormert	700	3
+1174	all round-laupar	all round-lauparane	subst mask appell fl bu unormert	700	4
 1175	allrådande	allrådande	adj pos m/f ub eint normert	532	1
 1175	allrådande	allrådande	adj pos fl normert	532	2
 1175	allrådande	allrådande	adj pos bu eint normert	532	3
@@ -16149,10 +16166,13 @@
 2201	ansiennitetsregel	ansiennitetsregelen	subst mask appell eint bu normert	720	2
 2201	ansiennitetsregel	ansiennitetsreglar	subst mask appell fl ub normert	720	3
 2201	ansiennitetsregel	ansiennitetsreglane	subst mask appell fl bu normert	720	4
-2202	ansig	ansig	adj pos m/f ub eint normert	511	1
-2202	ansig	ansige	adj pos fl normert	511	2
-2202	ansig	ansige	adj pos bu eint normert	511	3
-2202	ansig	ansig	adj pos nøyt ub eint normert	511	4
+2202	ansig	ansig	adj pos m/f ub eint normert	510	1
+2202	ansig	ansige	adj pos fl normert	510	2
+2202	ansig	ansige	adj pos bu eint normert	510	3
+2202	ansig	ansig	adj pos nøyt ub eint normert	510	4
+2202	ansig	ansigare	adj komp normert	510	5
+2202	ansig	ansigast	adj sup ub normert	510	6
+2202	ansig	ansigaste	adj sup bu normert	510	7
 2203	ansug	ansug	adj pos m/f ub eint normert	510	1
 2203	ansug	ansuge	adj pos fl normert	510	2
 2203	ansug	ansuge	adj pos bu eint normert	510	3
@@ -34572,13 +34592,13 @@
 4337	avliden	avlidnare	adj komp unormert	573	5
 4337	avliden	avlidnast	adj sup ub unormert	573	6
 4337	avliden	avlidnaste	adj sup bu unormert	573	7
-4338	avlig	avlig	adj pos m/f ub eint unormert	510	1
-4338	avlig	avlige	adj pos fl unormert	510	2
-4338	avlig	avlige	adj pos bu eint unormert	510	3
-4338	avlig	avlig	adj pos nøyt ub eint unormert	510	4
-4338	avlig	avligare	adj komp unormert	510	5
-4338	avlig	avligast	adj sup ub unormert	510	6
-4338	avlig	avligaste	adj sup bu unormert	510	7
+4338	avlig	avlig	adj pos m/f ub eint normert	510	1
+4338	avlig	avlige	adj pos fl normert	510	2
+4338	avlig	avlige	adj pos bu eint normert	510	3
+4338	avlig	avlig	adj pos nøyt ub eint normert	510	4
+4338	avlig	avligare	adj komp normert	510	5
+4338	avlig	avligast	adj sup ub normert	510	6
+4338	avlig	avligaste	adj sup bu normert	510	7
 4339	avlug	avlug	adj pos m/f ub eint normert	510	1
 4339	avlug	avluge	adj pos fl normert	510	2
 4339	avlug	avluge	adj pos bu eint normert	510	3
@@ -47659,6 +47679,7 @@
 5849	B-dur	B-duren	subst mask appell eint bu normert	700	2
 5849	B-dur	B-durar	subst mask appell fl ub normert	700	3
 5849	B-dur	B-durane	subst mask appell fl bu normert	700	4
+5850	Be	Be	symb symb normert	1004	1
 5851	be	be	verb inf <ditrans4> <trans4> <ditrans5/om> <ditrans5/på> <ditrans6/om> <trans11/for> <trans11/om> <intrans1> <trans1> unormert	312	1
 5851	be	be	verb inf <ditrans4> <trans4> <ditrans5/om> <ditrans5/på> <ditrans6/om> <trans11/for> <trans11/om> <intrans1> <trans1> unormert	312K1	1
 5851	be	ber	verb pres <ditrans4> <trans4> <ditrans5/om> <ditrans5/på> <ditrans6/om> <trans11/for> <trans11/om> <intrans1> <trans1> unormert	312	3
@@ -47949,6 +47970,7 @@
 5852	bede	bed	verb imp <ditrans4> <trans4> <ditrans5/om> <ditrans5/på> <ditrans6/om> <trans11/for> <trans11/om> <intrans1> <trans1> unormert	317K1	13
 5852	bede	bed	verb imp <ditrans4> <trans4> <ditrans5/om> <ditrans5/på> <ditrans6/om> <trans11/for> <trans11/om> <intrans1> <trans1> unormert	317K2	13
 5852	bede	bed	verb imp <ditrans4> <trans4> <ditrans5/om> <ditrans5/på> <ditrans6/om> <trans11/for> <trans11/om> <intrans1> <trans1> unormert	317KL	13
+5853	be-	be-	pref pref normert	1002	1
 5854	bearnés	bearnés	subst mask appell eint ub normert	700	1
 5854	bearnés	bearnésen	subst mask appell eint bu normert	700	2
 5854	bearnés	bearnésar	subst mask appell fl ub normert	700	3
@@ -49820,27 +49842,38 @@
 6006	beinfly	beinfly	verb imp <intrans1> <adv3> unormert	212	13
 6006	beinfly	beinfly	verb imp <intrans1> <adv3> unormert	212K1	13
 6006	beinfly	beinfly	verb inf <intrans1> <adv3> normert	213	1
+6006	beinfly	beinfly	verb inf <intrans1> <adv3> normert	213G	1
 6006	beinfly	beinfly	verb inf <intrans1> <adv3> unormert	213K1	1
+6006	beinfly	beinflyg	verb pres <intrans1> <adv3> normert	213G	3
 6006	beinfly	beinflyr	verb pres <intrans1> <adv3> normert	213	3
 6006	beinfly	beinflyr	verb pres <intrans1> <adv3> unormert	213K1	3
 6006	beinfly	beinflygast	verb inf pass <intrans1> <adv3> normert	213	4
+6006	beinfly	beinflygast	verb inf pass <intrans1> <adv3> normert	213G	4
 6006	beinfly	beinflygas	verb inf pass <intrans1> <adv3> unormert	213K1	4
 6006	beinfly	beinflaug	verb pret <intrans1> <adv3> normert	213	5
+6006	beinfly	beinflaug	verb pret <intrans1> <adv3> normert	213G	5
 6006	beinfly	beinflaug	verb pret <intrans1> <adv3> unormert	213K1	5
 6006	beinfly	beinfloge	verb perf-part <intrans1> <adv3> normert	213	6
+6006	beinfly	beinfloge	verb perf-part <intrans1> <adv3> normert	213G	6
 6006	beinfly	beinfloge	verb perf-part <intrans1> <adv3> unormert	213K1	6
 6006	beinfly	beinfloge	adj <perf-part> nøyt ub eint <intrans1> <adv3> normert	213	7
+6006	beinfly	beinfloge	adj <perf-part> nøyt ub eint <intrans1> <adv3> normert	213G	7
 6006	beinfly	beinfloge	adj <perf-part> nøyt ub eint <intrans1> <adv3> unormert	213K1	7
 6006	beinfly	beinflogen	adj <perf-part> m/f ub eint <intrans1> <adv3> normert	213	8
+6006	beinfly	beinflogen	adj <perf-part> m/f ub eint <intrans1> <adv3> normert	213G	8
 6006	beinfly	beinflogen	adj <perf-part> m/f ub eint <intrans1> <adv3> unormert	213K1	8
 6006	beinfly	beinflogi	adj <perf-part> fem ub eint <intrans1> <adv3> unormert	213K1	9
 6006	beinfly	beinflogne	adj <perf-part> bu eint <intrans1> <adv3> normert	213	10
+6006	beinfly	beinflogne	adj <perf-part> bu eint <intrans1> <adv3> normert	213G	10
 6006	beinfly	beinflogne	adj <perf-part> bu eint <intrans1> <adv3> unormert	213K1	10
 6006	beinfly	beinflogne	adj <perf-part> fl <intrans1> <adv3> normert	213	11
+6006	beinfly	beinflogne	adj <perf-part> fl <intrans1> <adv3> normert	213G	11
 6006	beinfly	beinflogne	adj <perf-part> fl <intrans1> <adv3> unormert	213K1	11
 6006	beinfly	beinflygande	adj <pres-part> <intrans1> <adv3> normert	213	12
+6006	beinfly	beinflygande	adj <pres-part> <intrans1> <adv3> normert	213G	12
 6006	beinfly	beinflygande	adj <pres-part> <intrans1> <adv3> unormert	213K1	12
 6006	beinfly	beinfly	verb imp <intrans1> <adv3> normert	213	13
+6006	beinfly	beinflyg	verb imp <intrans1> <adv3> normert	213G	13
 6006	beinfly	beinfly	verb imp <intrans1> <adv3> unormert	213K1	13
 6007	beinflyge	beinflyge	verb inf <intrans1> <adv3> unormert	197	1
 6007	beinflyge	beinflyge	verb inf <intrans1> <adv3> unormert	197K1	1
@@ -58081,10 +58114,10 @@
 6853	biehonning	biehonningen	subst mask appell eint bu normert	700	2
 6853	biehonning	biehonningar	subst mask appell fl ub normert	700	3
 6853	biehonning	biehonningane	subst mask appell fl bu normert	700	4
-6853	biehonning	biehonning	subst fem appell eint ub normert	908	1
-6853	biehonning	biehonninga	subst fem appell eint bu normert	908	2
-6853	biehonning	biehonningar	subst fem appell fl ub normert	908	3
-6853	biehonning	biehonningane	subst fem appell fl bu normert	908	4
+6853	biehonning	biehonning	subst fem appell eint ub unormert	908	1
+6853	biehonning	biehonninga	subst fem appell eint bu unormert	908	2
+6853	biehonning	biehonningar	subst fem appell fl ub unormert	908	3
+6853	biehonning	biehonningane	subst fem appell fl bu unormert	908	4
 6854	bihonning	bihonning	subst mask appell eint ub normert	700	1
 6854	bihonning	bihonningen	subst mask appell eint bu normert	700	2
 6854	bihonning	bihonningar	subst mask appell fl ub normert	700	3
@@ -67384,6 +67417,18 @@
 8015	blive	bliv	verb imp <intrans2> unormert	157K1	13
 8015	blive	bliv	verb imp <intrans2> unormert	157K2	13
 8015	blive	bliv	verb imp <intrans2> unormert	157KL	13
+8015	blive	blive	verb inf <intrans2> normert	164	1
+8015	blive	bliva	verb inf <intrans2> normert	164	2
+8015	blive	bliv	verb pres <intrans2> normert	164	3
+8015	blive	blivast	verb inf pass <intrans2> normert	164	4
+8015	blive	bleiv	verb pret <intrans2> normert	164	5
+8015	blive	blive	verb perf-part <intrans2> normert	164	6
+8015	blive	blive	adj <perf-part> nøyt ub eint <intrans2> normert	164	7
+8015	blive	bliven	adj <perf-part> m/f ub eint <intrans2> normert	164	8
+8015	blive	blivne	adj <perf-part> bu eint <intrans2> normert	164	10
+8015	blive	blivne	adj <perf-part> fl <intrans2> normert	164	11
+8015	blive	blivande	adj <pres-part> <intrans2> normert	164	12
+8015	blive	bliv	verb imp <intrans2> normert	164	13
 8016	blod	blod	subst nøyt appell eint ub normert	800	1
 8016	blod	blodet	subst nøyt appell eint bu normert	800	2
 8016	blod	blod	subst nøyt appell fl ub normert	800	3
@@ -71203,29 +71248,29 @@
 8465	bløme	blømande	adj <pres-part> <intrans2> unormert	030K1	12
 8465	bløme	bløm	verb imp <intrans2> unormert	030	13
 8465	bløme	bløm	verb imp <intrans2> unormert	030K1	13
-8465	bløme	bløme	verb inf <intrans2> unormert	037	1
+8465	bløme	bløme	verb inf <intrans2> normert	037	1
 8465	bløme	bløme	verb inf <intrans2> unormert	037K1	1
-8465	bløme	bløma	verb inf <intrans2> unormert	037	2
+8465	bløme	bløma	verb inf <intrans2> normert	037	2
 8465	bløme	bløma	verb inf <intrans2> unormert	037K1	2
-8465	bløme	blømer	verb pres <intrans2> unormert	037	3
+8465	bløme	blømer	verb pres <intrans2> normert	037	3
 8465	bløme	blømer	verb pres <intrans2> unormert	037K1	3
+8465	bløme	blømast	verb inf pass <intrans2> normert	037	4
 8465	bløme	blømas	verb inf pass <intrans2> unormert	037K1	4
-8465	bløme	blømast	verb inf pass <intrans2> unormert	037	4
-8465	bløme	blømte	verb pret <intrans2> unormert	037	5
+8465	bløme	blømte	verb pret <intrans2> normert	037	5
 8465	bløme	blømte	verb pret <intrans2> unormert	037K1	5
-8465	bløme	blømt	verb perf-part <intrans2> unormert	037	6
+8465	bløme	blømt	verb perf-part <intrans2> normert	037	6
 8465	bløme	blømt	verb perf-part <intrans2> unormert	037K1	6
-8465	bløme	blømt	adj <perf-part> nøyt ub eint <intrans2> unormert	037	7
+8465	bløme	blømt	adj <perf-part> nøyt ub eint <intrans2> normert	037	7
 8465	bløme	blømt	adj <perf-part> nøyt ub eint <intrans2> unormert	037K1	7
-8465	bløme	blømt	adj <perf-part> m/f ub eint <intrans2> unormert	037	8
+8465	bløme	blømt	adj <perf-part> m/f ub eint <intrans2> normert	037	8
 8465	bløme	blømt	adj <perf-part> m/f ub eint <intrans2> unormert	037K1	8
-8465	bløme	blømte	adj <perf-part> bu eint <intrans2> unormert	037	10
+8465	bløme	blømte	adj <perf-part> bu eint <intrans2> normert	037	10
 8465	bløme	blømte	adj <perf-part> bu eint <intrans2> unormert	037K1	10
-8465	bløme	blømte	adj <perf-part> fl <intrans2> unormert	037	11
+8465	bløme	blømte	adj <perf-part> fl <intrans2> normert	037	11
 8465	bløme	blømte	adj <perf-part> fl <intrans2> unormert	037K1	11
-8465	bløme	blømande	adj <pres-part> <intrans2> unormert	037	12
+8465	bløme	blømande	adj <pres-part> <intrans2> normert	037	12
 8465	bløme	blømande	adj <pres-part> <intrans2> unormert	037K1	12
-8465	bløme	bløm	verb imp <intrans2> unormert	037	13
+8465	bløme	bløm	verb imp <intrans2> normert	037	13
 8465	bløme	bløm	verb imp <intrans2> unormert	037K1	13
 8466	bløming	bløming	subst fem appell eint ub unormert	900	1
 8466	bløming	bløminga	subst fem appell eint bu unormert	900	2
@@ -72787,13 +72832,13 @@
 8619	boblehue	boblehuor	subst fem appell fl ub unormert	905B	3
 8619	boblehue	boblehuene	subst fem appell fl bu normert	905	4
 8619	boblehue	boblehuone	subst fem appell fl bu unormert	905B	4
+8620	boblehuve	boblehuve	subst fem appell eint ub normert	905	1
 8620	boblehuve	boblehuva	subst fem appell eint ub unormert	905B	1
-8620	boblehuve	boblehuve	subst fem appell eint ub unormert	905	1
-8620	boblehuve	boblehuva	subst fem appell eint bu unormert	905	2
+8620	boblehuve	boblehuva	subst fem appell eint bu normert	905	2
 8620	boblehuve	boblehuva	subst fem appell eint bu unormert	905B	2
-8620	boblehuve	boblehuver	subst fem appell fl ub unormert	905	3
+8620	boblehuve	boblehuver	subst fem appell fl ub normert	905	3
 8620	boblehuve	boblehuvor	subst fem appell fl ub unormert	905B	3
-8620	boblehuve	boblehuvene	subst fem appell fl bu unormert	905	4
+8620	boblehuve	boblehuvene	subst fem appell fl bu normert	905	4
 8620	boblehuve	boblehuvone	subst fem appell fl bu unormert	905B	4
 8621	bublehue	bublehua	subst fem appell eint ub unormert	905B	1
 8621	bublehue	bublehue	subst fem appell eint ub unormert	905	1
@@ -72835,13 +72880,13 @@
 8625	boblelue	bobleluor	subst fem appell fl ub unormert	905B	3
 8625	boblelue	bobleluene	subst fem appell fl bu normert	905	4
 8625	boblelue	bobleluone	subst fem appell fl bu unormert	905B	4
+8626	bobleluve	bobleluve	subst fem appell eint ub normert	905	1
 8626	bobleluve	bobleluva	subst fem appell eint ub unormert	905B	1
-8626	bobleluve	bobleluve	subst fem appell eint ub unormert	905	1
-8626	bobleluve	bobleluva	subst fem appell eint bu unormert	905	2
+8626	bobleluve	bobleluva	subst fem appell eint bu normert	905	2
 8626	bobleluve	bobleluva	subst fem appell eint bu unormert	905B	2
-8626	bobleluve	bobleluver	subst fem appell fl ub unormert	905	3
+8626	bobleluve	bobleluver	subst fem appell fl ub normert	905	3
 8626	bobleluve	bobleluvor	subst fem appell fl ub unormert	905B	3
-8626	bobleluve	bobleluvene	subst fem appell fl bu unormert	905	4
+8626	bobleluve	bobleluvene	subst fem appell fl bu normert	905	4
 8626	bobleluve	bobleluvone	subst fem appell fl bu unormert	905B	4
 8627	bublelue	bublelua	subst fem appell eint ub unormert	905B	1
 8627	bublelue	bublelue	subst fem appell eint ub unormert	905	1
@@ -99922,27 +99967,38 @@
 12040	bælfly	bælfly	verb imp <intrans1> unormert	212	13
 12040	bælfly	bælfly	verb imp <intrans1> unormert	212K1	13
 12040	bælfly	bælfly	verb inf <intrans1> normert	213	1
+12040	bælfly	bælfly	verb inf <intrans1> normert	213G	1
 12040	bælfly	bælfly	verb inf <intrans1> unormert	213K1	1
+12040	bælfly	bælflyg	verb pres <intrans1> normert	213G	3
 12040	bælfly	bælflyr	verb pres <intrans1> normert	213	3
 12040	bælfly	bælflyr	verb pres <intrans1> unormert	213K1	3
 12040	bælfly	bælflygast	verb inf pass <intrans1> normert	213	4
+12040	bælfly	bælflygast	verb inf pass <intrans1> normert	213G	4
 12040	bælfly	bælflygas	verb inf pass <intrans1> unormert	213K1	4
 12040	bælfly	bælflaug	verb pret <intrans1> normert	213	5
+12040	bælfly	bælflaug	verb pret <intrans1> normert	213G	5
 12040	bælfly	bælflaug	verb pret <intrans1> unormert	213K1	5
 12040	bælfly	bælfloge	verb perf-part <intrans1> normert	213	6
+12040	bælfly	bælfloge	verb perf-part <intrans1> normert	213G	6
 12040	bælfly	bælfloge	verb perf-part <intrans1> unormert	213K1	6
 12040	bælfly	bælfloge	adj <perf-part> nøyt ub eint <intrans1> normert	213	7
+12040	bælfly	bælfloge	adj <perf-part> nøyt ub eint <intrans1> normert	213G	7
 12040	bælfly	bælfloge	adj <perf-part> nøyt ub eint <intrans1> unormert	213K1	7
 12040	bælfly	bælflogen	adj <perf-part> m/f ub eint <intrans1> normert	213	8
+12040	bælfly	bælflogen	adj <perf-part> m/f ub eint <intrans1> normert	213G	8
 12040	bælfly	bælflogen	adj <perf-part> m/f ub eint <intrans1> unormert	213K1	8
 12040	bælfly	bælflogi	adj <perf-part> fem ub eint <intrans1> unormert	213K1	9
 12040	bælfly	bælflogne	adj <perf-part> bu eint <intrans1> normert	213	10
+12040	bælfly	bælflogne	adj <perf-part> bu eint <intrans1> normert	213G	10
 12040	bælfly	bælflogne	adj <perf-part> bu eint <intrans1> unormert	213K1	10
 12040	bælfly	bælflogne	adj <perf-part> fl <intrans1> normert	213	11
+12040	bælfly	bælflogne	adj <perf-part> fl <intrans1> normert	213G	11
 12040	bælfly	bælflogne	adj <perf-part> fl <intrans1> unormert	213K1	11
 12040	bælfly	bælflygande	adj <pres-part> <intrans1> normert	213	12
+12040	bælfly	bælflygande	adj <pres-part> <intrans1> normert	213G	12
 12040	bælfly	bælflygande	adj <pres-part> <intrans1> unormert	213K1	12
 12040	bælfly	bælfly	verb imp <intrans1> normert	213	13
+12040	bælfly	bælflyg	verb imp <intrans1> normert	213G	13
 12040	bælfly	bælfly	verb imp <intrans1> unormert	213K1	13
 12041	bælflyge	bælflyge	verb inf <intrans1> unormert	197	1
 12041	bælflyge	bælflyge	verb inf <intrans1> unormert	197K1	1
@@ -103663,6 +103719,7 @@
 12501	c	cen	subst mask appell eint bu normert	700	2
 12501	c	car	subst mask appell fl ub normert	700	3
 12501	c	cane	subst mask appell fl bu normert	700	4
+12502	C	C	symb symb normert	1004	1
 12506	ca.	ca	fork adv @ADV> normert	000	0
 12506	ca.	ca.	fork adv @ADV> normert	000	0
 12507	cabincruiser	cabincruiser	subst mask appell eint ub normert	700	1
@@ -162309,6 +162366,7 @@
 19375	f	f-en	subst mask appell eint bu normert	704	2
 19375	f	f-ar	subst mask appell fl ub normert	704	3
 19375	f	f-ane	subst mask appell fl bu normert	704	4
+19376	F	F	symb symb normert	1004	1
 19378	fa	fa	subst mask appell eint ub normert	700	1
 19378	fa	faen	subst mask appell eint bu normert	700	2
 19378	fa	faar	subst mask appell fl ub normert	700	3
@@ -220984,53 +221042,53 @@
 25291	forte	forte	verb imp <refl4> <trans11/på> unormert	001K1	14
 25291	forte	forta	verb imp <refl4> <trans11/på> normert	001	15
 25291	forte	forta	verb imp <refl4> <trans11/på> unormert	001K1	15
+25292	forteie	forteie	verb inf <trans1> normert	125	1
 25292	forteie	forteie	verb inf <trans1> unormert	125K1	1
+25292	forteie	forteia	verb inf <trans1> normert	125	2
 25292	forteie	forteia	verb inf <trans1> unormert	125K1	2
+25292	forteie	forteier	verb pres <trans1> normert	125	3
 25292	forteie	forteier	verb pres <trans1> unormert	125K1	3
+25292	forteie	forteiast	verb inf pass <trans1> normert	125	4
 25292	forteie	forteias	verb inf pass <trans1> unormert	125K1	4
+25292	forteie	fortagde	verb pret <trans1> normert	125	5
 25292	forteie	fortagde	verb pret <trans1> unormert	125K1	5
+25292	forteie	fortagt	verb perf-part <trans1> normert	125	6
 25292	forteie	fortagt	verb perf-part <trans1> unormert	125K1	6
+25292	forteie	fortagt	adj <perf-part> nøyt ub eint <trans1> normert	125	7
 25292	forteie	fortagt	adj <perf-part> nøyt ub eint <trans1> unormert	125K1	7
+25292	forteie	fortagd	adj <perf-part> m/f ub eint <trans1> normert	125	8
 25292	forteie	fortagd	adj <perf-part> m/f ub eint <trans1> unormert	125K1	8
+25292	forteie	fortagde	adj <perf-part> bu eint <trans1> normert	125	10
 25292	forteie	fortagde	adj <perf-part> bu eint <trans1> unormert	125K1	10
+25292	forteie	fortagde	adj <perf-part> fl <trans1> normert	125	11
 25292	forteie	fortagde	adj <perf-part> fl <trans1> unormert	125K1	11
+25292	forteie	forteiande	adj <pres-part> <trans1> normert	125	12
 25292	forteie	forteiande	adj <pres-part> <trans1> unormert	125K1	12
+25292	forteie	fortei	verb imp <trans1> normert	125	13
 25292	forteie	fortei	verb imp <trans1> unormert	125K1	13
 25292	forteie	forteie	verb inf <trans1> normert	126	1
-25292	forteie	forteie	verb inf <trans1> unormert	126	1
 25292	forteie	forteie	verb inf <trans1> unormert	126K1	1
 25292	forteie	forteia	verb inf <trans1> normert	126	2
-25292	forteie	forteia	verb inf <trans1> unormert	126	2
 25292	forteie	forteia	verb inf <trans1> unormert	126K1	2
 25292	forteie	forteier	verb pres <trans1> normert	126	3
-25292	forteie	forteier	verb pres <trans1> unormert	126	3
 25292	forteie	forteier	verb pres <trans1> unormert	126K1	3
 25292	forteie	forteiast	verb inf pass <trans1> normert	126	4
 25292	forteie	forteias	verb inf pass <trans1> unormert	126K1	4
-25292	forteie	forteiast	verb inf pass <trans1> unormert	126	4
 25292	forteie	fortagde	verb pret <trans1> normert	126	5
-25292	forteie	fortagde	verb pret <trans1> unormert	126	5
 25292	forteie	fortagde	verb pret <trans1> unormert	126K1	5
 25292	forteie	fortagd	verb perf-part <trans1> normert	126	6
-25292	forteie	fortagd	verb perf-part <trans1> unormert	126	6
 25292	forteie	fortagd	verb perf-part <trans1> unormert	126K1	6
 25292	forteie	fortagd	adj <perf-part> nøyt ub eint <trans1> normert	126	7
-25292	forteie	fortagd	adj <perf-part> nøyt ub eint <trans1> unormert	126	7
 25292	forteie	fortagd	adj <perf-part> nøyt ub eint <trans1> unormert	126K1	7
 25292	forteie	fortagd	adj <perf-part> m/f ub eint <trans1> normert	126	8
-25292	forteie	fortagd	adj <perf-part> m/f ub eint <trans1> unormert	126	8
 25292	forteie	fortagd	adj <perf-part> m/f ub eint <trans1> unormert	126K1	8
 25292	forteie	fortagde	adj <perf-part> bu eint <trans1> normert	126	10
-25292	forteie	fortagde	adj <perf-part> bu eint <trans1> unormert	126	10
 25292	forteie	fortagde	adj <perf-part> bu eint <trans1> unormert	126K1	10
 25292	forteie	fortagde	adj <perf-part> fl <trans1> normert	126	11
-25292	forteie	fortagde	adj <perf-part> fl <trans1> unormert	126	11
 25292	forteie	fortagde	adj <perf-part> fl <trans1> unormert	126K1	11
 25292	forteie	forteiande	adj <pres-part> <trans1> normert	126	12
-25292	forteie	forteiande	adj <pres-part> <trans1> unormert	126	12
 25292	forteie	forteiande	adj <pres-part> <trans1> unormert	126K1	12
 25292	forteie	fortei	verb imp <trans1> normert	126	13
-25292	forteie	fortei	verb imp <trans1> unormert	126	13
 25292	forteie	fortei	verb imp <trans1> unormert	126K1	13
 25293	forteiing	forteiing	subst fem appell eint ub unormert	900	1
 25293	forteiing	forteiinga	subst fem appell eint bu unormert	900	2
@@ -223475,29 +223533,29 @@
 25437	forvenje	forvenjande	adj <pres-part> <trans1> <ditrans5/med> unormert	118K1	12
 25437	forvenje	forven	verb imp <trans1> <ditrans5/med> normert	118	13
 25437	forvenje	forven	verb imp <trans1> <ditrans5/med> unormert	118K1	13
-25437	forvenje	forvenje	verb inf <trans1> <ditrans5/med> normert	428	1
+25437	forvenje	forvenje	verb inf <trans1> <ditrans5/med> unormert	428	1
 25437	forvenje	forvenje	verb inf <trans1> <ditrans5/med> unormert	428K1	1
-25437	forvenje	forvenja	verb inf <trans1> <ditrans5/med> normert	428	2
+25437	forvenje	forvenja	verb inf <trans1> <ditrans5/med> unormert	428	2
 25437	forvenje	forvenja	verb inf <trans1> <ditrans5/med> unormert	428K1	2
-25437	forvenje	forven	verb pres <trans1> <ditrans5/med> normert	428	3
+25437	forvenje	forven	verb pres <trans1> <ditrans5/med> unormert	428	3
 25437	forvenje	forven	verb pres <trans1> <ditrans5/med> unormert	428K1	3
-25437	forvenje	forvenjast	verb inf pass <trans1> <ditrans5/med> normert	428	4
 25437	forvenje	forvenjas	verb inf pass <trans1> <ditrans5/med> unormert	428K1	4
-25437	forvenje	forvante	verb pret <trans1> <ditrans5/med> normert	428	5
+25437	forvenje	forvenjast	verb inf pass <trans1> <ditrans5/med> unormert	428	4
+25437	forvenje	forvante	verb pret <trans1> <ditrans5/med> unormert	428	5
 25437	forvenje	forvante	verb pret <trans1> <ditrans5/med> unormert	428K1	5
-25437	forvenje	forvand	verb perf-part <trans1> <ditrans5/med> normert	428	6
+25437	forvenje	forvand	verb perf-part <trans1> <ditrans5/med> unormert	428	6
 25437	forvenje	forvand	verb perf-part <trans1> <ditrans5/med> unormert	428K1	6
-25437	forvenje	forvand	adj <perf-part> nøyt ub eint <trans1> <ditrans5/med> normert	428	7
+25437	forvenje	forvand	adj <perf-part> nøyt ub eint <trans1> <ditrans5/med> unormert	428	7
 25437	forvenje	forvand	adj <perf-part> nøyt ub eint <trans1> <ditrans5/med> unormert	428K1	7
-25437	forvenje	forvant	adj <perf-part> m/f ub eint <trans1> <ditrans5/med> normert	428	8
+25437	forvenje	forvant	adj <perf-part> m/f ub eint <trans1> <ditrans5/med> unormert	428	8
 25437	forvenje	forvant	adj <perf-part> m/f ub eint <trans1> <ditrans5/med> unormert	428K1	8
-25437	forvenje	forvante	adj <perf-part> bu eint <trans1> <ditrans5/med> normert	428	10
+25437	forvenje	forvante	adj <perf-part> bu eint <trans1> <ditrans5/med> unormert	428	10
 25437	forvenje	forvante	adj <perf-part> bu eint <trans1> <ditrans5/med> unormert	428K1	10
-25437	forvenje	forvante	adj <perf-part> fl <trans1> <ditrans5/med> normert	428	11
+25437	forvenje	forvante	adj <perf-part> fl <trans1> <ditrans5/med> unormert	428	11
 25437	forvenje	forvante	adj <perf-part> fl <trans1> <ditrans5/med> unormert	428K1	11
-25437	forvenje	forvenjande	adj <pres-part> <trans1> <ditrans5/med> normert	428	12
+25437	forvenje	forvenjande	adj <pres-part> <trans1> <ditrans5/med> unormert	428	12
 25437	forvenje	forvenjande	adj <pres-part> <trans1> <ditrans5/med> unormert	428K1	12
-25437	forvenje	forven	verb imp <trans1> <ditrans5/med> normert	428	13
+25437	forvenje	forven	verb imp <trans1> <ditrans5/med> unormert	428	13
 25437	forvenje	forven	verb imp <trans1> <ditrans5/med> unormert	428K1	13
 25438	forvenne	forvenne	verb inf <trans1> <ditrans5/med> normert	019	1
 25438	forvenne	forvenna	verb inf <trans1> <ditrans5/med> normert	019	2
@@ -243373,13 +243431,13 @@
 27654	fyldig	fyldigare	adj komp normert	510	5
 27654	fyldig	fyldigast	adj sup ub normert	510	6
 27654	fyldig	fyldigaste	adj sup bu normert	510	7
-27655	fyllug	fyllug	adj pos m/f ub eint unormert	510	1
-27655	fyllug	fylluge	adj pos fl unormert	510	2
-27655	fyllug	fylluge	adj pos bu eint unormert	510	3
-27655	fyllug	fyllug	adj pos nøyt ub eint unormert	510	4
-27655	fyllug	fyllugare	adj komp unormert	510	5
-27655	fyllug	fyllugast	adj sup ub unormert	510	6
-27655	fyllug	fyllugaste	adj sup bu unormert	510	7
+27655	fyllug	fyllug	adj pos m/f ub eint normert	510	1
+27655	fyllug	fylluge	adj pos fl normert	510	2
+27655	fyllug	fylluge	adj pos bu eint normert	510	3
+27655	fyllug	fyllug	adj pos nøyt ub eint normert	510	4
+27655	fyllug	fyllugare	adj komp normert	510	5
+27655	fyllug	fyllugast	adj sup ub normert	510	6
+27655	fyllug	fyllugaste	adj sup bu normert	510	7
 27656	fyle	fyle	subst fem appell eint ub normert	905	1
 27656	fyle	fyla	subst fem appell eint ub unormert	905B	1
 27656	fyle	fyla	subst fem appell eint bu normert	905	2
@@ -257492,6 +257550,7 @@
 29708	gavott	gavotten	subst mask appell eint bu normert	700	2
 29708	gavott	gavottar	subst mask appell fl ub normert	700	3
 29708	gavott	gavottane	subst mask appell fl bu normert	700	4
+29709	Gd	Gd	symb symb normert	1004	1
 29710	G-dur	G-dur	subst mask appell eint ub normert	700	1
 29710	G-dur	G-duren	subst mask appell eint bu normert	700	2
 29710	G-dur	G-durar	subst mask appell fl ub normert	700	3
@@ -353782,13 +353841,13 @@
 40311	idétevling	idétevlingi	subst fem appell eint bu unormert	912	2
 40311	idétevling	idétevlingar	subst fem appell fl ub unormert	912	3
 40311	idétevling	idétevlingane	subst fem appell fl bu unormert	912	4
-40312	idig	idig	adj pos m/f ub eint normert	510	1
-40312	idig	idige	adj pos fl normert	510	2
-40312	idig	idige	adj pos bu eint normert	510	3
-40312	idig	idig	adj pos nøyt ub eint normert	510	4
-40312	idig	idigare	adj komp normert	510	5
-40312	idig	idigast	adj sup ub normert	510	6
-40312	idig	idigaste	adj sup bu normert	510	7
+40312	idig	idig	adj pos m/f ub eint unormert	510	1
+40312	idig	idige	adj pos fl unormert	510	2
+40312	idig	idige	adj pos bu eint unormert	510	3
+40312	idig	idig	adj pos nøyt ub eint unormert	510	4
+40312	idig	idigare	adj komp unormert	510	5
+40312	idig	idigast	adj sup ub unormert	510	6
+40312	idig	idigaste	adj sup bu unormert	510	7
 40313	idigskap	idigskap	subst mask appell eint ub normert	700	1
 40313	idigskap	idigskapen	subst mask appell eint bu normert	700	2
 40313	idigskap	idigskapar	subst mask appell fl ub normert	700	3
@@ -561086,10 +561145,10 @@
 65868	nøringsved	nøringsveden	subst mask appell eint bu normert	700	2
 65868	nøringsved	nøringsvedar	subst mask appell fl ub normert	700	3
 65868	nøringsved	nøringsvedane	subst mask appell fl bu normert	700	4
-65869	nøste	nøste	subst nøyt appell eint ub unormert	802	1
-65869	nøste	nøstet	subst nøyt appell eint bu unormert	802	2
-65869	nøste	nøste	subst nøyt appell fl ub unormert	802	3
-65869	nøste	nøsta	subst nøyt appell fl bu unormert	802	4
+65869	nøste	nøste	subst nøyt appell eint ub normert	802	1
+65869	nøste	nøstet	subst nøyt appell eint bu normert	802	2
+65869	nøste	nøste	subst nøyt appell fl ub normert	802	3
+65869	nøste	nøsta	subst nøyt appell fl bu normert	802	4
 65869	nøste	nøste	subst nøyt appell eint ub unormert	811	1
 65869	nøste	nøstet	subst nøyt appell eint bu unormert	811	2
 65869	nøste	nøste	subst nøyt appell fl ub unormert	811	3
@@ -601418,6 +601477,7 @@
 70152	pla	pla	verb inf <aux1/infinitiv> normert	089	1
 70152	pla	plar	verb pres <aux1/infinitiv> normert	089	3
 70152	pla	pla	verb pret <aux1/infinitiv> normert	089	5
+70152	pla	pla	verb perf-part <aux1/infinitiv> normert	089	6
 70153	placebo	placebo	subst nøyt appell eint ub normert	800	1
 70153	placebo	placeboet	subst nøyt appell eint bu normert	800	2
 70153	placebo	placebo	subst nøyt appell fl ub normert	800	3
@@ -653193,7 +653253,7 @@
 76074	ry	ry	verb inf <intrans2> <adv12> unormert	085K1	1
 76074	ry	ryr	verb pres <intrans2> <adv12> normert	085	3
 76074	ry	ryr	verb pres <intrans2> <adv12> unormert	085K1	3
-76074	ry	rast	verb inf pass <intrans2> <adv12> normert	085	4
+76074	ry	ryast	verb inf pass <intrans2> <adv12> normert	085	4
 76074	ry	ras	verb inf pass <intrans2> <adv12> unormert	085K1	4
 76074	ry	raud	verb pret <intrans2> <adv12> normert	085	5
 76074	ry	raud	verb pret <intrans2> <adv12> unormert	085K1	5
@@ -790383,13 +790443,9 @@
 90855	stribukk	stribukken	subst mask appell eint bu unormert	700	2
 90855	stribukk	stribukkar	subst mask appell fl ub unormert	700	3
 90855	stribukk	stribukkane	subst mask appell fl bu unormert	700	4
-90856	strid	strid	subst fem appell eint ub normert	900	1
 90856	strid	strid	subst fem appell eint ub unormert	900	1
-90856	strid	strida	subst fem appell eint bu normert	900	2
 90856	strid	strida	subst fem appell eint bu unormert	900	2
-90856	strid	strider	subst fem appell fl ub normert	900	3
 90856	strid	strider	subst fem appell fl ub unormert	900	3
-90856	strid	stridene	subst fem appell fl bu normert	900	4
 90856	strid	stridene	subst fem appell fl bu unormert	900	4
 90856	strid	strid	subst fem appell eint ub unormert	911	1
 90856	strid	stridi	subst fem appell eint bu unormert	911	2
@@ -827759,29 +827815,29 @@
 95066	teie	teiande	adj <pres-part> <intrans1> <refl4> <trans11/med> <trans11/om> unormert	125K1	12
 95066	teie	tei	verb imp <intrans1> <refl4> <trans11/med> <trans11/om> normert	125	13
 95066	teie	tei	verb imp <intrans1> <refl4> <trans11/med> <trans11/om> unormert	125K1	13
-95066	teie	teie	verb inf <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	1
+95066	teie	teie	verb inf <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	1
 95066	teie	teie	verb inf <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	1
-95066	teie	teia	verb inf <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	2
+95066	teie	teia	verb inf <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	2
 95066	teie	teia	verb inf <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	2
-95066	teie	teier	verb pres <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	3
+95066	teie	teier	verb pres <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	3
 95066	teie	teier	verb pres <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	3
+95066	teie	teiast	verb inf pass <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	4
 95066	teie	teias	verb inf pass <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	4
-95066	teie	teiast	verb inf pass <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	4
-95066	teie	tagde	verb pret <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	5
+95066	teie	tagde	verb pret <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	5
 95066	teie	tagde	verb pret <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	5
-95066	teie	tagd	verb perf-part <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	6
+95066	teie	tagd	verb perf-part <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	6
 95066	teie	tagd	verb perf-part <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	6
-95066	teie	tagd	adj <perf-part> nøyt ub eint <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	7
+95066	teie	tagd	adj <perf-part> nøyt ub eint <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	7
 95066	teie	tagd	adj <perf-part> nøyt ub eint <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	7
-95066	teie	tagd	adj <perf-part> m/f ub eint <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	8
+95066	teie	tagd	adj <perf-part> m/f ub eint <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	8
 95066	teie	tagd	adj <perf-part> m/f ub eint <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	8
-95066	teie	tagde	adj <perf-part> bu eint <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	10
+95066	teie	tagde	adj <perf-part> bu eint <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	10
 95066	teie	tagde	adj <perf-part> bu eint <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	10
-95066	teie	tagde	adj <perf-part> fl <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	11
+95066	teie	tagde	adj <perf-part> fl <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	11
 95066	teie	tagde	adj <perf-part> fl <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	11
-95066	teie	teiande	adj <pres-part> <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	12
+95066	teie	teiande	adj <pres-part> <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	12
 95066	teie	teiande	adj <pres-part> <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	12
-95066	teie	tei	verb imp <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126	13
+95066	teie	tei	verb imp <intrans1> <refl4> <trans11/med> <trans11/om> normert	126	13
 95066	teie	tei	verb imp <intrans1> <refl4> <trans11/med> <trans11/om> unormert	126K1	13
 95067	teie	teie	verb inf <trans1> <part1/opp> normert	094	1
 95067	teie	teie	verb inf <trans1> <part1/opp> unormert	094K1	1
@@ -938765,27 +938821,38 @@
 108086	vassfly	vassfly	verb imp <intrans2> unormert	212	13
 108086	vassfly	vassfly	verb imp <intrans2> unormert	212K1	13
 108086	vassfly	vassfly	verb inf <intrans2> normert	213	1
+108086	vassfly	vassfly	verb inf <intrans2> normert	213G	1
 108086	vassfly	vassfly	verb inf <intrans2> unormert	213K1	1
+108086	vassfly	vassflyg	verb pres <intrans2> normert	213G	3
 108086	vassfly	vassflyr	verb pres <intrans2> normert	213	3
 108086	vassfly	vassflyr	verb pres <intrans2> unormert	213K1	3
 108086	vassfly	vassflygast	verb inf pass <intrans2> normert	213	4
+108086	vassfly	vassflygast	verb inf pass <intrans2> normert	213G	4
 108086	vassfly	vassflygas	verb inf pass <intrans2> unormert	213K1	4
 108086	vassfly	vassflaug	verb pret <intrans2> normert	213	5
+108086	vassfly	vassflaug	verb pret <intrans2> normert	213G	5
 108086	vassfly	vassflaug	verb pret <intrans2> unormert	213K1	5
 108086	vassfly	vassfloge	verb perf-part <intrans2> normert	213	6
+108086	vassfly	vassfloge	verb perf-part <intrans2> normert	213G	6
 108086	vassfly	vassfloge	verb perf-part <intrans2> unormert	213K1	6
 108086	vassfly	vassfloge	adj <perf-part> nøyt ub eint <intrans2> normert	213	7
+108086	vassfly	vassfloge	adj <perf-part> nøyt ub eint <intrans2> normert	213G	7
 108086	vassfly	vassfloge	adj <perf-part> nøyt ub eint <intrans2> unormert	213K1	7
 108086	vassfly	vassflogen	adj <perf-part> m/f ub eint <intrans2> normert	213	8
+108086	vassfly	vassflogen	adj <perf-part> m/f ub eint <intrans2> normert	213G	8
 108086	vassfly	vassflogen	adj <perf-part> m/f ub eint <intrans2> unormert	213K1	8
 108086	vassfly	vassflogi	adj <perf-part> fem ub eint <intrans2> unormert	213K1	9
 108086	vassfly	vassflogne	adj <perf-part> bu eint <intrans2> normert	213	10
+108086	vassfly	vassflogne	adj <perf-part> bu eint <intrans2> normert	213G	10
 108086	vassfly	vassflogne	adj <perf-part> bu eint <intrans2> unormert	213K1	10
 108086	vassfly	vassflogne	adj <perf-part> fl <intrans2> normert	213	11
+108086	vassfly	vassflogne	adj <perf-part> fl <intrans2> normert	213G	11
 108086	vassfly	vassflogne	adj <perf-part> fl <intrans2> unormert	213K1	11
 108086	vassfly	vassflygande	adj <pres-part> <intrans2> normert	213	12
+108086	vassfly	vassflygande	adj <pres-part> <intrans2> normert	213G	12
 108086	vassfly	vassflygande	adj <pres-part> <intrans2> unormert	213K1	12
 108086	vassfly	vassfly	verb imp <intrans2> normert	213	13
+108086	vassfly	vassflyg	verb imp <intrans2> normert	213G	13
 108086	vassfly	vassfly	verb imp <intrans2> unormert	213K1	13
 108087	vassflyge	vassflyge	verb inf <intrans2> unormert	197	1
 108087	vassflyge	vassflyge	verb inf <intrans2> unormert	197K1	1
@@ -995716,13 +995783,13 @@
 117222	-venleg	-venlegare	adj komp normert	510	5
 117222	-venleg	-venlegast	adj sup ub normert	510	6
 117222	-venleg	-venlegaste	adj sup bu normert	510	7
-117223	-viljug	-viljug	adj pos m/f ub eint normert	510	1
-117223	-viljug	-viljuge	adj pos fl normert	510	2
-117223	-viljug	-viljuge	adj pos bu eint normert	510	3
-117223	-viljug	-viljug	adj pos nøyt ub eint normert	510	4
-117223	-viljug	-viljugare	adj komp normert	510	5
-117223	-viljug	-viljugast	adj sup ub normert	510	6
-117223	-viljug	-viljugaste	adj sup bu normert	510	7
+117223	-viljug	-viljug	adj pos m/f ub eint unormert	510	1
+117223	-viljug	-viljuge	adj pos fl unormert	510	2
+117223	-viljug	-viljuge	adj pos bu eint unormert	510	3
+117223	-viljug	-viljug	adj pos nøyt ub eint unormert	510	4
+117223	-viljug	-viljugare	adj komp unormert	510	5
+117223	-viljug	-viljugast	adj sup ub unormert	510	6
+117223	-viljug	-viljugaste	adj sup bu unormert	510	7
 117224	-villig	-villig	adj pos m/f ub eint unormert	510	1
 117224	-villig	-villige	adj pos fl unormert	510	2
 117224	-villig	-villige	adj pos bu eint unormert	510	3
@@ -1005902,29 +1005969,29 @@
 123225	avhøre	avhørande	adj <pres-part> <trans1> unormert	037K1	12
 123225	avhøre	avhør	verb imp <trans1> unormert	037	13
 123225	avhøre	avhør	verb imp <trans1> unormert	037K1	13
-123226	blenge	blenge	verb inf <trans1> normert	037	1
+123226	blenge	blenge	verb inf <trans1> normert	015	1
+123226	blenge	blenga	verb inf <trans1> normert	015	2
+123226	blenge	blenger	verb pres <trans1> normert	015	3
+123226	blenge	blengast	verb inf pass <trans1> normert	015	4
+123226	blenge	blengde	verb pret <trans1> normert	015	5
+123226	blenge	blengt	verb perf-part <trans1> normert	015	6
+123226	blenge	blengt	adj <perf-part> nøyt ub eint <trans1> normert	015	7
+123226	blenge	blengd	adj <perf-part> m/f ub eint <trans1> normert	015	8
+123226	blenge	blengde	adj <perf-part> bu eint <trans1> normert	015	10
+123226	blenge	blengde	adj <perf-part> fl <trans1> normert	015	11
+123226	blenge	blengande	adj <pres-part> <trans1> normert	015	12
+123226	blenge	bleng	verb imp <trans1> normert	015	13
 123226	blenge	blenge	verb inf <trans1> unormert	037K1	1
-123226	blenge	blenga	verb inf <trans1> normert	037	2
 123226	blenge	blenga	verb inf <trans1> unormert	037K1	2
-123226	blenge	blenger	verb pres <trans1> normert	037	3
 123226	blenge	blenger	verb pres <trans1> unormert	037K1	3
-123226	blenge	blengast	verb inf pass <trans1> normert	037	4
 123226	blenge	blengas	verb inf pass <trans1> unormert	037K1	4
-123226	blenge	blengte	verb pret <trans1> normert	037	5
 123226	blenge	blengte	verb pret <trans1> unormert	037K1	5
-123226	blenge	blengt	verb perf-part <trans1> normert	037	6
 123226	blenge	blengt	verb perf-part <trans1> unormert	037K1	6
-123226	blenge	blengt	adj <perf-part> nøyt ub eint <trans1> normert	037	7
 123226	blenge	blengt	adj <perf-part> nøyt ub eint <trans1> unormert	037K1	7
-123226	blenge	blengt	adj <perf-part> m/f ub eint <trans1> normert	037	8
 123226	blenge	blengt	adj <perf-part> m/f ub eint <trans1> unormert	037K1	8
-123226	blenge	blengte	adj <perf-part> bu eint <trans1> normert	037	10
 123226	blenge	blengte	adj <perf-part> bu eint <trans1> unormert	037K1	10
-123226	blenge	blengte	adj <perf-part> fl <trans1> normert	037	11
 123226	blenge	blengte	adj <perf-part> fl <trans1> unormert	037K1	11
-123226	blenge	blengande	adj <pres-part> <trans1> normert	037	12
 123226	blenge	blengande	adj <pres-part> <trans1> unormert	037K1	12
-123226	blenge	bleng	verb imp <trans1> normert	037	13
 123226	blenge	bleng	verb imp <trans1> unormert	037K1	13
 123227	bokføre	bokføre	verb inf <trans1> <predik8> unormert	015	1
 123227	bokføre	bokføre	verb inf <trans1> <predik8> unormert	015K1	1
@@ -1037000,10 +1037067,10 @@
 127010	skriftnormal	skriftnormalen	subst mask appell eint bu normert	700	2
 127010	skriftnormal	skriftnormalar	subst mask appell fl ub normert	700	3
 127010	skriftnormal	skriftnormalane	subst mask appell fl bu normert	700	4
-127011	all rounder	all rounder	subst mask appell eint ub normert	700	1
-127011	all rounder	all rounderen	subst mask appell eint bu normert	700	2
-127011	all rounder	all rounderar	subst mask appell fl ub normert	700	3
-127011	all rounder	all rounderane	subst mask appell fl bu normert	700	4
+127011	all rounder	all rounder	subst mask appell eint ub unormert	700	1
+127011	all rounder	all rounderen	subst mask appell eint bu unormert	700	2
+127011	all rounder	all rounderar	subst mask appell fl ub unormert	700	3
+127011	all rounder	all rounderane	subst mask appell fl bu unormert	700	4
 127012	storby	storby	subst mask appell eint ub normert	700	1
 127012	storby	storbyen	subst mask appell eint bu normert	700	2
 127012	storby	storbyar	subst mask appell fl ub normert	700	3
@@ -1038172,19 +1038239,19 @@
 127339	antimobbing	antimobbinga	subst fem appell eint bu normert	908	2
 127339	antimobbing	antimobbingar	subst fem appell fl ub normert	908	3
 127339	antimobbing	antimobbingane	subst fem appell fl bu normert	908	4
-127340	antinarko-	antinarko-	i sms i sms normert	1003	1
-127341	antinarkoarbeid	antinarkoarbeid	subst nøyt appell eint ub normert	800	1
-127341	antinarkoarbeid	antinarkoarbeidet	subst nøyt appell eint bu normert	800	2
-127341	antinarkoarbeid	antinarkoarbeid	subst nøyt appell fl ub normert	800	3
-127341	antinarkoarbeid	antinarkoarbeida	subst nøyt appell fl bu normert	800	4
-127342	antinarkoinnsats	antinarkoinnsats	subst mask appell eint ub normert	700	1
-127342	antinarkoinnsats	antinarkoinnsatsen	subst mask appell eint bu normert	700	2
-127342	antinarkoinnsats	antinarkoinnsatsar	subst mask appell fl ub normert	700	3
-127342	antinarkoinnsats	antinarkoinnsatsane	subst mask appell fl bu normert	700	4
-127343	antinarkopersonell	antinarkopersonell	subst nøyt appell eint ub normert	800	1
-127343	antinarkopersonell	antinarkopersonellet	subst nøyt appell eint bu normert	800	2
-127343	antinarkopersonell	antinarkopersonell	subst nøyt appell fl ub normert	800	3
-127343	antinarkopersonell	antinarkopersonella	subst nøyt appell fl bu normert	800	4
+127340	antinarkotika-	antinarkotika-	i sms i sms normert	1003	1
+127341	antinarkotikaarbeid	antinarkotikaarbeid	subst nøyt appell eint ub normert	800	1
+127341	antinarkotikaarbeid	antinarkotikaarbeidet	subst nøyt appell eint bu normert	800	2
+127341	antinarkotikaarbeid	antinarkotikaarbeid	subst nøyt appell fl ub normert	800	3
+127341	antinarkotikaarbeid	antinarkotikaarbeida	subst nøyt appell fl bu normert	800	4
+127342	antinarkotikainnsats	antinarkotikainnsats	subst mask appell eint ub normert	700	1
+127342	antinarkotikainnsats	antinarkotikainnsatsen	subst mask appell eint bu normert	700	2
+127342	antinarkotikainnsats	antinarkotikainnsatsar	subst mask appell fl ub normert	700	3
+127342	antinarkotikainnsats	antinarkotikainnsatsane	subst mask appell fl bu normert	700	4
+127343	antinarkotikapersonell	antinarkotikapersonell	subst nøyt appell eint ub normert	800	1
+127343	antinarkotikapersonell	antinarkotikapersonellet	subst nøyt appell eint bu normert	800	2
+127343	antinarkotikapersonell	antinarkotikapersonell	subst nøyt appell fl ub normert	800	3
+127343	antinarkotikapersonell	antinarkotikapersonella	subst nøyt appell fl bu normert	800	4
 127344	antinazisme	antinazisme	subst mask appell eint ub normert	702	1
 127344	antinazisme	antinazismen	subst mask appell eint bu normert	702	2
 127344	antinazisme	antinazismar	subst mask appell fl ub normert	702	3
@@ -1038913,3 +1038980,216 @@
 127500	barselkvinne	barselkvinna	subst fem appell eint bu normert	902	2
 127500	barselkvinne	barselkvinner	subst fem appell fl ub normert	902	3
 127500	barselkvinne	barselkvinnene	subst fem appell fl bu normert	902	4
+127501	barnedepartement	barnedepartement	subst nøyt appell eint ub normert	800	1
+127501	barnedepartement	barnedepartementet	subst nøyt appell eint bu normert	800	2
+127501	barnedepartement	barnedepartement	subst nøyt appell fl ub normert	800	3
+127501	barnedepartement	barnedepartementa	subst nøyt appell fl bu normert	800	4
+127502	bass-	bass-	i sms i sms normert	1003	1
+127503	svartkrut	svartkrut	subst nøyt appell eint ub normert	800	1
+127503	svartkrut	svartkrutet	subst nøyt appell eint bu normert	800	2
+127503	svartkrut	svartkrut	subst nøyt appell fl ub normert	800	3
+127503	svartkrut	svartkruta	subst nøyt appell fl bu normert	800	4
+127504	sidvomma	sidvomma	adj pos m/f ub eint normert	532	1
+127504	sidvomma	sidvomma	adj pos fl normert	532	2
+127504	sidvomma	sidvomma	adj pos bu eint normert	532	3
+127504	sidvomma	sidvomma	adj pos nøyt ub eint normert	532	4
+127505	silkebast	silkebast	subst mask appell eint ub normert	700	1
+127505	silkebast	silkebasten	subst mask appell eint bu normert	700	2
+127505	silkebast	silkebastar	subst mask appell fl ub normert	700	3
+127505	silkebast	silkebastane	subst mask appell fl bu normert	700	4
+127505	silkebast	silkebast	subst nøyt appell eint ub normert	800	1
+127505	silkebast	silkebastet	subst nøyt appell eint bu normert	800	2
+127505	silkebast	silkebast	subst nøyt appell fl ub normert	800	3
+127505	silkebast	silkebasta	subst nøyt appell fl bu normert	800	4
+127506	-vis	-vis	adv unormert	680	1
+127507	tretråda	tretråda	adj pos m/f ub eint normert	532	1
+127507	tretråda	tretråda	adj pos fl normert	532	2
+127507	tretråda	tretråda	adj pos bu eint normert	532	3
+127507	tretråda	tretråda	adj pos nøyt ub eint normert	532	4
+127508	monotypi	monotypi	subst mask appell eint ub normert	700	1
+127508	monotypi	monotypien	subst mask appell eint bu normert	700	2
+127508	monotypi	monotypiar	subst mask appell fl ub normert	700	3
+127508	monotypi	monotypiane	subst mask appell fl bu normert	700	4
+127509	heilranda	heilranda	adj pos m/f ub eint normert	532	1
+127509	heilranda	heilranda	adj pos fl normert	532	2
+127509	heilranda	heilranda	adj pos bu eint normert	532	3
+127509	heilranda	heilranda	adj pos nøyt ub eint normert	532	4
+127510	kvitstripa	kvitstripa	adj pos m/f ub eint normert	532	1
+127510	kvitstripa	kvitstripa	adj pos fl normert	532	2
+127510	kvitstripa	kvitstripa	adj pos bu eint normert	532	3
+127510	kvitstripa	kvitstripa	adj pos nøyt ub eint normert	532	4
+127511	einstrengja	einstrengja	adj pos m/f ub eint normert	532	1
+127511	einstrengja	einstrengja	adj pos fl normert	532	2
+127511	einstrengja	einstrengja	adj pos bu eint normert	532	3
+127511	einstrengja	einstrengja	adj pos nøyt ub eint normert	532	4
+127512	fleirstrengja	fleirstrengja	adj pos m/f ub eint normert	532	1
+127512	fleirstrengja	fleirstrengja	adj pos fl normert	532	2
+127512	fleirstrengja	fleirstrengja	adj pos bu eint normert	532	3
+127512	fleirstrengja	fleirstrengja	adj pos nøyt ub eint normert	532	4
+127513	åttestrengja	åttestrengja	adj pos m/f ub eint normert	532	1
+127513	åttestrengja	åttestrengja	adj pos fl normert	532	2
+127513	åttestrengja	åttestrengja	adj pos bu eint normert	532	3
+127513	åttestrengja	åttestrengja	adj pos nøyt ub eint normert	532	4
+127514	einspaltar	einspaltar	subst mask appell eint ub normert	700	1
+127514	einspaltar	einspaltaren	subst mask appell eint bu normert	700	2
+127514	einspaltar	einspaltarar	subst mask appell fl ub normert	700	3
+127514	einspaltar	einspaltarane	subst mask appell fl bu normert	700	4
+127515	mosokning	mosokning	subst mask appell eint ub normert	700	1
+127515	mosokning	mosokningen	subst mask appell eint bu normert	700	2
+127515	mosokning	mosokningar	subst mask appell fl ub normert	700	3
+127515	mosokning	mosokningane	subst mask appell fl bu normert	700	4
+127516	nessokning	nessokning	adj pos m/f ub eint normert	532	1
+127516	nessokning	nessokning	adj pos fl normert	532	2
+127516	nessokning	nessokning	adj pos bu eint normert	532	3
+127516	nessokning	nessokning	adj pos nøyt ub eint normert	532	4
+127517	kvitskjegga	kvitskjegga	adj pos m/f ub eint normert	532	1
+127517	kvitskjegga	kvitskjegga	adj pos fl normert	532	2
+127517	kvitskjegga	kvitskjegga	adj pos bu eint normert	532	3
+127517	kvitskjegga	kvitskjegga	adj pos nøyt ub eint normert	532	4
+127518	langskjegga	langskjegga	adj pos m/f ub eint normert	532	1
+127518	langskjegga	langskjegga	adj pos fl normert	532	2
+127518	langskjegga	langskjegga	adj pos bu eint normert	532	3
+127518	langskjegga	langskjegga	adj pos nøyt ub eint normert	532	4
+127519	argumentrekkje	argumentrekkje	subst fem appell eint ub normert	905	1
+127519	argumentrekkje	argumentrekkja	subst fem appell eint bu normert	905	2
+127519	argumentrekkje	argumentrekkjer	subst fem appell fl ub normert	905	3
+127519	argumentrekkje	argumentrekkjene	subst fem appell fl bu normert	905	4
+127520	argumentrekke	argumentrekke	subst fem appell eint ub normert	905	1
+127520	argumentrekke	argumentrekka	subst fem appell eint bu normert	905	2
+127520	argumentrekke	argumentrekker	subst fem appell fl ub normert	905	3
+127520	argumentrekke	argumentrekkene	subst fem appell fl bu normert	905	4
+127521	argumentakse	argumentakse	subst mask appell eint ub normert	702	1
+127521	argumentakse	argumentaksen	subst mask appell eint bu normert	702	2
+127521	argumentakse	argumentaksar	subst mask appell fl ub normert	702	3
+127521	argumentakse	argumentaksane	subst mask appell fl bu normert	702	4
+127522	argumentstruktur	argumentstruktur	subst mask appell eint ub normert	700	1
+127522	argumentstruktur	argumentstrukturen	subst mask appell eint bu normert	700	2
+127522	argumentstruktur	argumentstrukturar	subst mask appell fl ub normert	700	3
+127522	argumentstruktur	argumentstrukturane	subst mask appell fl bu normert	700	4
+127523	forbli	forbli	verb inf normert	154	1
+127523	forbli	forblir	verb pres normert	154	3
+127523	forbli	forblei	verb pret normert	154	5
+127523	forbli	forblitt	verb perf-part normert	154	6
+127523	forbli	forblitt	adj <perf-part> nøyt ub eint normert	154	7
+127523	forbli	forblitt	adj <perf-part> m/f ub eint normert	154	8
+127523	forbli	forblitt	adj <perf-part> bu eint normert	154	10
+127523	forbli	forblitt	adj <perf-part> fl normert	154	11
+127523	forbli	forblivande	adj <pres-part> normert	154	12
+127523	forbli	forbli	verb imp normert	154	13
+127524	utkome	utkome	verb inf normert	283	1
+127524	utkome	utkoma	verb inf normert	283	2
+127524	utkome	utkjem	verb pres normert	283	3
+127524	utkome	utkomast	verb inf pass normert	283	4
+127524	utkome	utkom	verb pret normert	283	5
+127524	utkome	utkome	verb perf-part normert	283	6
+127524	utkome	utkome	adj <perf-part> nøyt ub eint normert	283	7
+127524	utkome	utkomen	adj <perf-part> m/f ub eint normert	283	8
+127524	utkome	utkomne	adj <perf-part> bu eint normert	283	10
+127524	utkome	utkomne	adj <perf-part> fl normert	283	11
+127524	utkome	utkomande	adj <pres-part> normert	283	12
+127524	utkome	utkom	verb imp normert	283	13
+127525	imøtekome	imøtekome	verb inf normert	283	1
+127525	imøtekome	imøtekoma	verb inf normert	283	2
+127525	imøtekome	imøtekjem	verb pres normert	283	3
+127525	imøtekome	imøtekomast	verb inf pass normert	283	4
+127525	imøtekome	imøtekom	verb pret normert	283	5
+127525	imøtekome	imøtekome	verb perf-part normert	283	6
+127525	imøtekome	imøtekome	adj <perf-part> nøyt ub eint normert	283	7
+127525	imøtekome	imøtekomen	adj <perf-part> m/f ub eint normert	283	8
+127525	imøtekome	imøtekomne	adj <perf-part> bu eint normert	283	10
+127525	imøtekome	imøtekomne	adj <perf-part> fl normert	283	11
+127525	imøtekome	imøtekomande	adj <pres-part> normert	283	12
+127525	imøtekome	imøtekom	verb imp normert	283	13
+127526	antikrympebehandling	antikrympebehandling	subst fem appell eint ub normert	908	1
+127526	antikrympebehandling	antikrympebehandlinga	subst fem appell eint bu normert	908	2
+127526	antikrympebehandling	antikrympebehandlingar	subst fem appell fl ub normert	908	3
+127526	antikrympebehandling	antikrympebehandlingane	subst fem appell fl bu normert	908	4
+127527	antimarxisme	antimarxisme	subst mask appell eint ub normert	702	1
+127527	antimarxisme	antimarxismen	subst mask appell eint bu normert	702	2
+127527	antimarxisme	antimarxismar	subst mask appell fl ub normert	702	3
+127527	antimarxisme	antimarxismane	subst mask appell fl bu normert	702	4
+127528	antimarxistisk	antimarxistisk	adj pos m/f ub eint normert	511	1
+127528	antimarxistisk	antimarxistiske	adj pos fl normert	511	2
+127528	antimarxistisk	antimarxistiske	adj pos bu eint normert	511	3
+127528	antimarxistisk	antimarxistisk	adj pos nøyt ub eint normert	511	4
+127529	koksgrå	koksgrå	adj pos m/f ub eint normert	530	1
+127529	koksgrå	koksgråe	adj pos fl normert	530	2
+127529	koksgrå	koksgråe	adj pos bu eint normert	530	3
+127529	koksgrå	koksgrått	adj pos nøyt ub eint normert	530	4
+127529	koksgrå	koksgråare	adj komp normert	530	5
+127529	koksgrå	koksgråast	adj sup ub normert	530	6
+127529	koksgrå	koksgråaste	adj sup bu normert	530	7
+127529	koksgrå	koksgrå	adj pos m/f ub eint normert	531	1
+127529	koksgrå	koksgrå	adj pos fl normert	531	2
+127529	koksgrå	koksgrå	adj pos bu eint normert	531	3
+127529	koksgrå	koksgrått	adj pos nøyt ub eint normert	531	4
+127529	koksgrå	koksgråare	adj komp normert	531	5
+127529	koksgrå	koksgråast	adj sup ub normert	531	6
+127529	koksgrå	koksgråaste	adj sup bu normert	531	7
+127530	barmfager	barmfager	adj pos m/f ub eint normert	570	1
+127530	barmfager	barmfagre	adj pos fl normert	570	2
+127530	barmfager	barmfagre	adj pos bu eint normert	570	3
+127530	barmfager	barmfagert	adj pos nøyt ub eint normert	570	4
+127530	barmfager	barmfagrare	adj komp normert	570	5
+127530	barmfager	barmfagrast	adj sup ub normert	570	6
+127530	barmfager	barmfagraste	adj sup bu normert	570	7
+127531	argsint	argsint	adj pos m/f ub eint normert	510	1
+127531	argsint	argsinte	adj pos fl normert	510	2
+127531	argsint	argsinte	adj pos bu eint normert	510	3
+127531	argsint	argsint	adj pos nøyt ub eint normert	510	4
+127531	argsint	argsintare	adj komp normert	510	5
+127531	argsint	argsintast	adj sup ub normert	510	6
+127531	argsint	argsintaste	adj sup bu normert	510	7
+127533	adelsstyre	adelsstyre	subst nøyt appell eint ub normert	802	1
+127533	adelsstyre	adelsstyret	subst nøyt appell eint bu normert	802	2
+127533	adelsstyre	adelsstyre	subst nøyt appell fl ub normert	802	3
+127533	adelsstyre	adelsstyra	subst nøyt appell fl bu normert	802	4
+127534	funksjonsakse	funksjonsakse	subst mask appell eint ub normert	702	1
+127534	funksjonsakse	funksjonsaksen	subst mask appell eint bu normert	702	2
+127534	funksjonsakse	funksjonsaksar	subst mask appell fl ub normert	702	3
+127534	funksjonsakse	funksjonsaksane	subst mask appell fl bu normert	702	4
+127535	blindarkade	blindarkade	subst mask appell eint ub normert	702	1
+127535	blindarkade	blindarkaden	subst mask appell eint bu normert	702	2
+127535	blindarkade	blindarkadar	subst mask appell fl ub normert	702	3
+127535	blindarkade	blindarkadane	subst mask appell fl bu normert	702	4
+127536	flatark	flatark	subst fem appell eint ub normert	900	1
+127536	flatark	flatarka	subst fem appell eint bu normert	900	2
+127536	flatark	flatarker	subst fem appell fl ub normert	900	3
+127536	flatark	flatarkene	subst fem appell fl bu normert	900	4
+127537	spissark	spissark	subst fem appell eint ub normert	900	1
+127537	spissark	spissarka	subst fem appell eint bu normert	900	2
+127537	spissark	spissarker	subst fem appell fl ub normert	900	3
+127537	spissark	spissarkene	subst fem appell fl bu normert	900	4
+127538	sivilarkitekt	sivilarkitekt	subst mask appell eint ub normert	700	1
+127538	sivilarkitekt	sivilarkitekten	subst mask appell eint bu normert	700	2
+127538	sivilarkitekt	sivilarkitektar	subst mask appell fl ub normert	700	3
+127538	sivilarkitekt	sivilarkitektane	subst mask appell fl bu normert	700	4
+127539	arkivleiar	arkivleiar	subst mask appell eint ub normert	700	1
+127539	arkivleiar	arkivleiaren	subst mask appell eint bu normert	700	2
+127539	arkivleiar	arkivleiarar	subst mask appell fl ub normert	700	3
+127539	arkivleiar	arkivleiarane	subst mask appell fl bu normert	700	4
+127540	arkivfoto	arkivfoto	subst nøyt appell eint ub normert	800	1
+127540	arkivfoto	arkivfotoet	subst nøyt appell eint bu normert	800	2
+127540	arkivfoto	arkivfoto	subst nøyt appell fl ub normert	800	3
+127540	arkivfoto	arkivfotoa	subst nøyt appell fl bu normert	800	4
+127541	arkivbilete	arkivbilete	subst nøyt appell eint ub normert	802	1
+127541	arkivbilete	arkivbiletet	subst nøyt appell eint bu normert	802	2
+127541	arkivbilete	arkivbilete	subst nøyt appell fl ub normert	802	3
+127541	arkivbilete	arkivbileta	subst nøyt appell fl bu normert	802	4
+127542	allvêrsjakke	allvêrsjakke	subst fem appell eint ub normert	905	1
+127542	allvêrsjakke	allvêrsjakka	subst fem appell eint bu normert	905	2
+127542	allvêrsjakke	allvêrsjakker	subst fem appell fl ub normert	905	3
+127542	allvêrsjakke	allvêrsjakkene	subst fem appell fl bu normert	905	4
+127543	arkivopptak	arkivopptak	subst nøyt appell eint ub normert	800	1
+127543	arkivopptak	arkivopptaket	subst nøyt appell eint bu normert	800	2
+127543	arkivopptak	arkivopptak	subst nøyt appell fl ub normert	800	3
+127543	arkivopptak	arkivopptaka	subst nøyt appell fl bu normert	800	4
+127544	arkiv-	arkiv-	i sms i sms normert	1003	1
+127545	arkivteneste	arkivteneste	subst fem appell eint ub normert	905	1
+127545	arkivteneste	arkivtenesta	subst fem appell eint bu normert	905	2
+127545	arkivteneste	arkivtenester	subst fem appell fl ub normert	905	3
+127545	arkivteneste	arkivtenestene	subst fem appell fl bu normert	905	4
+127546	søkjeargument	søkjeargument	subst nøyt appell eint ub normert	800	1
+127546	søkjeargument	søkjeargumentet	subst nøyt appell eint bu normert	800	2
+127546	søkjeargument	søkjeargument	subst nøyt appell fl ub normert	800	3
+127546	søkjeargument	søkjeargumenta	subst nøyt appell fl bu normert	800	4
