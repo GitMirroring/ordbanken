@@ -249,276 +249,276 @@
 027K1	verb	svak J-bortfall pret_DE perf_T	fullst som 027, men med as-inf	svelgje	13	imp	
 027K1	verb	svak J-bortfall pret_DE perf_T	fullst som 027, men med as-inf	svelgje	14	imp	-
 027K1	verb	svak J-bortfall pret_DE perf_T	fullst som 027, men med as-inf	svelgje	15	imp	-
-27A	verb				1	inf	a
-27A	verb				2	inf	-
-27A	verb				3	pres	et
-27A	verb				4	inf pass	atast
-27A	verb				5	pret	et
-27A	verb				6	perf-part	ati
-27A	verb				7	adj <perf-part> nøyt ub eint	ati
-27A	verb				8	adj <perf-part> m/f ub eint	aten
-27A	verb				9	adj <perf-part> fem ub eint	ati
-27A	verb				10	adj <perf-part> bu eint	atne
-27A	verb				11	adj <perf-part> fl	atne
-27A	verb				12	adj <pres-part>	atande
-27A	verb				13	imp	a
-27A	verb				14	imp	-
-27A	verb				15	imp	-
-27AK1	verb		 som 27A, men med as-inf		1	inf	a
-27AK1	verb		 som 27A, men med as-inf		2	inf	-
-27AK1	verb		 som 27A, men med as-inf		3	pres	et
-27AK1	verb		 som 27A, men med as-inf		4	inf pass	atas
-27AK1	verb		 som 27A, men med as-inf		5	pret	et
-27AK1	verb		 som 27A, men med as-inf		6	perf-part	ati
-27AK1	verb		 som 27A, men med as-inf		7	adj <perf-part> nøyt ub eint	ati
-27AK1	verb		 som 27A, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27AK1	verb		 som 27A, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27AK1	verb		 som 27A, men med as-inf		10	adj <perf-part> bu eint	atne
-27AK1	verb		 som 27A, men med as-inf		11	adj <perf-part> fl	atne
-27AK1	verb		 som 27A, men med as-inf		12	adj <pres-part>	atande
-27AK1	verb		 som 27A, men med as-inf		13	imp	a
-27AK1	verb		 som 27A, men med as-inf		14	imp	-
-27AK1	verb		 som 27A, men med as-inf		15	imp	-
-27AK2	verb		 som 27AKL, men med as-inf		1	inf	a
-27AK2	verb		 som 27AKL, men med as-inf		2	inf	-
-27AK2	verb		 som 27AKL, men med as-inf		3	pres	eter
-27AK2	verb		 som 27AKL, men med as-inf		4	inf pass	atas
-27AK2	verb		 som 27AKL, men med as-inf		5	pret	et
-27AK2	verb		 som 27AKL, men med as-inf		6	perf-part	ati
-27AK2	verb		 som 27AKL, men med as-inf		7	adj <perf-part> nøyt ub eint	ati
-27AK2	verb		 som 27AKL, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27AK2	verb		 som 27AKL, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27AK2	verb		 som 27AKL, men med as-inf		10	adj <perf-part> bu eint	atne
-27AK2	verb		 som 27AKL, men med as-inf		11	adj <perf-part> fl	atne
-27AK2	verb		 som 27AKL, men med as-inf		12	adj <pres-part>	atande
-27AK2	verb		 som 27AKL, men med as-inf		13	imp	a
-27AK2	verb		 som 27AKL, men med as-inf		14	imp	-
-27AK2	verb		 som 27AKL, men med as-inf		15	imp	-
-27AKL	verb				1	inf	a
-27AKL	verb				2	inf	-
-27AKL	verb				3	pres	eter
-27AKL	verb				4	inf pass	atast
-27AKL	verb				5	pret	et
-27AKL	verb				6	perf-part	ati
-27AKL	verb				7	adj <perf-part> nøyt ub eint	ati
-27AKL	verb				8	adj <perf-part> m/f ub eint	aten
-27AKL	verb				9	adj <perf-part> fem ub eint	ati
-27AKL	verb				10	adj <perf-part> bu eint	atne
-27AKL	verb				11	adj <perf-part> fl	atne
-27AKL	verb				12	adj <pres-part>	atande
-27AKL	verb				13	imp	a
-27AKL	verb				14	imp	-
-27AKL	verb				15	imp	-
-27B	verb				1	inf	a
-27B	verb				2	inf	-
-27B	verb				3	pres	et
-27B	verb				4	inf pass	atast
-27B	verb				5	pret	et
-27B	verb				6	perf-part	ate
-27B	verb				7	adj <perf-part> nøyt ub eint	ate
-27B	verb				8	adj <perf-part> m/f ub eint	aten
-27B	verb				9	adj <perf-part> fem ub eint	ati
-27B	verb				10	adj <perf-part> bu eint	atne
-27B	verb				11	adj <perf-part> fl	atne
-27B	verb				12	adj <pres-part>	atande
-27B	verb				13	imp	a
-27B	verb				14	imp	-
-27B	verb				15	imp	-
-27BK1	verb		 som 27B, men med as-inf		1	inf	a
-27BK1	verb		 som 27B, men med as-inf		2	inf	-
-27BK1	verb		 som 27B, men med as-inf		3	pres	et
-27BK1	verb		 som 27B, men med as-inf		4	inf pass	atas
-27BK1	verb		 som 27B, men med as-inf		5	pret	et
-27BK1	verb		 som 27B, men med as-inf		6	perf-part	ate
-27BK1	verb		 som 27B, men med as-inf		7	adj <perf-part> nøyt ub eint	ate
-27BK1	verb		 som 27B, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27BK1	verb		 som 27B, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27BK1	verb		 som 27B, men med as-inf		10	adj <perf-part> bu eint	atne
-27BK1	verb		 som 27B, men med as-inf		11	adj <perf-part> fl	atne
-27BK1	verb		 som 27B, men med as-inf		12	adj <pres-part>	atande
-27BK1	verb		 som 27B, men med as-inf		13	imp	a
-27BK1	verb		 som 27B, men med as-inf		14	imp	-
-27BK1	verb		 som 27B, men med as-inf		15	imp	-
-27BK2	verb		 som 27BKL, men med as-inf		1	inf	a
-27BK2	verb		 som 27BKL, men med as-inf		2	inf	-
-27BK2	verb		 som 27BKL, men med as-inf		3	pres	eter
-27BK2	verb		 som 27BKL, men med as-inf		4	inf pass	atas
-27BK2	verb		 som 27BKL, men med as-inf		5	pret	et
-27BK2	verb		 som 27BKL, men med as-inf		6	perf-part	ate
-27BK2	verb		 som 27BKL, men med as-inf		7	adj <perf-part> nøyt ub eint	ate
-27BK2	verb		 som 27BKL, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27BK2	verb		 som 27BKL, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27BK2	verb		 som 27BKL, men med as-inf		10	adj <perf-part> bu eint	atne
-27BK2	verb		 som 27BKL, men med as-inf		11	adj <perf-part> fl	atne
-27BK2	verb		 som 27BKL, men med as-inf		12	adj <pres-part>	atande
-27BK2	verb		 som 27BKL, men med as-inf		13	imp	a
-27BK2	verb		 som 27BKL, men med as-inf		14	imp	-
-27BK2	verb		 som 27BKL, men med as-inf		15	imp	-
-27BKL	verb				1	inf	a
-27BKL	verb				2	inf	-
-27BKL	verb				3	pres	eter
-27BKL	verb				4	inf pass	atast
-27BKL	verb				5	pret	et
-27BKL	verb				6	perf-part	ate
-27BKL	verb				7	adj <perf-part> nøyt ub eint	ate
-27BKL	verb				8	adj <perf-part> m/f ub eint	aten
-27BKL	verb				9	adj <perf-part> fem ub eint	ati
-27BKL	verb				10	adj <perf-part> bu eint	atne
-27BKL	verb				11	adj <perf-part> fl	atne
-27BKL	verb				12	adj <pres-part>	atande
-27BKL	verb				13	imp	a
-27BKL	verb				14	imp	-
-27BKL	verb				15	imp	-
-27C	verb				1	inf	a
-27C	verb				2	inf	-
-27C	verb				3	pres	ar
-27C	verb				4	inf pass	atast
-27C	verb				5	pret	et
-27C	verb				6	perf-part	att
-27C	verb				7	adj <perf-part> nøyt ub eint	att
-27C	verb				8	adj <perf-part> m/f ub eint	att
-27C	verb				9	adj <perf-part> fem ub eint	-
-27C	verb				10	adj <perf-part> bu eint	atte
-27C	verb				11	adj <perf-part> fl	atte
-27C	verb				12	adj <pres-part>	atande
-27C	verb				13	imp	a
-27C	verb				14	imp	-
-27C	verb				15	imp	-
-27CK1	verb		 som 27C, men med as-inf		1	inf	a
-27CK1	verb		 som 27C, men med as-inf		2	inf	-
-27CK1	verb		 som 27C, men med as-inf		3	pres	ar
-27CK1	verb		 som 27C, men med as-inf		4	inf pass	atas
-27CK1	verb		 som 27C, men med as-inf		5	pret	et
-27CK1	verb		 som 27C, men med as-inf		6	perf-part	att
-27CK1	verb		 som 27C, men med as-inf		7	adj <perf-part> nøyt ub eint	att
-27CK1	verb		 som 27C, men med as-inf		8	adj <perf-part> m/f ub eint	att
-27CK1	verb		 som 27C, men med as-inf		9	adj <perf-part> fem ub eint	-
-27CK1	verb		 som 27C, men med as-inf		10	adj <perf-part> bu eint	atte
-27CK1	verb		 som 27C, men med as-inf		11	adj <perf-part> fl	atte
-27CK1	verb		 som 27C, men med as-inf		12	adj <pres-part>	atande
-27CK1	verb		 som 27C, men med as-inf		13	imp	a
-27CK1	verb		 som 27C, men med as-inf		14	imp	-
-27CK1	verb		 som 27C, men med as-inf		15	imp	-
-27D	verb				1	inf	ate
-27D	verb				2	inf	ata
-27D	verb				3	pres	et
-27D	verb				4	inf pass	atast
-27D	verb				5	pret	et
-27D	verb				6	perf-part	ati
-27D	verb				7	adj <perf-part> nøyt ub eint	ati
-27D	verb				8	adj <perf-part> m/f ub eint	aten
-27D	verb				9	adj <perf-part> fem ub eint	ati
-27D	verb				10	adj <perf-part> bu eint	atne
-27D	verb				11	adj <perf-part> fl	atne
-27D	verb				12	adj <pres-part>	atande
-27D	verb				13	imp	at
-27D	verb				14	imp	-
-27D	verb				15	imp	-
-27DK1	verb		 som 27D, men med as-inf		1	inf	ate
-27DK1	verb		 som 27D, men med as-inf		2	inf	ata
-27DK1	verb		 som 27D, men med as-inf		3	pres	et
-27DK1	verb		 som 27D, men med as-inf		4	inf pass	atas
-27DK1	verb		 som 27D, men med as-inf		5	pret	et
-27DK1	verb		 som 27D, men med as-inf		6	perf-part	ati
-27DK1	verb		 som 27D, men med as-inf		7	adj <perf-part> nøyt ub eint	ati
-27DK1	verb		 som 27D, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27DK1	verb		 som 27D, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27DK1	verb		 som 27D, men med as-inf		10	adj <perf-part> bu eint	atne
-27DK1	verb		 som 27D, men med as-inf		11	adj <perf-part> fl	atne
-27DK1	verb		 som 27D, men med as-inf		12	adj <pres-part>	atande
-27DK1	verb		 som 27D, men med as-inf		13	imp	at
-27DK1	verb		 som 27D, men med as-inf		14	imp	-
-27DK1	verb		 som 27D, men med as-inf		15	imp	-
-27DK2	verb		 som 27DKL, men med as-inf		1	inf	ate
-27DK2	verb		 som 27DKL, men med as-inf		2	inf	ata
-27DK2	verb		 som 27DKL, men med as-inf		3	pres	eter
-27DK2	verb		 som 27DKL, men med as-inf		4	inf pass	atas
-27DK2	verb		 som 27DKL, men med as-inf		5	pret	et
-27DK2	verb		 som 27DKL, men med as-inf		6	perf-part	ati
-27DK2	verb		 som 27DKL, men med as-inf		7	adj <perf-part> nøyt ub eint	ati
-27DK2	verb		 som 27DKL, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27DK2	verb		 som 27DKL, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27DK2	verb		 som 27DKL, men med as-inf		10	adj <perf-part> bu eint	atne
-27DK2	verb		 som 27DKL, men med as-inf		11	adj <perf-part> fl	atne
-27DK2	verb		 som 27DKL, men med as-inf		12	adj <pres-part>	atande
-27DK2	verb		 som 27DKL, men med as-inf		13	imp	at
-27DK2	verb		 som 27DKL, men med as-inf		14	imp	-
-27DK2	verb		 som 27DKL, men med as-inf		15	imp	-
-27DKL	verb				1	inf	ate
-27DKL	verb				2	inf	ata
-27DKL	verb				3	pres	eter
-27DKL	verb				4	inf pass	atast
-27DKL	verb				5	pret	et
-27DKL	verb				6	perf-part	ati
-27DKL	verb				7	adj <perf-part> nøyt ub eint	ati
-27DKL	verb				8	adj <perf-part> m/f ub eint	aten
-27DKL	verb				9	adj <perf-part> fem ub eint	ati
-27DKL	verb				10	adj <perf-part> bu eint	atne
-27DKL	verb				11	adj <perf-part> fl	atne
-27DKL	verb				12	adj <pres-part>	atande
-27DKL	verb				13	imp	at
-27DKL	verb				14	imp	-
-27DKL	verb				15	imp	-
-27E	verb				1	inf	ate
-27E	verb				2	inf	ata
-27E	verb				3	pres	et
-27E	verb				4	inf pass	atast
-27E	verb				5	pret	et
-27E	verb				6	perf-part	ate
-27E	verb				7	adj <perf-part> nøyt ub eint	ate
-27E	verb				8	adj <perf-part> m/f ub eint	aten
-27E	verb				9	adj <perf-part> fem ub eint	ati
-27E	verb				10	adj <perf-part> bu eint	atne
-27E	verb				11	adj <perf-part> fl	atne
-27E	verb				12	adj <pres-part>	atande
-27E	verb				13	imp	at
-27E	verb				14	imp	-
-27E	verb				15	imp	-
-27EK1	verb		 som 27E, men med as-inf		1	inf	ate
-27EK1	verb		 som 27E, men med as-inf		2	inf	ata
-27EK1	verb		 som 27E, men med as-inf		3	pres	et
-27EK1	verb		 som 27E, men med as-inf		4	inf pass	atas
-27EK1	verb		 som 27E, men med as-inf		5	pret	et
-27EK1	verb		 som 27E, men med as-inf		6	perf-part	ate
-27EK1	verb		 som 27E, men med as-inf		7	adj <perf-part> nøyt ub eint	ate
-27EK1	verb		 som 27E, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27EK1	verb		 som 27E, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27EK1	verb		 som 27E, men med as-inf		10	adj <perf-part> bu eint	atne
-27EK1	verb		 som 27E, men med as-inf		11	adj <perf-part> fl	atne
-27EK1	verb		 som 27E, men med as-inf		12	adj <pres-part>	atande
-27EK1	verb		 som 27E, men med as-inf		13	imp	at
-27EK1	verb		 som 27E, men med as-inf		14	imp	-
-27EK1	verb		 som 27E, men med as-inf		15	imp	-
-27EK2	verb		 som 27EKL, men med as-inf		1	inf	ate
-27EK2	verb		 som 27EKL, men med as-inf		2	inf	ata
-27EK2	verb		 som 27EKL, men med as-inf		3	pres	eter
-27EK2	verb		 som 27EKL, men med as-inf		4	inf pass	atas
-27EK2	verb		 som 27EKL, men med as-inf		5	pret	et
-27EK2	verb		 som 27EKL, men med as-inf		6	perf-part	ate
-27EK2	verb		 som 27EKL, men med as-inf		7	adj <perf-part> nøyt ub eint	ate
-27EK2	verb		 som 27EKL, men med as-inf		8	adj <perf-part> m/f ub eint	aten
-27EK2	verb		 som 27EKL, men med as-inf		9	adj <perf-part> fem ub eint	ati
-27EK2	verb		 som 27EKL, men med as-inf		10	adj <perf-part> bu eint	atne
-27EK2	verb		 som 27EKL, men med as-inf		11	adj <perf-part> fl	atne
-27EK2	verb		 som 27EKL, men med as-inf		12	adj <pres-part>	atande
-27EK2	verb		 som 27EKL, men med as-inf		13	imp	at
-27EK2	verb		 som 27EKL, men med as-inf		14	imp	-
-27EK2	verb		 som 27EKL, men med as-inf		15	imp	-
-27EKL	verb				1	inf	ate
-27EKL	verb				2	inf	ata
-27EKL	verb				3	pres	eter
-27EKL	verb				4	inf pass	atast
-27EKL	verb				5	pret	et
-27EKL	verb				6	perf-part	ate
-27EKL	verb				7	adj <perf-part> nøyt ub eint	ate
-27EKL	verb				8	adj <perf-part> m/f ub eint	aten
-27EKL	verb				9	adj <perf-part> fem ub eint	ati
-27EKL	verb				10	adj <perf-part> bu eint	atne
-27EKL	verb				11	adj <perf-part> fl	atne
-27EKL	verb				12	adj <pres-part>	atande
-27EKL	verb				13	imp	at
-27EKL	verb				14	imp	-
-27EKL	verb				15	imp	-
+27A	verb			la	1	inf	a
+27A	verb			la	2	inf	-
+27A	verb			la	3	pres	et
+27A	verb			la	4	inf pass	atast
+27A	verb			la	5	pret	et
+27A	verb			la	6	perf-part	ati
+27A	verb			la	7	adj <perf-part> nøyt ub eint	ati
+27A	verb			la	8	adj <perf-part> m/f ub eint	aten
+27A	verb			la	9	adj <perf-part> fem ub eint	ati
+27A	verb			la	10	adj <perf-part> bu eint	atne
+27A	verb			la	11	adj <perf-part> fl	atne
+27A	verb			la	12	adj <pres-part>	atande
+27A	verb			la	13	imp	a
+27A	verb			la	14	imp	-
+27A	verb			la	15	imp	-
+27AK1	verb		 som 27A, men med as-inf	la	1	inf	a
+27AK1	verb		 som 27A, men med as-inf	la	2	inf	-
+27AK1	verb		 som 27A, men med as-inf	la	3	pres	et
+27AK1	verb		 som 27A, men med as-inf	la	4	inf pass	atas
+27AK1	verb		 som 27A, men med as-inf	la	5	pret	et
+27AK1	verb		 som 27A, men med as-inf	la	6	perf-part	ati
+27AK1	verb		 som 27A, men med as-inf	la	7	adj <perf-part> nøyt ub eint	ati
+27AK1	verb		 som 27A, men med as-inf	la	8	adj <perf-part> m/f ub eint	aten
+27AK1	verb		 som 27A, men med as-inf	la	9	adj <perf-part> fem ub eint	ati
+27AK1	verb		 som 27A, men med as-inf	la	10	adj <perf-part> bu eint	atne
+27AK1	verb		 som 27A, men med as-inf	la	11	adj <perf-part> fl	atne
+27AK1	verb		 som 27A, men med as-inf	la	12	adj <pres-part>	atande
+27AK1	verb		 som 27A, men med as-inf	la	13	imp	a
+27AK1	verb		 som 27A, men med as-inf	la	14	imp	-
+27AK1	verb		 som 27A, men med as-inf	la	15	imp	-
+27AK2	verb		 som 27AKL, men med as-inf	la	1	inf	a
+27AK2	verb		 som 27AKL, men med as-inf	la	2	inf	-
+27AK2	verb		 som 27AKL, men med as-inf	la	3	pres	eter
+27AK2	verb		 som 27AKL, men med as-inf	la	4	inf pass	atas
+27AK2	verb		 som 27AKL, men med as-inf	la	5	pret	et
+27AK2	verb		 som 27AKL, men med as-inf	la	6	perf-part	ati
+27AK2	verb		 som 27AKL, men med as-inf	la	7	adj <perf-part> nøyt ub eint	ati
+27AK2	verb		 som 27AKL, men med as-inf	la	8	adj <perf-part> m/f ub eint	aten
+27AK2	verb		 som 27AKL, men med as-inf	la	9	adj <perf-part> fem ub eint	ati
+27AK2	verb		 som 27AKL, men med as-inf	la	10	adj <perf-part> bu eint	atne
+27AK2	verb		 som 27AKL, men med as-inf	la	11	adj <perf-part> fl	atne
+27AK2	verb		 som 27AKL, men med as-inf	la	12	adj <pres-part>	atande
+27AK2	verb		 som 27AKL, men med as-inf	la	13	imp	a
+27AK2	verb		 som 27AKL, men med as-inf	la	14	imp	-
+27AK2	verb		 som 27AKL, men med as-inf	la	15	imp	-
+27AKL	verb			la	1	inf	a
+27AKL	verb			la	2	inf	-
+27AKL	verb			la	3	pres	eter
+27AKL	verb			la	4	inf pass	atast
+27AKL	verb			la	5	pret	et
+27AKL	verb			la	6	perf-part	ati
+27AKL	verb			la	7	adj <perf-part> nøyt ub eint	ati
+27AKL	verb			la	8	adj <perf-part> m/f ub eint	aten
+27AKL	verb			la	9	adj <perf-part> fem ub eint	ati
+27AKL	verb			la	10	adj <perf-part> bu eint	atne
+27AKL	verb			la	11	adj <perf-part> fl	atne
+27AKL	verb			la	12	adj <pres-part>	atande
+27AKL	verb			la	13	imp	a
+27AKL	verb			la	14	imp	-
+27AKL	verb			la	15	imp	-
+27B	verb			la	1	inf	a
+27B	verb			la	2	inf	-
+27B	verb			la	3	pres	et
+27B	verb			la	4	inf pass	atast
+27B	verb			la	5	pret	et
+27B	verb			la	6	perf-part	ate
+27B	verb			la	7	adj <perf-part> nøyt ub eint	ate
+27B	verb			la	8	adj <perf-part> m/f ub eint	aten
+27B	verb			la	9	adj <perf-part> fem ub eint	ati
+27B	verb			la	10	adj <perf-part> bu eint	atne
+27B	verb			la	11	adj <perf-part> fl	atne
+27B	verb			la	12	adj <pres-part>	atande
+27B	verb			la	13	imp	a
+27B	verb			la	14	imp	-
+27B	verb			la	15	imp	-
+27BK1	verb		 som 27B, men med as-inf	la	1	inf	a
+27BK1	verb		 som 27B, men med as-inf	la	2	inf	-
+27BK1	verb		 som 27B, men med as-inf	la	3	pres	et
+27BK1	verb		 som 27B, men med as-inf	la	4	inf pass	atas
+27BK1	verb		 som 27B, men med as-inf	la	5	pret	et
+27BK1	verb		 som 27B, men med as-inf	la	6	perf-part	ate
+27BK1	verb		 som 27B, men med as-inf	la	7	adj <perf-part> nøyt ub eint	ate
+27BK1	verb		 som 27B, men med as-inf	la	8	adj <perf-part> m/f ub eint	aten
+27BK1	verb		 som 27B, men med as-inf	la	9	adj <perf-part> fem ub eint	ati
+27BK1	verb		 som 27B, men med as-inf	la	10	adj <perf-part> bu eint	atne
+27BK1	verb		 som 27B, men med as-inf	la	11	adj <perf-part> fl	atne
+27BK1	verb		 som 27B, men med as-inf	la	12	adj <pres-part>	atande
+27BK1	verb		 som 27B, men med as-inf	la	13	imp	a
+27BK1	verb		 som 27B, men med as-inf	la	14	imp	-
+27BK1	verb		 som 27B, men med as-inf	la	15	imp	-
+27BK2	verb		 som 27BKL, men med as-inf	la	1	inf	a
+27BK2	verb		 som 27BKL, men med as-inf	la	2	inf	-
+27BK2	verb		 som 27BKL, men med as-inf	la	3	pres	eter
+27BK2	verb		 som 27BKL, men med as-inf	la	4	inf pass	atas
+27BK2	verb		 som 27BKL, men med as-inf	la	5	pret	et
+27BK2	verb		 som 27BKL, men med as-inf	la	6	perf-part	ate
+27BK2	verb		 som 27BKL, men med as-inf	la	7	adj <perf-part> nøyt ub eint	ate
+27BK2	verb		 som 27BKL, men med as-inf	la	8	adj <perf-part> m/f ub eint	aten
+27BK2	verb		 som 27BKL, men med as-inf	la	9	adj <perf-part> fem ub eint	ati
+27BK2	verb		 som 27BKL, men med as-inf	la	10	adj <perf-part> bu eint	atne
+27BK2	verb		 som 27BKL, men med as-inf	la	11	adj <perf-part> fl	atne
+27BK2	verb		 som 27BKL, men med as-inf	la	12	adj <pres-part>	atande
+27BK2	verb		 som 27BKL, men med as-inf	la	13	imp	a
+27BK2	verb		 som 27BKL, men med as-inf	la	14	imp	-
+27BK2	verb		 som 27BKL, men med as-inf	la	15	imp	-
+27BKL	verb			la	1	inf	a
+27BKL	verb			la	2	inf	-
+27BKL	verb			la	3	pres	eter
+27BKL	verb			la	4	inf pass	atast
+27BKL	verb			la	5	pret	et
+27BKL	verb			la	6	perf-part	ate
+27BKL	verb			la	7	adj <perf-part> nøyt ub eint	ate
+27BKL	verb			la	8	adj <perf-part> m/f ub eint	aten
+27BKL	verb			la	9	adj <perf-part> fem ub eint	ati
+27BKL	verb			la	10	adj <perf-part> bu eint	atne
+27BKL	verb			la	11	adj <perf-part> fl	atne
+27BKL	verb			la	12	adj <pres-part>	atande
+27BKL	verb			la	13	imp	a
+27BKL	verb			la	14	imp	-
+27BKL	verb			la	15	imp	-
+27C	verb			la	1	inf	a
+27C	verb			la	2	inf	-
+27C	verb			la	3	pres	ar
+27C	verb			la	4	inf pass	atast
+27C	verb			la	5	pret	et
+27C	verb			la	6	perf-part	att
+27C	verb			la	7	adj <perf-part> nøyt ub eint	att
+27C	verb			la	8	adj <perf-part> m/f ub eint	att
+27C	verb			la	9	adj <perf-part> fem ub eint	-
+27C	verb			la	10	adj <perf-part> bu eint	atte
+27C	verb			la	11	adj <perf-part> fl	atte
+27C	verb			la	12	adj <pres-part>	atande
+27C	verb			la	13	imp	a
+27C	verb			la	14	imp	-
+27C	verb			la	15	imp	-
+27CK1	verb		 som 27C, men med as-inf	la	1	inf	a
+27CK1	verb		 som 27C, men med as-inf	la	2	inf	-
+27CK1	verb		 som 27C, men med as-inf	la	3	pres	ar
+27CK1	verb		 som 27C, men med as-inf	la	4	inf pass	atas
+27CK1	verb		 som 27C, men med as-inf	la	5	pret	et
+27CK1	verb		 som 27C, men med as-inf	la	6	perf-part	att
+27CK1	verb		 som 27C, men med as-inf	la	7	adj <perf-part> nøyt ub eint	att
+27CK1	verb		 som 27C, men med as-inf	la	8	adj <perf-part> m/f ub eint	att
+27CK1	verb		 som 27C, men med as-inf	la	9	adj <perf-part> fem ub eint	-
+27CK1	verb		 som 27C, men med as-inf	la	10	adj <perf-part> bu eint	atte
+27CK1	verb		 som 27C, men med as-inf	la	11	adj <perf-part> fl	atte
+27CK1	verb		 som 27C, men med as-inf	la	12	adj <pres-part>	atande
+27CK1	verb		 som 27C, men med as-inf	la	13	imp	a
+27CK1	verb		 som 27C, men med as-inf	la	14	imp	-
+27CK1	verb		 som 27C, men med as-inf	la	15	imp	-
+27D	verb			late	1	inf	ate
+27D	verb			late	2	inf	ata
+27D	verb			late	3	pres	et
+27D	verb			late	4	inf pass	atast
+27D	verb			late	5	pret	et
+27D	verb			late	6	perf-part	ati
+27D	verb			late	7	adj <perf-part> nøyt ub eint	ati
+27D	verb			late	8	adj <perf-part> m/f ub eint	aten
+27D	verb			late	9	adj <perf-part> fem ub eint	ati
+27D	verb			late	10	adj <perf-part> bu eint	atne
+27D	verb			late	11	adj <perf-part> fl	atne
+27D	verb			late	12	adj <pres-part>	atande
+27D	verb			late	13	imp	at
+27D	verb			late	14	imp	-
+27D	verb			late	15	imp	-
+27DK1	verb		 som 27D, men med as-inf	late	1	inf	ate
+27DK1	verb		 som 27D, men med as-inf	late	2	inf	ata
+27DK1	verb		 som 27D, men med as-inf	late	3	pres	et
+27DK1	verb		 som 27D, men med as-inf	late	4	inf pass	atas
+27DK1	verb		 som 27D, men med as-inf	late	5	pret	et
+27DK1	verb		 som 27D, men med as-inf	late	6	perf-part	ati
+27DK1	verb		 som 27D, men med as-inf	late	7	adj <perf-part> nøyt ub eint	ati
+27DK1	verb		 som 27D, men med as-inf	late	8	adj <perf-part> m/f ub eint	aten
+27DK1	verb		 som 27D, men med as-inf	late	9	adj <perf-part> fem ub eint	ati
+27DK1	verb		 som 27D, men med as-inf	late	10	adj <perf-part> bu eint	atne
+27DK1	verb		 som 27D, men med as-inf	late	11	adj <perf-part> fl	atne
+27DK1	verb		 som 27D, men med as-inf	late	12	adj <pres-part>	atande
+27DK1	verb		 som 27D, men med as-inf	late	13	imp	at
+27DK1	verb		 som 27D, men med as-inf	late	14	imp	-
+27DK1	verb		 som 27D, men med as-inf	late	15	imp	-
+27DK2	verb		 som 27DKL, men med as-inf	late	1	inf	ate
+27DK2	verb		 som 27DKL, men med as-inf	late	2	inf	ata
+27DK2	verb		 som 27DKL, men med as-inf	late	3	pres	eter
+27DK2	verb		 som 27DKL, men med as-inf	late	4	inf pass	atas
+27DK2	verb		 som 27DKL, men med as-inf	late	5	pret	et
+27DK2	verb		 som 27DKL, men med as-inf	late	6	perf-part	ati
+27DK2	verb		 som 27DKL, men med as-inf	late	7	adj <perf-part> nøyt ub eint	ati
+27DK2	verb		 som 27DKL, men med as-inf	late	8	adj <perf-part> m/f ub eint	aten
+27DK2	verb		 som 27DKL, men med as-inf	late	9	adj <perf-part> fem ub eint	ati
+27DK2	verb		 som 27DKL, men med as-inf	late	10	adj <perf-part> bu eint	atne
+27DK2	verb		 som 27DKL, men med as-inf	late	11	adj <perf-part> fl	atne
+27DK2	verb		 som 27DKL, men med as-inf	late	12	adj <pres-part>	atande
+27DK2	verb		 som 27DKL, men med as-inf	late	13	imp	at
+27DK2	verb		 som 27DKL, men med as-inf	late	14	imp	-
+27DK2	verb		 som 27DKL, men med as-inf	late	15	imp	-
+27DKL	verb			late	1	inf	ate
+27DKL	verb			late	2	inf	ata
+27DKL	verb			late	3	pres	eter
+27DKL	verb			late	4	inf pass	atast
+27DKL	verb			late	5	pret	et
+27DKL	verb			late	6	perf-part	ati
+27DKL	verb			late	7	adj <perf-part> nøyt ub eint	ati
+27DKL	verb			late	8	adj <perf-part> m/f ub eint	aten
+27DKL	verb			late	9	adj <perf-part> fem ub eint	ati
+27DKL	verb			late	10	adj <perf-part> bu eint	atne
+27DKL	verb			late	11	adj <perf-part> fl	atne
+27DKL	verb			late	12	adj <pres-part>	atande
+27DKL	verb			late	13	imp	at
+27DKL	verb			late	14	imp	-
+27DKL	verb			late	15	imp	-
+27E	verb			late	1	inf	ate
+27E	verb			late	2	inf	ata
+27E	verb			late	3	pres	et
+27E	verb			late	4	inf pass	atast
+27E	verb			late	5	pret	et
+27E	verb			late	6	perf-part	ate
+27E	verb			late	7	adj <perf-part> nøyt ub eint	ate
+27E	verb			late	8	adj <perf-part> m/f ub eint	aten
+27E	verb			late	9	adj <perf-part> fem ub eint	ati
+27E	verb			late	10	adj <perf-part> bu eint	atne
+27E	verb			late	11	adj <perf-part> fl	atne
+27E	verb			late	12	adj <pres-part>	atande
+27E	verb			late	13	imp	at
+27E	verb			late	14	imp	-
+27E	verb			late	15	imp	-
+27EK1	verb		 som 27E, men med as-inf	late	1	inf	ate
+27EK1	verb		 som 27E, men med as-inf	late	2	inf	ata
+27EK1	verb		 som 27E, men med as-inf	late	3	pres	et
+27EK1	verb		 som 27E, men med as-inf	late	4	inf pass	atas
+27EK1	verb		 som 27E, men med as-inf	late	5	pret	et
+27EK1	verb		 som 27E, men med as-inf	late	6	perf-part	ate
+27EK1	verb		 som 27E, men med as-inf	late	7	adj <perf-part> nøyt ub eint	ate
+27EK1	verb		 som 27E, men med as-inf	late	8	adj <perf-part> m/f ub eint	aten
+27EK1	verb		 som 27E, men med as-inf	late	9	adj <perf-part> fem ub eint	ati
+27EK1	verb		 som 27E, men med as-inf	late	10	adj <perf-part> bu eint	atne
+27EK1	verb		 som 27E, men med as-inf	late	11	adj <perf-part> fl	atne
+27EK1	verb		 som 27E, men med as-inf	late	12	adj <pres-part>	atande
+27EK1	verb		 som 27E, men med as-inf	late	13	imp	at
+27EK1	verb		 som 27E, men med as-inf	late	14	imp	-
+27EK1	verb		 som 27E, men med as-inf	late	15	imp	-
+27EK2	verb		 som 27EKL, men med as-inf	late	1	inf	ate
+27EK2	verb		 som 27EKL, men med as-inf	late	2	inf	ata
+27EK2	verb		 som 27EKL, men med as-inf	late	3	pres	eter
+27EK2	verb		 som 27EKL, men med as-inf	late	4	inf pass	atas
+27EK2	verb		 som 27EKL, men med as-inf	late	5	pret	et
+27EK2	verb		 som 27EKL, men med as-inf	late	6	perf-part	ate
+27EK2	verb		 som 27EKL, men med as-inf	late	7	adj <perf-part> nøyt ub eint	ate
+27EK2	verb		 som 27EKL, men med as-inf	late	8	adj <perf-part> m/f ub eint	aten
+27EK2	verb		 som 27EKL, men med as-inf	late	9	adj <perf-part> fem ub eint	ati
+27EK2	verb		 som 27EKL, men med as-inf	late	10	adj <perf-part> bu eint	atne
+27EK2	verb		 som 27EKL, men med as-inf	late	11	adj <perf-part> fl	atne
+27EK2	verb		 som 27EKL, men med as-inf	late	12	adj <pres-part>	atande
+27EK2	verb		 som 27EKL, men med as-inf	late	13	imp	at
+27EK2	verb		 som 27EKL, men med as-inf	late	14	imp	-
+27EK2	verb		 som 27EKL, men med as-inf	late	15	imp	-
+27EKL	verb			late	1	inf	ate
+27EKL	verb			late	2	inf	ata
+27EKL	verb			late	3	pres	eter
+27EKL	verb			late	4	inf pass	atast
+27EKL	verb			late	5	pret	et
+27EKL	verb			late	6	perf-part	ate
+27EKL	verb			late	7	adj <perf-part> nøyt ub eint	ate
+27EKL	verb			late	8	adj <perf-part> m/f ub eint	aten
+27EKL	verb			late	9	adj <perf-part> fem ub eint	ati
+27EKL	verb			late	10	adj <perf-part> bu eint	atne
+27EKL	verb			late	11	adj <perf-part> fl	atne
+27EKL	verb			late	12	adj <pres-part>	atande
+27EKL	verb			late	13	imp	at
+27EKL	verb			late	14	imp	-
+27EKL	verb			late	15	imp	-
 028	verb	svak J-bortfall pret_DE perf_D/T	fullst	lægje -	1	inf	je
 028	verb	svak J-bortfall pret_DE perf_D/T	fullst	lægje -	2	inf	ja
 028	verb	svak J-bortfall pret_DE perf_D/T	fullst	lægje -	3	pres	jer
@@ -609,36 +609,36 @@
 28AKL	verb	sterk vokalskifte_I>A>E uten_attr J-bortfall		sitje -	13	imp	it
 28AKL	verb	sterk vokalskifte_I>A>E uten_attr J-bortfall		sitje -	14	imp	-
 28AKL	verb	sterk vokalskifte_I>A>E uten_attr J-bortfall		sitje -	15	imp	-
-29AK1	verb		 som 29A, men med as-inf		1	inf	gi
-29AK1	verb		 som 29A, men med as-inf		2	inf	-
-29AK1	verb		 som 29A, men med as-inf		3	pres	gir
-29AK1	verb		 som 29A, men med as-inf		4	inf pass	givas
-29AK1	verb		 som 29A, men med as-inf		5	pret	gav
-29AK1	verb		 som 29A, men med as-inf		6	perf-part	gitt
-29AK1	verb		 som 29A, men med as-inf		7	adj <perf-part> nøyt ub eint	gitt
-29AK1	verb		 som 29A, men med as-inf		8	adj <perf-part> m/f ub eint	gitt
-29AK1	verb		 som 29A, men med as-inf		9	adj <perf-part> fem ub eint	-
-29AK1	verb		 som 29A, men med as-inf		10	adj <perf-part> bu eint	gitte
-29AK1	verb		 som 29A, men med as-inf		11	adj <perf-part> fl	gitte
-29AK1	verb		 som 29A, men med as-inf		12	adj <pres-part>	givande
-29AK1	verb		 som 29A, men med as-inf		13	imp	gi
-29AK1	verb		 som 29A, men med as-inf		14	imp	-
-29AK1	verb		 som 29A, men med as-inf		15	imp	-
-29BK1	verb		 som 29B, men med as-inf		1	inf	gi
-29BK1	verb		 som 29B, men med as-inf		2	inf	-
-29BK1	verb		 som 29B, men med as-inf		3	pres	gir
-29BK1	verb		 som 29B, men med as-inf		4	inf pass	givas
-29BK1	verb		 som 29B, men med as-inf		5	pret	gav
-29BK1	verb		 som 29B, men med as-inf		6	perf-part	gitt
-29BK1	verb		 som 29B, men med as-inf		7	adj <perf-part> nøyt ub eint	gitt
-29BK1	verb		 som 29B, men med as-inf		8	adj <perf-part> m/f ub eint	gidd
-29BK1	verb		 som 29B, men med as-inf		9	adj <perf-part> fem ub eint	-
-29BK1	verb		 som 29B, men med as-inf		10	adj <perf-part> bu eint	gidde
-29BK1	verb		 som 29B, men med as-inf		11	adj <perf-part> fl	gidde
-29BK1	verb		 som 29B, men med as-inf		12	adj <pres-part>	givande
-29BK1	verb		 som 29B, men med as-inf		13	imp	gi
-29BK1	verb		 som 29B, men med as-inf		14	imp	-
-29BK1	verb		 som 29B, men med as-inf		15	imp	-
+29AK1	verb		 som 29A, men med as-inf	gi	1	inf	gi
+29AK1	verb		 som 29A, men med as-inf	gi	2	inf	-
+29AK1	verb		 som 29A, men med as-inf	gi	3	pres	gir
+29AK1	verb		 som 29A, men med as-inf	gi	4	inf pass	givas
+29AK1	verb		 som 29A, men med as-inf	gi	5	pret	gav
+29AK1	verb		 som 29A, men med as-inf	gi	6	perf-part	gitt
+29AK1	verb		 som 29A, men med as-inf	gi	7	adj <perf-part> nøyt ub eint	gitt
+29AK1	verb		 som 29A, men med as-inf	gi	8	adj <perf-part> m/f ub eint	gitt
+29AK1	verb		 som 29A, men med as-inf	gi	9	adj <perf-part> fem ub eint	-
+29AK1	verb		 som 29A, men med as-inf	gi	10	adj <perf-part> bu eint	gitte
+29AK1	verb		 som 29A, men med as-inf	gi	11	adj <perf-part> fl	gitte
+29AK1	verb		 som 29A, men med as-inf	gi	12	adj <pres-part>	givande
+29AK1	verb		 som 29A, men med as-inf	gi	13	imp	gi
+29AK1	verb		 som 29A, men med as-inf	gi	14	imp	-
+29AK1	verb		 som 29A, men med as-inf	gi	15	imp	-
+29BK1	verb		 som 29B, men med as-inf	gi	1	inf	gi
+29BK1	verb		 som 29B, men med as-inf	gi	2	inf	-
+29BK1	verb		 som 29B, men med as-inf	gi	3	pres	gir
+29BK1	verb		 som 29B, men med as-inf	gi	4	inf pass	givas
+29BK1	verb		 som 29B, men med as-inf	gi	5	pret	gav
+29BK1	verb		 som 29B, men med as-inf	gi	6	perf-part	gitt
+29BK1	verb		 som 29B, men med as-inf	gi	7	adj <perf-part> nøyt ub eint	gitt
+29BK1	verb		 som 29B, men med as-inf	gi	8	adj <perf-part> m/f ub eint	gidd
+29BK1	verb		 som 29B, men med as-inf	gi	9	adj <perf-part> fem ub eint	-
+29BK1	verb		 som 29B, men med as-inf	gi	10	adj <perf-part> bu eint	gidde
+29BK1	verb		 som 29B, men med as-inf	gi	11	adj <perf-part> fl	gidde
+29BK1	verb		 som 29B, men med as-inf	gi	12	adj <pres-part>	givande
+29BK1	verb		 som 29B, men med as-inf	gi	13	imp	gi
+29BK1	verb		 som 29B, men med as-inf	gi	14	imp	-
+29BK1	verb		 som 29B, men med as-inf	gi	15	imp	-
 030	verb	svak pret_DE perf_D/T	fullst	tide -	1	inf	e
 030	verb	svak pret_DE perf_D/T	fullst	tide -	2	inf	a
 030	verb	svak pret_DE perf_D/T	fullst	tide -	3	pres	er
@@ -699,96 +699,96 @@
 031K1	verb	svak forenkl J-bortfall pret_DE perf_D/T	fullst som 031, men med as-inf	byggje -	13	imp	++
 031K1	verb	svak forenkl J-bortfall pret_DE perf_D/T	fullst som 031, men med as-inf	byggje -	14	imp	-
 031K1	verb	svak forenkl J-bortfall pret_DE perf_D/T	fullst som 031, men med as-inf	byggje -	15	imp	-
-31AK1	verb		 som 31A, men med as-inf		1	inf	a+e
-31AK1	verb		 som 31A, men med as-inf		2	inf	a+a
-31AK1	verb		 som 31A, men med as-inf		3	pres	e+
-31AK1	verb		 som 31A, men med as-inf		4	inf pass	a+as
-31AK1	verb		 som 31A, men med as-inf		5	pret	o+
-31AK1	verb		 som 31A, men med as-inf		6	perf-part	a+i
-31AK1	verb		 som 31A, men med as-inf		7	adj <perf-part> nøyt ub eint	a+i
-31AK1	verb		 som 31A, men med as-inf		8	adj <perf-part> m/f ub eint	a+en
-31AK1	verb		 som 31A, men med as-inf		9	adj <perf-part> fem ub eint	a+i
-31AK1	verb		 som 31A, men med as-inf		10	adj <perf-part> bu eint	a+ne
-31AK1	verb		 som 31A, men med as-inf		11	adj <perf-part> fl	a+ne
-31AK1	verb		 som 31A, men med as-inf		12	adj <pres-part>	a+ande
-31AK1	verb		 som 31A, men med as-inf		13	imp	a+
-31AK1	verb		 som 31A, men med as-inf		14	imp	-
-31AK1	verb		 som 31A, men med as-inf		15	imp	-
-31AK2	verb		 som 31AKL, men med as-inf		1	inf	a+e
-31AK2	verb		 som 31AKL, men med as-inf		2	inf	a+a
-31AK2	verb		 som 31AKL, men med as-inf		3	pres	e+er
-31AK2	verb		 som 31AKL, men med as-inf		4	inf pass	a+as
-31AK2	verb		 som 31AKL, men med as-inf		5	pret	o+
-31AK2	verb		 som 31AKL, men med as-inf		6	perf-part	a+i
-31AK2	verb		 som 31AKL, men med as-inf		7	adj <perf-part> nøyt ub eint	a+i
-31AK2	verb		 som 31AKL, men med as-inf		8	adj <perf-part> m/f ub eint	a+en
-31AK2	verb		 som 31AKL, men med as-inf		9	adj <perf-part> fem ub eint	a+i
-31AK2	verb		 som 31AKL, men med as-inf		10	adj <perf-part> bu eint	a+ne
-31AK2	verb		 som 31AKL, men med as-inf		11	adj <perf-part> fl	a+ne
-31AK2	verb		 som 31AKL, men med as-inf		12	adj <pres-part>	a+ande
-31AK2	verb		 som 31AKL, men med as-inf		13	imp	a+
-31AK2	verb		 som 31AKL, men med as-inf		14	imp	-
-31AK2	verb		 som 31AKL, men med as-inf		15	imp	-
-31AKL	verb				1	inf	a+e
-31AKL	verb				2	inf	a+a
-31AKL	verb				3	pres	e+er
-31AKL	verb				4	inf pass	a+ast
-31AKL	verb				5	pret	o+
-31AKL	verb				6	perf-part	a+i
-31AKL	verb				7	adj <perf-part> nøyt ub eint	a+i
-31AKL	verb				8	adj <perf-part> m/f ub eint	a+en
-31AKL	verb				9	adj <perf-part> fem ub eint	a+i
-31AKL	verb				10	adj <perf-part> bu eint	a+ne
-31AKL	verb				11	adj <perf-part> fl	a+ne
-31AKL	verb				12	adj <pres-part>	a+ande
-31AKL	verb				13	imp	a+
-31AKL	verb				14	imp	-
-31AKL	verb				15	imp	-
-31BK1	verb		 som 31B, men med as-inf		1	inf	a+e
-31BK1	verb		 som 31B, men med as-inf		2	inf	a+a
-31BK1	verb		 som 31B, men med as-inf		3	pres	e+
-31BK1	verb		 som 31B, men med as-inf		4	inf pass	a+as
-31BK1	verb		 som 31B, men med as-inf		5	pret	o+
-31BK1	verb		 som 31B, men med as-inf		6	perf-part	a+e
-31BK1	verb		 som 31B, men med as-inf		7	adj <perf-part> nøyt ub eint	a+e
-31BK1	verb		 som 31B, men med as-inf		8	adj <perf-part> m/f ub eint	a+en
-31BK1	verb		 som 31B, men med as-inf		9	adj <perf-part> fem ub eint	a+i
-31BK1	verb		 som 31B, men med as-inf		10	adj <perf-part> bu eint	a+ne
-31BK1	verb		 som 31B, men med as-inf		11	adj <perf-part> fl	a+ne
-31BK1	verb		 som 31B, men med as-inf		12	adj <pres-part>	a+ande
-31BK1	verb		 som 31B, men med as-inf		13	imp	a+
-31BK1	verb		 som 31B, men med as-inf		14	imp	-
-31BK1	verb		 som 31B, men med as-inf		15	imp	-
-31BK2	verb		 som 31BKL, men med as-inf		1	inf	a+e
-31BK2	verb		 som 31BKL, men med as-inf		2	inf	a+a
-31BK2	verb		 som 31BKL, men med as-inf		3	pres	e+er
-31BK2	verb		 som 31BKL, men med as-inf		4	inf pass	a+as
-31BK2	verb		 som 31BKL, men med as-inf		5	pret	o+
-31BK2	verb		 som 31BKL, men med as-inf		6	perf-part	a+e
-31BK2	verb		 som 31BKL, men med as-inf		7	adj <perf-part> nøyt ub eint	a+e
-31BK2	verb		 som 31BKL, men med as-inf		8	adj <perf-part> m/f ub eint	a+en
-31BK2	verb		 som 31BKL, men med as-inf		9	adj <perf-part> fem ub eint	a+i
-31BK2	verb		 som 31BKL, men med as-inf		10	adj <perf-part> bu eint	a+ne
-31BK2	verb		 som 31BKL, men med as-inf		11	adj <perf-part> fl	a+ne
-31BK2	verb		 som 31BKL, men med as-inf		12	adj <pres-part>	a+ande
-31BK2	verb		 som 31BKL, men med as-inf		13	imp	a+
-31BK2	verb		 som 31BKL, men med as-inf		14	imp	-
-31BK2	verb		 som 31BKL, men med as-inf		15	imp	-
-31BKL	verb				1	inf	a+e
-31BKL	verb				2	inf	a+a
-31BKL	verb				3	pres	e+er
-31BKL	verb				4	inf pass	a+ast
-31BKL	verb				5	pret	o+
-31BKL	verb				6	perf-part	a+e
-31BKL	verb				7	adj <perf-part> nøyt ub eint	a+e
-31BKL	verb				8	adj <perf-part> m/f ub eint	a+en
-31BKL	verb				9	adj <perf-part> fem ub eint	a+i
-31BKL	verb				10	adj <perf-part> bu eint	a+ne
-31BKL	verb				11	adj <perf-part> fl	a+ne
-31BKL	verb				12	adj <pres-part>	a+ande
-31BKL	verb				13	imp	a+
-31BKL	verb				14	imp	-
-31BKL	verb				15	imp	-
+31AK1	verb		 som 31A, men med as-inf	fare	1	inf	a+e
+31AK1	verb		 som 31A, men med as-inf	fare	2	inf	a+a
+31AK1	verb		 som 31A, men med as-inf	fare	3	pres	e+
+31AK1	verb		 som 31A, men med as-inf	fare	4	inf pass	a+as
+31AK1	verb		 som 31A, men med as-inf	fare	5	pret	o+
+31AK1	verb		 som 31A, men med as-inf	fare	6	perf-part	a+i
+31AK1	verb		 som 31A, men med as-inf	fare	7	adj <perf-part> nøyt ub eint	a+i
+31AK1	verb		 som 31A, men med as-inf	fare	8	adj <perf-part> m/f ub eint	a+en
+31AK1	verb		 som 31A, men med as-inf	fare	9	adj <perf-part> fem ub eint	a+i
+31AK1	verb		 som 31A, men med as-inf	fare	10	adj <perf-part> bu eint	a+ne
+31AK1	verb		 som 31A, men med as-inf	fare	11	adj <perf-part> fl	a+ne
+31AK1	verb		 som 31A, men med as-inf	fare	12	adj <pres-part>	a+ande
+31AK1	verb		 som 31A, men med as-inf	fare	13	imp	a+
+31AK1	verb		 som 31A, men med as-inf	fare	14	imp	-
+31AK1	verb		 som 31A, men med as-inf	fare	15	imp	-
+31AK2	verb		 som 31AKL, men med as-inf	fare	1	inf	a+e
+31AK2	verb		 som 31AKL, men med as-inf	fare	2	inf	a+a
+31AK2	verb		 som 31AKL, men med as-inf	fare	3	pres	e+er
+31AK2	verb		 som 31AKL, men med as-inf	fare	4	inf pass	a+as
+31AK2	verb		 som 31AKL, men med as-inf	fare	5	pret	o+
+31AK2	verb		 som 31AKL, men med as-inf	fare	6	perf-part	a+i
+31AK2	verb		 som 31AKL, men med as-inf	fare	7	adj <perf-part> nøyt ub eint	a+i
+31AK2	verb		 som 31AKL, men med as-inf	fare	8	adj <perf-part> m/f ub eint	a+en
+31AK2	verb		 som 31AKL, men med as-inf	fare	9	adj <perf-part> fem ub eint	a+i
+31AK2	verb		 som 31AKL, men med as-inf	fare	10	adj <perf-part> bu eint	a+ne
+31AK2	verb		 som 31AKL, men med as-inf	fare	11	adj <perf-part> fl	a+ne
+31AK2	verb		 som 31AKL, men med as-inf	fare	12	adj <pres-part>	a+ande
+31AK2	verb		 som 31AKL, men med as-inf	fare	13	imp	a+
+31AK2	verb		 som 31AKL, men med as-inf	fare	14	imp	-
+31AK2	verb		 som 31AKL, men med as-inf	fare	15	imp	-
+31AKL	verb			fare	1	inf	a+e
+31AKL	verb			fare	2	inf	a+a
+31AKL	verb			fare	3	pres	e+er
+31AKL	verb			fare	4	inf pass	a+ast
+31AKL	verb			fare	5	pret	o+
+31AKL	verb			fare	6	perf-part	a+i
+31AKL	verb			fare	7	adj <perf-part> nøyt ub eint	a+i
+31AKL	verb			fare	8	adj <perf-part> m/f ub eint	a+en
+31AKL	verb			fare	9	adj <perf-part> fem ub eint	a+i
+31AKL	verb			fare	10	adj <perf-part> bu eint	a+ne
+31AKL	verb			fare	11	adj <perf-part> fl	a+ne
+31AKL	verb			fare	12	adj <pres-part>	a+ande
+31AKL	verb			fare	13	imp	a+
+31AKL	verb			fare	14	imp	-
+31AKL	verb			fare	15	imp	-
+31BK1	verb		 som 31B, men med as-inf	fare	1	inf	a+e
+31BK1	verb		 som 31B, men med as-inf	fare	2	inf	a+a
+31BK1	verb		 som 31B, men med as-inf	fare	3	pres	e+
+31BK1	verb		 som 31B, men med as-inf	fare	4	inf pass	a+as
+31BK1	verb		 som 31B, men med as-inf	fare	5	pret	o+
+31BK1	verb		 som 31B, men med as-inf	fare	6	perf-part	a+e
+31BK1	verb		 som 31B, men med as-inf	fare	7	adj <perf-part> nøyt ub eint	a+e
+31BK1	verb		 som 31B, men med as-inf	fare	8	adj <perf-part> m/f ub eint	a+en
+31BK1	verb		 som 31B, men med as-inf	fare	9	adj <perf-part> fem ub eint	a+i
+31BK1	verb		 som 31B, men med as-inf	fare	10	adj <perf-part> bu eint	a+ne
+31BK1	verb		 som 31B, men med as-inf	fare	11	adj <perf-part> fl	a+ne
+31BK1	verb		 som 31B, men med as-inf	fare	12	adj <pres-part>	a+ande
+31BK1	verb		 som 31B, men med as-inf	fare	13	imp	a+
+31BK1	verb		 som 31B, men med as-inf	fare	14	imp	-
+31BK1	verb		 som 31B, men med as-inf	fare	15	imp	-
+31BK2	verb		 som 31BKL, men med as-inf	fare	1	inf	a+e
+31BK2	verb		 som 31BKL, men med as-inf	fare	2	inf	a+a
+31BK2	verb		 som 31BKL, men med as-inf	fare	3	pres	e+er
+31BK2	verb		 som 31BKL, men med as-inf	fare	4	inf pass	a+as
+31BK2	verb		 som 31BKL, men med as-inf	fare	5	pret	o+
+31BK2	verb		 som 31BKL, men med as-inf	fare	6	perf-part	a+e
+31BK2	verb		 som 31BKL, men med as-inf	fare	7	adj <perf-part> nøyt ub eint	a+e
+31BK2	verb		 som 31BKL, men med as-inf	fare	8	adj <perf-part> m/f ub eint	a+en
+31BK2	verb		 som 31BKL, men med as-inf	fare	9	adj <perf-part> fem ub eint	a+i
+31BK2	verb		 som 31BKL, men med as-inf	fare	10	adj <perf-part> bu eint	a+ne
+31BK2	verb		 som 31BKL, men med as-inf	fare	11	adj <perf-part> fl	a+ne
+31BK2	verb		 som 31BKL, men med as-inf	fare	12	adj <pres-part>	a+ande
+31BK2	verb		 som 31BKL, men med as-inf	fare	13	imp	a+
+31BK2	verb		 som 31BKL, men med as-inf	fare	14	imp	-
+31BK2	verb		 som 31BKL, men med as-inf	fare	15	imp	-
+31BKL	verb			fare	1	inf	a+e
+31BKL	verb			fare	2	inf	a+a
+31BKL	verb			fare	3	pres	e+er
+31BKL	verb			fare	4	inf pass	a+ast
+31BKL	verb			fare	5	pret	o+
+31BKL	verb			fare	6	perf-part	a+e
+31BKL	verb			fare	7	adj <perf-part> nøyt ub eint	a+e
+31BKL	verb			fare	8	adj <perf-part> m/f ub eint	a+en
+31BKL	verb			fare	9	adj <perf-part> fem ub eint	a+i
+31BKL	verb			fare	10	adj <perf-part> bu eint	a+ne
+31BKL	verb			fare	11	adj <perf-part> fl	a+ne
+31BKL	verb			fare	12	adj <pres-part>	a+ande
+31BKL	verb			fare	13	imp	a+
+31BKL	verb			fare	14	imp	-
+31BKL	verb			fare	15	imp	-
 032	verb	svak forenkl J-bortfall pret_DE perf_D/T	fullst	byggje -	1	inf	++je
 032	verb	svak forenkl J-bortfall pret_DE perf_D/T	fullst	byggje -	2	inf	++ja
 032	verb	svak forenkl J-bortfall pret_DE perf_D/T	fullst	byggje -	3	pres	++jer
@@ -2011,6 +2011,14 @@
 49Q	det kvant			éin	2	fem eint	éi
 49Q	det kvant			éin	3	nøyt eint	éitt
 49Q	det kvant			éin	4	fl	-
+49R	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang ein	1	mask eint	mang ein
+49R	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang ein	2	fem eint	mang ei
+49R	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang ein	3	nøyt eint	mangt eit
+49R	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang ein	4	fl	mange
+49S	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang éin	1	mask eint	mang ein
+49S	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang éin	2	fem eint	mang ei
+49S	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang éin	3	nøyt eint	mangt eitt
+49S	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang éin	4	fl	mange
 052	verb	svak forenkl J-bortfallV pret_A		tryggje -	1	inf	++je
 052	verb	svak forenkl J-bortfallV pret_A		tryggje -	2	inf	++ja
 052	verb	svak forenkl J-bortfallV pret_A		tryggje -	3	pres	++jar
@@ -2735,21 +2743,21 @@
 099K1	verb	svak på_rotvokal pret_DDE perf_DD/DT	kortform_av_099 fullst som 099, men med as-inf	rå -	13	imp	
 099K1	verb	svak på_rotvokal pret_DDE perf_DD/DT	kortform_av_099 fullst som 099, men med as-inf	rå -	14	imp	-
 099K1	verb	svak på_rotvokal pret_DDE perf_DD/DT	kortform_av_099 fullst som 099, men med as-inf	rå -	15	imp	-
-099T	verb				1	inf	
-099T	verb				2	inf	-
-099T	verb				3	pres	r
-099T	verb				4	inf pass	dast
-099T	verb				5	pret	dde
-099T	verb				6	perf-part	dd
-099T	verb				7	adj <perf-part> nøyt ub eint	tt
-099T	verb				8	adj <perf-part> m/f ub eint	dd
-099T	verb				9	adj <perf-part> fem ub eint	-
-099T	verb				10	adj <perf-part> bu eint	dde
-099T	verb				11	adj <perf-part> fl	dde
-099T	verb				12	adj <pres-part>	dande
-099T	verb				13	imp	
-099T	verb				14	imp	-
-099T	verb				15	imp	-
+099T	verb			tre	1	inf	
+099T	verb			tre	2	inf	-
+099T	verb			tre	3	pres	r
+099T	verb			tre	4	inf pass	dast
+099T	verb			tre	5	pret	dde
+099T	verb			tre	6	perf-part	dd
+099T	verb			tre	7	adj <perf-part> nøyt ub eint	tt
+099T	verb			tre	8	adj <perf-part> m/f ub eint	dd
+099T	verb			tre	9	adj <perf-part> fem ub eint	-
+099T	verb			tre	10	adj <perf-part> bu eint	dde
+099T	verb			tre	11	adj <perf-part> fl	dde
+099T	verb			tre	12	adj <pres-part>	dande
+099T	verb			tre	13	imp	
+099T	verb			tre	14	imp	-
+099T	verb			tre	15	imp	-
 99A	subst fem prop	genitiv_S		Anna	1		
 99B	subst fem prop			Anna	1		
 104	verb	svak uten_attr	modalverb enkelttilfelle	burde	1	inf	burde
@@ -5257,6 +5265,21 @@
 187K1	verb	svak	modalverb enkelttilfelle som 187, men med as-inf	turve	13	imp	-
 187K1	verb	svak	modalverb enkelttilfelle som 187, men med as-inf	turve	14	imp	-
 187K1	verb	svak	modalverb enkelttilfelle som 187, men med as-inf	turve	15	imp	-
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	1	inf	inde
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	2	inf	inda
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	3	pres	ind
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	4	inf pass	indast
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	5	pret	att
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	6	perf-part	unde
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	7	adj <perf-part> nøyt ub eint	unde
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	8	adj <perf-part> m/f ub eint	unden
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	9	adj <perf-part> fem ub eint	-
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	10	adj <perf-part> bu eint	undne
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	11	adj <perf-part> fl	undne
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	12	adj <pres-part>	indande
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	13	imp	itt
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	14	imp	
+188	verb	sterk vokalskifte_l>A>A dobbeltkons_ulike pres_0 pret_assim imp_assim	fullst enkelttilfelle	binde -	15	imp	
 189	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_assim	fullst enkelttilfelle	binde -	1	inf	inde
 189	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_assim	fullst enkelttilfelle	binde -	2	inf	inda
 189	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_assim	fullst enkelttilfelle	binde -	3	pres	ind
@@ -5587,21 +5610,21 @@
 198KL	verb	sterk vokalskifte_Y>AU>O	fullst	fryse -	13	imp	y+
 198KL	verb	sterk vokalskifte_Y>AU>O	fullst	fryse -	14	imp	-
 198KL	verb	sterk vokalskifte_Y>AU>O	fullst	fryse -	15	imp	-
-198S	verb	sterk vokalskifte_Y>AU>Y			1	inf	y+e
-198S	verb	sterk vokalskifte_Y>AU>Y			2	inf	y+a
-198S	verb	sterk vokalskifte_Y>AU>Y			3	pres	y+
-198S	verb	sterk vokalskifte_Y>AU>Y			4	inf pass	y+ast
-198S	verb	sterk vokalskifte_Y>AU>Y			5	pret	au+
-198S	verb	sterk vokalskifte_Y>AU>Y			6	perf-part	y++
-198S	verb	sterk vokalskifte_Y>AU>Y			7	adj <perf-part> nøyt ub eint	y++
-198S	verb	sterk vokalskifte_Y>AU>Y			8	adj <perf-part> m/f ub eint	y++
-198S	verb	sterk vokalskifte_Y>AU>Y			9	adj <perf-part> fem ub eint	y++
-198S	verb	sterk vokalskifte_Y>AU>Y			10	adj <perf-part> bu eint	y++e
-198S	verb	sterk vokalskifte_Y>AU>Y			11	adj <perf-part> fl	y++e
-198S	verb	sterk vokalskifte_Y>AU>Y			12	adj <pres-part>	y+ande
-198S	verb	sterk vokalskifte_Y>AU>Y			13	imp	y+
-198S	verb	sterk vokalskifte_Y>AU>Y			14	imp	-
-198S	verb	sterk vokalskifte_Y>AU>Y			15	imp	-
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	1	inf	y+e
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	2	inf	y+a
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	3	pres	y+
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	4	inf pass	y+ast
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	5	pret	au+
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	6	perf-part	y++
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	7	adj <perf-part> nøyt ub eint	y++
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	8	adj <perf-part> m/f ub eint	y++
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	9	adj <perf-part> fem ub eint	y++
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	10	adj <perf-part> bu eint	y++e
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	11	adj <perf-part> fl	y++e
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	12	adj <pres-part>	y+ande
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	13	imp	y+
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	14	imp	-
+198S	verb	sterk vokalskifte_Y>AU>Y		nyte	15	imp	-
 199	verb	sterk vokalskifte_Y>AU>Y på_rotvokal pres_0 pret_RK_DE perf_RK_D/T	kortform_av_206 fullst	by -	1	inf	y
 199	verb	sterk vokalskifte_Y>AU>Y på_rotvokal pres_0 pret_RK_DE perf_RK_D/T	kortform_av_206 fullst	by -	2	inf	-
 199	verb	sterk vokalskifte_Y>AU>Y på_rotvokal pres_0 pret_RK_DE perf_RK_D/T	kortform_av_206 fullst	by -	3	pres	yr
@@ -8077,6 +8100,21 @@
 261KL	verb	sterk vokalskifte_A>E>A dobbeltkons_ulike pres_0	som 259 men fullst	halde -	13	imp	a+%t
 261KL	verb	sterk vokalskifte_A>E>A dobbeltkons_ulike pres_0	som 259 men fullst	halde -	14	imp	-
 261KL	verb	sterk vokalskifte_A>E>A dobbeltkons_ulike pres_0	som 259 men fullst	halde -	15	imp	-
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	1	inf	a+%e
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	2	inf	a+%a
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	3	pres	e+%
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	4	inf pass	a+%ast
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	5	pret	e+%t
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	6	perf-part	a+%e
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	7	adj <perf-part> nøyt ub eint	a+%e
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	8	adj <perf-part> m/f ub eint	a+%en
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	9	adj <perf-part> fem ub eint	-
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	10	adj <perf-part> bu eint	a+%ne
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	11	adj <perf-part> fl	a+%ne
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	12	adj <pres-part>	a+%ande
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	13	imp	a+%t
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	14	imp	
+262	verb	sterk vokalskifte_A>E>A dobbelkons_ulike pres_0 imp_t	som 260 men med -t i imper	halde -	15	imp	
 263	verb	sterk vokalskifte_E>A>O pres_0	fullst	stele -	1	inf	e+e
 263	verb	sterk vokalskifte_E>A>O pres_0	fullst	stele -	2	inf	e+a
 263	verb	sterk vokalskifte_E>A>O pres_0	fullst	stele -	3	pres	e+
@@ -9622,6 +9660,21 @@
 290KL	verb	sterk vokalskifte_E>A/E>A dobbeltkons_ulike uten_attr pres_0 pret_KK	dobbeltform_av_314	henge -	13	imp	heng
 290KL	verb	sterk vokalskifte_E>A/E>A dobbeltkons_ulike uten_attr pres_0 pret_KK	dobbeltform_av_314	henge -	14	imp	-
 290KL	verb	sterk vokalskifte_E>A/E>A dobbeltkons_ulike uten_attr pres_0 pret_KK	dobbeltform_av_314	henge -	15	imp	-
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	1	inf	henge
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	2	inf	henga
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	3	pres	heng
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	4	inf pass	hengast
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	5	pret	hekk
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	6	perf-part	hange
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	7	adj <perf-part> nøyt ub eint	hange
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	8	adj <perf-part> m/f ub eint	hangen
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	9	adj <perf-part> fem ub eint	-
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	10	adj <perf-part> bu eint	hangne
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	11	adj <perf-part> fl	hangne
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	12	adj <pres-part>	hengande
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	13	imp	heng
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	14	imp	-
+291	verb	sterk vokalskifte_E>A/E>A dobbelkons_ulike utan_attr_pres_0 pret_KK	dobbelform_av_314	henge -	15	imp	-
 293	verb	sterk vokalskifte_A>A/E>A dobbeltkons_ulike uten_attr pres_0 pret_KK	dobbeltform_av_312	hange -	1	inf	hange
 293	verb	sterk vokalskifte_A>A/E>A dobbeltkons_ulike uten_attr pres_0 pret_KK	dobbeltform_av_312	hange -	2	inf	hanga
 293	verb	sterk vokalskifte_A>A/E>A dobbeltkons_ulike uten_attr pres_0 pret_KK	dobbeltform_av_312	hange -	3	pres	heng
@@ -14422,6 +14475,21 @@
 401K1	verb	svak dobbeltkons_ulike pret_A/E perf_A/T	fullst som 401, men med as-inf	avhende -	13	imp	
 401K1	verb	svak dobbeltkons_ulike pret_A/E perf_A/T	fullst som 401, men med as-inf	avhende -	14	imp	-
 401K1	verb	svak dobbeltkons_ulike pret_A/E perf_A/T	fullst som 401, men med as-inf	avhende -	15	imp	-
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	1	inf	e
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	2	inf	a
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	3	pres	er
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	4	inf pass	ast
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	5	pret	e
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	6	perf-part	t
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	7	adj <perf-part> nøyt ub eint	t
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	8	adj <perf-part> m/f ub eint	-
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	9	adj <perf-part> fem ub eint	-
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	10	adj <perf-part> bu eint	e
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	11	adj <perf-part> fl	e
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	12	adj <pres-part>	ande
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	13	imp	
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	14	imp	-
+401ny	verb	svak dobbeltkons_ulike pret_A/E perf_A/0	fullst	herde	15	imp	-
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	1	inf	de
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	2	inf	da
 402	verb	svak dobbeltkons_ulike pret_A/E perf_A/-T	fullst	sælde -	3	pres	der
@@ -15794,6 +15862,13 @@
 500	adj	nøyt_T	fullst	bleik	5	komp	are
 500	adj	nøyt_T	fullst	bleik	6	sup ub	ast
 500	adj	nøyt_T	fullst	bleik	7	sup bu	aste
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	1	pos m/f ub eint	
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	2	pos fl	e
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	3	pos bu eint	e
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	4	pos nøyt ub eint	t
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	5	komp	-
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	6	sup ub	-
+501	adj	nøyt_T u_gradbøy	fullst	definitiv	7	sup bu	-
 502	adj	nøyt_0	fullst	distré -	1	pos m/f ub eint	é
 502	adj	nøyt_0	fullst	distré -	2	pos fl	ee
 502	adj	nøyt_0	fullst	distré -	3	pos bu eint	ee
@@ -15836,13 +15911,13 @@
 515	adj <ordenstal>			første	5	komp	-
 515	adj <ordenstal>			første	6	sup ub	-
 515	adj <ordenstal>			første	7	sup bu	-
-519	adj				1	pos m/f ub eint	-
-519	adj				2	pos fl	-
-519	adj				3	pos bu eint	-
-519	adj				4	pos nøyt ub eint	-
-519	adj				5	komp	verre
-519	adj				6	sup ub	verst
-519	adj				7	sup bu	verste
+519	adj		enkelttilfelle	verre	1	pos m/f ub eint	-
+519	adj		enkelttilfelle	verre	2	pos fl	-
+519	adj		enkelttilfelle	verre	3	pos bu eint	-
+519	adj		enkelttilfelle	verre	4	pos nøyt ub eint	-
+519	adj		enkelttilfelle	verre	5	komp	verre
+519	adj		enkelttilfelle	verre	6	sup ub	verst
+519	adj		enkelttilfelle	verre	7	sup bu	verste
 520	adj	utskyt_A_05V_06V nøyt_0		heilag -	1	pos m/f ub eint	
 520	adj	utskyt_A_05V_06V nøyt_0		heilag -	2	pos fl	e
 520	adj	utskyt_A_05V_06V nøyt_0		heilag -	3	pos bu eint	e
@@ -15864,13 +15939,13 @@
 531	adj	02_0/E nøyt_TT	fullst	trå-	5	komp	are
 531	adj	02_0/E nøyt_TT	fullst	trå-	6	sup ub	ast
 531	adj	02_0/E nøyt_TT	fullst	trå-	7	sup bu	aste
-532	adj	ubøy			1	pos m/f ub eint	
-532	adj	ubøy			2	pos fl	
-532	adj	ubøy			3	pos bu eint	
-532	adj	ubøy			4	pos nøyt ub eint	
-532	adj	ubøy			5	komp	-
-532	adj	ubøy			6	sup ub	-
-532	adj	ubøy			7	sup bu	-
+532	adj	ubøy		ru - 	1	pos m/f ub eint	
+532	adj	ubøy		ru - 	2	pos fl	
+532	adj	ubøy		ru - 	3	pos bu eint	
+532	adj	ubøy		ru - 	4	pos nøyt ub eint	
+532	adj	ubøy		ru - 	5	komp	-
+532	adj	ubøy		ru - 	6	sup ub	-
+532	adj	ubøy		ru - 	7	sup bu	-
 533	adj	02_0/E nøyt_0/TT	fullst	ru -	1	pos m/f ub eint	
 533	adj	02_0/E nøyt_0/TT	fullst	ru -	2	pos fl	
 533	adj	02_0/E nøyt_0/TT	fullst	ru -	3	pos bu eint	
@@ -16403,6 +16478,9 @@
 674	adj <adv>			titt	2	komp	tiare
 674	adj <adv>			titt	3	sup	tiast
 680	adv			akkurat	1		
+681	adv		enkeltilfelle	lenge	1	pos	lenge
+681	adv		enkeltilfelle	lenge	2	komp	lenger
+681	adv		enkeltilfelle	lenge	3	sup	lengst
 683	adj <adv>			sjeldan	1	pos	an
 683	adj <adv>			sjeldan	2	komp	nare
 683	adj <adv>			sjeldan	3	sup	nast
@@ -16449,6 +16527,10 @@
 706	subst mask appell		fullst	yankee	2	eint bu	n
 706	subst mask appell		fullst	yankee	3	fl ub	ar
 706	subst mask appell		fullst	yankee	4	fl bu	ane
+707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	1	eint ub	+%en
+707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	2	eint bu	+%ne
+707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	3	fl ub	+%ne
+707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	4	fl bu	+%ne
 708	subst mask appell				1	eint ub	s
 708	subst mask appell				2	eint bu	en
 708	subst mask appell				3	fl ub	er

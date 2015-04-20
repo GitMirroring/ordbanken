@@ -633,6 +633,7 @@
 45C	pron pers 3 fl			disse	1		
 45D	pron pers 3 ent mask hum			' n	1	nom	
 45D	pron pers 3 ent mask hum			' n	2	akk	
+45E	pron pers 3 ent fem			inga	1		
 046	verb	pret_suffiks pret_GDE	fullst	vie -	1	inf	e
 046	verb	pret_suffiks pret_GDE	fullst	vie -	2	pres	er
 046	verb	pret_suffiks pret_GDE	fullst	vie -	3	inf pres pass	es
@@ -655,34 +656,13 @@
 047	verb	pret_suffiks pret_-GDE perf_-GD	fullst	sløye -	9	adj <perf-part> fl	øgde
 047	verb	pret_suffiks pret_-GDE perf_-GD	fullst	sløye -	10	adj <pres-part>	øyende
 047	verb	pret_suffiks pret_-GDE perf_-GD	fullst	sløye -	11	imp	øy
-47A	det poss		Kan slås sammen	hans	1	mask ent	
-47A	det poss		Kan slås sammen	hans	2	fem ent	
-47A	det poss		Kan slås sammen	hans	3	nøyt ent	
-47A	det poss		Kan slås sammen	hans	4	fl	
-47B	det poss		Kan slås sammen	hennes	1	mask ent	
-47B	det poss		Kan slås sammen	hennes	2	fem ent	
-47B	det poss		Kan slås sammen	hennes	3	nøyt ent	
-47B	det poss		Kan slås sammen	hennes	4	fl	
-47C	det poss		Kan slås sammen	dens	1	mask ent	
-47C	det poss		Kan slås sammen	dens	2	fem ent	
-47C	det poss		Kan slås sammen	dens	3	nøyt ent	
-47C	det poss		Kan slås sammen	dens	4	fl	
-47D	det poss		Kan slås sammen	dets	1	mask ent	
-47D	det poss		Kan slås sammen	dets	2	fem ent	
-47D	det poss		Kan slås sammen	dets	3	nøyt ent	
-47D	det poss		Kan slås sammen	dets	4	fl	
-47E	det poss		Kan slås sammen	deres	1	mask ent	
-47E	det poss		Kan slås sammen	deres	2	fem ent	
-47E	det poss		Kan slås sammen	deres	3	nøyt ent	
-47E	det poss		Kan slås sammen	deres	4	fl	
-47F	det poss res		Kan slås sammen	hverandres	1	mask ent	
-47F	det poss res		Kan slås sammen	hverandres	2	fem ent	
-47F	det poss res		Kan slås sammen	hverandres	3	nøyt ent	
-47F	det poss res		Kan slås sammen	hverandres	4	fl	
-47G	det poss høflig		Kan slås sammen	Deres	1	mask ent	
-47G	det poss høflig		Kan slås sammen	Deres	2	fem ent	
-47G	det poss høflig		Kan slås sammen	Deres	3	nøyt ent	
-47G	det poss høflig		Kan slås sammen	Deres	4	fl	
+47A	det poss		Kan slås sammen	hans	1		
+47B	det poss		Kan slås sammen	hennes	1		
+47C	det poss		Kan slås sammen	dens	1		
+47D	det poss		Kan slås sammen	dets	1		
+47E	det poss		Kan slås sammen	deres	1		
+47F	det poss res		Kan slås sammen	hverandres	1		
+47G	det poss høflig		Kan slås sammen	Deres	1		
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	1	inf	
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	2	pres	r
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	3	inf pres pass	s
@@ -694,7 +674,12 @@
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	9	adj <perf-part> fl	tte
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	10	adj <pres-part>	ende
 048	verb	pret_suffiks på_rotvokal pret_DDE perf_TT	fullst	inneha -	11	imp	
+48A	det dem nøyt ent			dette	1		
+48B	det dem fl			disse	1		
 48C	det dem nøyt ent			det	1		
+48D	det dem fl			de	1		
+48E	det dem fem ent			denne	1		
+48F	det dem fem ent			den	1		
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	1	inf	
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	2	pres	r
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	3	inf pres pass	es
@@ -706,6 +691,8 @@
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	9	adj <perf-part> fl	tte
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	10	adj <pres-part>	ende
 049	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	11	imp	
+49A	det forst <adj>			selv	1		
+49B	det be			selve	1		
 49C	det kvant	ent		halvannen	1	mask ent	annen
 49C	det kvant	ent		halvannen	2	fem ent	anna
 49C	det kvant	ent		halvannen	3	nøyt ent	annet
@@ -714,6 +701,7 @@
 49D	det kvant	ent		halvannen	2	fem ent	annen
 49D	det kvant	ent		halvannen	3	nøyt ent	annet
 49D	det kvant	ent		halvannen	4	fl	-
+49E	det dem be <adj>			samme	1		
 49F	det dem <adj>		enkelttilfelle	annen	1	mask ub ent	annen
 49F	det dem <adj>		enkelttilfelle	annen	2	fem ub ent	anna
 49F	det dem <adj>		enkelttilfelle	annen	3	nøyt ub ent	annet
@@ -733,6 +721,24 @@
 49I	det kvant	ent		én	2	fem ent	éi
 49I	det kvant	ent		én	3	nøyt ent	ett
 49I	det kvant	ent		én	4	fl	-
+49J	det kvant be <adj>			eneste	1		
+49K	det kvant be ent			ene	1		
+49M	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang én	1	mask ent	mang en
+49M	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang én	2	fem ent	mang en
+49M	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang én	3	nøyt ent	mangt ett
+49M	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang én	4	fl	mange
+49N	det kvant	uttr med_dobbel_bøying_fem_éi	enkelttilfelle	mang én	1	mask ent	mang en
+49N	det kvant	uttr med_dobbel_bøying_fem_éi	enkelttilfelle	mang én	2	fem ent	mang ei
+49N	det kvant	uttr med_dobbel_bøying_fem_éi	enkelttilfelle	mang én	3	nøyt ent	mangt ett
+49N	det kvant	uttr med_dobbel_bøying_fem_éi	enkelttilfelle	mang én	4	fl	mange
+49P	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang en	1	mask ent	mang en
+49P	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang en	2	fem ent	mang en
+49P	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang en	3	nøyt ent	mangt et
+49P	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang en	4	fl	mange
+49Q	det kvant	uttr med_dobbel_bøying_fem_ei	enkelttilfelle	mang en	1	mask ent	mang en
+49Q	det kvant	uttr med_dobbel_bøying_fem_ei	enkelttilfelle	mang en	2	fem ent	mang ei
+49Q	det kvant	uttr med_dobbel_bøying_fem_ei	enkelttilfelle	mang en	3	nøyt ent	mangt et
+49Q	det kvant	uttr med_dobbel_bøying_fem_ei	enkelttilfelle	mang en	4	fl	mange
 050	verb	pret_suffiks pret_0 perf_T	fullst	løpe -	1	inf	e
 050	verb	pret_suffiks pret_0 perf_T	fullst	løpe -	2	pres	er
 050	verb	pret_suffiks pret_0 perf_T	fullst	løpe -	3	inf pres pass	es
@@ -1655,7 +1661,7 @@
 215	verb	sterk vokalskifte_Y>ØY>Y pret_0 perf_T	fullst	flyte -	8	adj <perf-part> be ent	y%te
 215	verb	sterk vokalskifte_Y>ØY>Y pret_0 perf_T	fullst	flyte -	9	adj <perf-part> fl	y%te
 215	verb	sterk vokalskifte_Y>ØY>Y pret_0 perf_T	fullst	flyte -	10	adj <pres-part>	y%ende
-215	verb	sterk vokalskifte_Y>ØY>Y pret_0 perf_T	fullst	flyte -	11	imp	y%t
+215	verb	sterk vokalskifte_Y>ØY>Y pret_0 perf_T	fullst	flyte -	11	imp	y%
 216	verb	sterk vokalskifte_Y>Ø>Ø  pret_0 perf_ET adj_be_fl_NE	fullst	krype -	1	inf	y%e
 216	verb	sterk vokalskifte_Y>Ø>Ø  pret_0 perf_ET adj_be_fl_NE	fullst	krype -	2	pres	y%er
 216	verb	sterk vokalskifte_Y>Ø>Ø  pret_0 perf_ET adj_be_fl_NE	fullst	krype -	3	inf pres pass	y%es
@@ -3317,6 +3323,28 @@
 390	verb	hj-v pret_suffiks på_rotvokal pass_ES uten_attr	enkelttilfelle	ha -	9	adj <perf-part> fl	-
 390	verb	hj-v pret_suffiks på_rotvokal pass_ES uten_attr	enkelttilfelle	ha -	10	adj <pres-part>	ende
 390	verb	hj-v pret_suffiks på_rotvokal pass_ES uten_attr	enkelttilfelle	ha -	11	imp	
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	1	inf	turve
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	2	pres	tarv
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	3	inf pres pass	turves
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	4	pret	turvde
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	5	perf-part	turvt
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	6	adj <perf-part> nøyt ub ent	turvt
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	7	adj <perf-part> m/f ub ent	turvt
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	8	adj <perf-part> be ent	turvte
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	9	adj <perf-part> fl	turvte
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	10	adj <pres-part>	turvende
+391	verb	vokalskifte_pres_U>A>U pret_TURVDE	enkelttilfelle	turve	11	imp	turv
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	1	inf	turve
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	2	pres	tarv
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	3	inf pres pass	turves
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	4	pret	turvte
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	5	perf-part	turvt
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	6	adj <perf-part> nøyt ub ent	turvt
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	7	adj <perf-part> m/f ub ent	turvt
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	8	adj <perf-part> be ent	turvte
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	9	adj <perf-part> fl	turvte
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	10	adj <pres-part>	turvende
+392	verb	vokalskifte_pres_U>A>U pret_TURVTE	enkelttilfelle	turve	11	imp	turv
 400	verb	på_S	enkelttilfelle	finnes -	1	inf <s-verb>	finnes
 400	verb	på_S	enkelttilfelle	finnes -	2	pres <s-verb>	finnes
 400	verb	på_S	enkelttilfelle	finnes -	3	pret <s-verb>	fantes
@@ -3345,8 +3373,8 @@
 405	verb	på_S pres_S pret_TES perf_S		synes -	1	inf <s-verb>	es
 405	verb	på_S pres_S pret_TES perf_S		synes -	2	pres <s-verb>	s
 405	verb	på_S pres_S pret_TES perf_S		synes -	3	pret <s-verb>	tes
-405	verb	på_S pres_S pret_TES perf_S		synes -	4	perf-part <s-verb>	s
-405	verb	på_S pres_S pret_TES perf_S		synes -	5	imp <s-verb>	s
+405	verb	på_S pres_S pret_TES perf_S		synes -	4	perf-part <s-verb>	tes
+405	verb	på_S pres_S pret_TES perf_S		synes -	5	imp <s-verb>	es
 406	verb	på_S pret_EDES		aldres	1	inf <s-verb>	es
 406	verb	på_S pret_EDES		aldres	2	pres <s-verb>	es
 406	verb	på_S pret_EDES		aldres	3	pret <s-verb>	edes
@@ -3370,7 +3398,7 @@
 410	verb	på_S pret_TES perf_S forenkl	like_kons	skilles -	1	inf <s-verb>	++es
 410	verb	på_S pret_TES perf_S forenkl	like_kons	skilles -	2	pres <s-verb>	+s
 410	verb	på_S pret_TES perf_S forenkl	like_kons	skilles -	3	pret <s-verb>	+tes
-410	verb	på_S pret_TES perf_S forenkl	like_kons	skilles -	4	perf-part <s-verb>	+s
+410	verb	på_S pret_TES perf_S forenkl	like_kons	skilles -	4	perf-part <s-verb>	+tes
 410	verb	på_S pret_TES perf_S forenkl	like_kons	skilles -	5	imp <s-verb>	++es
 411	verb	på_S resiprokt	enkelttilfelle	slåss	1	inf <s-verb>	slåss
 411	verb	på_S resiprokt	enkelttilfelle	slåss	2	pres <s-verb>	slåss
@@ -3400,7 +3428,7 @@
 416	verb	på_S resiprokt	enkelttilfelle	omgås -	1	inf <s-verb>	gås
 416	verb	på_S resiprokt	enkelttilfelle	omgås -	2	pres <s-verb>	gås
 416	verb	på_S resiprokt	enkelttilfelle	omgås -	3	pret <s-verb>	giks
-416	verb	på_S resiprokt	enkelttilfelle	omgås -	4	perf-part <s-verb>	gåts
+416	verb	på_S resiprokt	enkelttilfelle	omgås -	4	perf-part <s-verb>	gåttes
 416	verb	på_S resiprokt	enkelttilfelle	omgås -	5	imp <s-verb>	gås
 417	verb	på_S resiprokt	enkelttilfelle	omgås -	1	inf <s-verb>	gås
 417	verb	på_S resiprokt	enkelttilfelle	omgås -	2	pres <s-verb>	gås
@@ -3410,7 +3438,7 @@
 418	verb	på_S resiprokt	enkelttilfelle	omgåes -	1	inf <s-verb>	gåes
 418	verb	på_S resiprokt	enkelttilfelle	omgåes -	2	pres <s-verb>	gåes
 418	verb	på_S resiprokt	enkelttilfelle	omgåes -	3	pret <s-verb>	giks
-418	verb	på_S resiprokt	enkelttilfelle	omgåes -	4	perf-part <s-verb>	gåts
+418	verb	på_S resiprokt	enkelttilfelle	omgåes -	4	perf-part <s-verb>	gåttes
 418	verb	på_S resiprokt	enkelttilfelle	omgåes -	5	imp <s-verb>	gåes
 419	verb	på_S resiprokt	enkelttilfelle	omgåes -	1	inf <s-verb>	gåes
 419	verb	på_S resiprokt	enkelttilfelle	omgåes -	2	pres <s-verb>	gåes
@@ -3420,7 +3448,7 @@
 420	verb	på_S pres_S pret_DES perf_S		trives	1	inf <s-verb>	es
 420	verb	på_S pres_S pret_DES perf_S		trives	2	pres <s-verb>	s
 420	verb	på_S pres_S pret_DES perf_S		trives	3	pret <s-verb>	des
-420	verb	på_S pres_S pret_DES perf_S		trives	4	perf-part <s-verb>	s
+420	verb	på_S pres_S pret_DES perf_S		trives	4	perf-part <s-verb>	des
 420	verb	på_S pres_S pret_DES perf_S		trives	5	imp <s-verb>	es
 421	verb	på_S pret_TES perf_T		vederfares	1	inf <s-verb>	es
 421	verb	på_S pret_TES perf_T		vederfares	2	pres <s-verb>	es
@@ -3432,11 +3460,11 @@
 422	verb	på_S pret_DDES		leies -	3	pret <s-verb>	ddes
 422	verb	på_S pret_DDES		leies -	4	perf-part <s-verb>	es
 422	verb	på_S pret_DDES		leies -	5	imp <s-verb>	es
-423	verb	på_S	enkelttilfelle	trives -	1	inf <s-verb>	i+es
-423	verb	på_S	enkelttilfelle	trives -	2	pres <s-verb>	i+s
-423	verb	på_S	enkelttilfelle	trives -	3	pret <s-verb>	ei+s
-423	verb	på_S	enkelttilfelle	trives -	4	perf-part <s-verb>	i+s
-423	verb	på_S	enkelttilfelle	trives -	5	imp <s-verb>	i+es
+423	verb	på_S		trives	1	inf <s-verb>	es
+423	verb	på_S		trives	2	pres <s-verb>	es
+423	verb	på_S		trives	3	pret <s-verb>	des
+423	verb	på_S		trives	4	perf-part <s-verb>	des
+423	verb	på_S		trives	5	imp <s-verb>	es
 424	verb	på_S	enkelttilfelle	trives -	1	inf <s-verb>	i+es
 424	verb	på_S	enkelttilfelle	trives -	2	pres <s-verb>	i+es
 424	verb	på_S	enkelttilfelle	trives -	3	pret <s-verb>	ei+s
@@ -3467,6 +3495,56 @@
 431	verb	på_S	enkelttilfelle	treffes -%	3	pret <s-verb>	e%tes
 431	verb	på_S	enkelttilfelle	treffes -%	4	perf-part <s-verb>	u%%es
 431	verb	på_S	enkelttilfelle	treffes -%	5	imp <s-verb>	e%%es
+432	verb	på_S	enkelttilfelle	nevetakes	1	inf <s-verb>	takes
+432	verb	på_S	enkelttilfelle	nevetakes	2	pres <s-verb>	takes
+432	verb	på_S	enkelttilfelle	nevetakes	3	pret <s-verb>	tokes
+432	verb	på_S	enkelttilfelle	nevetakes	4	perf-part <s-verb>	takes
+432	verb	på_S	enkelttilfelle	nevetakes	5	imp <s-verb>	takes
+433	verb	på_S	enkelttilfelle	nevetakes	1	inf <s-verb>	takes
+433	verb	på_S	enkelttilfelle	nevetakes	2	pres <s-verb>	takes
+433	verb	på_S	enkelttilfelle	nevetakes	3	pret <s-verb>	toks
+433	verb	på_S	enkelttilfelle	nevetakes	4	perf-part <s-verb>	takes
+433	verb	på_S	enkelttilfelle	nevetakes	5	imp <s-verb>	takes
+434	verb	på_S	enkelttilfelle	sees	1	inf <s-verb>	sees
+434	verb	på_S	enkelttilfelle	sees	2	pres <s-verb>	sees
+434	verb	på_S	enkelttilfelle	sees	3	pret <s-verb>	såes
+434	verb	på_S	enkelttilfelle	sees	4	perf-part <s-verb>	settes
+434	verb	på_S	enkelttilfelle	sees	5	imp <s-verb>	sees
+435	verb	på_S	enkelttilfelle	ses	1	inf <s-verb>	ses
+435	verb	på_S	enkelttilfelle	ses	2	pres <s-verb>	ses
+435	verb	på_S	enkelttilfelle	ses	3	pret <s-verb>	sås
+435	verb	på_S	enkelttilfelle	ses	4	perf-part <s-verb>	settes
+435	verb	på_S	enkelttilfelle	ses	5	imp <s-verb>	ses
+436	verb	på_S	enkelttilfelle	sees	1	inf <s-verb>	sees
+436	verb	på_S	enkelttilfelle	sees	2	pres <s-verb>	sees
+436	verb	på_S	enkelttilfelle	sees	3	pret <s-verb>	såes
+436	verb	på_S	enkelttilfelle	sees	4	perf-part <s-verb>	sees
+436	verb	på_S	enkelttilfelle	sees	5	imp <s-verb>	sees
+437	verb	på_S	enkelttilfelle	sees	1	inf <s-verb>	sees
+437	verb	på_S	enkelttilfelle	sees	2	pres <s-verb>	sees
+437	verb	på_S	enkelttilfelle	sees	3	pret <s-verb>	såes
+437	verb	på_S	enkelttilfelle	sees	4	perf-part <s-verb>	ses
+437	verb	på_S	enkelttilfelle	sees	5	imp <s-verb>	sees
+438	verb	på_S	enkelttilfelle	ses	1	inf <s-verb>	ses
+438	verb	på_S	enkelttilfelle	ses	2	pres <s-verb>	ses
+438	verb	på_S	enkelttilfelle	ses	3	pret <s-verb>	sås
+438	verb	på_S	enkelttilfelle	ses	4	perf-part <s-verb>	sees
+438	verb	på_S	enkelttilfelle	ses	5	imp <s-verb>	ses
+439	verb	på_S	enkelttilfelle	ses	1	inf <s-verb>	ses
+439	verb	på_S	enkelttilfelle	ses	2	pres <s-verb>	ses
+439	verb	på_S	enkelttilfelle	ses	3	pret <s-verb>	sås
+439	verb	på_S	enkelttilfelle	ses	4	perf-part <s-verb>	ses
+439	verb	på_S	enkelttilfelle	ses	5	imp <s-verb>	ses
+440	verb	på_St	enkelttilfelle	idest	1	inf <s-verb>	idest
+440	verb	på_St	enkelttilfelle	idest	2	pres <s-verb>	idest
+440	verb	på_St	enkelttilfelle	idest	3	pret <s-verb>	iddest
+440	verb	på_St	enkelttilfelle	idest	4	perf-part <s-verb>	iddest
+440	verb	på_St	enkelttilfelle	idest	5	imp <s-verb>	idest
+441	verb	på_St	enkelttilfelle, presens	idest	1	inf <s-verb>	idest
+441	verb	på_St	enkelttilfelle, presens	idest	2	pres <s-verb>	ist
+441	verb	på_St	enkelttilfelle, presens	idest	3	pret <s-verb>	iddest
+441	verb	på_St	enkelttilfelle, presens	idest	4	perf-part <s-verb>	iddest
+441	verb	på_St	enkelttilfelle, presens	idest	5	imp <s-verb>	idest
 450	pron pers 1 ent hum			jeg	1	nom	jeg
 450	pron pers 1 ent hum			jeg	2	akk	meg
 451	pron pers 2 ent hum			du	1	nom	du
@@ -3477,6 +3555,7 @@
 453	pron pers 3 ent fem hum			hun	2	akk	henne
 454	pron pers 3 ent fem hum			ho	1	nom	ho
 454	pron pers 3 ent fem hum			ho	2	akk	ho
+455	pron pers 3 ent nøyt			det	1		
 456	pron pers 1 fl hum			vi	1	nom	vi
 456	pron pers 1 fl hum			vi	2	akk	oss
 457	pron pers 2 fl hum			dere	1	nom	dere
@@ -3485,10 +3564,18 @@
 458	pron pers 3 fl			de	2	akk	dem
 459	pron refl			seg	1	nom	-
 459	pron refl			seg	2	akk	
+460	pron pers ent hum nom			man	1		
 461	pron pers 3 fl høflig			De	1	nom	De
 461	pron pers 3 fl høflig			De	2	akk	Dem
 462	pron pers 3 ent mask hum			han	1	nom	han
 462	pron pers 3 ent mask hum			han	2	akk	han
+463	pron pers 3 ent mask fem			den	1		
+464	pron res fl hum			hverandre	1		
+465	pron pers ent hum			en	1		
+466	pron sp hum			hvem	1		
+467	pron sp			hva	1		
+468	pron sp poss hum			hvis	1		
+469	pron ent			ingenting	1		
 470	det poss			min	1	mask ent	min
 470	det poss			min	2	fem ent	mi
 470	det poss			min	3	nøyt ent	mitt
@@ -3513,6 +3600,8 @@
 479	det dem			hin	2	fem ent	+i
 479	det dem			hin	3	nøyt ent	+itt
 479	det dem			hin	4	fl	+ine
+480	det dem mask ent			denne	1		
+481	det dem mask ent			den	1		
 482	det dem			slik	1	mask ent	
 482	det dem			slik	2	fem ent	
 482	det dem			slik	3	nøyt ent	t
@@ -4118,6 +4207,9 @@
 648	adv	redusertend_sup	på_IG	nødig	1	pos	
 648	adv	redusertend_sup	på_IG	nødig	2	komp	ere
 648	adv	redusertend_sup	på_IG	nødig	3	sup	st
+649	adv	Adj_til_Adv_med_T	ordinær	snart	1	pos	t
+649	adv	Adj_til_Adv_med_T	ordinær	snart	2	komp	ere
+649	adv	Adj_til_Adv_med_T	ordinær	snart	3	sup	est
 650	adj	uten_positiv		undre	1	pos m/f ub ent	-
 650	adj	uten_positiv		undre	2	pos fl	-
 650	adj	uten_positiv		undre	3	pos be ent	-
@@ -4219,6 +4311,15 @@
 690	adj <adv>	redusertend_sup	på_IG	nødig	1	pos	
 690	adj <adv>	redusertend_sup	på_IG	nødig	2	komp	ere
 690	adj <adv>	redusertend_sup	på_IG	nødig	3	sup	st
+691	prep			av	1		
+692	konj			og	1		
+693	sbu			at	1		
+694	interj			hysj	1		
+695	adv			akkurat	1		
+696	inf-merke			å	1		
+697	konj <adv>			både	1		
+698	sbu <spørreartikkel>			mon	1		
+699	CLB konj			og	1		
 700	subst mask appell		fullst	bil	1	ent ub	
 700	subst mask appell		fullst	bil	2	ent be	en
 700	subst mask appell		fullst	bil	3	fl ub	er
@@ -4379,6 +4480,10 @@
 748	subst mask appell	på_E fl_ub_S	fullst	centime -	2	ent be	n
 748	subst mask appell	på_E fl_ub_S	fullst	centime -	3	fl ub	s
 748	subst mask appell	på_E fl_ub_S	fullst	centime -	4	fl be	ne
+749	subst mask appell	på_ERE fl_be_ERNE	bare_fl	kynnere	1	ent ub	-
+749	subst mask appell	på_ERE fl_be_ERNE	bare_fl	kynnere	2	ent be	-
+749	subst mask appell	på_ERE fl_be_ERNE	bare_fl	kynnere	3	fl ub	ere
+749	subst mask appell	på_ERE fl_be_ERNE	bare_fl	kynnere	4	fl be	erne
 751	subst mask appell	på_O fl_ub_-I fl_be_-IENE italiensk	fullst	konto -	1	ent ub	o
 751	subst mask appell	på_O fl_ub_-I fl_be_-IENE italiensk	fullst	konto -	2	ent be	oen
 751	subst mask appell	på_O fl_ub_-I fl_be_-IENE italiensk	fullst	konto -	3	fl ub	i
@@ -4503,6 +4608,10 @@
 783	subst mask appell	på_IA fl_ub_-ER fl_be_-ENE latin	fullst	promemoria - 	2	ent be	aen
 783	subst mask appell	på_IA fl_ub_-ER fl_be_-ENE latin	fullst	promemoria - 	3	fl ub	er
 783	subst mask appell	på_IA fl_ub_-ER fl_be_-ENE latin	fullst	promemoria - 	4	fl be	ene
+784	subst mask appell	på_EN  ub_NE fl_ub_NE fl_be_NE	fullst	kristen	1	ent ub	+%en
+784	subst mask appell	på_EN  ub_NE fl_ub_NE fl_be_NE	fullst	kristen	2	ent be	+%ne
+784	subst mask appell	på_EN  ub_NE fl_ub_NE fl_be_NE	fullst	kristen	3	fl ub	+%ne
+784	subst mask appell	på_EN  ub_NE fl_ub_NE fl_be_NE	fullst	kristen	4	fl be	+%ne
 785	subst mask appell	på_I  italiensk	bare_fl	carbonari	1	ent ub	-
 785	subst mask appell	på_I  italiensk	bare_fl	carbonari	2	ent be	-
 785	subst mask appell	på_I  italiensk	bare_fl	carbonari	3	fl ub	
@@ -4519,10 +4628,16 @@
 788	subst mask appell	ub_fl_pa_i	fullst	ringgit	2	ent be	en
 788	subst mask appell	ub_fl_pa_i	fullst	ringgit	3	fl ub	i
 788	subst mask appell	ub_fl_pa_i	fullst	ringgit	4	fl be	ene
+789	subst appell	bare_ub	enkelttilfelle	ars	1	ent ub	ars
+789	subst appell	bare_ub	enkelttilfelle	ars	2	ent be	-
+789	subst appell	bare_ub	enkelttilfelle	ars	3	fl ub	artes
+789	subst appell	bare_ub	enkelttilfelle	ars	4	fl be	-
+790	subst mask appell ubøy		ubøyd	barsok	1		
 791	subst mask appell		bare_ent_be	søten	1	ent ub	-
 791	subst mask appell		bare_ent_be	søten	2	ent be	
 791	subst mask appell		bare_ent_be	søten	3	fl ub	-
 791	subst mask appell		bare_ent_be	søten	4	fl be	-
+795	subst mask prop			Per	1		
 800	subst nøyt appell	fl_be_A	fullst	tak -	1	ent ub	
 800	subst nøyt appell	fl_be_A	fullst	tak -	2	ent be	et
 800	subst nøyt appell	fl_be_A	fullst	tak -	3	fl ub	
@@ -4707,6 +4822,14 @@
 847	subst nøyt appell	forenkl utskyt_03_04 fl_ub_0 fl_be_A	fullst	fikkel	2	ent be	+%et
 847	subst nøyt appell	forenkl utskyt_03_04 fl_ub_0 fl_be_A	fullst	fikkel	3	fl ub	++e%
 847	subst nøyt appell	forenkl utskyt_03_04 fl_ub_0 fl_be_A	fullst	fikkel	4	fl be	+%ene
+848	subst nøyt appell	fl_ub_ER fl_be_ENE	bare_fl	gaselløyer	1	ent ub	-
+848	subst nøyt appell	fl_ub_ER fl_be_ENE	bare_fl	gaselløyer	2	ent be	-
+848	subst nøyt appell	fl_ub_ER fl_be_ENE	bare_fl	gaselløyer	3	fl ub	er
+848	subst nøyt appell	fl_ub_ER fl_be_ENE	bare_fl	gaselløyer	4	fl be	ene
+849	subst nøyt appell	fl_ub_ER fl_be_A	bare_fl	gaselløyer	1	ent ub	-
+849	subst nøyt appell	fl_ub_ER fl_be_A	bare_fl	gaselløyer	2	ent be	-
+849	subst nøyt appell	fl_ub_ER fl_be_A	bare_fl	gaselløyer	3	fl ub	er
+849	subst nøyt appell	fl_ub_ER fl_be_A	bare_fl	gaselløyer	4	fl be	a
 850	subst nøyt appell	på_UM ent_be_ET fl_ub_--A fl_be_--AENE latin	fullst	maskulinum -	1	ent ub	um
 850	subst nøyt appell	på_UM ent_be_ET fl_ub_--A fl_be_--AENE latin	fullst	maskulinum -	2	ent be	umet
 850	subst nøyt appell	på_UM ent_be_ET fl_ub_--A fl_be_--AENE latin	fullst	maskulinum -	3	fl ub	a
@@ -4823,10 +4946,32 @@
 878	subst nøyt appell	omlyd_O>Ø fl_ub_R fl_be_RNE	fullst	flo -	2	ent be	oet
 878	subst nøyt appell	omlyd_O>Ø fl_ub_R fl_be_RNE	fullst	flo -	3	fl ub	ør
 878	subst nøyt appell	omlyd_O>Ø fl_ub_R fl_be_RNE	fullst	flo -	4	fl be	ørne
+879	subst nøyt appell	fl_ub_NE fl_be_NENE	bare_fl	gaselløyne	1	ent ub	-
+879	subst nøyt appell	fl_ub_NE fl_be_NENE	bare_fl	gaselløyne	2	ent be	-
+879	subst nøyt appell	fl_ub_NE fl_be_NENE	bare_fl	gaselløyne	3	fl ub	ne
+879	subst nøyt appell	fl_ub_NE fl_be_NENE	bare_fl	gaselløyne	4	fl be	nene
 880	subst nøyt appell	fl_ub_0 fl_be_NE	bare_fl	klær	1	ent ub	-
 880	subst nøyt appell	fl_ub_0 fl_be_NE	bare_fl	klær	2	ent be	-
 880	subst nøyt appell	fl_ub_0 fl_be_NE	bare_fl	klær	3	fl ub	r
 880	subst nøyt appell	fl_ub_0 fl_be_NE	bare_fl	klær	4	fl be	rne
+881	subst nøyt appell	uten_ent  fl_ub_0 fl_be_A	bare_fl	høns -	1	ent ub	-
+881	subst nøyt appell	uten_ent  fl_ub_0 fl_be_A	bare_fl	høns -	2	ent be	-
+881	subst nøyt appell	uten_ent  fl_ub_0 fl_be_A	bare_fl	høns -	3	fl ub	
+881	subst nøyt appell	uten_ent  fl_ub_0 fl_be_A	bare_fl	høns -	4	fl be	a
+882	subst nøyt appell	uten_ent fl_ub_0 fl_be_ENE	bare_fl	høns -	1	ent ub	-
+882	subst nøyt appell	uten_ent fl_ub_0 fl_be_ENE	bare_fl	høns -	2	ent be	-
+882	subst nøyt appell	uten_ent fl_ub_0 fl_be_ENE	bare_fl	høns -	3	fl ub	
+882	subst nøyt appell	uten_ent fl_ub_0 fl_be_ENE	bare_fl	høns -	4	fl be	ene
+883	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_ENE	bare_fl	%møbler	1	ent ub	-
+883	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_ENE	bare_fl	%møbler	2	ent be	-
+883	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_ENE	bare_fl	%møbler	3	fl ub	%er
+883	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_ENE	bare_fl	%møbler	4	fl be	%ene
+884	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_a	bare_fl	%møbler	1	ent ub	-
+884	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_a	bare_fl	%møbler	2	ent be	-
+884	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_a	bare_fl	%møbler	3	fl ub	%er
+884	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_a	bare_fl	%møbler	4	fl be	%a
+890	subst nøyt appell ubøy		ubøyd	norrønt	1		
+895	subst nøyt prop		ent_be	Atlanterhavet	1		
 900	subst fem appell		fullst	dør	1	ent ub	
 900	subst fem appell		fullst	dør	2	ent be	a
 900	subst fem appell		fullst	dør	3	fl ub	er
@@ -4895,6 +5040,10 @@
 946	subst fem appell	omlyd_Å>Æ fl_ub_R fl_be_RNE	fullst	flå -	2	ent be	åa
 946	subst fem appell	omlyd_Å>Æ fl_ub_R fl_be_RNE	fullst	flå -	3	fl ub	ær
 946	subst fem appell	omlyd_Å>Æ fl_ub_R fl_be_RNE	fullst	flå -	4	fl be	ærne
+947	subst fem appell	bare_fl	enkelttilfelle	formødrer	1	ent ub	-
+947	subst fem appell	bare_fl	enkelttilfelle	formødrer	2	ent be	-
+947	subst fem appell	bare_fl	enkelttilfelle	formødrer	3	fl ub	%r
+947	subst fem appell	bare_fl	enkelttilfelle	formødrer	4	fl be	%ne
 948	subst fem appell	omlyd_O>E	fullst ulike_kons	rong	1	ent ub	o+%
 948	subst fem appell	omlyd_O>E	fullst ulike_kons	rong	2	ent be	o+%a
 948	subst fem appell	omlyd_O>E	fullst ulike_kons	rong	3	fl ub	e+%er
@@ -4951,11 +5100,18 @@
 972	subst fem appell	fl_ub_0 fl_be_NE	bare_fl	tær	2	ent be	-
 972	subst fem appell	fl_ub_0 fl_be_NE	bare_fl	tær	3	fl ub	
 972	subst fem appell	fl_ub_0 fl_be_NE	bare_fl	tær	4	fl be	ne
+990	subst fem appell ubøy		ubøyd	gaukemess	1		
 991	subst fem appell		bare_ent_be	søta	1	ent ub	-
 991	subst fem appell		bare_ent_be	søta	2	ent be	
 991	subst fem appell		bare_ent_be	søta	3	fl ub	-
 991	subst fem appell		bare_ent_be	søta	4	fl be	-
+994	subst prop gen			Jesu	1		
+995	subst fem prop			Anne	1		
+996	subst prop		vag_genus	Sovjetunionen	1		
+997	subst prop		ent_be	Atlasfjella	1		
 998	subst appell		bare_fl_ub	vegne	1	ent ub	-
 998	subst appell		bare_fl_ub	vegne	2	ent be	-
 998	subst appell		bare_fl_ub	vegne	3	fl ub	
 998	subst appell		bare_fl_ub	vegne	4	fl be	-
+999	subst appell ubøy		ubøyd	babord	1		
+1696	fork				1		
