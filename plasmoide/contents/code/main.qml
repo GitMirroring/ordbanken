@@ -11,6 +11,7 @@ Item {
     id: rot
     width: 600 // Brei som standard, for å få plass til alle kontrollane
     height: 400
+    clip: true // For å unngå at tekst til avkryssingsboksar går utanfor vindauget
     
     // Grupper etter ord og paradigme som standard
     property var arg_ord: "--grupper-ord"
@@ -45,7 +46,7 @@ Item {
         anchors.left: parent.left
         anchors.right: parent.right
         
-        // Først ei rad med søke- og avkryssingsfelt
+        // Først ei rad med søke- og avkryssingsboksar
         RowLayout {
             id: knapprad
             
@@ -59,7 +60,7 @@ Item {
 
             }
             
-            // Avkryssingsfelt for ordgruppering
+            // Avkryssingsboks for ordgruppering
             PlasmaComponents.CheckBox {
                 id: grupper_ord
                 checked: true
@@ -75,7 +76,7 @@ Item {
                 }
             }
             
-            // Avkryssingsfelt for paradigmegruppering
+            // Avkryssingsboks for paradigmegruppering
             PlasmaComponents.CheckBox {
                 id: grupper_paradigme
                 checked: true
@@ -95,12 +96,11 @@ Item {
         // Rad for vising av søkeresultata
         Row {
             id: resultatrad
-            width: parent.width
             visible: false // Gøym rada før brukaren har søkt
 
             // Legg til rullefelt om nødvendig
             QtControls.ScrollView {
-                width: parent.width
+                width: rot.width
                 height: rot.height - knapprad.height
                 anchors.bottom: parent.bottom
                 
