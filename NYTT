@@ -14,11 +14,11 @@ Versjon 2016-mm-dd
 – Oppdatert fullformsordlistene til 2014-11-04-utgåva frå
   Norsk ordbank.
   
-– Fullstendig omskriving av det grafiske brukargrensesnitt,
+– Fullstendig omskriving av det grafiske brukargrensesnittet,
   frå Python til QML, slik at det fungerer i nyare versjonar
   av KDE, dvs. i Plasma 5. Og no treng ein ikkje lenger 
   trykka «Enter» for å slå opp eit ord; programmet slår opp
-  ordet straks søkefeltet vert oppdatert.
+  ordet straks søkefeltet er oppdatert.
 
 – Tekniske oppdateringar/forbetringar i .desktop-fila.
 
