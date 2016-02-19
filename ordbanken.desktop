@@ -2,7 +2,7 @@
 Name=Ordbanken
 Name[nb]=Ordbanken
 Name[nn]=Ordbanken
-Exec=plasmoidviewer ordbanken-plasmoid
+Exec=plasmawindowed ordbanken-plasmoid
 Type=Application
 Icon=ordbanken
 GenericName=Dictionary
@@ -12,5 +12,5 @@ Comment=Look up word inflections for Norwegian
 Comment[nb]=Slå opp ordbøyinger på norsk
 Comment[nn]=Slå opp ordbøyingar på norsk
 Keywords=nynorsk;bokmål;ordbank;
-Categories=Office;Dictionary;KDE;Qt
+Categories=Office;Dictionary;Education;Languages;KDE;Qt
 

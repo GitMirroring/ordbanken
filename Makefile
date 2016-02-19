@@ -36,7 +36,7 @@ DATA_PREFIX=$(INST_PREFIX)/share/ordbanken
 DOC_PREFIX=$(INST_PREFIX)/share/doc/packages/ordbanken
 
 # Kor plasmoiden skal installerast:
-PLASMOID_PREFIX=$(INST_PREFIX)/share/kde4/apps/plasma/plasmoids/ordbanken-plasmoid
+PLASMOID_PREFIX=$(INST_PREFIX)/share/plasma/plasmoids/ordbanken-plasmoid
 
 # Namna på ordlistefilene:
 OPT_FILES=$(wildcard *.dat)
@@ -92,14 +92,14 @@ install: all
 	@echo
 
 # Installer plasmoiden, ikon og andre GUI-ting:
-install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents/code/main.py
+install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents/code/main.qml
 	@echo
 	@echo "Installerer KDE-brukargrensesnitt til mappa «$(PLASMOID_PREFIX)»."
 	@mkdir -p $(PLASMOID_PREFIX)/contents/code
 	@echo 'plasmoide/metadata.desktop -> '$(PLASMOID_PREFIX)/metadata.desktop
 	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)
-	@echo 'plasmoide/contents/code/main.py -> '$(PLASMOID_PREFIX)/contents/code/main.py
-	@cp -f plasmoide/contents/code/main.py $(PLASMOID_PREFIX)/contents/code
+	@echo 'plasmoide/contents/code/main.qml -> '$(PLASMOID_PREFIX)/contents/code/main.qml
+	@cp -f plasmoide/contents/code/main.qml $(PLASMOID_PREFIX)/contents/code
 	@mkdir -p $(PLASMOID_PREFIX)/../../../../services
 	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
 	@echo 'ordbanken.desktop -> '$(INST_PREFIX)/share/applications/ordbanken.desktop
