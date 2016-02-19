@@ -33,8 +33,10 @@ Item {
                 resultatrad.visible = true
             }
             else {
-                resultat.loadHtml("")
+                // Merk at me gøymer HTML-ruta *før* me tømmer ho,
+                // då det gjev eit meir responsivt brukargrensesnitt
                 resultatrad.visible = false
+                resultat.loadHtml("")
             }
         }
     }
