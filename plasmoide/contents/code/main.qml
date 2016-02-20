@@ -21,7 +21,8 @@ Item {
     PlasmaCore.DataSource {
         engine: "executable"
         connectedSources: ["ordbanken --html " + arg_ord + " " +
-                           arg_paradigme + " -- '" + ord.text + "'"]
+                           arg_paradigme + " -- '" + 
+                           ord.text.replace(" ", "' '") + "'"]
         interval: 0 // Oppdater (berre) når «ord.text» vert endra
         
         // Når me får nye søkeresultat (som skjer kvar gong søkefeltet
