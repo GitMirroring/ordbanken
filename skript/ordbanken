@@ -334,10 +334,23 @@ hentOppslag() {
   then
     oppslagstekst="$(awk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' $ordbok)"
   elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
-				    # bruk «look» om det finst, og «awk» elles.
+                             # bruk «look» om det finst, og «awk» elles.
   then
-    oppslagstekst="$(LC_ALL=C $LOOK_PROG -- "$1	" $ordbok)"
+    # På grunn av «-d», som er nødvendig for «BSD look»
+    # (sjå http://savannah.nongnu.org/bugs/?46362), og
+    # at «util-linux look» ikkje taklar blankteikn rett
+    # (sjå https://github.com/karelzak/util-linux/issues/284),
+    # må resultatet av «look» uansett etterfiltrerast med «awk».
+    # «look»-filtreringa vert ikkje så komplett som ønskjeleg,
+    # men det er ein pris me får betala for auka kompatibilitet.
+    # (I praksis er problemet at oppslag på «orda» «æ», «ø» og «å»
+    # går tregt, heilt til feilen i «look» er retta opp.)
+    oppslagstekst="$($LOOK_PROG -d -- "$1" $ordbok \
+                     | awk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}')"
   else
+    # (Litt uelegant med nesten same kommando som ovanfor, men eg
+    # ville ikkje mellomlagra store oppslag (eks. for «å») i
+    # ein bash-variabel for å unngå det …)
     oppslagstekst="$(awk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' $ordbok)"
   fi
   echo "$oppslagstekst"
