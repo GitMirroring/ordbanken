@@ -345,7 +345,7 @@ hentOppslag() {
     # men det er ein pris me får betala for auka kompatibilitet.
     # (I praksis er problemet at oppslag på «orda» «æ», «ø» og «å»
     # går tregt, heilt til feilen i «look» er retta opp.)
-    oppslagstekst="$($LOOK_PROG -d -- "$1" $ordbok \
+    oppslagstekst="$($LOOK_PROG -d -- "$1	" $ordbok \
                      | awk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}')"
   else
     # (Litt uelegant med nesten same kommando som ovanfor, men eg
