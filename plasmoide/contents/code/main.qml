@@ -52,6 +52,7 @@ Item {
         // Først ei rad med søke- og avkryssingsboksar
         RowLayout {
             id: knapprad
+            spacing: 2*units.smallSpacing
             
             // Søkefelet
             PlasmaComponents.TextField {
