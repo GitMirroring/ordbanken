@@ -19,11 +19,14 @@ installera programma og ordlistene. Skriv eventuelt
 Hovudprogrammet heiter «ordbanken». Viss du berre 
 vil slå opp i ordlistene, er dette det einaste 
 programmet du treng bruka. Det har innebygd hjelp 
-med eksempel og tips.
+med tips. Skriv «ordbanken --eksempel» for mange
+eksempel på både enkel og avansert bruk, og for
+informasjon om korleis du set opp og brukar
+autofullføring med «bash completion».
 
 Viss du brukar KDE/Plasma, kan du òg installera eit grafisk
 brukargrensesnitt og eit såkalla «skjermelement»
-(«widget»). Skriv «make install-kde-gui» (typisk som
+(ein «widget»). Skriv «make install-kde-gui» (typisk som
 rotbrukar), eventuelt «make install-gui PREFIX=adresse».
 Avslutt så med «kbuildsycoca5» (som vanleg brukar).
 No skal programmet vera tilgjengeleg i programmenyen
@@ -44,4 +47,3 @@ http://huftis.org/artiklar/ordbanken/
 Prosjektside for programmet, der du blant anna
 kan melda frå om feil og melda deg på e-postlista:
 https://savannah.nongnu.org/projects/ordbanken/
-

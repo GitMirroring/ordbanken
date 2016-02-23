@@ -243,7 +243,24 @@ ein kan bruka for nynorskordet «hoppe».)
 $ ordbanken -snn -- -aktig [tab]
 adj   eint  komp  nøyt  sup
 bu    fl    m/f   pos   ub
-(Det fungerer altså for suffiks òg.)'
+(Det fungerer altså for suffiks òg.)
+
+
+Du kan sjølvsagt òg bruka eit alias for å spara
+nokre tastetrykk når du kallar programmet. Då
+må du manuelt setta opp autofullføring til å
+fungera med aliaset. Det er heldigvis ganske lett.
+Legg for eksempel følgjande i fila «~/.bashrc»:
+
+export SPRAK_ORDBANKEN=nn 
+alias o=ordbanken
+complete -F _ordbanken o
+
+No treng du berre skriva «o oppslagsord» for å
+slå opp eit nynorskord (her ordet «oppslagsord»).
+Og skriv du «o oppslag» og trykkjer på tabulator-
+tasten, får du forslag på alle nynorskord som
+har «oppslag» som førsteledd.'
 }
 
 # Hent kommandolinjevala.
