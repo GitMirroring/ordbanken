@@ -34,15 +34,11 @@ echo $fil
 #       – Skriv til slutt ut informasjonen med oppslagsordet først, så ord-ID,
 #         så paradigmekode og til slutt morfologisk skildring.
 #  tr: Slå saman etterfølgjande tabulatorar til éin.
-#  sort: Sorter fila (slik at ein kan bruka «look» for raskare oppslag).
+#  sort: Sorter fila (slik at oppslag med «look» går raskare).
 #
-# Merk at me treng både «LC_ALL=C» og «-d»-argumentet til «sort» for at
-# tinga skal fungera på alle system. Sorteringa vert litt rar (for eksempel
-# vert orden «øyre» sortert som om det var «yre»), men resultata vert
-# uansett sorterte på nytt ved oppslag. Merk at når me brukar «look»
-# for å slå opp, skriv me «look -d», men brukar *ikkje* «LC_ALL=C» (sidan
-# det fører til problem på Ubuntu og Debian viss tekstfila har teikn
-# utanfor ASCII).
+# For forklaring på bruk av «LC_ALL=C» for «sort» her
+# (men ikkje for «look» i sjølve ordbanken-fila), sjå
+# https://savannah.nongnu.org/bugs/?46362
 grep -v '^\*' $fil \
 | awk -F'\t' 'BEGIN {OFS="\t" } { if ( $4 ~ '/" normert"/')
               { gsub(/<[^>]*[0-9][^>]*> ?/, "", $4);
@@ -50,4 +46,4 @@ grep -v '^\*' $fil \
                 gsub(/ /, "\t", $4);
                 print $2, $3, $4, $1, $5; }}' \
 | tr -s '\t' \
-| LC_ALL=C sort -d > "${fil%.txt}.dat"
+| LC_ALL=C sort > "${fil%.txt}.dat"

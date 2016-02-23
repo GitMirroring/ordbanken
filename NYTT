@@ -24,14 +24,8 @@ Versjon 2016-mm-dd
   (brukt i blant anna Debian og Ubuntu-baserte distroar).
   No skal bruk av «look» for raske oppslag fungera på alle 
   system (som har «look»).
-  
-  Ein uheldig biverknad er at oppslag på ord som houvdsakleg 
-  er definerte av særnorske bokstavar vil gå tregare (i praksis 
-  berre merkbart for «orda» æ, ø og å), sidan «look»-
-  kommandoen no ser vekk frå bokstavane ved filtrering.
   Sjå https://savannah.nongnu.org/bugs/?46362
-  for meir informasjon om korfor dette var nødvendig.
-
+  
 – Tekniske oppdateringar/forbetringar i .desktop-fila.
 
 
