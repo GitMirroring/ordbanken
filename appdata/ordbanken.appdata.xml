@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+ <id>ordbanken.desktop</id>
+ <metadata_license>CC0-1.0</metadata_license>
+ <project_license>GPL-3.0+</project_license>
+ <name>Ordbanken</name>
+ <summary>Look up word inflections for Norwegian</summary>
+ <summary xml:lang="nb">Slå opp ordbøyinger på norsk</summary>
+ <summary xml:lang="nn">Slå opp ordbøyingar på norsk</summary>
+ <description>
+     <p>Ordbanken is an easy-to-use program for looking up and filtering entries in the full form lexicons (inflection dictionaries) for Norwegian Nynorsk and Norwegian Bokmål, and for displaying them in a variety of formats, including HTML.</p>
+     <p xml:lang="nb">Ordbanken er et brukervennlig program for oppslag og filtrering av oppføringer i fullformsordlistene for nynorsk og bokmål, og for å vise dem i ulike format, også HTML.</p>
+     <p xml:lang="nn">Ordbanken er eit brukarvenleg program for oppslag og filtrering av oppføringar i fullformsordlistene for nynorsk og bokmål, og for å visa dei i ulike format, også HTML.</p>
+ 
+     <p>It has bash completion support, and includes all the needed dictionary files, which are part of the Norsk ordbank project, developed by the Department of Linguistics and Scandinavian Studies at the University of Oslo, and by the Language Council of Norway. These are the same dictionary files that are used for the inflection search at the electronic versions of the dictionaries Nynorskordboka and Bokmålsordboka.</p>
+     <p xml:lang="nb">Det har støtte for autofullføring (via «bash completion»), og alle nødvendige ordlistefiler følger med. Ordlistefilene er en del av prosjektet Norsk ordbank, utviklet av Institutt for lingvistiske og nordiske studier ved Universitetet i Oslo og Språkrådet. Det er de samme ordlistene som blir brukt ved oppslag på ordbøyinger i de elektroniske utgavene av Nynorskordboken og Bokmålsordboken.</p>
+     <p xml:lang="nn">Det har støtte for autofullføring (via «bash completion»), og alle nødvendige ordlistefiler følgjer med. Ordlistefilene er ein del av prosjektet Norsk ordbank, utvikla av Institutt for lingvistiske og nordiske studier ved Universitetet i Oslo og Språkrådet. Det er dei same ordlistene som vert brukte ved oppslag på ordbøyingar i dei elektroniske utgåvene av Nynorskordboka og Bokmålsordboka.</p>
+ 
+     <p>It also includes a graphical user interface for KDE, which can be used either as a Plasma widget or as a standalone application.</p>
+     <p xml:lang="nb">Det følger også med et grafisk brukergrensesnitt for KDE, som kan brukes enten som et Plasma-skjermelement eller som et frittstående program.</p>
+     <p xml:lang="nn">Det følgjer òg med eit grafisk brukargrensesnitt for KDE, som kan brukast anten som eit Plasma-skjermelement eller som eit frittståande program.</p>
+ </description>
+ <screenshots>
+  <screenshot type="default">
+   <image>http://huftis.org/bilde/ordbanken-screenshot-plasma-widget.png</image>
+   <caption>The graphical user interface (Plasma widget)</caption>
+   <caption xml:lang="nb">Det grafiske brukergrensesnittet (Plasma-skjermelement)</caption>
+   <caption xml:lang="nn">Det grafiske brukargrensesnittet (Plasma-skjermelement)</caption>
+  </screenshot>
+  <screenshot>
+   <image>http://huftis.org/bilde/ordbanken-screenshot-command-line.png</image>
+   <caption>The command-line user interface</caption>
+   <caption xml:lang="nb">Det kommandolinjebaserte brukergrensesnittet</caption>
+   <caption xml:lang="nn">Det kommandolinjebaserte brukergrensesnittet</caption>
+  </screenshot>
+ </screenshots>
+ <url type="homepage">https://huftis.org/artiklar/ordbanken/</url>
+ <url type="bugtracker">https://savannah.nongnu.org/bugs/?group=ordbanken</url>
+ <update_contact>karl@huftis.org</update_contact>
+</component>

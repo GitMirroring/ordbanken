@@ -1,0 +1,77 @@
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Karl Ove Hufthammer <karl@huftis.org>, 2016.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-02-24 18:39+0100\n"
+"PO-Revision-Date: 2016-02-24 18:30+0100\n"
+"Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
+"Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
+"Language: nn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 2.0\n"
+
+#: ../appdata/ordbanken.appdata.xml.in.h:1 ../ordbanken.desktop.in.h:3
+msgid "Look up word inflections for Norwegian"
+msgstr "Slå opp ordbøyingar på norsk"
+
+#: ../appdata/ordbanken.appdata.xml.in.h:2
+msgid ""
+"Ordbanken is an easy-to-use program for looking up and filtering entries in "
+"the full form lexicons (inflection dictionaries) for Norwegian Nynorsk and "
+"Norwegian Bokmål, and for displaying them in a variety of formats, including "
+"HTML."
+msgstr ""
+"Ordbanken er eit brukarvenleg program for oppslag og filtrering av "
+"oppføringar i fullformsordlistene for nynorsk og bokmål, og for å visa dei i "
+"ulike format, også HTML."
+
+#: ../appdata/ordbanken.appdata.xml.in.h:3
+msgid ""
+"It has bash completion support, and includes all the needed dictionary "
+"files, which are part of the Norsk ordbank project, developed by the "
+"Department of Linguistics and Scandinavian Studies at the University of "
+"Oslo, and by the Language Council of Norway. These are the same dictionary "
+"files that are used for the inflection search at the electronic versions of "
+"the dictionaries Nynorskordboka and Bokmålsordboka."
+msgstr ""
+"Det har støtte for autofullføring (via «bash completion»), og alle "
+"nødvendige ordlistefiler følgjer med. Ordlistefilene er ein del av "
+"prosjektet Norsk ordbank, utvikla av Institutt for lingvistiske og nordiske "
+"studier ved Universitetet i Oslo og Språkrådet. Det er dei same ordlistene "
+"som vert brukte ved oppslag på ordbøyingar i dei elektroniske utgåvene av "
+"Nynorskordboka og Bokmålsordboka."
+
+#: ../appdata/ordbanken.appdata.xml.in.h:4
+msgid ""
+"It also includes a graphical user interface for KDE, which can be used "
+"either as a Plasma widget or as a standalone application."
+msgstr ""
+"Det følgjer òg med eit grafisk brukargrensesnitt for KDE, som kan brukast "
+"anten som eit Plasma-skjermelement eller som eit frittståande program."
+
+#: ../appdata/ordbanken.appdata.xml.in.h:5
+msgid "The graphical user interface (Plasma widget)"
+msgstr "Det grafiske brukargrensesnittet (Plasma-skjermelement)"
+
+#: ../appdata/ordbanken.appdata.xml.in.h:6
+msgid "The command-line user interface"
+msgstr "Det kommandolinjebaserte brukergrensesnittet"
+
+#: ../ordbanken.desktop.in.h:1
+msgid "Ordbanken"
+msgstr "Ordbanken"
+
+#: ../ordbanken.desktop.in.h:2
+msgid "Dictionary"
+msgstr "Ordbok"
+
+#: ../ordbanken.desktop.in.h:4
+msgid "Norwegian;Nynorsk;Bokmål;Bokmal;words;dictionary"
+msgstr "norsk;nynorsk;bokmål;ord;ordbok;ordliste"

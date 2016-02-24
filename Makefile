@@ -1,6 +1,6 @@
 # Ordbanken – Skript og fullformsordlister for oppslag i Norsk ordbank.
 #
-# Copyright © 2008, 2009, 2010, 2011, 2012 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008, 2009, 2010, 2011, 2012, 2016 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -86,6 +86,9 @@ install: all
 	  echo $$fil' -> '"$(DOC_PREFIX)/$$fil" ; \
 	  cp -f $$fil "$(DOC_PREFIX)/$$fil" ; \
 	done
+	@mkdir -p $(INST_PREFIX)/share/appdata
+	@echo 'appdata/ordbanken.appdata.xml -> '$(INST_PREFIX)/share/appdata/ordbanken.appdata.xml
+	@cp -f appdata/ordbanken.appdata.xml "$(INST_PREFIX)/share/appdata/ordbanken.appdata.xml" 
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
 	@echo 'skript/bash_completion_ordbanken -> '${DESTDIR}/etc/bash_completion.d/ordbanken
 	@sed s%$(BUILT_IN_PREFIX)%$(PREFIX)% skript/bash_completion_ordbanken > ${DESTDIR}/etc/bash_completion.d/ordbanken

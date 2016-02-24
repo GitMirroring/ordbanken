@@ -25,6 +25,15 @@ Versjon 2016-mm-dd
   No skal bruk av «look» for raske oppslag fungera på alle 
   system (som har «look»).
   Sjå https://savannah.nongnu.org/bugs/?46362
+
+– Lagt til AppData-fil med skjermbilde av programmet,
+  samt tekstskildringar på både nynorsk, bokmål og engelsk.
+  Sjå https://people.freedesktop.org/~hughsient/appdata/
+  for meir informasjon om AppData-standarden.
+
+– Gjort metadatafiler omsetbare via vanlege .po-filer.
+  Merk at brukargrensesnittet til programmet enno ikkje
+  er omsetbart; det finst berre på nynorsk.
   
 – Tekniske oppdateringar/forbetringar i .desktop-fila.
 

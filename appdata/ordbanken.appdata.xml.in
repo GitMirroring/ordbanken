@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2016 Karl Ove Hufthammer <karl@huftis.org> -->
+<component type="desktop">
+ <id>ordbanken.desktop</id>
+ <metadata_license>CC0-1.0</metadata_license>
+ <project_license>GPL-3.0+</project_license>
+ <name>Ordbanken</name>
+ <_summary>Look up word inflections for Norwegian</_summary>
+ <description>
+     <_p>Ordbanken is an easy-to-use program for looking up and filtering
+     entries in the full form lexicons (inflection dictionaries) for
+     Norwegian Nynorsk and Norwegian Bokmål, and for displaying them in
+     a variety of formats, including HTML.</_p>
+ 
+     <_p>It has bash completion support, and includes all the needed dictionary files,
+     which are part of the Norsk ordbank project, developed by the Department of 
+     Linguistics and Scandinavian Studies at the University of Oslo, and by the
+     Language Council of Norway. These are the same dictionary files that are used 
+     for the inflection search at the electronic versions of the dictionaries 
+     Nynorskordboka and Bokmålsordboka.</_p>
+ 
+     <_p>It also includes a graphical user interface for KDE, which can be used either
+     as a Plasma widget or as a standalone application.</_p>
+ </description>
+ <screenshots>
+  <screenshot type="default">
+   <image>http://huftis.org/bilde/ordbanken-screenshot-plasma-widget.png</image>
+   <_caption>The graphical user interface (Plasma widget)</_caption>
+  </screenshot>
+  <screenshot>
+   <image>http://huftis.org/bilde/ordbanken-screenshot-command-line.png</image>
+   <_caption>The command-line user interface</_caption>
+  </screenshot>
+ </screenshots>
+ <url type="homepage">https://huftis.org/artiklar/ordbanken/</url>
+ <url type="bugtracker">https://savannah.nongnu.org/bugs/?group=ordbanken</url>
+ <update_contact>karl@huftis.org</update_contact>
+</component>
