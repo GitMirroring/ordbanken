@@ -31,6 +31,13 @@ Versjon 2016-mm-dd
   Sjå https://people.freedesktop.org/~hughsient/appdata/
   for meir informasjon om AppData-standarden.
 
+– Retta lenkjer til Nynorskordboka og Bokmålsordboka
+  i HTML-resultatvisinga. Etter at nettordbøkene bytte
+  teiknkoding til UTF-8, fungerte ikkje oppslagsord som
+  inneheldt teikn utanfor ASCII. No fungerer dei igjen.
+  Generering av URL-kodingsfila som vert brukt går òg
+  no mykje raskare.
+
 – Gjort metadatafiler omsetbare via vanlege .po-filer.
   Merk at brukargrensesnittet til programmet enno ikkje
   er omsetbart; det finst berre på nynorsk.

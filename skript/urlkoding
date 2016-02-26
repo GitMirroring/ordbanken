@@ -1,7 +1,7 @@
 #!/bin/sh
 # urlkoding – Lag sed-skript for urlkoding av teikna i fullformsordlista
 #
-# Copyright © 2012 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2012, 2016 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -21,17 +21,17 @@
 
 # Lag hjelpefil som kan URL-koda tekststrengar ved hjelp av «sed».
 # Denne skal brukast til å laga URL for oppslag av Bokmålsordboka
-# og Nynorskordboka på nett. Merk at me brukar Windows-1252-teiknkodinga,
-# ordbøkene ser ut til å takla dette best (for eksempel for ord som
-# inneheld apostrofar).
+# og Nynorskordboka på nett.
 #
 # Me legg berre til koding for teikn som finst i fullformsordlistene.
 # 
 teikn=$(mktemp)
 urlteikn=$(mktemp)
-awk 'BEGIN {FS=""; OFS="\n"} {$1=$1; print}' fullform_*.txt | sort -u | grep -v '^[a-zA-Z0-9%.]\?$' > $teikn
-cat $teikn | iconv -f utf8 -t cp1252 | hexdump -v -e '1/1 "%02x\n"' | fgrep -v 0a > $urlteikn
+cut -f2 -d'	' fullform_*.txt | \
+awk -F '' '{ for(i=1; i<=NF; i++) if ( $i !~ /[a-zA-Z0-9%.]/ ) teikn[$i]++ } END { for(x in teikn) print x }' | \
+sort -u > $teikn
+cat $teikn | hexdump -v -e '1/1 "p%02x"' | sed -e 's/p0a/\n/g' -e 's/p/%/g' > $urlteikn
 sed -i -e 's/\//\\\//' -e 's/\$/\\$/' $teikn
 echo '/###.*###/{h;s/.*###\(.*\)###.*/\1/;' > urlkoding.dat
-paste -d"\t" $teikn $urlteikn | sed 's/\(.\+\)	\(..\)/s\/\1\/%\2\/g;/' >> urlkoding.dat
+paste -d"\t" $teikn $urlteikn | sed 's/\(.\+\)	\(.*\)/s\/\1\/\2\/g;/' >> urlkoding.dat
 echo 'G;s/\(.*\)\n\(.*\)###.*###\(.*\)/\2\1\3/}' >> urlkoding.dat
