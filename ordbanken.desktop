@@ -11,8 +11,8 @@ GenericName[nn]=Ordbok
 Comment=Look up word inflections for Norwegian
 Comment[nb]=Slå opp ordbøyinger på norsk
 Comment[nn]=Slå opp ordbøyingar på norsk
-Keywords=Norwegian;Nynorsk;Bokmål;Bokmal;words;dictionary
-Keywords[nb]=norsk;nynorsk;bokmål;ord;ordbok;ordliste
-Keywords[nn]=norsk;nynorsk;bokmål;ord;ordbok;ordliste
-Categories=Office;Dictionary;Education;Languages;KDE;Qt
+Keywords=Norwegian;Nynorsk;Bokmål;Bokmal;words;dictionary;
+Keywords[nb]=norsk;nynorsk;bokmål;ord;ordbok;ordliste;
+Keywords[nn]=norsk;nynorsk;bokmål;ord;ordbok;ordliste;
+Categories=Office;Dictionary;Education;Languages;KDE;Qt;
 

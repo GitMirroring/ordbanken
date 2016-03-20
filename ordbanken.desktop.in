@@ -5,6 +5,6 @@ Type=Application
 Icon=ordbanken
 _GenericName=Dictionary
 _Comment=Look up word inflections for Norwegian
-_Keywords=Norwegian;Nynorsk;Bokmål;Bokmal;words;dictionary
-Categories=Office;Dictionary;Education;Languages;KDE;Qt
+_Keywords=Norwegian;Nynorsk;Bokmål;Bokmal;words;dictionary;
+Categories=Office;Dictionary;Education;Languages;KDE;Qt;
 
