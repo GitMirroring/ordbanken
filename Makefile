@@ -103,8 +103,9 @@ install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents
 	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)
 	@echo 'plasmoide/contents/code/main.qml -> '$(PLASMOID_PREFIX)/contents/code/main.qml
 	@cp -f plasmoide/contents/code/main.qml $(PLASMOID_PREFIX)/contents/code
-	@mkdir -p $(PLASMOID_PREFIX)/../../../../services
-	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
+	@echo 'plasmoide/metadata.desktop -> '$(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
+	@mkdir -p $(PLASMOID_PREFIX)/../../services
+	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
 	@echo 'ordbanken.desktop -> '$(INST_PREFIX)/share/applications/ordbanken.desktop
 	@mkdir -p $(INST_PREFIX)/share/applications
 	@cp -f ordbanken.desktop $(INST_PREFIX)/share/applications
