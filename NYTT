@@ -8,11 +8,12 @@ med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
 
-Versjon 2016-mm-dd
+Versjon 2016-03-20
 ──────────────────
 
 – Oppdatert fullformsordlistene til 2014-11-04-utgåva frå
-  Norsk ordbank.
+  Norsk ordbank. (Det er den nyaste tilgjengelege versjonen
+  per 2016-03-20.)
   
 – Fullstendig omskriving av det grafiske brukargrensesnittet,
   frå Python til QML, slik at det fungerer i nyare versjonar
@@ -24,7 +25,9 @@ Versjon 2016-mm-dd
   (brukt i blant anna Debian og Ubuntu-baserte distroar).
   No skal bruk av «look» for raske oppslag fungera på alle 
   system (som har «look»).
-  Sjå https://savannah.nongnu.org/bugs/?46362
+  
+  Sjå https://savannah.nongnu.org/bugs/?46362 for meir
+  informasjon om problemet og løysinga.
 
 – Lagt til AppData-fil med skjermbilde av programmet,
   samt tekstskildringar på både nynorsk, bokmål og engelsk.
