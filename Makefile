@@ -150,8 +150,8 @@ uninstall:
 	@echo "Fjernar dokumentasjonsfilene i $(DOC_PREFIX)"
 	@rm -rf $(DOC_PREFIX)
 	@echo "Fjernar plasmoiden i $(PLASMOID_PREFIX)"
+	@rm -f $(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
 	@rm -rf $(PLASMOID_PREFIX)
-	@rm -f $(PLASMOID_PREFIX)/../../../../services/ordbanken-plasmoid.desktop
 	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/ordbanken.???
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???
