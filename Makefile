@@ -45,7 +45,7 @@ DICT_TO_OPT=$(DICT_FILES:fullform_%.txt=fullform_%.dat)
 
 # Namna på dei ulike tekstfilene som skal installerast:
 DATA_FILES=fullform_bm.dat fullform_nn.dat urlkoding.dat
-DOC_FILES=dataformat.txt gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt
+DOC_FILES=dataformat.txt gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt LESMEG NYTT
 
 
 # «make» utan argument klargjer ordlistefilene.
