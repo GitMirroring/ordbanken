@@ -8,6 +8,14 @@ med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
 
+Versjon 2018-XX-YY
+──────────────────
+
+– Oppdatert fullformsordlistene til 2016-04-05-utgåva frå
+  Norsk ordbank (som er den siste tilgjengelege versjonen
+  per 2018-05-26).
+
+  
 Versjon 2016-03-20
 ──────────────────
 

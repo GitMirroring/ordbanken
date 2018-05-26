@@ -11,9 +11,6 @@
 * The contents of the database and this export is subject              *
 * to copyright.                                                        *
 *                                                                      *
-* Copyright © 2006, 2007, 2008, 2009, 2010, 2011, 2012 The University  *
-* of Oslo                                                              *
-*                                                                      *
 * You may freely use, redistribute and/or modify these data            *
 * under the terms of the GNU General Public License as published by    *
 * the Free Software Foundation, either version 3 of the License, or    *
@@ -1086,21 +1083,21 @@
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	13	imp	++
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	14	imp	-
 041K1	verb	svak forenkl pret_TE	fullst som 041, men med as-inf	stelle	15	imp	-
-041T	verb	svak forenkl pret_TE		stelle	1	inf	++e
-041T	verb	svak forenkl pret_TE		stelle	2	inf	++a
-041T	verb	svak forenkl pret_TE		stelle	3	pres	++ar
-041T	verb	svak forenkl pret_TE		stelle	4	inf pass	++ast
-041T	verb	svak forenkl pret_TE		stelle	5	pret	+te
-041T	verb	svak forenkl pret_TE		stelle	6	perf-part	+t
-041T	verb	svak forenkl pret_TE		stelle	7	adj <perf-part> nøyt ub eint	+t
-041T	verb	svak forenkl pret_TE		stelle	8	adj <perf-part> m/f ub eint	+t
-041T	verb	svak forenkl pret_TE		stelle	9	adj <perf-part> fem ub eint	-
-041T	verb	svak forenkl pret_TE		stelle	10	adj <perf-part> bu eint	+te
-041T	verb	svak forenkl pret_TE		stelle	11	adj <perf-part> fl	+te
-041T	verb	svak forenkl pret_TE		stelle	12	adj <pres-part>	++ande
-041T	verb	svak forenkl pret_TE		stelle	13	imp	++
-041T	verb	svak forenkl pret_TE		stelle	14	imp	-
-041T	verb	svak forenkl pret_TE		stelle	15	imp	-
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	1	inf	++e
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	2	inf	++a
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	3	pres	++ar
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	4	inf pass	++ast
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	5	pret	+te
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	6	perf-part	+t
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	7	adj <perf-part> nøyt ub eint	+t
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	8	adj <perf-part> m/f ub eint	+t
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	9	adj <perf-part> fem ub eint	-
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	10	adj <perf-part> bu eint	+te
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	11	adj <perf-part> fl	+te
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	12	adj <pres-part>	++ande
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	13	imp	++
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	14	imp	-
+041T	verb	svak forenkl pret_TE	fullst som 041, men med -ar i pres.	stelle	15	imp	-
 41A	verb	på_s		forfaras -	1	inf <st-verb>	a+as|t
 41A	verb	på_s		forfaras -	2	pres <st-verb>	e+s
 41A	verb	på_s		forfaras -	3	pret <st-verb>	ó+s
@@ -1867,6 +1864,14 @@
 48D	det dem fem eint			denne	1		
 48E	det dem nøyt eint			dette	1		
 48F	det dem fl			desse	1		
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	1	pos mask ub eint	
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	2	pos fem ub eint	
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	3	pos nøyt ub eint	
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	4	pos bu eint	e
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	5	fl	
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	6	komp	are
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	7	sup ub	ast
+48G	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	8	sup bu	aste
 48H	det dem nøyt eint			det	1		
 48I	det forst <adj>		enkelttilfelle	eigen -	1	pos mask ub eint	eigen
 48I	det forst <adj>		enkelttilfelle	eigen -	2	pos fem ub eint	eiga
@@ -15555,6 +15560,21 @@
 427	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_KK	fullst	stinge -	13	imp	ing
 427	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_KK	fullst	stinge -	14	imp	-
 427	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_KK	fullst	stinge -	15	imp	-
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	1	inf	inge
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	2	inf	inga
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	3	pres	ing
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	4	inf pass	ingast
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	5	pret	akk
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	6	perf-part	unge
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	7	adj <perf-part> nøyt ub eint	unge
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	8	adj <perf-part> m/f ub eint	ungen
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	9	adj <perf-part> fem ub eint	-
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	10	adj <perf-part> bu eint	ungne
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	11	adj <perf-part> fl	ungne
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	12	adj <pres-part>	ingande
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	13	imp	ikk
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	14	imp	-
+427A	verb	sterk vokalskifte_I>AAU	fullst som 427, men med ikk-imp	stinge -	15	imp	-
 427K1	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_KK	fullst som 427, men med as-inf	stinge -	1	inf	inge
 427K1	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_KK	fullst som 427, men med as-inf	stinge -	2	inf	inga
 427K1	verb	sterk vokalskifte_I>A>U dobbeltkons_ulike pres_0 pret_KK	fullst som 427, men med as-inf	stinge -	3	pres	ing
@@ -15925,6 +15945,13 @@
 520	adj	utskyt_A_05V_06V nøyt_0		heilag -	5	komp	are
 520	adj	utskyt_A_05V_06V nøyt_0		heilag -	6	sup ub	st
 520	adj	utskyt_A_05V_06V nøyt_0		heilag -	7	sup bu	ste
+529	adj	nøyt_TT	einskilddøme	små -	1	pos m/f ub eint	
+529	adj	nøyt_TT	einskilddøme	små -	2	pos fl	
+529	adj	nøyt_TT	einskilddøme	små -	3	pos bu eint	
+529	adj	nøyt_TT	einskilddøme	små -	4	pos nøyt ub eint	tt
+529	adj	nøyt_TT	einskilddøme	små -	5	komp	-
+529	adj	nøyt_TT	einskilddøme	små -	6	sup ub	-
+529	adj	nøyt_TT	einskilddøme	små -	7	sup bu	-
 530	adj	nøyt_TT	fullst	fri	1	pos m/f ub eint	
 530	adj	nøyt_TT	fullst	fri	2	pos fl	e
 530	adj	nøyt_TT	fullst	fri	3	pos bu eint	e
@@ -16044,6 +16071,13 @@
 572	adj	på_EN utskyt_E nøyt_--E/--I	fullst	kresen -	5	komp	nare
 572	adj	på_EN utskyt_E nøyt_--E/--I	fullst	kresen -	6	sup ub	nast
 572	adj	på_EN utskyt_E nøyt_--E/--I	fullst	kresen -	7	sup bu	naste
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			1	pos m/f ub eint	en
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			2	pos fl	ne
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			3	pos bu eint	ne
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			4	pos nøyt ub eint	e
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			5	komp	-
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			6	sup ub	-
+572G	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			7	sup bu	-
 572T	adj	på_EN utskyt_E nøyt_--ENT til erstating for paradigmer fra i-mål	fullst	kresen -	1	pos m/f ub eint	en
 572T	adj	på_EN utskyt_E nøyt_--ENT til erstating for paradigmer fra i-mål	fullst	kresen -	2	pos fl	ne
 572T	adj	på_EN utskyt_E nøyt_--ENT til erstating for paradigmer fra i-mål	fullst	kresen -	3	pos bu eint	ne
@@ -16477,6 +16511,9 @@
 674	adj <adv>			titt	1	pos	titt
 674	adj <adv>			titt	2	komp	tiare
 674	adj <adv>			titt	3	sup	tiast
+675	adv	på_E	m gradbøying	ofte -	1	pos	e
+675	adv	på_E	m gradbøying	ofte -	2	komp	are
+675	adv	på_E	m gradbøying	ofte -	3	sup	ast
 680	adv			akkurat	1		
 681	adv		enkeltilfelle	lenge	1	pos	lenge
 681	adv		enkeltilfelle	lenge	2	komp	lenger
@@ -16531,10 +16568,10 @@
 707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	2	eint bu	+%ne
 707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	3	fl ub	+%ne
 707	subst mask appell	på_EN  ub_NE fl_ub_NE fl_b_NE	fullst	kristen	4	fl bu	+%ne
-708	subst mask appell				1	eint ub	s
-708	subst mask appell				2	eint bu	en
-708	subst mask appell				3	fl ub	er
-708	subst mask appell				4	fl bu	ene
+708	subst mask appell		enkelttilfelle UNORM	messias	1	eint ub	s
+708	subst mask appell		enkelttilfelle UNORM	messias	2	eint bu	en
+708	subst mask appell		enkelttilfelle UNORM	messias	3	fl ub	er
+708	subst mask appell		enkelttilfelle UNORM	messias	4	fl bu	ene
 710	subst mask appell	plur_0 bplur_I	fullst	ting -	1	eint ub	
 710	subst mask appell	plur_0 bplur_I	fullst	ting -	2	eint bu	en
 710	subst mask appell	plur_0 bplur_I	fullst	ting -	3	fl ub	
@@ -16679,6 +16716,10 @@
 763	subst mask appell	omlyd_O/Ø	fullst	fot	2	eint bu	o+en
 763	subst mask appell	omlyd_O/Ø	fullst	fot	3	fl ub	ø+er
 763	subst mask appell	omlyd_O/Ø	fullst	fot	4	fl bu	ø+ene
+763T	subst mask appell	omlyd_Ó/Ø	fullst	hóv -	1	eint ub	ó+
+763T	subst mask appell	omlyd_Ó/Ø	fullst	hóv -	2	eint bu	ó+en
+763T	subst mask appell	omlyd_Ó/Ø	fullst	hóv -	3	fl ub	ø+er
+763T	subst mask appell	omlyd_Ó/Ø	fullst	hóv -	4	fl bu	ø+ene
 764	subst mask appell	omlyd_A/E	fullst	mann -	1	eint ub	mann
 764	subst mask appell	omlyd_A/E	fullst	mann -	2	eint bu	mannen
 764	subst mask appell	omlyd_A/E	fullst	mann -	3	fl ub	menn
@@ -16767,6 +16808,10 @@
 785	subst mask appell	plur_S bplur_ANE engelsk	fullst	paperback	2	eint bu	en
 785	subst mask appell	plur_S bplur_ANE engelsk	fullst	paperback	3	fl ub	s
 785	subst mask appell	plur_S bplur_ANE engelsk	fullst	paperback	4	fl bu	ane
+785A	subst mask appell	plur_S bplur_ENE engelsk	fullst enkelttilfelle	scrapbook	1	eint ub	
+785A	subst mask appell	plur_S bplur_ENE engelsk	fullst enkelttilfelle	scrapbook	2	eint bu	en
+785A	subst mask appell	plur_S bplur_ENE engelsk	fullst enkelttilfelle	scrapbook	3	fl ub	s
+785A	subst mask appell	plur_S bplur_ENE engelsk	fullst enkelttilfelle	scrapbook	4	fl bu	ene
 786	subst mask appell	på_OR plur_ES bplur_ES latin	fullst enkelttilfelle	doctor	1	eint ub	
 786	subst mask appell	på_OR plur_ES bplur_ES latin	fullst enkelttilfelle	doctor	2	eint bu	en
 786	subst mask appell	på_OR plur_ES bplur_ES latin	fullst enkelttilfelle	doctor	3	fl ub	es
@@ -17379,6 +17424,10 @@
 983	subst fem appell	omlyd_"/Ø	fullst	nót -	2	eint bu	ó+i
 983	subst fem appell	omlyd_"/Ø	fullst	nót -	3	fl ub	ø+er
 983	subst fem appell	omlyd_"/Ø	fullst	nót -	4	fl bu	ø+ene
+985	subst fem appell	bf_A, plur_S bf plur_ENE	fullst, eng plur. UNORM!	scrapbook	1	eint ub	
+985	subst fem appell	bf_A, plur_S bf plur_ENE	fullst, eng plur. UNORM!	scrapbook	2	eint bu	a
+985	subst fem appell	bf_A, plur_S bf plur_ENE	fullst, eng plur. UNORM!	scrapbook	3	fl ub	s
+985	subst fem appell	bf_A, plur_S bf plur_ENE	fullst, eng plur. UNORM!	scrapbook	4	fl bu	ene
 989	subst fem appell	ubøy		handfull	1		
 990	subst appell	ubøy	ubøyd	april	1		
 991	subst appell	uten_sing		skuler	1	eint ub	-
