@@ -4,6 +4,8 @@
  <metadata_license>CC0-1.0</metadata_license>
  <project_license>GPL-3.0+</project_license>
  <name>Ordbanken</name>
+ <name xml:lang="nb">Ordbanken</name>
+ <name xml:lang="nn">Ordbanken</name>
  <summary>Look up word inflections for Norwegian</summary>
  <summary xml:lang="nb">Slå opp ordbøyinger på norsk</summary>
  <summary xml:lang="nn">Slå opp ordbøyingar på norsk</summary>

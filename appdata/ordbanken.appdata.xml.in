@@ -4,7 +4,7 @@
  <id>ordbanken.desktop</id>
  <metadata_license>CC0-1.0</metadata_license>
  <project_license>GPL-3.0+</project_license>
- <name>Ordbanken</name>
+ <_name>Ordbanken</_name>
  <_summary>Look up word inflections for Norwegian</_summary>
  <description>
      <_p>Ordbanken is an easy-to-use program for looking up and filtering

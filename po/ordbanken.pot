@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2016-03-20 12:50+0100\n"
+"POT-Creation-Date: 2018-05-26 13:07+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../appdata/ordbanken.appdata.xml.in.h:1 ../ordbanken.desktop.in.h:3
+#: ../appdata/ordbanken.appdata.xml.in.h:1 ../ordbanken.desktop.in.h:1
+msgid "Ordbanken"
+msgstr ""
+
+#: ../appdata/ordbanken.appdata.xml.in.h:2 ../ordbanken.desktop.in.h:3
 msgid "Look up word inflections for Norwegian"
 msgstr ""
 
-#: ../appdata/ordbanken.appdata.xml.in.h:2
+#: ../appdata/ordbanken.appdata.xml.in.h:3
 msgid ""
 "Ordbanken is an easy-to-use program for looking up and filtering entries in "
 "the full form lexicons (inflection dictionaries) for Norwegian Nynorsk and "
@@ -29,7 +33,7 @@ msgid ""
 "HTML."
 msgstr ""
 
-#: ../appdata/ordbanken.appdata.xml.in.h:3
+#: ../appdata/ordbanken.appdata.xml.in.h:4
 msgid ""
 "It has bash completion support, and includes all the needed dictionary "
 "files, which are part of the Norsk ordbank project, developed by the "
@@ -39,22 +43,18 @@ msgid ""
 "the dictionaries Nynorskordboka and Bokmålsordboka."
 msgstr ""
 
-#: ../appdata/ordbanken.appdata.xml.in.h:4
+#: ../appdata/ordbanken.appdata.xml.in.h:5
 msgid ""
 "It also includes a graphical user interface for KDE, which can be used "
 "either as a Plasma widget or as a standalone application."
 msgstr ""
 
-#: ../appdata/ordbanken.appdata.xml.in.h:5
+#: ../appdata/ordbanken.appdata.xml.in.h:6
 msgid "The graphical user interface (Plasma widget)"
 msgstr ""
 
-#: ../appdata/ordbanken.appdata.xml.in.h:6
+#: ../appdata/ordbanken.appdata.xml.in.h:7
 msgid "The command-line user interface"
-msgstr ""
-
-#: ../ordbanken.desktop.in.h:1
-msgid "Ordbanken"
 msgstr ""
 
 #: ../ordbanken.desktop.in.h:2
