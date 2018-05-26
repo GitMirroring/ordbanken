@@ -34,5 +34,6 @@
  </screenshots>
  <url type="homepage">https://huftis.org/artiklar/ordbanken/</url>
  <url type="bugtracker">https://savannah.nongnu.org/bugs/?group=ordbanken</url>
+ <developer_name>Karl Ove Hufthammer</developer_name>
  <update_contact>karl@huftis.org</update_contact>
 </component>
