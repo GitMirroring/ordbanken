@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2016 Karl Ove Hufthammer <karl@huftis.org> -->
 <component type="desktop">
- <id>ordbanken.desktop</id>
+ <id>org.huftis.ordbanken</id>
  <metadata_license>CC0-1.0</metadata_license>
  <project_license>GPL-3.0+</project_license>
  <_name>Ordbanken</_name>

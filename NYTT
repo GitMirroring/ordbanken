@@ -8,6 +8,13 @@ med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
 
+Versjon ÅÅÅÅ-MM-DD
+──────────────────
+
+– Oppdatert Appdata-info til å bruka ny program-ID
+  og mappe (basert på nyaste AppStream-standard).
+
+
 Versjon 2018-05-26
 ──────────────────
 
