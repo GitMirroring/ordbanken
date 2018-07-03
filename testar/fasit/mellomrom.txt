@@ -7,20 +7,36 @@ på ferde           på ferde           adv
 på fote            på fote            adv                        
 ===                                                              
 på førehand        på førehand        prep+subst           adv   @ADV
+---                                                              
+på førehand        på førehand        adv                        
 ===                                                              
 på gjers           på gjers           prep+subst           adv   @ADV
+---                                                              
+på gjers           på gjers           adv                        
 ===                                                              
 på gjerst          på gjerst          prep+subst           adv   @ADV
+---                                                              
+på gjerst          på gjerst          adv                        
 ===                                                              
 på gjørs           på gjørs           prep+subst           adv   @ADV
+---                                                              
+på gjørs           på gjørs           adv                        
 ===                                                              
 på gjørst          på gjørst          prep+subst           adv   @ADV
+---                                                              
+på gjørst          på gjørst          adv                        
 ===                                                              
 på glid            på glid            prep+subst           adv   @ADV
+---                                                              
+på glid            på glid            adv                        
 ===                                                              
 på huk             på huk             prep+subst           adv   @ADV
+---                                                              
+på huk             på huk             adv                        
 ===                                                              
 på kryss og tvers  på kryss og tvers  prep+subst+konj+adv  prep  @ADV
+---                                                              
+på kryss og tvers  på kryss og tvers  adv                        
 ===                                                              
 på lag             på lag             prep+subst           adv   @ADV
 ---                                                              
@@ -29,28 +45,44 @@ på lag             på lag             adv
 på langs           på langs           adv                        
 ===                                                              
 på leit            på leit            prep+subst           adv   @ADV
+---                                                              
+på leit            på leit            adv                        
 ===                                                              
 på måfå            på måfå            prep+subst           adv   @ADV
+---                                                              
+på måfå            på måfå            adv                        
 ===                                                              
 på ny              på ny              prep+adj             adv   @ADV
 ---                                                              
 på ny              på ny              adv                        
 ===                                                              
 på ny frisk        på ny frisk        prep+adj+adj         adv   @ADV
+---                                                              
+på ny frisk        på ny frisk        adv                        
 ===                                                              
 på nytt            på nytt            prep+adj             adv   @ADV
 ---                                                              
 på nytt            på nytt            adv                        
 ===                                                              
 på rams            på rams            prep+subst           adv   @ADV
+---                                                              
+på rams            på rams            adv                        
 ===                                                              
 på raude rappen    på raude rappen    prep+adj+subst       adv   @ADV
+---                                                              
+på raude rappen    på raude rappen    adv                        
 ===                                                              
 på si              på si              prep+subst           adv   @ADV
+---                                                              
+på si              på si              adv                        
 ===                                                              
 på skakke          på skakke          prep+subst           adv   @ADV
+---                                                              
+på skakke          på skakke          adv                        
 ===                                                              
 på tide            på tide            prep+subst           adv   @ADV
+---                                                              
+på tide            på tide            adv                        
 ===                                                              
 på tverke          på tverke          adv                        
 ===                                                              
@@ -63,7 +95,13 @@ på tvert           på tvert           prep+subst           adv   @ADV
 på tvert           på tvert           adv                        
 ===                                                              
 på vegne av        på vegne av        prep+subst+prep      prep  @ADV
+---                                                              
+på vegne av        på vegne av        adv                        
 ===                                                              
 på vidvank         på vidvank         prep+subst           adv   @ADV
+---                                                              
+på vidvank         på vidvank         adv                        
 ===                                                              
 på vidvanke        på vidvanke        prep+subst           adv   @ADV
+---                                                              
+på vidvanke        på vidvanke        adv                        

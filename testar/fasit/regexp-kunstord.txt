@@ -1,29 +1,34 @@
-krisefond    krisefondet    subst  nøyt  appell  eint  bu
-krisefond    krisefond      subst  nøyt  appell  eint  ub
-krisefond    krisefonda     subst  nøyt  appell  fl    bu
-krisefond    krisefond      subst  nøyt  appell  fl    ub
-===                                                    
-kryssord     kryssordet     subst  nøyt  appell  eint  bu
-kryssord     kryssord       subst  nøyt  appell  eint  ub
-kryssord     kryssorda      subst  nøyt  appell  fl    bu
-kryssord     kryssord       subst  nøyt  appell  fl    ub
-===                                                    
-krystalloid  krystalloidet  subst  nøyt  appell  eint  bu
-krystalloid  krystalloid    subst  nøyt  appell  eint  ub
-krystalloid  krystalloida   subst  nøyt  appell  fl    bu
-krystalloid  krystalloid    subst  nøyt  appell  fl    ub
-===                                                    
-kulturfond   kulturfondet   subst  nøyt  appell  eint  bu
-kulturfond   kulturfond     subst  nøyt  appell  eint  ub
-kulturfond   kulturfonda    subst  nøyt  appell  fl    bu
-kulturfond   kulturfond     subst  nøyt  appell  fl    ub
-===                                                    
-kulturjord   kulturjorda    subst  fem   appell  eint  bu
-kulturjord   kulturjord     subst  fem   appell  eint  ub
-kulturjord   kulturjordene  subst  fem   appell  fl    bu
-kulturjord   kulturjorder   subst  fem   appell  fl    ub
-===                                                    
-kunstord     kunstordet     subst  nøyt  appell  eint  bu
-kunstord     kunstord       subst  nøyt  appell  eint  ub
-kunstord     kunstorda      subst  nøyt  appell  fl    bu
-kunstord     kunstord       subst  nøyt  appell  fl    ub
+krisefond    krisefondet     subst  nøyt  appell  eint  bu
+krisefond    krisefond       subst  nøyt  appell  eint  ub
+krisefond    krisefonda      subst  nøyt  appell  fl    bu
+krisefond    krisefond       subst  nøyt  appell  fl    ub
+===                                                     
+kryssord     kryssordet      subst  nøyt  appell  eint  bu
+kryssord     kryssord        subst  nøyt  appell  eint  ub
+kryssord     kryssorda       subst  nøyt  appell  fl    bu
+kryssord     kryssord        subst  nøyt  appell  fl    ub
+===                                                     
+krystalloid  krystalloidet   subst  nøyt  appell  eint  bu
+krystalloid  krystalloid     subst  nøyt  appell  eint  ub
+krystalloid  krystalloida    subst  nøyt  appell  fl    bu
+krystalloid  krystalloid     subst  nøyt  appell  fl    ub
+===                                                     
+kulderekord  kulderekorden   subst  mask  appell  eint  bu
+kulderekord  kulderekord     subst  mask  appell  eint  ub
+kulderekord  kulderekordane  subst  mask  appell  fl    bu
+kulderekord  kulderekordar   subst  mask  appell  fl    ub
+===                                                     
+kulturfond   kulturfondet    subst  nøyt  appell  eint  bu
+kulturfond   kulturfond      subst  nøyt  appell  eint  ub
+kulturfond   kulturfonda     subst  nøyt  appell  fl    bu
+kulturfond   kulturfond      subst  nøyt  appell  fl    ub
+===                                                     
+kulturjord   kulturjorda     subst  fem   appell  eint  bu
+kulturjord   kulturjord      subst  fem   appell  eint  ub
+kulturjord   kulturjordene   subst  fem   appell  fl    bu
+kulturjord   kulturjorder    subst  fem   appell  fl    ub
+===                                                     
+kunstord     kunstordet      subst  nøyt  appell  eint  bu
+kunstord     kunstord        subst  nøyt  appell  eint  ub
+kunstord     kunstorda       subst  nøyt  appell  fl    bu
+kunstord     kunstord        subst  nøyt  appell  fl    ub
