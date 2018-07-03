@@ -1,0 +1,25 @@
+spele  spela     adj    <perf-part>  fl            
+spele  spelte    adj    <perf-part>  fl            
+spele  spela     adj    <perf-part>  bu      eint  
+spele  spelte    adj    <perf-part>  bu      eint  
+spele  spela     adj    <perf-part>  m/f     ub    eint
+spele  spelt     adj    <perf-part>  m/f     ub    eint
+spele  spela     adj    <perf-part>  nøyt    ub    eint
+spele  spelt     adj    <perf-part>  nøyt    ub    eint
+spele  spelande  adj    <pres-part>                
+spele  spela     subst  fem          appell  eint  bu
+spele  spele     subst  fem          appell  eint  ub
+spele  spelene   subst  fem          appell  fl    bu
+spele  speler    subst  fem          appell  fl    ub
+spele  spel      verb   imp                        
+spele  spela     verb   imp                        
+spele  spele     verb   imp                        
+spele  spela     verb   inf                        
+spele  spele     verb   inf                        
+spele  spelast   verb   inf          pass          
+spele  spela     verb   perf-part                  
+spele  spelt     verb   perf-part                  
+spele  spelar    verb   pres                       
+spele  speler    verb   pres                       
+spele  spela     verb   pret                       
+spele  spelte    verb   pret                       

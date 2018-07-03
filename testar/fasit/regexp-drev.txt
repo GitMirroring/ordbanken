@@ -1,0 +1,14 @@
+drev         drevet         subst  nøyt  appell  eint  bu
+drev         drev           subst  nøyt  appell  eint  ub
+drev         dreva          subst  nøyt  appell  fl    bu
+drev         drev           subst  nøyt  appell  fl    ub
+===                                                    
+drykkestev   drykkestevet   subst  nøyt  appell  eint  bu
+drykkestev   drykkestev     subst  nøyt  appell  eint  ub
+drykkestev   drykkesteva    subst  nøyt  appell  fl    bu
+drykkestev   drykkestev     subst  nøyt  appell  fl    ub
+===                                                    
+drykkjestev  drykkjestevet  subst  nøyt  appell  eint  bu
+drykkjestev  drykkjestev    subst  nøyt  appell  eint  ub
+drykkjestev  drykkjesteva   subst  nøyt  appell  fl    bu
+drykkjestev  drykkjestev    subst  nøyt  appell  fl    ub

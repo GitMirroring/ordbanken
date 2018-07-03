@@ -1,0 +1,5 @@
+annan  andre  det  dem  <adj>  fl               
+annan  andre  det  dem  <adj>  pos  bu    eint  
+annan  anna   det  dem  <adj>  pos  fem   ub    eint
+annan  annan  det  dem  <adj>  pos  mask  ub    eint
+annan  anna   det  dem  <adj>  pos  nøyt  ub    eint

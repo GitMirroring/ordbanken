@@ -1,0 +1,4 @@
+hoppe  hoppa    subst  fem  appell  eint  bu
+hoppe  hoppe    subst  fem  appell  eint  ub
+hoppe  hoppene  subst  fem  appell  fl    bu
+hoppe  hopper   subst  fem  appell  fl    ub

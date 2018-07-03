@@ -1,0 +1,66 @@
+fiskeøyeobjektiv  fiskeøyeobjektivet   subst  nøyt  appell  ent  be
+fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  ent  ub
+fiskeøyeobjektiv  fiskeøyeobjektiva    subst  nøyt  appell  fl   be
+fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  fl   ub
+---                                                              
+fiskeøyeobjektiv  fiskeøyeobjektivet   subst  nøyt  appell  ent  be
+fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  ent  ub
+fiskeøyeobjektiv  fiskeøyeobjektiva    subst  nøyt  appell  fl   be
+fiskeøyeobjektiv  fiskeøyeobjektiver   subst  nøyt  appell  fl   ub
+---                                                              
+fiskeøyeobjektiv  fiskeøyeobjektivet   subst  nøyt  appell  ent  be
+fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  ent  ub
+fiskeøyeobjektiv  fiskeøyeobjektivene  subst  nøyt  appell  fl   be
+fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  fl   ub
+---                                                              
+fiskeøyeobjektiv  fiskeøyeobjektivet   subst  nøyt  appell  ent  be
+fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  ent  ub
+fiskeøyeobjektiv  fiskeøyeobjektivene  subst  nøyt  appell  fl   be
+fiskeøyeobjektiv  fiskeøyeobjektiver   subst  nøyt  appell  fl   ub
+===                                                              
+husleieauke       husleieauken         subst  mask  appell  ent  be
+husleieauke       husleieauke          subst  mask  appell  ent  ub
+husleieauke       husleieaukene        subst  mask  appell  fl   be
+husleieauke       husleieauker         subst  mask  appell  fl   ub
+===                                                              
+kjøretøyeier      kjøretøyeieren       subst  mask  appell  ent  be
+kjøretøyeier      kjøretøyeier         subst  mask  appell  ent  ub
+kjøretøyeier      kjøretøyeierne       subst  mask  appell  fl   be
+kjøretøyeier      kjøretøyeiere        subst  mask  appell  fl   ub
+===                                                              
+leieauke          leieauken            subst  mask  appell  ent  be
+leieauke          leieauke             subst  mask  appell  ent  ub
+leieauke          leieaukene           subst  mask  appell  fl   be
+leieauke          leieauker            subst  mask  appell  fl   ub
+===                                                              
+leieauking        leieaukingen         subst  mask  appell  ent  be
+leieauking        leieauking           subst  mask  appell  ent  ub
+leieauking        leieaukingene        subst  mask  appell  fl   be
+leieauking        leieaukinger         subst  mask  appell  fl   ub
+---                                                              
+leieauking        leieaukinga          subst  fem   appell  ent  be
+leieauking        leieauking           subst  fem   appell  ent  ub
+leieauking        leieaukingene        subst  fem   appell  fl   be
+leieauking        leieaukinger         subst  fem   appell  fl   ub
+===                                                              
+Ryukyuøyene       Ryukyuøyene          subst  prop               
+===                                                              
+saueeier          saueeieren           subst  mask  appell  ent  be
+saueeier          saueeier             subst  mask  appell  ent  ub
+saueeier          saueeierne           subst  mask  appell  fl   be
+saueeier          saueeiere            subst  mask  appell  fl   ub
+===                                                              
+skaueier          skaueieren           subst  mask  appell  ent  be
+skaueier          skaueier             subst  mask  appell  ent  ub
+skaueier          skaueierne           subst  mask  appell  fl   be
+skaueier          skaueiere            subst  mask  appell  fl   ub
+===                                                              
+studieøyemed      studieøyemedet       subst  nøyt  appell  ent  be
+studieøyemed      studieøyemed         subst  nøyt  appell  ent  ub
+studieøyemed      studieøyemeda        subst  nøyt  appell  fl   be
+studieøyemed      studieøyemed         subst  nøyt  appell  fl   ub
+---                                                              
+studieøyemed      studieøyemedet       subst  nøyt  appell  ent  be
+studieøyemed      studieøyemed         subst  nøyt  appell  ent  ub
+studieøyemed      studieøyemedene      subst  nøyt  appell  fl   be
+studieøyemed      studieøyemed         subst  nøyt  appell  fl   ub

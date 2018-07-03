@@ -1,0 +1,9 @@
+finnes  finnes  verb  inf        <s-verb>
+finnes  funnes  verb  perf-part  <s-verb>
+finnes  finnes  verb  pres       <s-verb>
+finnes  fantes  verb  pret       <s-verb>
+---                              
+finnes  finnes  verb  inf        <s-verb>
+finnes  funnes  verb  perf-part  <s-verb>
+finnes  fins    verb  pres       <s-verb>
+finnes  fans    verb  pret       <s-verb>

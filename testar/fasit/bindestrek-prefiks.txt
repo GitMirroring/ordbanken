@@ -1,0 +1,7 @@
+-aktig  -aktigare   adj  komp              
+-aktig  -aktige     adj  pos   fl          
+-aktig  -aktige     adj  pos   bu    eint  
+-aktig  -aktig      adj  pos   [1;32mm/f[0m   ub    eint
+-aktig  -aktig      adj  pos   [1;33mnøyt[0m  ub    eint
+-aktig  -aktigaste  adj  sup   bu          
+-aktig  -aktigast   adj  sup   ub          

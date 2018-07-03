@@ -121,11 +121,21 @@ install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents
 	done
 	@echo
 
+.PHONY test:
+test:
+	@echo "Køyrer alle einingstestane (skal gje tomt resultat viss OK)."
+	@cd testar && ./test-ordbanken.sh
+	@cd ..
+	
+.PHONY check: test
 
 .PHONY clean:
+clean:
 	@echo
 	@echo "Slettar alle .dat-filene (klargjorde ordlistefiler)."
 	@rm -f *.dat
+	@echo "Slettar alle testresultata."
+	@rm -f testar/testresultat/*
 	@echo
 
 .PHONY releaseclean: clean

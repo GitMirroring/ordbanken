@@ -1,0 +1,12 @@
+lese  lesne    adj   <perf-part>  fl          
+lese  lesne    adj   <perf-part>  bu    eint  
+lese  lesen    adj   <perf-part>  m/f   ub    eint
+lese  lese     adj   <perf-part>  nøyt  ub    eint
+lese  lesande  adj   <pres-part>              
+lese  les      verb  imp                      
+lese  lesa     verb  inf                      
+lese  lese     verb  inf                      
+lese  lesast   verb  inf          pass        
+lese  lese     verb  perf-part                
+lese  les      verb  pres                     
+lese  las      verb  pret                     

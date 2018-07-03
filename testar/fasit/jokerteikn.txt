@@ -1,0 +1,34 @@
+krossband   krossbandet   subst  nøyt  appell  eint  bu
+krossband   krossband     subst  nøyt  appell  eint  ub
+krossband   krossbanda    subst  nøyt  appell  fl    bu
+krossband   krossband     subst  nøyt  appell  fl    ub
+===                                                  
+krossferd   krossferda    subst  fem   appell  eint  bu
+krossferd   krossferd     subst  fem   appell  eint  ub
+krossferd   krossferdene  subst  fem   appell  fl    bu
+krossferd   krossferder   subst  fem   appell  fl    ub
+===                                                  
+krossved    krossveden    subst  mask  appell  eint  bu
+krossved    krossved      subst  mask  appell  eint  ub
+krossved    krossvedane   subst  mask  appell  fl    bu
+krossved    krossvedar    subst  mask  appell  fl    ub
+===                                                  
+kryssband   kryssbandet   subst  nøyt  appell  eint  bu
+kryssband   kryssband     subst  nøyt  appell  eint  ub
+kryssband   kryssbanda    subst  nøyt  appell  fl    bu
+kryssband   kryssband     subst  nøyt  appell  fl    ub
+===                                                  
+krysseld    krysselden    subst  mask  appell  eint  bu
+krysseld    krysseld      subst  mask  appell  eint  ub
+krysseld    krysseldane   subst  mask  appell  fl    bu
+krysseld    krysseldar    subst  mask  appell  fl    ub
+===                                                  
+krysshovud  krysshovudet  subst  nøyt  appell  eint  bu
+krysshovud  krysshovud    subst  nøyt  appell  eint  ub
+krysshovud  krysshovuda   subst  nøyt  appell  fl    bu
+krysshovud  krysshovud    subst  nøyt  appell  fl    ub
+===                                                  
+kryssord    kryssordet    subst  nøyt  appell  eint  bu
+kryssord    kryssord      subst  nøyt  appell  eint  ub
+kryssord    kryssorda     subst  nøyt  appell  fl    bu
+kryssord    kryssord      subst  nøyt  appell  fl    ub

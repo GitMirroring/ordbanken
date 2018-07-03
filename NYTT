@@ -11,6 +11,11 @@ med denne kommandoen:
 Versjon ÅÅÅÅ-MM-DD
 ──────────────────
 
+– Lagt til einingstestar for å automatisk finna
+  feil/regresjonar i programmet eller ordlistene.
+  Køyr «make test» (etter at programmet er installert)
+  for å køyra testane.
+
 – Oppdatert Appdata-info til å bruka ny program-ID
   og mappe (basert på nyaste AppStream-standard).
 

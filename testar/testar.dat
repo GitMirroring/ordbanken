@@ -1,0 +1,30 @@
+lese	lese
+les-perf	lese perf
+hoppe-subst	hoppe subst
+hoppe	hoppe
+hoppa	hoppa
+nb-finnes	--sprak=nb finnes
+nb-hoppe-subst	-snb hoppe su fl
+fargekod	--fargekod annan
+fargekod-kort	-f annan
+ikkje-fargekod	--ikkje-fargekod annan
+ikkje-fargekod-kort	-F annan
+tekst	--tekst annan
+html	--html annan
+grupper-ord	--grupper-ord spele
+grupper-ord-kort	-g spele
+ikkje-grupper-ord	--ikkje-grupper-ord spele
+ikkje-grupper-ord-kort	-G spele
+grupper-paradigme	--grupper-paradigme spele
+grupper-paradigme-kort	-p spele
+ikkje-grupper-paradigme	--ikkje-grupper-paradigme spele
+ikkje-grupper-paradigme-kort	-P spele
+ikkje-grupper-ord-ikkje-grupper-paradigme-kort	-GP spele
+bindestrek-prefiks	-f -- -aktig
+jokerteikn	kr_ss%d
+mellomrom	'på %'
+regexp-hei	--regulært-uttrykk "^hei[mt]?$"
+regexp-drev	-r "^dr.*ev$"
+regep-rama	-r [^d]rama$
+regexp-kunstord	-r "^k[ru].*o.d$"
+regexp-nb-vokalar	-snb -r "[aeiouyæøå]{5}"

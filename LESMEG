@@ -14,7 +14,10 @@ Skriv «make» for å klargjera ordlistefilene, og
 så «make install» (typisk som rotbrukar) for å
 installera programma og ordlistene. Skriv eventuelt
 «make install PREFIX=adresse» for å installera i mappa
-«adresse» i staden for i «/usr/local»
+«adresse» i staden for i «/usr/local».
+
+For å sjekka at programmet fungerer som det skal
+etter at det er installert, køyr «make test».
 
 Hovudprogrammet heiter «ordbanken». Viss du berre 
 vil slå opp i ordlistene, er dette det einaste 

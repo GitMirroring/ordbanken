@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nn" xml:lang="nn">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Fullformsordliste (nynorsk): annan</title>
+  <style type="text/css">
+    body                 { font-family: sans-serif; }
+    table                { border-collapse: collapse; }
+    tr:first-child td    { padding-top: 1.5em; }
+    tbody:first-child td { padding-top: 0; }
+    tr.nyttparadigme     { border-top: 1px dotted silver; }
+    td + td              { padding-left: 2em; }
+    body, :link, :visited { color: black; }
+    :link, :visited        { font-style: italic; }
+    .mask   { text-shadow: 0px 0px 0.1em royalblue; }
+    .fem    { text-shadow: 0px 0px 0.1em red; }
+    .mf     { text-shadow: 0px 0px 0.1em limegreen; }
+    .noyt   { text-shadow: 0px 0px 0.1em darkorange; }
+  </style>
+</head>
+
+<body>
+  <table>
+    <tbody>
+      <tr>
+        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td>andre</td>
+        <td>det</td>
+        <td>dem</td>
+        <td>&lt;adj></td>
+        <td>fl</td>
+      </tr>
+      <tr>
+        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td>andre</td>
+        <td>det</td>
+        <td>dem</td>
+        <td>&lt;adj></td>
+        <td>pos</td>
+        <td>bu</td>
+        <td>eint</td>
+      </tr>
+      <tr class="fem">
+        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td>anna</td>
+        <td>det</td>
+        <td>dem</td>
+        <td>&lt;adj></td>
+        <td>pos</td>
+        <td>fem</td>
+        <td>ub</td>
+        <td>eint</td>
+      </tr>
+      <tr class="mask">
+        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td>annan</td>
+        <td>det</td>
+        <td>dem</td>
+        <td>&lt;adj></td>
+        <td>pos</td>
+        <td>mask</td>
+        <td>ub</td>
+        <td>eint</td>
+      </tr>
+      <tr class="noyt">
+        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td>anna</td>
+        <td>det</td>
+        <td>dem</td>
+        <td>&lt;adj></td>
+        <td>pos</td>
+        <td>nøyt</td>
+        <td>ub</td>
+        <td>eint</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+
+</html>

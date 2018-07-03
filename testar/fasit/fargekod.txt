@@ -1,0 +1,5 @@
+annan  andre  det  dem  <adj>  fl               
+annan  andre  det  dem  <adj>  pos  bu    eint  
+annan  anna   det  dem  <adj>  pos  [1;35mfem[0m   ub    eint
+annan  annan  det  dem  <adj>  pos  [1;34mmask[0m  ub    eint
+annan  anna   det  dem  <adj>  pos  [1;33mnøyt[0m  ub    eint

@@ -1,0 +1,39 @@
+hei   heia      subst   fem   appell  eint  bu
+hei   hei       subst   fem   appell  eint  ub
+hei   heiene    subst   fem   appell  fl    bu
+hei   heier     subst   fem   appell  fl    ub
+---                                         
+hei   heia      subst   fem   appell  eint  bu
+hei   hei       subst   fem   appell  eint  ub
+hei   heiane    subst   fem   appell  fl    bu
+hei   heiar     subst   fem   appell  fl    ub
+===                                         
+hei   heiet     subst   nøyt  appell  eint  bu
+hei   hei       subst   nøyt  appell  eint  ub
+hei   heia      subst   nøyt  appell  fl    bu
+hei   hei       subst   nøyt  appell  fl    ub
+===                                         
+hei   heiare    adj     komp                
+hei   heie      adj     pos   fl            
+hei   heie      adj     pos   bu      eint  
+hei   hei       adj     pos   m/f     ub    eint
+hei   heitt     adj     pos   nøyt    ub    eint
+hei   heiaste   adj     sup   bu            
+hei   heiast    adj     sup   ub            
+===                                         
+hei   hei       interj                      
+===                                         
+heim  heimen    subst   mask  appell  eint  bu
+heim  heim      subst   mask  appell  eint  ub
+heim  heimane   subst   mask  appell  fl    bu
+heim  heimar    subst   mask  appell  fl    ub
+===                                         
+heim  heim      adv                         
+===                                         
+heit  heitare   adj     komp                
+heit  heite     adj     pos   fl            
+heit  heite     adj     pos   bu      eint  
+heit  heit      adj     pos   m/f     ub    eint
+heit  heitt     adj     pos   nøyt    ub    eint
+heit  heitaste  adj     sup   bu            
+heit  heitast   adj     sup   ub            
