@@ -1,13 +1,13 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Karl Ove Hufthammer <karl@huftis.org>, 2016.
+# Karl Ove Hufthammer <karl@huftis.org>, 2016, 2018.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-26 13:07+0200\n"
-"PO-Revision-Date: 2016-02-24 18:31+0100\n"
+"POT-Creation-Date: 2018-07-03 21:30+0200\n"
+"PO-Revision-Date: 2018-07-03 21:29+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Bokmål <i18n-nb@lister.ping.uio.no>\n"
 "Language: nb\n"
@@ -39,18 +39,18 @@ msgstr ""
 #: ../appdata/ordbanken.appdata.xml.in.h:4
 msgid ""
 "It has bash completion support, and includes all the needed dictionary "
-"files, which are part of the Norsk ordbank project, developed by the "
-"Department of Linguistics and Scandinavian Studies at the University of "
-"Oslo, and by the Language Council of Norway. These are the same dictionary "
-"files that are used for the inflection search at the electronic versions of "
-"the dictionaries Nynorskordboka and Bokmålsordboka."
+"files, which are part of the Norsk ordbank project, currently maintained by "
+"the Department of Linguistic, Literary and Aesthetic studies at the "
+"University of Bergen and by the Language Council of Norway. These are the "
+"same dictionary files that are used for the inflection search at the "
+"electronic versions of the dictionaries Nynorskordboka and Bokmålsordboka."
 msgstr ""
 "Det har støtte for autofullføring (via «bash completion»), og alle "
 "nødvendige ordlistefiler følger med. Ordlistefilene er en del av prosjektet "
-"Norsk ordbank, utviklet av Institutt for lingvistiske og nordiske studier "
-"ved Universitetet i Oslo og Språkrådet. Det er de samme ordlistene som blir "
-"brukt ved oppslag på ordbøyinger i de elektroniske utgavene av "
-"Nynorskordboken og Bokmålsordboken."
+"Norsk ordbank, som vert vedlikehalde av Institutt for lingvistiske, "
+"litterære og estetiske studier ved Universitetet i Bergen og av Språkrådet. "
+"Det er de samme ordlistene som blir brukt ved oppslag på ordbøyinger i de "
+"elektroniske utgavene av Nynorskordboken og Bokmålsordboken."
 
 #: ../appdata/ordbanken.appdata.xml.in.h:5
 msgid ""
