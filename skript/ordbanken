@@ -82,18 +82,21 @@ echo "Meld frå om feil til $adresse."
 versjon() {
 echo "Ordbanken versjon $versjon.
 
-Programmet er Copyright © $copyar $adresse
-Ordlistene er Copyright © $copyar Universitetet i Oslo
+Programmet er Copyright © $copyar $adresse.
+Ordlistene er Copyright © $copyar Universitetet i Bergen og Språkrådet.
 
 Ordbanken er fri programvare, og kjem UTAN NOKON GARANTIAR.
 Du må gjerne gje programmet vidare, under visse vilkår.
 
-Lisensvilkår: GPLv3+ – GNU GPL versjon 3 eller seinare
-<http://www.gnu.org/licenses/gpl.html>.
+Lisensvilkår for programmet: GPLv3+ – GNU GPL versjon 3
+eller seinare <http://www.gnu.org/licenses/gpl.html>.
+
+Lisensvilkår for ordlistene: CC-BY 4.0
+<https://creativecommons.org/licenses/by/4.0/>.
 
 Programmet er skrive er Karl Ove Hufthammer, og
-ordlistene er utvikla av, og vert vedlikehaldne av,
-Universitetet i Oslo."
+ordlistene vert utvikla og vedlikehaldne av
+Universitetet i Bergen og Språkrådet."
 }
 
 # Vis nokre eksempel på bruk av skriptet.
