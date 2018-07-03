@@ -11,7 +11,16 @@ med denne kommandoen:
 Versjon ÅÅÅÅ-MM-DD
 ──────────────────
 
-– Lagt til einingstestar for å automatisk finna
+– Oppdatert til ny versjon av Norsk ordbank (versjon 2018-06-28),
+  som no kjem frå Nasjonalbiblioteket. Dataformatet til ordlistefilene
+  er endra og lisensen for ordlistene er endra til CC-BY 4.0.
+  (Lisensen til sjølve programmet er den same som før, GNU GPL 3.)
+
+  Det nye dataformatet kravde mange endringar i programmet,
+  så det er ikkje lenger kompatibelt med filer frå eldre versjonar
+  av Norsk ordbank.
+
+– Lagt til einingstestar for å automatisk finna
   feil/regresjonar i programmet eller ordlistene.
   Køyr «make test» (etter at programmet er installert)
   for å køyra testane.
@@ -27,7 +36,7 @@ Versjon 2018-05-26
   Norsk ordbank (som er den siste tilgjengelege versjonen
   per 2018-05-26).
 
-– Mindre, tekniske forbetringar i AppData-fila.
+– Mindre, tekniske forbetringar i AppData-fila.
 
   
 Versjon 2016-03-20

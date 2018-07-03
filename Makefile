@@ -39,24 +39,24 @@ DOC_PREFIX=$(INST_PREFIX)/share/doc/packages/ordbanken
 PLASMOID_PREFIX=$(INST_PREFIX)/share/plasma/plasmoids/ordbanken-plasmoid
 
 # Namna på ordlistefilene:
-OPT_FILES=$(wildcard *.dat)
-DICT_FILES=$(wildcard fullform_*.txt)
-DICT_TO_OPT=$(DICT_FILES:fullform_%.txt=fullform_%.dat)
+DICT_FILES=$(wildcard fullformsliste_*.txt)
+DICT_TO_OPT=$(DICT_FILES:fullformsliste_%.txt=fullform_%.dat)
 
 # Namna på dei ulike tekstfilene som skal installerast:
-DATA_FILES=fullform_bm.dat fullform_nn.dat urlkoding.dat
-DOC_FILES=dataformat.txt gpl.txt opphavsrett.txt paradigme_bm.txt paradigme_nn.txt LESMEG NYTT
+DATA_FILES=fullform_nb.dat fullform_nn.dat urlkoding.dat
+DOC_FILES=norsk_ordbank.pdf gpl.txt opphavsrett.txt LESMEG NYTT
 
 
 # «make» utan argument klargjer ordlistefilene.
-all: $(OPT_FILES) $(DICT_TO_OPT) urlkoding.dat
+all: $(DICT_TO_OPT) urlkoding.dat
 
 # Klargjer ordlistefilene.
-fullform_%.dat : fullform_%.txt skript/optimer
+fullform_%.dat : fullformsliste_%.txt lemma_%.txt skript/sorter skript/optimer
 	@echo
 	@echo "Gjer klar ordlistefilene."
 	@echo
-	@./skript/optimer $<
+	@./skript/sorter $@
+	@./skript/optimer $@
 
 # Lagar klar URL-kodingsskriptet.
 urlkoding.dat : $(DICT_FILES)

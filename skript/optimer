@@ -1,7 +1,7 @@
 #!/bin/sh
 # optimer – Masserer ordlistefilene til eit kjaptsøkt format.
 #
-# Copyright © 2008, 2009, 2010 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008, 2009, 2010, 2018 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -19,16 +19,14 @@
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 # Utfør kommandoen på fila oppgjeven som førsteargument.
-fil=$1
-echo $fil
+sluttfil=$1
+echo $sluttfil # Fila som skal lagast
+innfil=${sluttfil%.dat}.txt
 
 # Forklaring på filtreringskommandoane.
-#  grep: Filtrer vekk kommentarar (linjer som startar med «*»).
-#  awk: – Filtrer vekk ord som ikkje er normerte.
-#       – Fjern «uforståelege» kodar som <intrans2> og <part4/på>, altså 
+#  awk: – Fjern «uforståelege» kodar som <intrans2> og <part4/på>, altså 
 #         som står mellom vinkelteikn og inneheld tal (<perf-part> o.l.
 #         vert ikkje fjerna).
-#       – Fjern koden «normert».
 #       – Byt ut mellomrom i paradigmekodane med tabulatorteikn. (Kan ikkje
 #         gjerast globalt, på grunn av oppføringar som «på kryss og tvers».)
 #       – Skriv til slutt ut informasjonen med oppslagsordet først, så ord-ID,
@@ -39,11 +37,17 @@ echo $fil
 # For forklaring på bruk av «LC_ALL=C» for «sort» her
 # (men ikkje for «look» i sjølve ordbanken-fila), sjå
 # https://savannah.nongnu.org/bugs/?46362
-grep -v '^\*' $fil \
-| awk -F'\t' 'BEGIN {OFS="\t" } { if ( $4 ~ '/" normert"/')
-              { gsub(/<[^>]*[0-9][^>]*> ?/, "", $4);
+awk -F'\t' 'BEGIN {OFS="\t" } {
+                gsub(/<[^>]*[0-9][^>]*> ?/, "", $4);
                 gsub(/ normert/, "", $4);
                 gsub(/ /, "\t", $4);
-                print $2, $3, $4, $1, $5; }}' \
+                print $2, $3, $4, $1, $5; }' $innfil \
 | tr -s '\t' \
-| LC_ALL=C sort > "${fil%.txt}.dat"
+| LC_ALL=C sort > $sluttfil
+
+# Gjer programmerings-apostrofar
+# om til ekte apostrofar.
+sed -i "s/'/’/g" $sluttfil
+
+# Fjern kjeldefila
+rm $innfil

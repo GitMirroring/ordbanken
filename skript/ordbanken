@@ -309,15 +309,15 @@ then
   exit 1
 fi
 
-# Intern språkkode (ordbanken brukar «bm» for bokmål, merkelig nok).
+# Sjekk om språkkoden er gyldig og ev. gjer om til språknamn.
 case $sprak in
-  nb ) isprak=bm; spraknamn="bokmål";;
-  nn ) isprak=nn; spraknamn="nynorsk";;
+  nb ) spraknamn="bokmål";;
+  nn ) spraknamn="nynorsk";;
   * ) echo "Feil: Språkkoden «$sprak» er ikkje gyldig."; echo "Bruk «nn» (for nynorsk) eller «nb» (for bokmål)."; exit 1;;
 esac
 
 # Ordbankfilene ligg i SVN.
-ordbok=$mappe/fullform_$isprak.dat
+ordbok=$mappe/fullform_$sprak.dat
 
 
 # Støtte for jokerteikn.

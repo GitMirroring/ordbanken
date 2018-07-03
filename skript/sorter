@@ -1,7 +1,7 @@
 #!/bin/sh
 # sorter – Sorter fullformsordlistene.
 #
-# Copyright © 2008, 2009, 2010 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008, 2009, 2010, 2018 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -18,39 +18,25 @@
 #     You should have received a copy of the GNU General Public License
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-# Filnamna til fullformsordlistene.
-nn_fil=../fullform_nn.txt
-nb_fil=../fullform_bm.txt
-nnp_fil=../paradigme_nn.txt
-nbp_fil=../paradigme_bm.txt
-opphav_fil=../opphavsrett.txt
+export LC_ALL=C # For å unngå feilaktig sortering av «aa»
+                # (nødvendig for at «look»-verktøyet skal fungera).
 
-svn revert $opphav_fil
+# Finn språkkoden me skal bruka
+sluttfil=$1
+sprak=${sluttfil%.dat}
+sprak=${sprak#fullform_}
+sluttfil=fullform_$sprak.txt
+echo $sluttfil # Fila som skal lagast
 
-export LC_ALL=C # For å unngå feilaktig sortering av «aa».
+# Mellombelse filer for å helda dei sorterte ordlistene.
+fullform_tmp=$(mktemp)
+lemma_tmp=$(mktemp)
 
-# Mellombelse filer for å helda dei sorterte ordlistene
-nn_tmp=$(mktemp)
-nb_tmp=$(mktemp)
-nnp_tmp=$(mktemp)
-nbp_tmp=$(mktemp)
-
-# Fjern infoteksten før sortering.
-grep -v ^\* $nn_fil | sort --stable -t"	" -k2,2 -k1,1n -k5,5 > $nn_tmp
-grep -v ^\* $nb_fil | sort --stable -t"	" -k2,2 -k1,1n -k5,5 > $nb_tmp
-grep -v ^\* $nnp_fil > $nnp_tmp
-grep -v ^\* $nbp_fil > $nbp_tmp
-
-# Lagra infotekst + sortert liste over originalfilene.
-cat $opphav_fil > $nn_fil
-cat $opphav_fil > $nb_fil
-cat $opphav_fil > $nnp_fil
-cat $opphav_fil > $nbp_fil
-cat $nn_tmp >> $nn_fil
-cat $nb_tmp >> $nb_fil
-cat $nnp_tmp >> $nnp_fil
-cat $nbp_tmp >> $nbp_fil
+# Sorter og slå så saman lemma- og fullformfilene, slik at resultatet
+# vert på same format som ordlistefilene hadde «i gamle dagar».
+cut -f 2,3 -d '	' lemma_$sprak.txt | tail -n +2 | sort -k 1b,1 > $lemma_tmp
+cut -f 2-5 -d '	' fullformsliste_$sprak.txt | tail -n +2 | sort -k 1b,1 > $fullform_tmp
+join -t '	' $lemma_tmp $fullform_tmp | sort --stable -t'	' -k2,2 -k1,1n -k5,5 > $sluttfil
 
 # Fjern dei mellombelse filene.
-rm -f $nn_tmp $nb_tmp $nnp_tmp $nbp_tmp
-
+rm -f $fullform_tmp $lemma_tmp

@@ -1,0 +1,25 @@
+This program (‘Ordbanken’) is free software: you can redistribute it
+and/or modify it under the terms of the GNU General Public License as
+published by the Free Software Foundation, either version 3 of the License,
+or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+************************************************************************
+
+The full form lexicons (inflection dictionaries) included are from
+Norsk ordbank and are licensed under a CC-BY 4.0 license:
+https://creativecommons.org/licenses/by/4.0/
+
+They are copyrighted by the University of Bergen, Department of Linguistic,
+Literary and Aesthetic studies and by the Language Council of Norway.
+
+They original files can be found at:
+https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-41&lang=en
+https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-5&lang=en

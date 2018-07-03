@@ -18,32 +18,38 @@
 #     You should have received a copy of the GNU General Public License
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
+# Gå til mappa med ordlistefilene.
 cd ..
 
-# Hent ned filene manuelt frå http://www.edd.uio.no/prosjekt/ordbanken/data/index.html
-# wget http://www.edd.uio.no/prosjekt/ordbanken/data/ordbank_bm.zip
-# wget http://www.edd.uio.no/prosjekt/ordbanken/data/ordbank_nn.zip
-# wget http://www.edd.uio.no/prosjekt/ordbanken/dataformat.txt
+# Hent ned filene (manuelt) frå
+#   https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-41&lang=en
+# og
+#   https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-5&lang=en
 
-# Pakk ut filene og overskriv dei gamle.
-unzip -o -a -aa ordbank_bm.zip
-unzip -o -a -aa ordbank_nn.zip
 
-# Kod filene om til UTF-8 og
-# rett opp problem med linjeskift.
-tmpfil=$(mktemp)
-for fil in fullform_bm.txt fullform_nn.txt paradigme_bm.txt paradigme_nn.txt
+# Pakk ut filene (til undermapper).
+tar xf *norsk_ordbank_nno_2012.tar.gz
+tar xf *norsk_ordbank_nob_2005.tar.gz
+
+
+# Flytt filene frå undermapper til hovudmappa,
+# og skrift samantidig namn, slik at namna
+# er like på nynorsk og bokmål.
+for fil in *norsk_ordbank_nno_2012/*.txt
 do
-  iconv -f latin1 -t utf8 $fil > $tmpfil
-  mv $tmpfil $fil
-  dos2unix $fil
+  mv $fil $(basename ${fil%_2012.txt}_nn.txt)
+done
+mv -f fullformer_nn.txt fullformsliste_nn.txt # For å ha same namneform som for bokmål
+for fil in *norsk_ordbank_nob_2005/*.txt
+do
+  mv $fil $(basename ${fil%.txt}_nb.txt)
 done
 
-# Sorter filene.
-cd skript
-  ./sorter
-cd ..
 
-# Gjer programmerings-apostrofar
-# om til ekte apostrofar.
-sed -i "s/'/’/g" fullform_*.txt
+# Filene skal ikkje vera køyrbare …
+chmod -x *.txt
+
+
+# Fjern dei utpakka mappene og filene der.
+rmdir *norsk_ordbank_nno_2012
+rmdir *norsk_ordbank_nob_2005
