@@ -28,7 +28,7 @@
   <table>
     <tbody>
       <tr>
-        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td><a href="https://ordbok.uib.no/perl/ordbok.cgi?OPP=annan&amp;nynorsk=+">annan</a></td></td>
         <td>andre</td>
         <td>det</td>
         <td>dem</td>
@@ -36,7 +36,7 @@
         <td>fl</td>
       </tr>
       <tr>
-        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td><a href="https://ordbok.uib.no/perl/ordbok.cgi?OPP=annan&amp;nynorsk=+">annan</a></td></td>
         <td>andre</td>
         <td>det</td>
         <td>dem</td>
@@ -46,7 +46,7 @@
         <td>eint</td>
       </tr>
       <tr class="fem">
-        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td><a href="https://ordbok.uib.no/perl/ordbok.cgi?OPP=annan&amp;nynorsk=+">annan</a></td></td>
         <td>anna</td>
         <td>det</td>
         <td>dem</td>
@@ -57,7 +57,7 @@
         <td>eint</td>
       </tr>
       <tr class="mask">
-        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td><a href="https://ordbok.uib.no/perl/ordbok.cgi?OPP=annan&amp;nynorsk=+">annan</a></td></td>
         <td>annan</td>
         <td>det</td>
         <td>dem</td>
@@ -68,7 +68,7 @@
         <td>eint</td>
       </tr>
       <tr class="noyt">
-        <td><a href="http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=annan&nynorsk=+">annan</a></td></td>
+        <td><a href="https://ordbok.uib.no/perl/ordbok.cgi?OPP=annan&amp;nynorsk=+">annan</a></td></td>
         <td>anna</td>
         <td>det</td>
         <td>dem</td>

@@ -20,6 +20,10 @@ Versjon ÅÅÅÅ-MM-DD
   så det er ikkje lenger kompatibelt med filer frå eldre versjonar
   av Norsk ordbank.
 
+– Bruk den nye nettadressa til Nynorskordboka og Bokmålsordboka
+  ved generering av HTML-versjon av søkjeresultat (nettordbøkene
+  er no hos UiB, ikkje lenger hos UiO).
+
 – Lagt til einingstestar for å automatisk finna
   feil/regresjonar i programmet eller ordlistene.
   Køyr «make test» (etter at programmet er installert)

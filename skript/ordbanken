@@ -442,7 +442,7 @@ html=$(echo "$resultat" \
 gsub("<", "\\&lt;", $0)
 if ($0=="===")  {print "    </tbody>\n    <tbody>"} else {
   if( $0=="---")  { klasse=klasse" nyttparadigme"; getline }
-  linje="      <tr>\n        <td><a href=\"http://www.nob-ordbok.uio.no/perl/ordbok.cgi?OPP=###"$1"###&"urlsprakkode"=+\">"$1"</a></td>"
+  linje="      <tr>\n        <td><a href=\"https://ordbok.uib.no/perl/ordbok.cgi?OPP=###"$1"###&amp;"urlsprakkode"=+\">"$1"</a></td>"
   $1=""
   linje=linje$0
   gsub("\t","</td>\n        <td>",linje)
