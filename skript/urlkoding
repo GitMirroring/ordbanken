@@ -30,6 +30,7 @@ urlteikn=$(mktemp)
 cut -f3 -d'	' fullformsliste_*.txt | \
 awk -F '' '{ for(i=1; i<=NF; i++) if ( $i !~ /[a-zA-Z0-9%.]/ ) teikn[$i]++ } END { for(x in teikn) print x }' | \
 sort -u > $teikn
+echo '’' >> $teikn
 cat $teikn | hexdump -v -e '1/1 "p%02x"' | sed -e 's/p0a/\n/g' -e 's/p/%/g' > $urlteikn
 sed -i -e 's/\//\\\//' -e 's/\$/\\$/' $teikn
 echo '/###.*###/{h;s/.*###\(.*\)###.*/\1/;' > urlkoding.dat
