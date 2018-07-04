@@ -20,6 +20,10 @@ Versjon ÅÅÅÅ-MM-DD
   så det er ikkje lenger kompatibelt med filer frå eldre versjonar
   av Norsk ordbank.
 
+– Det grafiske brukargrensesnittet støttar no meir enn éi
+  vidarefiltrering. For eksempel vil «fiksa v pr» først filtrera
+  på verb («v») og så på presens/preteritum («pr»).
+
 – Brukar no den nye nettadressa til Nynorskordboka og Bokmålsordboka
   ved generering av HTML-versjon av søkjeresultat (nettordbøkene er
   no hos UiB, ikkje lenger hos UiO).

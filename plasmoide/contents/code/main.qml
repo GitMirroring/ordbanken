@@ -22,7 +22,7 @@ Item {
         engine: "executable"
         connectedSources: ["ordbanken --html " + arg_ord + " " +
                            arg_paradigme + " -- '" + 
-                           ord.text.replace("'", "’").replace(" ", "' '") + "'"]
+                           ord.text.replace(/'/g, "’").replace(/ +/g, "' '") + "'"]
         interval: 0 // Oppdater (berre) når «ord.text» vert endra
         
         // Når me får nye søkeresultat (som skjer kvar gong søkefeltet
