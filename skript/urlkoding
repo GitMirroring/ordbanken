@@ -27,7 +27,7 @@
 # 
 teikn=$(mktemp)
 urlteikn=$(mktemp)
-cut -f2 -d'	' fullformsliste_*.txt | \
+cut -f3 -d'	' fullformsliste_*.txt | \
 awk -F '' '{ for(i=1; i<=NF; i++) if ( $i !~ /[a-zA-Z0-9%.]/ ) teikn[$i]++ } END { for(x in teikn) print x }' | \
 sort -u > $teikn
 cat $teikn | hexdump -v -e '1/1 "p%02x"' | sed -e 's/p0a/\n/g' -e 's/p/%/g' > $urlteikn
