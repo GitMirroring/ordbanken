@@ -86,7 +86,7 @@ install: all
 	  echo $$fil' -> '"$(DOC_PREFIX)/$$fil" ; \
 	  cp -f $$fil "$(DOC_PREFIX)/$$fil" ; \
 	done
-	@mkdir -p $(INST_PREFIX)/share/appdata
+	@mkdir -p $(INST_PREFIX)/share/metainfo/
 	@echo 'appdata/ordbanken.appdata.xml -> '$(INST_PREFIX)/share/metainfo/org.huftis.ordbanken.appdata.xml
 	@cp -f appdata/ordbanken.appdata.xml "$(INST_PREFIX)/share/metainfo/org.huftis.ordbanken.appdata.xml" 
 	@mkdir -p ${DESTDIR}/etc/bash_completion.d
