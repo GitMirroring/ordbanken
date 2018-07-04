@@ -22,9 +22,9 @@
 cd ..
 
 # Hent ned filene (manuelt) frå
-#   https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-41&lang=en
+#   https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-41&lang=nn
 # og
-#   https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-5&lang=en
+#   https://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-5&lang=nb
 
 
 # Pakk ut filene (til undermapper).
