@@ -59,7 +59,7 @@ fullform_%.dat : fullformsliste_%.txt lemma_%.txt skript/sorter skript/optimer
 	@./skript/optimer $@
 
 # Lagar klar URL-kodingsskriptet.
-urlkoding.dat : $(DICT_FILES)
+urlkoding.dat : $(DICT_FILES) skript/urlkoding
 	@echo
 	@echo "Gjer klar URL-kodingsskript."
 	@echo
