@@ -44,7 +44,7 @@ DICT_TO_OPT=$(DICT_FILES:fullformsliste_%.txt=fullform_%.dat)
 
 # Namna på dei ulike tekstfilene som skal installerast:
 DATA_FILES=fullform_nb.dat fullform_nn.dat urlkoding.dat
-DOC_FILES=norsk_ordbank.pdf gpl.txt COPYING LESMEG NYTT
+DOC_FILES=norsk_ordbank.pdf gpl-3.0.txt COPYING LESMEG NYTT
 
 
 # «make» utan argument klargjer ordlistefilene.
