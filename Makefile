@@ -162,6 +162,8 @@ uninstall:
 	@echo "Fjernar plasmoiden i $(PLASMOID_PREFIX)"
 	@rm -f $(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
 	@rm -rf $(PLASMOID_PREFIX)
+	@echo "Fjernar appdatafila $(INST_PREFIX)/share/metainfo/org.huftis.ordbanken.appdata.xml"
+	@rm -f $(INST_PREFIX)/share/metainfo/org.huftis.ordbanken.appdata.xml
 	@echo "Fjernar ikona under $(INST_PREFIX)/share/icons/hicolor"
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/ordbanken.???
 	@rm -rf $(INST_PREFIX)/share/icons/hicolor/*/*/*/*/ordbanken.???
