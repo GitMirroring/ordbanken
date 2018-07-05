@@ -1,9 +1,8 @@
 import QtQuick 2.0                           // Standardkomponent ein alltid må ha
-import QtQuick.Controls 1.0 as QtControls    // For bruk av ScrollView
+import QtQuick.Controls 2.4 as QtControls    // For bruk av ScrollView
 import QtQuick.Layouts 1.1                   // For plassering av alle elementa
-import QtWebKit 3.0                          // For HTML-vising
+import QtWebEngine 1.1                       // For HTML-vising
 import org.kde.plasma.core 2.0 as PlasmaCore // For datamotoren som kallar «ordbanken»
-import QtWebKit.experimental 1.0             // For å unngå forminska tekst i HTML-ruta
 import org.kde.plasma.components 2.0 as PlasmaComponents // KDE-alternativ til standardkomponentar
 
 // Hovudvindauge
@@ -110,14 +109,11 @@ Item {
                 anchors.bottom: parent.bottom
                 
                 // Vising av søkeresultat som HTML
-                WebView {
+                WebEngineView {
                     anchors.fill: parent
                     id: resultat
-                    
-                    // Gjer slik at teksten ikkje vert automatisk forminska
-                    // før breidda på vindauget er *veldig* lita
-                    experimental.preferredMinimumContentsWidth: 300
-                } // Slutt WebView
+                    zoomFactor: units.devicePixelRatio
+                } // Slutt WebEngineView
             } // Slutt ScrollView
         } // Slutt rad
     } // Slutt kolonne

@@ -27,6 +27,9 @@ Versjon ÅÅÅÅ-MM-DD
 – I det grafiske brukargrensesnittet får skrivefeltet fokus
   ved start, slik at ein kan starta å skriva søkjeord direkte.
 
+– Rulling (og vising av rullefelt) fungerer igjen i det
+  grafiske brukargrensesnittet.
+
 – Brukar no den nye nettadressa til Nynorskordboka og Bokmålsordboka
   ved generering av HTML-versjon av søkjeresultat (nettordbøkene er
   no hos UiB, ikkje lenger hos UiO).
