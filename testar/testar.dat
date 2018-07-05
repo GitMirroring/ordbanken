@@ -25,6 +25,6 @@ jokerteikn	kr_ss%d
 mellomrom	'på %'
 regexp-hei	--regulært-uttrykk "^hei[mt]?$"
 regexp-drev	-r "^dr.*ev$"
-regep-rama	-r [^d]rama$
+regexp-rama	-r [^d]rama$
 regexp-kunstord	-r "^k[ru].*o.d$"
 regexp-nb-vokalar	-snb -r "[aeiouyæøå]{5}"
