@@ -115,15 +115,15 @@ _ordbanken_hent_klassar()
   fil="$ordbanken_mappe/fullform_$sprak.dat"
   if [ -r "$fil" ] && [ -n "$oppslagsord" ]
   then
-    if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «awk» elles.
+    if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «gawk» elles.
     then
       oppslag="$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" $fil)"
     else
-      oppslag="$(LC_ALL=C awk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' $fil)"
+      oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' $fil)"
     fi
     echo "$oppslag" \
     | grep -v '^\*' \
-    | awk -F'\t' 'BEGIN { OFS="\t" } { $(NF-1)=$NF=""; print $0; }' \
+    | gawk -F'\t' 'BEGIN { OFS="\t" } { $(NF-1)=$NF=""; print $0; }' \
     | cut -f3- -d"	" \
     | sed 's/[<>]//g;s/	/\
 /g' \

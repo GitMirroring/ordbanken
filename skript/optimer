@@ -24,7 +24,7 @@ echo $sluttfil # Fila som skal lagast
 innfil=${sluttfil%.dat}.txt
 
 # Forklaring på filtreringskommandoane.
-#  awk: – Fjern «uforståelege» kodar som <intrans2> og <part4/på>, altså 
+#  gawk: – Fjern «uforståelege» kodar som <intrans2> og <part4/på>, altså 
 #         som står mellom vinkelteikn og inneheld tal (<perf-part> o.l.
 #         vert ikkje fjerna).
 #       – Byt ut mellomrom i paradigmekodane med tabulatorteikn. (Kan ikkje
@@ -37,7 +37,7 @@ innfil=${sluttfil%.dat}.txt
 # For forklaring på bruk av «LC_ALL=C» for «sort» her
 # (men ikkje for «look» i sjølve ordbanken-fila), sjå
 # https://savannah.nongnu.org/bugs/?46362
-awk -F'\t' 'BEGIN {OFS="\t" } {
+gawk -F'\t' 'BEGIN {OFS="\t" } {
                 gsub(/<[^>]*[0-9][^>]*> ?/, "", $4);
                 gsub(/ normert/, "", $4);
                 gsub(/ /, "\t", $4);

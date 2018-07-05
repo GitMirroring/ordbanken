@@ -45,8 +45,8 @@ adresse='Karl Ove Hufthammer <karl@huftis.org>'
 LOOK_PROG=$(command -v look)
 LOOK_FINST=$?
 
-# Tving awk og dei andre programma til å
-# bruka POSIX-modus (awk treng det for at
+# Tving gawk og dei andre programma til å
+# bruka POSIX-modus (gawk treng det for at
 # for eksempel søket «[aeiouyæøå]{5}»
 # skal verka):
 export POSIXLY_CORRECT=1
@@ -347,18 +347,18 @@ fi
 
 # Sjølve utveljinga.
 #
-# Viss me har eit regulært uttrykk, bruk «awk» (som er mykje
+# Viss me har eit regulært uttrykk, bruk «gawk» (som er mykje
 # tregare enn «look», som me kan bruka elles.
 hentOppslag() {
   if [ $regular = 1 ]
   then
-    oppslagstekst="$(awk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' $ordbok)"
+    oppslagstekst="$(gawk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' $ordbok)"
   elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
-                             # bruk «look» om det finst, og «awk» elles.
+                             # bruk «look» om det finst, og «gawk» elles.
   then
     oppslagstekst="$($LOOK_PROG -- "$1	" $ordbok)"
   else
-    oppslagstekst="$(awk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' $ordbok)"
+    oppslagstekst="$(gawk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' $ordbok)"
   fi
   echo "$oppslagstekst"
 }
@@ -380,8 +380,8 @@ then
   # av eit verb, og hent så ut ord-ID-ane til desse.
   # (sed-kommandoen er for å hindra problem når ein slår opp
   # ord som inneheld skråstrekar og andre spesialteikn.)
-  echo "$oppslagVerb" | awk '/^$everb	$ord	verb	inf/'
-  ordidar=$(echo "$oppslagVerb" | awk -F'\t' \
+  echo "$oppslagVerb" | gawk '/^$everb	$ord	verb	inf/'
+  ordidar=$(echo "$oppslagVerb" | gawk -F'\t' \
             "/^$(echo $everb | sed 's!\([]\*\$\/&[]\)!\\\1!g')\t$(echo $ord | \
             sed 's!\([]\*\$\/&[]\)!\\\1!g')\tverb\tinf/{print "'"\t"$(NF-1)"\t[^\t]\\+$\n"'";}" \
            | grep -v '^$')
@@ -400,13 +400,13 @@ fi
 # Forklaring på kommandoane nedanfor:
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
-#  awk:  Flytt ord-ID og paradigmekode til starten av linje,
+#  gawk:  Flytt ord-ID og paradigmekode til starten av linje,
 #        slik at me kan sortera på dei med «sort» (under).
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
 #        og ved regulære uttrykk), så ev. etter ord-ID og/eller 
 #        paradigmekode og til slutt etter ordklassar (på ein lur måte).
-#  awk:  Legg til eventuelle ordskiljeteikn og paradigmeskiljeteikn.
-#  awk:  Fjern ord-ID-ane og paradigmekodane igjen.
+#  gawk:  Legg til eventuelle ordskiljeteikn og paradigmeskiljeteikn.
+#  gawk:  Fjern ord-ID-ane og paradigmekodane igjen.
 #  sed:  Fjern tabulatorteikn som står igjen først og sist på linja.
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 if [ $grpord = 1 ]; then sortering="-k1n,1n"; fi
@@ -414,12 +414,12 @@ if [ $grppara = 1 ]; then sortering="$sortering -k2,2"; fi
 resultat=$(echo "$oppslag" \
 | grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
 | grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
-| awk -F'\t' 'BEGIN {OFS="\t"; ORS=""} {print $(NF-1), $NF; $(NF-1)=$NF=""; print "\t"$0"\n"}' \
+| gawk -F'\t' 'BEGIN {OFS="\t"; ORS=""} {print $(NF-1), $NF; $(NF-1)=$NF=""; print "\t"$0"\n"}' \
 | eval 'sort -k3,3' $sortering '-k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -k4,4 -s "-t	"' \
-| awk '{if ($1 != ordid && ordid != "" && "'$grpord'"=="1") {print "==="; } else
+| gawk '{if ($1 != ordid && ordid != "" && "'$grpord'"=="1") {print "==="; } else
           {if ($2 != paradigme && paradigme != "" && "'$grppara'"=="1") {print "---"}};
         ordid=$1; paradigme=$2; print $0 }' \
-| awk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2="" }; print $0}' \
+| gawk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2="" }; print $0}' \
 | sed 's/^	\+//' | sed 's/	\+$//' \
 | uniq)
 
@@ -438,7 +438,7 @@ fi
 
 # Lag sjølve tabellen, men lenkjer til nettordbøkene, og med fargekoding.
 html=$(echo "$resultat" \
-| awk -F'\t' -v urlsprakkode=$urlsprakkode 'BEGIN { OFS="\t" } {
+| gawk -F'\t' -v urlsprakkode=$urlsprakkode 'BEGIN { OFS="\t" } {
 gsub("<", "\\&lt;", $0)
 if ($0=="===")  {print "    </tbody>\n    <tbody>"} else {
   if( $0=="---")  { klasse=klasse" nyttparadigme"; getline }
@@ -515,12 +515,12 @@ resultat=$(echo "$resultat" \
 
 # Rekn ut lengda til den lengeste linja (0-en først
 # trengst i tilfelle det ikkje var nokon resultat
-linjelengd=0$(echo "$resultat" | awk ' { if ( length > stlengd ) { stlengd = length } } END{ print stlengd }' )
+linjelengd=0$(echo "$resultat" | gawk ' { if ( length > stlengd ) { stlengd = length } } END{ print stlengd }' )
 
 # Formater ord- og paradigmeskiljeteikna som lange strekar som dekkjer
 # heile skjermbreidda.
 resultat=$(echo "$resultat" \
-| awk -F'\t' 'BEGIN { OFS="\t"; while (o++<'$linjelengd') nyttord=nyttord "═";
+| gawk -F'\t' 'BEGIN { OFS="\t"; while (o++<'$linjelengd') nyttord=nyttord "═";
              while (p++<'$linjelengd') nyttparadigme=nyttparadigme "─"; }
       {if ($1=="===") { print nyttord } else
          { if ($1=="---") { print nyttparadigme } else

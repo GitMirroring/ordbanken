@@ -20,6 +20,12 @@ Versjon ÅÅÅÅ-MM-DD
   så det er ikkje lenger kompatibelt med filer frå eldre versjonar
   av Norsk ordbank.
 
+– Programmet krev no «gawk», ikkje lenger eit vilkårleg «awk»-program.
+  Grunnen er at andre «awk»-program (som «mawk», som kjem med
+  Ubuntu som standard) ikkje støttar særnorske bokstavar skikkeleg.
+  (Dette kan verta endra tilbake i framtida, dersom dei andre
+  «awk»-programma faktisk vert POSIX-kompatible.)
+
 – Det grafiske brukargrensesnittet støttar no meir enn éi
   vidarefiltrering. For eksempel vil «fiksa v pr» først filtrera
   på verb («v») og så på presens/preteritum («pr»).

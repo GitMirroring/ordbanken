@@ -9,6 +9,26 @@ fullformsordlistene, støtte for «bash completion»,
 samt program for å henta ned og gjera klar 
 ordlistefilene.
 
+Skripta krev stort sett ikkje meir enn eit POSIX-kompatibelt
+system. Har du allereie Linux e.l. installert, har du truleg
+alle programma du treng. Men for ordens skuld, her er pakkane
+du må ha installert (for eit typisk Linux-system):
+
+  grep
+  sed
+  gawk
+  coreutils
+  util-linux
+
+Teknisk merknad: I teorien skulle det halda med kva som helst
+POSIX-kompatibel versjon av «awk», ikkje nødvendigvis «gawk».
+Men det har vist seg at (iallfall per 2018) er det berre «gawk»
+som er POSIX-kompatibel nok. Spesielt er det støtte for dei
+særnorske bokstavane våre, æøå, som ikkje er korrekt i for eksempel
+«mawk» (som blant anna Ubuntu har installert som standard.)
+Derfor brukar skripta eksplisitt kommandoen «gawk», og du må
+ha dette programmet installert.
+
 Skriv «make» for å klargjera ordlistefilene, og
 så «make install» (typisk som rotbrukar) for å
 installera programma og ordlistene. Skriv eventuelt
