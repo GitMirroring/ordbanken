@@ -24,6 +24,9 @@ Versjon ÅÅÅÅ-MM-DD
   vidarefiltrering. For eksempel vil «fiksa v pr» først filtrera
   på verb («v») og så på presens/preteritum («pr»).
 
+– I det grafiske brukargrensesnittet får skrivefeltet fokus
+  ved start, slik at ein kan starta å skriva søkjeord direkte.
+
 – Brukar no den nye nettadressa til Nynorskordboka og Bokmålsordboka
   ved generering av HTML-versjon av søkjeresultat (nettordbøkene er
   no hos UiB, ikkje lenger hos UiO).
