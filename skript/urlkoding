@@ -33,6 +33,6 @@ sort -u > $teikn
 echo '’' >> $teikn
 cat $teikn | hexdump -v -e '1/1 "p%02x"' | sed -e 's/p0a/\n/g' -e 's/p/%/g' > $urlteikn
 sed -i -e 's/\([$/+]\)/\\\1/g' $teikn
-echo '/###.*###/{h;s/.*###\(.*\)###.*/\1/;' > urlkoding.dat
+printf '/###.*###/{h;s/.*###\(.*\)###.*/\\1/;\n' > urlkoding.dat
 paste -d"\t" $teikn $urlteikn | sed 's/\(.\+\)	\(.*\)/s\/\1\/\2\/g;/' >> urlkoding.dat
-echo 'G;s/\(.*\)\n\(.*\)###.*###\(.*\)/\2\1\3/}' >> urlkoding.dat
+printf 'G;s/\(.*\)\\n\(.*\)###.*###\(.*\)/\\2\\1\\3/}\n' >> urlkoding.dat
