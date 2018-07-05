@@ -136,6 +136,8 @@ clean:
 	@rm -f *.dat
 	@echo "Slettar alle testresultata."
 	@rm -f testar/testresultat/*
+	@echo "Slettar eventuelle kompilerte QML-filer."
+	@rm -f plasmoide/contents/code/*.qmlc
 	@echo
 
 .PHONY releaseclean: clean
