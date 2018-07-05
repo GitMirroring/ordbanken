@@ -74,8 +74,8 @@ Item {
                 onClicked:{
                     if(grupper_ord.checked)
                         arg_ord="--grupper-ord"
-                        else
-                            arg_ord="--ikkje-grupper-ord"
+                    else
+                        arg_ord="--ikkje-grupper-ord"
                 }
             }
             
@@ -90,8 +90,8 @@ Item {
                 onClicked:{
                     if(grupper_paradigme.checked)
                         arg_paradigme="--grupper-paradigme"
-                        else
-                            arg_paradigme="--ikkje-grupper-paradigme"
+                    else
+                        arg_paradigme="--ikkje-grupper-paradigme"
                 }
             }
         }
