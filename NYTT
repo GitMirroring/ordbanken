@@ -47,6 +47,9 @@ Versjon ÅÅÅÅ-MM-DD
 – Oppdatert Appdata-info til å bruka ny program-ID og mappe
   (basert på nyaste AppStream-standard).
 
+– Ymse mindre feil- og kompatibilitetsrettingar. Viss noko ikkje
+  fungerte skikkeleg før, prøv igjen no! No vil det truleg fungera.
+
 
 Versjon 2018-05-26
 ──────────────────
