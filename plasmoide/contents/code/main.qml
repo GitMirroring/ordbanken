@@ -43,7 +43,6 @@ Item {
     
     // Vis kontrollar og resultat nedover
     ColumnLayout {
-        id: root
         width: parent.width
         anchors.left: parent.left
         anchors.right: parent.right
