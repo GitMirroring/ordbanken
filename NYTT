@@ -16,14 +16,14 @@ Versjon ÅÅÅÅ-MM-DD
   er endra og lisensen for ordlistene er endra til CC-BY 4.0.
   (Lisensen til sjølve programmet er den same som før, GNU GPL 3.)
 
-  Det nye dataformatet kravde mange endringar i programmet,
-  så det er ikkje lenger kompatibelt med filer frå eldre versjonar
+  Det nye dataformatet kravde mange endringar i programmet, så
+  programmet er ikkje lenger kompatibelt med filer frå eldre versjonar
   av Norsk ordbank.
 
 – Programmet krev no «gawk», ikkje lenger eit vilkårleg «awk»-program.
-  Grunnen er at andre «awk»-program (som «mawk», som kjem med
-  Ubuntu som standard) ikkje støttar særnorske bokstavar skikkeleg.
-  (Dette kan verta endra tilbake i framtida, dersom dei andre
+  Grunnen er at andre «awk»-program (som «mawk», som er standard
+  «awk»-program i Ubuntu) ikkje støttar særnorske bokstavar skikkeleg.
+  (Kravet om «gawk» kan verta endra tilbake i framtida, dersom dei andre
   «awk»-programma faktisk vert POSIX-kompatible.)
 
 – Det grafiske brukargrensesnittet støttar no meir enn éi
@@ -33,7 +33,7 @@ Versjon ÅÅÅÅ-MM-DD
 – I det grafiske brukargrensesnittet får skrivefeltet fokus
   ved start, slik at ein kan starta å skriva søkjeord direkte.
 
-– Rulling (og vising av rullefelt) fungerer igjen i det
+– Rulling (og vising av rullefeltet) fungerer igjen i det
   grafiske brukargrensesnittet.
 
 – Brukar no den nye nettadressa til Nynorskordboka og Bokmålsordboka
