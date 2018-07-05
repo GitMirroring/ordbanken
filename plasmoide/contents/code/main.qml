@@ -25,7 +25,8 @@ Item {
         interval: 0 // Oppdater (berre) når «ord.text» vert endra
         
         // Når me får nye søkeresultat (som skjer kvar gong søkefeltet
-        // vert oppdatert, oppdater HTML-visinga (eller gøym ho heilt
+        // vert oppdatert eller ein endrar grupperingsinnstillingane),
+        // oppdater HTML-visinga (eller gøym ho heilt
         // dersom søkefeltet er tomt)
         onNewData:{
             if(ord.text != "") {
