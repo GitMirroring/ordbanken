@@ -24,11 +24,11 @@
  </description>
  <screenshots>
   <screenshot type="default">
-   <image>http://huftis.org/bilde/ordbanken-screenshot-plasma-widget.png</image>
+   <image>https://huftis.org/bilde/ordbanken-screenshot-plasma-widget.png</image>
    <_caption>The graphical user interface (Plasma widget)</_caption>
   </screenshot>
   <screenshot>
-   <image>http://huftis.org/bilde/ordbanken-screenshot-command-line.png</image>
+   <image>https://huftis.org/bilde/ordbanken-screenshot-command-line.png</image>
    <_caption>The command-line user interface</_caption>
   </screenshot>
  </screenshots>
