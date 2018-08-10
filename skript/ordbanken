@@ -60,7 +60,7 @@ med eventuell filtrering etter eitt eller fleire kriterium.\n'
 echo \
 'Verdiar for VAL:
   -s, --sprak=SPRÅKKODE	Vel ordliste, der SPRÅKKODE er nn for
-  	nynorsk (standard) eller nb for bokmål.
+   	nynorsk (standard) eller nb for bokmål.
   -e, --eksempel	Vis eksempel på bruk, samt nokre tips.
   -f, --fargekod	Fargekod resultatet (standard).
   -F, --ikkje-fargekod	Ikkje fargekod resultatet.

@@ -7,6 +7,13 @@ SVN-loggen for fullstendig oversikt over desse, for eksempel
 med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
+  
+Versjon XXXX-YY-ZZ
+──────────────────
+
+– Retta feil som gjorde at delar av argumentforklaringa hamna
+  i feil kolonne i hjelpeteksten («ordbanken --hjelp»).
+
 
 Versjon 2018-07-05
 ──────────────────
