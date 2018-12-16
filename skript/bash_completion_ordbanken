@@ -122,6 +122,7 @@ _ordbanken_hent_klassar()
     | cut -f3- -d"	" \
     | sed 's/[<>]//g;s/	/\
 /g' \
+    | grep "^$cur" \
     | sort \
     | uniq 
   fi

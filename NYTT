@@ -11,9 +11,16 @@ med denne kommandoen:
 Versjon XXXX-YY-ZZ
 ──────────────────
 
+– Autofullføring av filtreringskriterium (ordklassar)
+  foreslår no berre kriterium der dei første bokstavane
+  er like allereie inntasta kriterium (#54583).
+  For eksempel vil «ordbanken teste pre[tab]» berre
+  foreslå «pres», «pret» og «pres-part», ikkje
+  «verb», «imp» og «perf-part».
+
 – Autofullføring for bokmål fungerer no igjen. Feilen
   oppstod i versjon 2018-07-05, der språkkoden i filnamna 
-  for bokmålsordlistene vart endra.
+  for bokmålsordlistene vart endra (#54583).
 
 – Retta feil som gjorde at delar av argumentforklaringa hamna
   i feil kolonne i hjelpeteksten («ordbanken --hjelp»).
