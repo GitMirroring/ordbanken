@@ -38,8 +38,13 @@ fi
 versjon='2018-07-05'
 copyar='2008, 2009, 2010, 2011, 2012, 2013, 2016, 2018'
 
-# Namn og adresse for feilrapportar.
-adresse='Karl Ove Hufthammer <karl@huftis.org>'
+# Namn og e-post til forfattar og adresse for feilrapportar.
+adresse_forfattar='Karl Ove Hufthammer <karl@huftis.org>'
+adresse_feil='https://savannah.nongnu.org/bugs/?func=additem&group=ordbanken'
+
+# Tekst med info om feilrapportering
+tekst_feilrapp="Meld frå om eventuelle feil i programmet på
+<$adresse_feil>."
 
 # Sjekk om verktøyet «look» finst.
 LOOK_PROG=$(command -v look)
@@ -75,14 +80,14 @@ echo \
   -v, --versjon	Vis programversjon og lisensinformasjon.' | column -t -s"	"
 
 echo ""
-echo "Meld frå om feil til $adresse."
+echo "$tekst_feilrapp"
 }
 
 # Vis nokre eksempel på bruk av skriptet.
 versjon() {
 echo "Ordbanken versjon $versjon.
 
-Programmet er Copyright © $copyar $adresse.
+Programmet er Copyright © $copyar $adresse_forfattar.
 Ordlistene er Copyright © $copyar Universitetet i Bergen og Språkrådet.
 
 Ordbanken er fri programvare, og kjem UTAN NOKON GARANTIAR.
@@ -96,7 +101,9 @@ Lisensvilkår for ordlistene: CC-BY 4.0
 
 Programmet er skrive er Karl Ove Hufthammer, og
 ordlistene vert utvikla og vedlikehaldne av
-Universitetet i Bergen og Språkrådet."
+Universitetet i Bergen og Språkrådet.
+
+$tekst_feilrapp"
 }
 
 # Vis nokre eksempel på bruk av skriptet.

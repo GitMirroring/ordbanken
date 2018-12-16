@@ -11,6 +11,9 @@ med denne kommandoen:
 Versjon XXXX-YY-ZZ
 ──────────────────
 
+– Lagt til lenkje til feilrapporteringssystemet,
+  både ved vising av hjelpe- og versjonstekst (#54584).
+
 – Autofullføring på meir enn eitt kriterium gjev
   ikkje lenger feilmelding (men gjev heller ingen
   fleire forslag) (#54583).
