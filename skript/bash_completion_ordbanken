@@ -116,8 +116,14 @@ _ordbanken_hent_klassar()
     else
       oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' $fil)"
     fi
+    # Forklaring:
+    #   gawk: Fjern dei to talkodane på slutten av kvar linje
+    #   cut:  Ffern oppslagsord og tilhøyrande bøying (to første kolonnar)
+    #   sed:  Fjern < og >, som nokre kodar har
+    #   grep: Sjå berre på forslaga som er i samsvar med gjeldande inntasting
+    #   sort: Alfabetisk sortering
+    #   uniq: Fjern duplikatar
     echo "$oppslag" \
-    | grep -v '^\*' \
     | gawk -F'\t' 'BEGIN { OFS="\t" } { $(NF-1)=$NF=""; print $0; }' \
     | cut -f3- -d"	" \
     | sed 's/[<>]//g;s/	/\
