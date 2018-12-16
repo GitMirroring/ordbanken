@@ -11,6 +11,10 @@ med denne kommandoen:
 Versjon XXXX-YY-ZZ
 ──────────────────
 
+– Autofullføring på meir enn eitt kriterium gjev
+  ikkje lenger feilmelding (men gjev heller ingen
+  fleire forslag) (#54583).
+
 – Autofullføring av filtreringskriterium (ordklassar)
   foreslår no berre kriterium der dei første bokstavane
   er like allereie inntasta kriterium (#54583).
