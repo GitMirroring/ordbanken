@@ -11,6 +11,10 @@ med denne kommandoen:
 Versjon XXXX-YY-ZZ
 ──────────────────
 
+– Autofullføring for bokmål fungerer no igjen. Feilen
+  oppstod i versjon 2018-07-05, der språkkoden i filnamna 
+  for bokmålsordlistene vart endra.
+
 – Retta feil som gjorde at delar av argumentforklaringa hamna
   i feil kolonne i hjelpeteksten («ordbanken --hjelp»).
 
