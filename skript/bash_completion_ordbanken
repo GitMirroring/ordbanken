@@ -118,7 +118,7 @@ _ordbanken_hent_klassar()
     fi
     # Forklaring:
     #   gawk: Fjern dei to talkodane på slutten av kvar linje
-    #   cut:  Ffern oppslagsord og tilhøyrande bøying (to første kolonnar)
+    #   cut:  Fjern oppslagsord og tilhøyrande bøying (to første kolonnar)
     #   sed:  Fjern < og >, som nokre kodar har
     #   grep: Sjå berre på forslaga som er i samsvar med gjeldande inntasting
     #   sort: Alfabetisk sortering
