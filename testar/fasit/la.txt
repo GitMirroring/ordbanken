@@ -1,0 +1,76 @@
+la   la-en    subst  mask         appell  eint  bu
+la   la       subst  mask         appell  eint  ub
+la   la-ane   subst  mask         appell  fl    bu
+la   la-ar    subst  mask         appell  fl    ub
+===                                             
+la   ladde    adj    <perf-part>  fl            
+la   ladde    adj    <perf-part>  bu      eint  
+la   ladd     adj    <perf-part>  m/f     ub    eint
+la   ladd     adj    <perf-part>  nøyt    ub    eint
+la   ladande  adj    <pres-part>                
+la   la       verb   imp                        
+la   la       verb   inf                        
+la   ladast   verb   inf          pass          
+la   ladd     verb   perf-part                  
+la   lar      verb   pres                       
+la   ladde    verb   pret                       
+---                                             
+la   ladde    adj    <perf-part>  fl            
+la   ladde    adj    <perf-part>  bu      eint  
+la   ladd     adj    <perf-part>  m/f     ub    eint
+la   ladt     adj    <perf-part>  nøyt    ub    eint
+la   ladande  adj    <pres-part>                
+la   la       verb   imp                        
+la   la       verb   inf                        
+la   ladast   verb   inf          pass          
+la   ladt     verb   perf-part                  
+la   lar      verb   pres                       
+la   ladde    verb   pret                       
+===                                             
+la   latne    adj    <perf-part>  fl            
+la   latne    adj    <perf-part>  bu      eint  
+la   laten    adj    <perf-part>  m/f     ub    eint
+la   late     adj    <perf-part>  nøyt    ub    eint
+la   latande  adj    <pres-part>                
+la   la       verb   imp                        
+la   la       verb   inf                        
+la   latast   verb   inf          pass          
+la   late     verb   perf-part                  
+la   lèt      verb   pres                       
+la   lét      verb   pret                       
+---                                             
+la   latne    adj    <perf-part>  fl            
+la   latne    adj    <perf-part>  bu      eint  
+la   laten    adj    <perf-part>  m/f     ub    eint
+la   late     adj    <perf-part>  nøyt    ub    eint
+la   latande  adj    <pres-part>                
+la   la       verb   imp                        
+la   la       verb   inf                        
+la   latast   verb   inf          pass          
+la   late     verb   perf-part                  
+la   let      verb   pres                       
+la   let      verb   pret                       
+---                                             
+la   latte    adj    <perf-part>  fl            
+la   latte    adj    <perf-part>  bu      eint  
+la   latt     adj    <perf-part>  m/f     ub    eint
+la   latt     adj    <perf-part>  nøyt    ub    eint
+la   latande  adj    <pres-part>                
+la   la       verb   imp                        
+la   la       verb   inf                        
+la   latast   verb   inf          pass          
+la   latt     verb   perf-part                  
+la   lar      verb   pres                       
+la   let      verb   pret                       
+---                                             
+la   latte    adj    <perf-part>  fl            
+la   latte    adj    <perf-part>  bu      eint  
+la   latt     adj    <perf-part>  m/f     ub    eint
+la   latt     adj    <perf-part>  nøyt    ub    eint
+la   latande  adj    <pres-part>                
+la   la       verb   imp                        
+la   la       verb   inf                        
+la   latast   verb   inf          pass          
+la   latt     verb   perf-part                  
+la   lar      verb   pres                       
+la   lét      verb   pret                       

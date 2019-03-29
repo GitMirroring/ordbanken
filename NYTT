@@ -11,6 +11,22 @@ med denne kommandoen:
 Versjon XXXX-YY-ZZ
 ──────────────────
 
+– Oppdatert til ny versjon av Norsk ordbank (som anten er
+  frå 2019-02-20 eller 2019-01-23, avhengig om du stolar på
+  nettsida eller på filnamna).
+
+  Det var ein del tekniske endringar der, blant anna med
+  teiknkoding og sortering. Den viktigaste endringa for
+  .txt-filene slik dei er lagra her i «ordbanken» er
+  at førstekolonnen (som berre inneheldt linjenummer) er
+  fjerna, og at filene er ferdigsorterte. Dette gjev
+  forhåpentlegvis mindre og lesbare diff-ar i framtida.
+  
+  På grunn av endringane er programmet ikkje lenger
+  kompatibelt med «kjeldefiler» frå eldre versjonar av
+  Norsk ordbank. Men gamle versjonar av dei «kompilerte»
+  ordlistefilene (.dat-filene) skal fungera fint.
+
 – Lagt til lenkje til feilrapporteringssystemet,
   både ved vising av hjelpe- og versjonstekst (#54584).
 
@@ -31,6 +47,11 @@ Versjon XXXX-YY-ZZ
 
 – Retta feil som gjorde at delar av argumentforklaringa hamna
   i feil kolonne i hjelpeteksten («ordbanken --hjelp»).
+  
+– Oppslag på ordet «la» og nokre andre problemord fungerer
+  no igjen. (Problemet kom av feil sortering av ord med
+  apostrof i, noko som gjorde at ord som stod rett etter
+  apostroforda i ordlistefila ikkje fungerte.)
 
 
 Versjon 2018-07-05
