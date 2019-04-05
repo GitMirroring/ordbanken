@@ -406,7 +406,10 @@ fi
 
 # Forklaring på kommandoane nedanfor:
 #  grep: Filtrer oppføringar etter dei opptil seks kriteria.
-#  grep: Filtrer oppføringar etter dei opptil seks kriteria.
+#        Må passa på at filtreringa først skjer i tredje kolonne,
+#        dvs. der sjølve kodane er. Gjer dette ved å sørgja
+#        for at det er minst to tabulatorteikn (ein eller
+#        annan plass) før skjeteksten.
 #  gawk:  Flytt ord-ID og paradigmekode til starten av linje,
 #        slik at me kan sortera på dei med «sort» (under).
 #  sort: Sorter først etter ord (nyttig ved oppslag på ord som «i»,
@@ -418,9 +421,10 @@ fi
 #  uniq: Fjern duplikatlinjer som kjem etter kvarandre.
 if [ $grpord = 1 ]; then sortering="-k1n,1n"; fi
 if [ $grppara = 1 ]; then sortering="$sortering -k2,2"; fi
+kolstart="	[^	]\{1,\}	<\{0,1\}"
 resultat=$(echo "$oppslag" \
-| grep "\W<\{0,1\}$2" | grep "\W<\{0,1\}$3" | grep "\W<\{0,1\}$4" \
-| grep "\W<\{0,1\}$5" | grep "\W<\{0,1\}$6" | grep "\W<\{0,1\}$7" \
+| grep "$kolstart$2" | grep "$kolstart$3" | grep "$kolstart$4" \
+| grep "$kolstart$5" | grep "$kolstart$6" | grep "$kolstart$7" \
 | gawk -F'\t' 'BEGIN {OFS="\t"; ORS=""} {print $(NF-1), $NF; $(NF-1)=$NF=""; print "\t"$0"\n"}' \
 | eval 'sort -k3,3' $sortering '-k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -k4,4 -s "-t	"' \
 | gawk '{if ($1 != ordid && ordid != "" && "'$grpord'"=="1") {print "==="; } else
