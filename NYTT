@@ -52,6 +52,9 @@ Versjon XXXX-YY-ZZ
   no igjen. (Problemet kom av feil sortering av ord med
   apostrof i, noko som gjorde at ord som stod rett etter
   apostroforda i ordlistefila ikkje fungerte.)
+  
+– Fleire testar («make test»), for å hindra at det uforvarande
+  dukkar opp nye feil i programmet.
 
 
 Versjon 2018-07-05

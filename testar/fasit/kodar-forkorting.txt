@@ -1,0 +1,11 @@
+gå   gådde  adj  <perf-part>  bu    eint  
+gå   gådd   adj  <perf-part>  m/f   ub    eint
+gå   gådd   adj  <perf-part>  nøyt  ub    eint
+---                                       
+gå   gådde  adj  <perf-part>  bu    eint  
+gå   gådd   adj  <perf-part>  m/f   ub    eint
+gå   gått   adj  <perf-part>  nøyt  ub    eint
+===                                       
+gå   gåtte  adj  <perf-part>  bu    eint  
+gå   gått   adj  <perf-part>  m/f   ub    eint
+gå   gått   adj  <perf-part>  nøyt  ub    eint
