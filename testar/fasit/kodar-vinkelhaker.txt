@@ -1,0 +1,5 @@
+springe  sprungne  adj   <perf-part>  fl          
+springe  sprungne  adj   <perf-part>  bu    eint  
+springe  sprungen  adj   <perf-part>  m/f   ub    eint
+springe  sprunge   adj   <perf-part>  nøyt  ub    eint
+springe  sprunge   verb  perf-part                
