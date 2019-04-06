@@ -55,9 +55,9 @@ Versjon XXXX-YY-ZZ
   
 – Vidarefiltrering av ord tek no berre omsyn til sjølve
   ordkodane (ordklassane), ikkje òg grunnordet. Eit søk på
-  «flisleggje fl» vil berre finna fleirtalsforma av ordet
-  «flisleggje», ikkje alle formene (sidan ordet startar
-  med «fl», som er filtreringskriteriet).
+  «flisleggje fl» vil no berre finna fleirtalsforma av ordet
+  «flisleggje», mens det før fann alle formene (sidan sjølve
+  oppslagsordet òg startar med filtreringskriteriet, «fl»).
   
 – Fleire testar («make test»), for å hindra at det uforvarande
   dukkar opp nye feil i programmet.
