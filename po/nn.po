@@ -1,13 +1,13 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# Karl Ove Hufthammer <karl@huftis.org>, 2016, 2018.
 #
+# Karl Ove Hufthammer <karl@huftis.org>, 2016, 2018, 2019.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-07-03 21:30+0200\n"
-"PO-Revision-Date: 2018-07-03 21:27+0100\n"
+"PO-Revision-Date: 2019-04-06 09:48+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
 "Language: nn\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 2.0\n"
+"X-Generator: Lokalize 18.12.3\n"
 
 #: ../appdata/ordbanken.appdata.xml.in.h:1 ../ordbanken.desktop.in.h:1
 msgid "Ordbanken"
@@ -62,7 +62,7 @@ msgstr ""
 
 #: ../appdata/ordbanken.appdata.xml.in.h:6
 msgid "The graphical user interface (Plasma widget)"
-msgstr "Det grafiske brukargrensesnittet (Plasma-skjermelement)"
+msgstr "Det grafiske brukargrensesnittet (Plasma-element)"
 
 #: ../appdata/ordbanken.appdata.xml.in.h:7
 msgid "The command-line user interface"

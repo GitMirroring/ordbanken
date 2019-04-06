@@ -61,6 +61,8 @@ Versjon XXXX-YY-ZZ
   
 – Fleire testar («make test»), for å hindra at det uforvarande
   dukkar opp nye feil i programmet.
+  
+– Mindre forbetringar av AppData-fila.
 
 
 Versjon 2018-07-05

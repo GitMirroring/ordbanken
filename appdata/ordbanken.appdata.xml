@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
  <id>org.huftis.ordbanken</id>
+ <launchable type="desktop-id">ordbanken.desktop</launchable>
  <metadata_license>CC0-1.0</metadata_license>
  <project_license>GPL-3.0+</project_license>
  <name>Ordbanken</name>
@@ -26,8 +27,8 @@
   <screenshot type="default">
    <image>https://huftis.org/bilde/ordbanken-screenshot-plasma-widget.png</image>
    <caption>The graphical user interface (Plasma widget)</caption>
-   <caption xml:lang="nb">Det grafiske brukergrensesnittet (Plasma-skjermelement)</caption>
-   <caption xml:lang="nn">Det grafiske brukargrensesnittet (Plasma-skjermelement)</caption>
+   <caption xml:lang="nb">Det grafiske brukergrensesnittet (Plasma-element)</caption>
+   <caption xml:lang="nn">Det grafiske brukargrensesnittet (Plasma-element)</caption>
   </screenshot>
   <screenshot>
    <image>https://huftis.org/bilde/ordbanken-screenshot-command-line.png</image>
