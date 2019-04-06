@@ -8,7 +8,7 @@ med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
   
-Versjon XXXX-YY-ZZ
+Versjon 2019-04-06
 ──────────────────
 
 – Oppdatert til ny versjon av Norsk ordbank (som anten er
