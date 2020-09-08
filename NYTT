@@ -14,16 +14,16 @@ Versjon 2020-XX-YY
 – Oppdatert til ny versjon av Norsk ordbank (versjon 2019-10-10).
   Sjølv om ordbankfilene er frå 10. oktober 2019, ser det ut til
   at dei først vart offentleggjorde 17. april 2020.
-  
+
   Det var som vanlege nokre tekniske endringar i ordbankfilene,
   noko som medførte mindre justeringar i skriptet som pakkar
   dei ut. Dette gjer at det ikkje er kompatibelt med tidlegare
   versjonar.
-  
+
 – Retta feil som gjorde at nokre moglege programargument som
   starta med «-» eller «--» (eks. «-F» og «--regulært-uttrykk»),
   ikkje vart føreslegne av autofullføringa.
-  
+
 – Gjort ulike skript som programmet brukar, meir robuste.
   Har gått gjennom alle shell- og bash-skripta med verktøyet
   ShellCheck og gjort endringar slik at dette ikkje lenger
@@ -43,7 +43,7 @@ Versjon 2019-04-06
   at førstekolonnen (som berre inneheldt linjenummer) er
   fjerna, og at filene er ferdigsorterte. Dette gjev
   forhåpentlegvis mindre og lesbare diff-ar i framtida.
-  
+
   På grunn av endringane er programmet ikkje lenger
   kompatibelt med «kjeldefiler» frå eldre versjonar av
   Norsk ordbank. Men gamle versjonar av dei «kompilerte»
@@ -69,21 +69,21 @@ Versjon 2019-04-06
 
 – Retta feil som gjorde at delar av argumentforklaringa hamna
   i feil kolonne i hjelpeteksten («ordbanken --hjelp»).
-  
+
 – Oppslag på ordet «la» og nokre andre problemord fungerer
   no igjen. (Problemet kom av feil sortering av ord med
   apostrof i, noko som gjorde at ord som stod rett etter
   apostroforda i ordlistefila ikkje fungerte.)
-  
+
 – Vidarefiltrering av ord tek no berre omsyn til sjølve
   ordkodane (ordklassane), ikkje òg grunnordet. Eit søk på
   «flisleggje fl» vil no berre finna fleirtalsforma av ordet
   «flisleggje», mens det før fann alle formene (sidan sjølve
   oppslagsordet òg startar med filtreringskriteriet, «fl»).
-  
+
 – Fleire testar («make test»), for å hindra at det uforvarande
   dukkar opp nye feil i programmet.
-  
+
 – Mindre forbetringar av AppData-fila.
 
 
@@ -139,25 +139,25 @@ Versjon 2018-05-26
 
 – Mindre, tekniske forbetringar i AppData-fila.
 
-  
+
 Versjon 2016-03-20
 ──────────────────
 
 – Oppdatert fullformsordlistene til 2014-11-04-utgåva frå
   Norsk ordbank. (Det er den nyaste tilgjengelege versjonen
   per 2016-03-20.)
-  
+
 – Fullstendig omskriving av det grafiske brukargrensesnittet,
   frå Python til QML, slik at det fungerer i nyare versjonar
   av KDE, dvs. i Plasma 5. Og no treng ein ikkje lenger 
   trykka «Enter» for å slå opp eit ord; programmet slår opp
   ordet straks søkefeltet er oppdatert.
-  
+
 – Retta problem ved bruk av «look»-kommandoen frå BSD look
   (brukt i blant anna Debian og Ubuntu-baserte distroar).
   No skal bruk av «look» for raske oppslag fungera på alle 
   system (som har «look»).
-  
+
   Sjå https://savannah.nongnu.org/bugs/?46362 for meir
   informasjon om problemet og løysinga.
 
@@ -176,7 +176,7 @@ Versjon 2016-03-20
 – Gjort metadatafiler omsetbare via vanlege .po-filer.
   Merk at brukargrensesnittet til programmet enno ikkje
   er omsetbart; det finst berre på nynorsk.
-  
+
 – Tekniske oppdateringar/forbetringar i .desktop-fila.
 
 
