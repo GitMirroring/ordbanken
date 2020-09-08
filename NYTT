@@ -19,6 +19,15 @@ Versjon 2020-XX-YY
   noko som medførte mindre justeringar i skriptet som pakkar
   dei ut. Dette gjer at det ikkje er kompatibelt med tidlegare
   versjonar.
+  
+– Retta feil som gjorde at nokre moglege programargument som
+  starta med «-» eller «--» (eks. «-F» og «--regulært-uttrykk»),
+  ikkje vart føreslegne av autofullføringa.
+  
+– Gjort ulike skript som programmet brukar, meir robuste.
+  Har gått gjennom alle shell- og bash-skripta med verktøyet
+  ShellCheck og gjort endringar slik at dette ikkje lenger
+  gjev åtvaringar. (Det var òg slik feilen ovanfor vart oppdaga.)
 
 
 Versjon 2019-04-06

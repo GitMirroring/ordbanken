@@ -24,4 +24,4 @@ intltool-update --gettext-package=ordbanken nb
 cd ..
 intltool-merge --xml-style po appdata/ordbanken.appdata.xml.in appdata/ordbanken.appdata.xml
 intltool-merge --desktop-style po ordbanken.desktop.in ordbanken.desktop
-cd -
+cd - || exit

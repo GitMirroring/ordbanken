@@ -19,7 +19,7 @@
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 # Nokre nødvendige variablar, samt standardverdiar.
-mappe="/usr/local/share/ordbanken"
+mappe="/usr//share/ordbanken"
 fargekod=1   # Fargelegg resultatet.
 fargetvang=0 # Men ikkje fargelegg dersom utdata går til eit
              # røyr (med mindre brukaren tvingar det gjennom).
@@ -58,9 +58,10 @@ export POSIXLY_CORRECT=1
 
 # Vis informasjon om korleis skriptet skal brukast.
 bruk() {
-echo -e 'Bruk: ordbanken [VAL] grunnord [KRITERIUM1] [KRITERIUM2] ...
+echo 'Bruk: ordbanken [VAL] grunnord [KRITERIUM1] [KRITERIUM2] ...
 Slår opp ordet «grunnord» i fullformsordlista til Norsk ordbank,
-med eventuell filtrering etter eitt eller fleire kriterium.\n'
+med eventuell filtrering etter eitt eller fleire kriterium.
+'
 
 echo \
 'Verdiar for VAL:
@@ -313,7 +314,7 @@ done
 ord=$1
 
 # Må ha eit oppslagsord. Avslutt viss me ikkje har det.
-if [ ! -n "$ord" ]
+if [ -z "$ord" ]
 then
   bruk
   exit 1
@@ -359,13 +360,13 @@ fi
 hentOppslag() {
   if [ $regular = 1 ]
   then
-    oppslagstekst="$(gawk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' $ordbok)"
+    oppslagstekst="$(gawk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' "$ordbok")"
   elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
                              # bruk «look» om det finst, og «gawk» elles.
   then
-    oppslagstekst="$($LOOK_PROG -- "$1	" $ordbok)"
+    oppslagstekst="$($LOOK_PROG -- "$1	" "$ordbok")"
   else
-    oppslagstekst="$(gawk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' $ordbok)"
+    oppslagstekst="$(gawk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' "$ordbok")"
   fi
   echo "$oppslagstekst"
 }
@@ -375,9 +376,9 @@ oppslag=$(hentOppslag "$ord")
 
 # For nynorsk, prøv å handtera a-infinitiv, ved å søkja etter 
 # same ordet men med a-en til slutt bytt ut med ein e.
-if [ $sprak = "nn" ]
+if [ "$sprak" = "nn" ]
 then
-everb="$(echo $ord | sed -e 's/a$/e/')"
+everb="$(echo "$ord" | sed -e 's/a$/e/')"
 if [ "$everb" != "$ord" ] && [ $regular = 0 ]
 then
   # Hent e-orda (som bør vera verb eller avleidde av verb)
@@ -389,14 +390,14 @@ then
   # ord som inneheld skråstrekar og andre spesialteikn.)
   echo "$oppslagVerb" | gawk '/^$everb	$ord	verb	inf/'
   ordidar=$(echo "$oppslagVerb" | gawk -F'\t' \
-            "/^$(echo $everb | sed 's!\([]\*\$\/&[]\)!\\\1!g')\t$(echo $ord | \
+            "/^$(echo "$everb" | sed 's!\([]\*\$\/&[]\)!\\\1!g')\t$(echo "$ord" | \
             sed 's!\([]\*\$\/&[]\)!\\\1!g')\tverb\tinf/{print "'"\t"$(NF-1)"\t[^\t]\\+$\n"'";}" \
            | grep -v '^$')
 
   # Viss det fanst nokon slike ord, legg dei til i søkjeresultata
   if [ "$ordidar" != "" ]
   then
-    oppslagVerb=$(echo "$oppslagVerb"| grep "$(echo "$ordidar")")
+    oppslagVerb=$(echo "$oppslagVerb" | grep "$ordidar")
     oppslag="$oppslag
 $oppslagVerb"
   fi
@@ -426,7 +427,7 @@ resultat=$(echo "$oppslag" \
 | grep "$kolstart$2" | grep "$kolstart$3" | grep "$kolstart$4" \
 | grep "$kolstart$5" | grep "$kolstart$6" | grep "$kolstart$7" \
 | gawk -F'\t' 'BEGIN {OFS="\t"; ORS=""} {print $(NF-1), $NF; $(NF-1)=$NF=""; print "\t"$0"\n"}' \
-| eval 'sort -k3,3' $sortering '-k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -k4,4 -s "-t	"' \
+| eval 'sort -k3,3' "$sortering" '-k5,5 -k6,6 -k8,8 -k9,9 -k10,10 -k7,7 -k4,4 -s "-t	"' \
 | gawk '{if ($1 != ordid && ordid != "" && "'$grpord'"=="1") {print "==="; } else
           {if ($2 != paradigme && paradigme != "" && "'$grppara'"=="1") {print "---"}};
         ordid=$1; paradigme=$2; print $0 }' \
@@ -434,13 +435,14 @@ resultat=$(echo "$oppslag" \
 | sed 's/^	\+//' | sed 's/	\+$//' \
 | uniq)
 
+#| gawk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2="" }; print $0}' \
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
 then
 
 # Språkkode brukt til oppslag i ordboka på nett
-if [ $sprak = "nn" ]
+if [ "$sprak" = "nn" ]
 then
   urlsprakkode="nynorsk"
 else
@@ -477,7 +479,7 @@ echo \
      PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 
-<html xmlns="http://www.w3.org/1999/xhtml" lang="'$sprak'" xml:lang="'$sprak'">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="'"$sprak"'" xml:lang="'"$sprak"'">
 
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -531,8 +533,8 @@ linjelengd=0$(echo "$resultat" | gawk ' { if ( length > stlengd ) { stlengd = le
 # Formater ord- og paradigmeskiljeteikna som lange strekar som dekkjer
 # heile skjermbreidda.
 resultat=$(echo "$resultat" \
-| gawk -F'\t' 'BEGIN { OFS="\t"; while (o++<'$linjelengd') nyttord=nyttord "═";
-             while (p++<'$linjelengd') nyttparadigme=nyttparadigme "─"; }
+| gawk -F'\t' 'BEGIN { OFS="\t"; while (o++<'"$linjelengd"') nyttord=nyttord "═";
+             while (p++<'"$linjelengd"') nyttparadigme=nyttparadigme "─"; }
       {if ($1=="===") { print nyttord } else
          { if ($1=="---") { print nyttparadigme } else
            { print $0} }}')

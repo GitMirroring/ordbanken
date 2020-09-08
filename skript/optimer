@@ -20,7 +20,7 @@
 
 # Utfør kommandoen på fila oppgjeven som førsteargument.
 sluttfil=$1
-echo $sluttfil # Fila som skal lagast
+echo "$sluttfil" # Fila som skal lagast
 innfil=${sluttfil%.dat}.txt
 
 # Forklaring på kommandoane:
@@ -38,14 +38,14 @@ innfil=${sluttfil%.dat}.txt
 # For forklaring på bruk av «LC_ALL=C» for «sort» her
 # (men ikkje for «look» i sjølve ordbanken-fila), sjå
 # https://savannah.nongnu.org/bugs/?46362
-sed "s/'/’/g" $innfil \
+sed "s/'/’/g" "$innfil" \
 | gawk -F'\t' 'BEGIN {OFS="\t" } {
                 gsub(/<[^>]*[0-9][^>]*> ?/, "", $4);
                 gsub(/ normert/, "", $4);
                 gsub(/ /, "\t", $4);
                 print $2, $3, $4, $1, $5; }' \
 | tr -s '\t' \
-| LC_ALL=C sort > $sluttfil
+| LC_ALL=C sort > "$sluttfil"
 
 # Fjern kjeldefila
-rm $innfil
+rm "$innfil"

@@ -45,7 +45,7 @@ _ordbanken_finn_sprak()
     fi
   fi
 
-  echo $sprak
+  echo "$sprak"
 }
 
 # Hent alle orda frå gjeldande språk som begynner med teksten under skrivemerket.
@@ -55,7 +55,8 @@ _ordbanken_hent_ord()
   sprak=$(_ordbanken_finn_sprak)
 
   # Mappa der ordbankfilene ligg.
-  local ordbanken_mappe="/usr/local/share/ordbanken"
+  local ordbanken_mappe
+  ordbanken_mappe="/usr/local/share/ordbanken"
   
   # Oppslagsordet, der «ord» som "på tvers", 'på tvers'
   # og på\ tvers er utvida/evaluert til «på tvers».
@@ -64,7 +65,8 @@ _ordbanken_hent_ord()
   # men må triksa litt viss ordet ikkje inneheld
   # eit avsluttane hermeteikn. (Det er sikkert ein
   # lurare måte å gjera dette på.)
-  local oppslagsord=$(eval echo "$cur" 2>/dev/null || \
+  local oppslagsord
+  oppslagsord=$(eval echo "$cur" 2>/dev/null || \
                       eval echo "$cur'" 2>/dev/null || \
                       eval echo "$cur\"" 2>/dev/null || "")
   local forslag
@@ -78,9 +80,9 @@ _ordbanken_hent_ord()
     LOOK_FINST=$?
     if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «grep» elles.
     then
-      forslag=$(LC_ALL=C $LOOK_PROG -- "$oppslagsord" $fil)
+      forslag=$(LC_ALL=C $LOOK_PROG -- "$oppslagsord" "$fil")
     else
-      forslag=$(LC_ALL=C grep -- "^$oppslagsord" $fil)
+      forslag=$(LC_ALL=C grep -- "^$oppslagsord" "$fil")
     fi
     echo "$forslag" | cut -f1 | uniq \
     | sed -e "{" -e 's#\\#\\\\#g' -e "s#'#\\\'#g" -e 's#"#\\\"#g' -e "}"
@@ -102,7 +104,8 @@ _ordbanken_hent_klassar()
 
   # Oppslagsordet der «ord» som "på tvers", 'på tvers'
   # og på\ tvers er utvida/evaluert til «på tvers».
-  local oppslagsord=$(eval echo "$prev" 2>/dev/null || 
+  local oppslagsord
+  oppslagsord=$(eval echo "$prev" 2>/dev/null || 
   eval echo "$prev'" 2>/dev/null ||
   eval echo "$prev\"" 2>/dev/null || "")
 
@@ -112,9 +115,9 @@ _ordbanken_hent_klassar()
   then
     if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «gawk» elles.
     then
-      oppslag="$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" $fil)"
+      oppslag="$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" "$fil")"
     else
-      oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' $fil)"
+      oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' "$fil")"
     fi
     # Forklaring:
     #   gawk: Fjern dei to talkodane på slutten av kvar linje
@@ -142,14 +145,15 @@ _ordbanken()
   local cur prev prevprev
 
   # Ikkje del på mellomrom, berre tabulator og linjeskift.
-  local IFS=$(printf '\n\t')
+  local IFS
+  IFS=$(printf '\n\t')
 
   COMPREPLY=()
   cur="${COMP_WORDS[COMP_CWORD]}"
   prev="${COMP_WORDS[COMP_CWORD-1]}"
 
   # Finn òg fram ordet før, om det finst.
-  if [ $COMP_CWORD -gt 1 ]
+  if [ "$COMP_CWORD" -gt 1 ]
   then
     prevprev="${COMP_WORDS[COMP_CWORD-2]}"
   fi
@@ -168,7 +172,7 @@ _ordbanken()
   # er det ingenting å fullføra. Sørg for at dette
   # fungerer sjølv om brukaren har endra namnet
   # på programfila, eller har laga eit alias til ho.
-  if [ $COMP_CWORD -eq 1 ]
+  if [ "$COMP_CWORD" -eq 1 ]
   then
     prev="ordbanken"
   fi
@@ -201,21 +205,22 @@ _ordbanken()
   else
     # Sjå om brukaren alt har valt språk,
     # anten ved at han/ho har definert standardspråk …
+    local sprakvald
     if [[ "$SPRAK_ORDBANKEN" == @(nn|nb) ]]
     then
-      local sprakvald="ja"
+      sprakvald="ja"
     else # … eller ved å definera det på kommandolinja
       for (( i=0; i < ${#COMP_WORDS[@]}-1; i++ ))
       do
         if [[ "${COMP_WORDS[i]}" == @(--sprak|-s|-snn|-snb|--sprak=nn|--sprak=nb) ]]
         then
-          local sprakvald="ja"
+          sprakvald="ja"
         fi
       done
     fi
     if [ -z "$sprakvald" ] # Viss språket ikkje er valt, legg til «--sprak» …
     then
-      COMPREPLY="--sprak"
+      COMPREPLY=( "--sprak" )
     else # … elles hent oversikt over ord som begynner med vald tekst.
       COMPREPLY=( $( compgen -W "$(_ordbanken_hent_ord)" -- ) )
       # "cur" på slutten her er uødvendig, og fører til problem med

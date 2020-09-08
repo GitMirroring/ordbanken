@@ -46,18 +46,18 @@ cd ..
 # er like på nynorsk og bokmål.
 for fil in *Norsk_ordbank_nno_2012/*.txt
 do
-  mv $fil $(basename ${fil%_2012.txt}_nn.txt)
+  mv "$fil" "$(basename "${fil%_2012.txt}"_nn.txt)"
 done
 mv -f fullformer_nn.txt fullformsliste_nn.txt # For å ha same namneform som for bokmål
 for fil in *Norsk_ordbank_nob_2005/*.txt
 do
-  mv $fil $(basename ${fil%.txt}_nb.txt)
+  mv "$fil" "$(basename "${fil%.txt}"_nb.txt)"
 done
 rm -f leddanalyse_*.txt
 
 
 # Filene skal ikkje vera køyrbare …
-chmod -x *.txt
+chmod -x ./*.txt
 
 
 # Filene er koda som Windows-1252,
@@ -66,9 +66,9 @@ chmod -x *.txt
 tmpfil=$(mktemp)
 for fil in *.txt
 do
-  iconv -f windows-1252 -t utf8 $fil -o $tmpfil
-  mv $tmpfil $fil
-  dos2unix $fil
+  iconv -f windows-1252 -t utf8 "$fil" -o "$tmpfil"
+  mv "$tmpfil" "$fil"
+  dos2unix "$fil"
 done
 
 
@@ -81,39 +81,39 @@ done
 # og må passa på at me ikkje sorterer vekk overskriftslinja.
 sorter() {
   tmpfil=$(mktemp)
-  cut -d'	' -f2- $1 > $tmpfil
-  overskrift=$(head -1 $tmpfil)
-  echo "$overskrift" > $1
-  tail -n +2 $tmpfil | sort --stable -t'	' ${@:2} >> $1
+  cut -d'	' -f2- "$1" > "$tmpfil"
+  overskrift=$(head -1 "$tmpfil")
+  echo "$overskrift" > "$1"
+  tail -n +2 "$tmpfil" | sort --stable -t'	' "${@:2}" >> "$1"
 }
 
 # Dei ulike filene treng ulik sortering
 for fil in paradigme_boying*.txt
 do
-  sorter $fil -k 1n,1 -k 1,1 -k 2n,2
+  sorter "$fil" -k 1n,1 -k 1,1 -k 2n,2
 done
 
 for fil in paradigme_n*.txt
 do
-  sorter $fil -k 1n,1 -k 1,1
+  sorter "$fil" -k 1n,1 -k 1,1
 done
 
 for fil in lemma_n*.txt
 do
-  sorter $fil -k 1n
+  sorter "$fil" -k 1n
 done
 
 for fil in lemma_paradigme*.txt
 do
-  sorter $fil -k 1n,1 -k 2n
+  sorter "$fil" -k 1n,1 -k 2n
 done
 
 for fil in fullformsliste*.txt
 do
-  sorter $fil -k 1n,1 -k 4n,4 -k 5n,5 -k 3,3 -k 2,2
+  sorter "$fil" -k 1n,1 -k 4n,4 -k 5n,5 -k 3,3 -k 2,2
 done
 
 
 # Fjern dei utpakka mappene og filene der.
-rmdir $mappe_nn $mappe_nb
+rmdir "$mappe_nn" "$mappe_nb"
 
