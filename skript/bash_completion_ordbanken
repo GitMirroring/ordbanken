@@ -191,12 +191,13 @@ _ordbanken()
 
   # Tips om gyldige argument som startar med «-».
   if [[ "$cur" == -* ]] && [ "$prev" != "--" ]; then
-    COMPREPLY=( $( compgen -W '--sprak	-snn	-snb	-e	--eksempel	-f	--fargekod	\
-    -F	--ikkje-fargekod	-g	--grupper-ord	-G	--ikkje-grupper-ord	\
-    -p	--grupper-paradigme	-P	--ikkje-grupper-paradigme	-r	\
-    --regulært-uttrykk	--tekst	--html	\
-    -h	--hjelp	-v	--versjon'\
-    -- "$cur" ) )
+    local strekargument
+    strekargument='--sprak	-snn	-snb	-e	--eksempel	-f	--fargekod	'
+    strekargument+='-F	--ikkje-fargekod	-g	--grupper-ord	-G	--ikkje-grupper-ord	'
+    strekargument+='-p	--grupper-paradigme	-P	--ikkje-grupper-paradigme	-r	'
+    strekargument+='--regulært-uttrykk	--tekst	--html	'
+    strekargument+='-h	--hjelp	-v	--versjon'  
+    COMPREPLY=( $( compgen -W "$strekargument" -- "$cur") )
   else
     # Sjå om brukaren alt har valt språk,
     # anten ved at han/ho har definert standardspråk …
