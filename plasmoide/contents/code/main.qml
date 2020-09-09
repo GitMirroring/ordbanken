@@ -64,12 +64,17 @@ Item {
 
             }
             
+            // Tekstforklaring/innleiingstekst til avkryssingsboks
+            PlasmaComponents.Label {
+                text: "Grupper etter:"
+            }
+            
             // Avkryssingsboks for ordgruppering
             PlasmaComponents.CheckBox {
                 id: grupper_ord
                 checked: true
                 clip: true
-                text: "Grupper etter ord"
+                text: "Ord"
                 
                 // Endra innstillingane når brukaren krysser på/av
                 onClicked:{
@@ -85,7 +90,7 @@ Item {
                 id: grupper_paradigme
                 checked: true
                 clip: true
-                text: "Grupper etter bøyingsparadigme"
+                text: "Paradigme"
                 
                 // Endra innstillingane når brukaren krysser på/av
                 onClicked:{
