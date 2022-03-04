@@ -8,6 +8,13 @@ med denne kommandoen:
   svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
 
 
+Versjon 2022-XX-YY
+──────────────────
+
+– Oppdaterte lenkjene i HTML-resultatvisinga til å visa til
+  dei nye nettordbøkene (https://ordbokene.no/).
+
+
 Versjon 2020-09-10
 ──────────────────
 

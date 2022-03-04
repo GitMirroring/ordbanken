@@ -1,7 +1,7 @@
 #!/bin/sh
 # ordbanken – oppslag i Norsk ordbank etter ord som tilfredstiller visse kriterium.
 #
-# Copyright © 2008–2013, 2016, 2018–2020 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008–2013, 2016, 2018–2020, 2022 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -36,7 +36,7 @@ fi
 
 # Versjonsnummer og copyright-år.
 versjon='2020-09-10'
-copyar='2008–2013, 2016, 2018–2020'
+copyar='2008–2013, 2016, 2018–2020, 2022'
 
 # Namn og e-post til forfattar og adresse for feilrapportar.
 adresse_forfattar='Karl Ove Hufthammer <karl@huftis.org>'
@@ -444,9 +444,9 @@ then
 # Språkkode brukt til oppslag i ordboka på nett
 if [ "$sprak" = "nn" ]
 then
-  urlsprakkode="nynorsk"
+  urlsprakkode="nn"
 else
-  urlsprakkode="bokmaal"
+  urlsprakkode="bm"
 fi
 
 # Lag sjølve tabellen, men lenkjer til nettordbøkene, og med fargekoding.
@@ -455,7 +455,7 @@ html=$(echo "$resultat" \
 gsub("<", "\\&lt;", $0)
 if ($0=="===")  {print "    </tbody>\n    <tbody>"} else {
   if( $0=="---")  { klasse=klasse" nyttparadigme"; getline }
-  linje="      <tr>\n        <td><a href=\"https://ordbok.uib.no/perl/ordbok.cgi?OPP=###"$1"###&amp;"urlsprakkode"=+\">"$1"</a></td>"
+  linje="      <tr>\n        <td><a href=\"https://ordbokene.no/"urlsprakkode"/###"$1"###\">"$1"</a></td>"
   $1=""
   linje=linje$0
   gsub("\t","</td>\n        <td>",linje)
