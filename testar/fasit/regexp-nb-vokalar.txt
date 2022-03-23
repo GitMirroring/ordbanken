@@ -18,6 +18,11 @@ fiskeøyeobjektiv  fiskeøyeobjektiv     subst  nøyt  appell  ent  ub
 fiskeøyeobjektiv  fiskeøyeobjektivene  subst  nøyt  appell  fl   be
 fiskeøyeobjektiv  fiskeøyeobjektiver   subst  nøyt  appell  fl   ub
 ===                                                              
+freiøying         freiøyingen          subst  mask  appell  ent  be
+freiøying         freiøying            subst  mask  appell  ent  ub
+freiøying         freiøyingene         subst  mask  appell  fl   be
+freiøying         freiøyinger          subst  mask  appell  fl   ub
+===                                                              
 husleieauke       husleieauken         subst  mask  appell  ent  be
 husleieauke       husleieauke          subst  mask  appell  ent  ub
 husleieauke       husleieaukene        subst  mask  appell  fl   be

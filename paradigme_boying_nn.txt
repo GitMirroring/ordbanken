@@ -1742,6 +1742,7 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 45E	2	pronomen, normal	denne
 45F	1	pronomen, normal	dokker
 45F	2	pronomen, normal	dokker
+45G	1	pronomen, enkel	
 046	1	verb, normal	y+je
 046	2	verb, normal	y+ja
 046	3	verb, normal	y+
@@ -1835,6 +1836,22 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 48G	6	determinativ, <adj>	are
 48G	7	determinativ, <adj>	ast
 48G	8	determinativ, <adj>	aste
+48GA	1	determinativ, <adj>	
+48GA	2	determinativ, <adj>	
+48GA	3	determinativ, <adj>	
+48GA	4	determinativ, <adj>	e
+48GA	5	determinativ, <adj>	
+48GA	6	determinativ, <adj>	-
+48GA	7	determinativ, <adj>	-
+48GA	8	determinativ, <adj>	-
+48GB	1	determinativ, <adj>	
+48GB	2	determinativ, <adj>	
+48GB	3	determinativ, <adj>	
+48GB	4	determinativ, <adj>	e
+48GB	5	determinativ, <adj>	e
+48GB	6	determinativ, <adj>	-
+48GB	7	determinativ, <adj>	-
+48GB	8	determinativ, <adj>	-
 48H	1	determinativ, enkel	
 48I	1	determinativ, <adj>	eigen
 48I	2	determinativ, <adj>	eiga
@@ -4006,6 +4023,21 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 154	13	verb, normal	bli
 154	14	verb, normal	-
 154	15	verb, normal	-
+154A	1	verb, normal	bli
+154A	2	verb, normal	-
+154A	3	verb, normal	blir
+154A	4	verb, normal	-
+154A	5	verb, normal	vart
+154A	6	verb, normal	blitt
+154A	7	verb, normal	blitt
+154A	8	verb, normal	blitt
+154A	9	verb, normal	-
+154A	10	verb, normal	blitt
+154A	11	verb, normal	blitt
+154A	12	verb, normal	blivande
+154A	13	verb, normal	bli
+154A	14	verb, normal	-
+154A	15	verb, normal	-
 155	1	verb, normal	bli
 155	2	verb, normal	-
 155	3	verb, normal	blir
@@ -15715,6 +15747,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 434	2	verb, st-verb	est
 434	3	verb, st-verb	test
 434	4	verb, st-verb	st
+434A	1	verb, st-verb	ast
+434A	2	verb, st-verb	ast
+434A	3	verb, st-verb	test
+434A	4	verb, st-verb	st
 435	1	verb, st-verb	++ast
 435	2	verb, st-verb	++est
 435	3	verb, st-verb	+test
@@ -15972,6 +16008,13 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 515	5	adjektiv	-
 515	6	adjektiv	-
 515	7	adjektiv	-
+518	1	adjektiv	dårleg
+518	2	adjektiv	dårlege
+518	3	adjektiv	dårlege
+518	4	adjektiv	dårleg
+518	5	adjektiv	verre
+518	6	adjektiv	verst
+518	7	adjektiv	verste
 519	1	adjektiv	-
 519	2	adjektiv	-
 519	3	adjektiv	-
@@ -15986,6 +16029,14 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 520	5	adjektiv	are
 520	6	adjektiv	st
 520	7	adjektiv	ste
+525	1	adjektiv, ulik m/f	litenvoren
+525	2	adjektiv, ulik m/f	litavoren
+525	3	adjektiv, ulik m/f	litevore
+525	4	adjektiv, ulik m/f	småvorne
+525	5	adjektiv, ulik m/f	småvorne
+525	6	adjektiv, ulik m/f	-
+525	7	adjektiv, ulik m/f	-
+525	8	adjektiv, ulik m/f	-
 529	1	adjektiv	
 529	2	adjektiv	
 529	3	adjektiv	
@@ -16021,6 +16072,34 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 533	5	adjektiv	are
 533	6	adjektiv	ast
 533	7	adjektiv	aste
+534	1	adjektiv	gammal
+534	2	adjektiv	gamle
+534	3	adjektiv	gamle
+534	4	adjektiv	gammalt
+534	5	adjektiv	-
+534	6	adjektiv	-
+534	7	adjektiv	-
+535	1	adjektiv	gamal
+535	2	adjektiv	gamle
+535	3	adjektiv	gamle
+535	4	adjektiv	gamalt
+535	5	adjektiv	-
+535	6	adjektiv	-
+535	7	adjektiv	-
+536	1	adjektiv	
+536	2	adjektiv	e
+536	3	adjektiv	e
+536	4	adjektiv	tt
+536	5	adjektiv	-
+536	6	adjektiv	-
+536	7	adjektiv	-
+537	1	adjektiv	
+537	2	adjektiv	
+537	3	adjektiv	
+537	4	adjektiv	tt
+537	5	adjektiv	-
+537	6	adjektiv	-
+537	7	adjektiv	-
 540	1	adjektiv	++
 540	2	adjektiv	++e
 540	3	adjektiv	++e
@@ -16042,6 +16121,13 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 550	5	adjektiv	++are
 550	6	adjektiv	++ast
 550	7	adjektiv	++aste
+551	1	adjektiv	+
+551	2	adjektiv	++e
+551	3	adjektiv	++e
+551	4	adjektiv	+t
+551	5	adjektiv	-
+551	6	adjektiv	-
+551	7	adjektiv	-
 553	1	adjektiv	+
 553	2	adjektiv	++e
 553	3	adjektiv	++e
@@ -16049,6 +16135,13 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 553	5	adjektiv	-
 553	6	adjektiv	-
 553	7	adjektiv	-
+554	1	adjektiv	+
+554	2	adjektiv	++e
+554	3	adjektiv	++e
+554	4	adjektiv	+
+554	5	adjektiv	++are
+554	6	adjektiv	++ast
+554	7	adjektiv	++aste
 556	1	adjektiv	is
 556	2	adjektiv	se
 556	3	adjektiv	se
@@ -16133,6 +16226,13 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 572G	5	adjektiv	-
 572G	6	adjektiv	-
 572G	7	adjektiv	-
+572H	1	adjektiv	en
+572H	2	adjektiv	ne
+572H	3	adjektiv	ne
+572H	4	adjektiv	ent
+572H	5	adjektiv	-
+572H	6	adjektiv	-
+572H	7	adjektiv	-
 572T	1	adjektiv	en
 572T	2	adjektiv	ne
 572T	3	adjektiv	ne
@@ -16154,6 +16254,13 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 575	5	adjektiv	+%are
 575	6	adjektiv	+%ast
 575	7	adjektiv	+%aste
+575G	1	adjektiv	++e%
+575G	2	adjektiv	+%e
+575G	3	adjektiv	+%e
+575G	4	adjektiv	++e%t
+575G	5	adjektiv	-
+575G	6	adjektiv	-
+575G	7	adjektiv	-
 577	1	adjektiv	++en
 577	2	adjektiv	+ne
 577	3	adjektiv	+ne
@@ -16238,10 +16345,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 595	5	adjektiv	-
 595	6	adjektiv	-
 595	7	adjektiv	-
-598	1	adjektiv	-
+598	1	adjektiv	få
 598	2	adjektiv	fåe
 598	3	adjektiv	fåe
-598	4	adjektiv	-
+598	4	adjektiv	fått
 598	5	adjektiv	færre
 598	6	adjektiv	færrast
 598	7	adjektiv	færraste
@@ -16252,10 +16359,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 599	5	adjektiv	nare
 599	6	adjektiv	nast
 599	7	adjektiv	naste
-600	1	adjektiv	-
+600	1	adjektiv	få
 600	2	adjektiv	få
 600	3	adjektiv	få
-600	4	adjektiv	-
+600	4	adjektiv	fått
 600	5	adjektiv	færre
 600	6	adjektiv	færrast
 600	7	adjektiv	færraste
@@ -16400,6 +16507,21 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 619	5	adjektiv	verre
 619	6	adjektiv	verst
 619	7	adjektiv	verste
+620	1	adjektiv	mykjen
+620	2	adjektiv	-
+620	3	adjektiv	-
+620	4	adjektiv	mykje
+620	5	adjektiv	-
+620	6	adjektiv	-
+620	7	adjektiv	-
+620A	1	adjektiv, ulik m/f	mykjen
+620A	2	adjektiv, ulik m/f	mykji
+620A	3	adjektiv, ulik m/f	mykje
+620A	4	adjektiv, ulik m/f	-
+620A	5	adjektiv, ulik m/f	-
+620A	6	adjektiv, ulik m/f	-
+620A	7	adjektiv, ulik m/f	-
+620A	8	adjektiv, ulik m/f	-
 621	1	adjektiv	-
 621	2	adjektiv	-
 621	3	adjektiv	-
@@ -16563,6 +16685,46 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 662	6	adjektiv, ulik m/f	-
 662	7	adjektiv, ulik m/f	-
 662	8	adjektiv, ulik m/f	-
+663	1	adjektiv, ulik m/f	liten
+663	2	adjektiv, ulik m/f	lita
+663	3	adjektiv, ulik m/f	lite
+663	4	adjektiv, ulik m/f	litle
+663	5	adjektiv, ulik m/f	små
+663	6	adjektiv, ulik m/f	-
+663	7	adjektiv, ulik m/f	-
+663	8	adjektiv, ulik m/f	-
+664	1	adjektiv, ulik m/f	liten
+664	2	adjektiv, ulik m/f	lita
+664	3	adjektiv, ulik m/f	lite
+664	4	adjektiv, ulik m/f	litle
+664	5	adjektiv, ulik m/f	småe
+664	6	adjektiv, ulik m/f	-
+664	7	adjektiv, ulik m/f	-
+664	8	adjektiv, ulik m/f	-
+665	1	adjektiv, ulik m/f	liten
+665	2	adjektiv, ulik m/f	lita
+665	3	adjektiv, ulik m/f	lite
+665	4	adjektiv, ulik m/f	vesle
+665	5	adjektiv, ulik m/f	små
+665	6	adjektiv, ulik m/f	-
+665	7	adjektiv, ulik m/f	-
+665	8	adjektiv, ulik m/f	-
+666	1	adjektiv, ulik m/f	liten
+666	2	adjektiv, ulik m/f	lita
+666	3	adjektiv, ulik m/f	lite
+666	4	adjektiv, ulik m/f	vesle
+666	5	adjektiv, ulik m/f	småe
+666	6	adjektiv, ulik m/f	-
+666	7	adjektiv, ulik m/f	-
+666	8	adjektiv, ulik m/f	-
+667	1	adjektiv, ulik m/f	liten
+667	2	adjektiv, ulik m/f	lita
+667	3	adjektiv, ulik m/f	lite
+667	4	adjektiv, ulik m/f	vesle
+667	5	adjektiv, ulik m/f	vesle
+667	6	adjektiv, ulik m/f	-
+667	7	adjektiv, ulik m/f	-
+667	8	adjektiv, ulik m/f	-
 669	1	adjektiv, adverbtype	lenge
 669	2	adjektiv, adverbtype	lengre
 669	3	adjektiv, adverbtype	lengst
@@ -16590,6 +16752,12 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 677	1	adjektiv, adverbtype	
 677	2	adjektiv, adverbtype	mare
 677	3	adjektiv, adverbtype	mast
+678	1	adjektiv, adverbtype	ille
+678	2	adjektiv, adverbtype	verre
+678	3	adjektiv, adverbtype	verst
+679	1	adjektiv, adverbtype	gjerne
+679	2	adjektiv, adverbtype	heller
+679	3	adjektiv, adverbtype	helst
 680	1	adverb	
 681	1	adjektiv, adverbtype	lenge
 681	2	adjektiv, adverbtype	lenger
@@ -16657,6 +16825,14 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 711	2	substantiv	en
 711	3	substantiv	e
 711	4	substantiv	i
+715	1	substantiv	
+715	2	substantiv	-en
+715	3	substantiv	-
+715	4	substantiv	-
+716	1	substantiv	
+716	2	substantiv	en
+716	3	substantiv	-
+716	4	substantiv	-
 720	1	substantiv	e+
 720	2	substantiv	e+en
 720	3	substantiv	+ar
@@ -16873,6 +17049,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 781	2	substantiv	en
 781	3	substantiv	
 781	4	substantiv	ene
+781A	1	substantiv	
+781A	2	substantiv	en
+781A	3	substantiv	
+781A	4	substantiv	ane
 782	1	substantiv	broder
 782	2	substantiv	broderen
 782	3	substantiv	brødrar
@@ -16977,6 +17157,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 806	2	substantiv	-et
 806	3	substantiv	
 806	4	substantiv	-i
+807	1	substantiv	
+807	2	substantiv	et
+807	3	substantiv	-
+807	4	substantiv	-
 808	1	substantiv	e
 808	2	substantiv	et
 808	3	substantiv	er
@@ -17013,6 +17197,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 817	2	substantiv	+%et
 817	3	substantiv	+%ar
 817	4	substantiv	+%ane
+818	1	substantiv	
+818	2	substantiv	et
+818	3	substantiv	ar
+818	4	substantiv	eane
 822	1	substantiv	++e%
 822	2	substantiv	+%et
 822	3	substantiv	++e%

@@ -579,6 +579,7 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 45D	1	pronomen, normal	
 45D	2	pronomen, normal	
 45E	1	pronomen, enkel	
+45F	1	pronomen, enkel	
 046	1	verb, normal	e
 046	2	verb, normal	er
 046	3	verb, normal	es
@@ -637,6 +638,16 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 049	10	verb, normal	ende
 049	11	verb, normal	
 49A	1	determinativ, enkel	
+49AB	1	determinativ, <adj>	sjøl
+49AB	2	determinativ, <adj>	sjøl
+49AB	3	determinativ, <adj>	sjøl
+49AB	4	determinativ, <adj>	sjølve
+49AB	5	determinativ, <adj>	sjøl
+49AC	1	determinativ, <adj>	sjøl
+49AC	2	determinativ, <adj>	sjøl
+49AC	3	determinativ, <adj>	sjøl
+49AC	4	determinativ, <adj>	sjølve
+49AC	5	determinativ, <adj>	sjølve
 49B	1	determinativ, enkel	
 49C	1	determinativ	annen
 49C	2	determinativ	anna
@@ -684,6 +695,16 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 49Q	2	determinativ	mang ei
 49Q	3	determinativ	mangt et
 49Q	4	determinativ	mange
+49R	1	determinativ, <adj>	annen
+49R	2	determinativ, <adj>	annen
+49R	3	determinativ, <adj>	anna
+49R	4	determinativ, <adj>	andre
+49R	5	determinativ, <adj>	andre
+49AA	1	determinativ, <adj>	selv
+49AA	2	determinativ, <adj>	selv
+49AA	3	determinativ, <adj>	selv
+49AA	4	determinativ, <adj>	selve
+49AA	5	determinativ, <adj>	selv
 050	1	verb, normal	e
 050	2	verb, normal	er
 050	3	verb, normal	es
@@ -4272,6 +4293,13 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 633	5	adjektiv	-
 633	6	adjektiv	-
 633	7	adjektiv	-
+634	1	adjektiv	dårlig
+634	2	adjektiv	dårlige
+634	3	adjektiv	dårlige
+634	4	adjektiv	dårlig
+634	5	adjektiv	verre
+634	6	adjektiv	verst
+634	7	adjektiv	verste
 640	1	adjektiv, adverbtype	lenge
 640	2	adjektiv, adverbtype	lengre
 640	3	adjektiv, adverbtype	lengst
@@ -4497,6 +4525,12 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 679	1	adjektiv, adverbtype	titt
 679	2	adjektiv, adverbtype	tiere
 679	3	adjektiv, adverbtype	tiest
+680	1	adjektiv, adverbtype	ille
+680	2	adjektiv, adverbtype	verre
+680	3	adjektiv, adverbtype	verst
+681	1	adjektiv, adverbtype	gjerne
+681	2	adjektiv, adverbtype	heller
+681	3	adjektiv, adverbtype	helst
 686	1	adjektiv, adverbtype	
 686	2	adjektiv, adverbtype	mere
 686	3	adjektiv, adverbtype	mest
@@ -4511,7 +4545,6 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 693	1	subjunksjon	
 694	1	interjeksjon	
 695	1	adverb	
-696	1	subjunksjon	
 697	1	konjunksjon	
 698	1	subjunksjon	
 699	1	konjunksjon	
@@ -4547,10 +4580,18 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 707	2	substantiv	e%en
 707	3	substantiv	e%er
 707	4	substantiv	e%ene
+708	1	substantiv	
+708	2	substantiv	-en
+708	3	substantiv	-
+708	4	substantiv	-
 709	1	substantiv	
 709	2	substantiv	en
 709	3	substantiv	e
 709	4	substantiv	ene
+710	1	substantiv	
+710	2	substantiv	en
+710	3	substantiv	-
+710	4	substantiv	-
 711	1	substantiv	
 711	2	substantiv	en
 711	3	substantiv	er
@@ -4852,6 +4893,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 791	2	substantiv	
 791	3	substantiv	-
 791	4	substantiv	-
+792	1	substantiv	ter
+792	2	substantiv	teren
+792	3	substantiv	tres
+792	4	substantiv	terne
 795	1	substantiv, ubøy	
 800	1	substantiv	
 800	2	substantiv	et
@@ -5205,6 +5250,10 @@ PARADIGME_ID	BOY_NUMMER	BOY_GRUPPE	BOY_UTTRYKK
 886	2	substantiv	sekulumet
 886	3	substantiv	sekler
 886	4	substantiv	sekla
+889	1	substantiv	
+889	2	substantiv	et
+889	3	substantiv	-
+889	4	substantiv	-
 890	1	substantiv, ubøy	
 895	1	substantiv, ubøy	
 900	1	substantiv	

@@ -8,6 +8,11 @@ krossferd   krossferd     subst  fem   appell  eint  ub
 krossferd   krossferdene  subst  fem   appell  fl    bu
 krossferd   krossferder   subst  fem   appell  fl    ub
 ===                                                  
+krosslagd   krosslagde    adj    pos   fl            
+krosslagd   krosslagde    adj    pos   bu      eint  
+krosslagd   krosslagd     adj    pos   m/f     ub    eint
+krosslagd   krosslagt     adj    pos   nøyt    ub    eint
+===                                                  
 krossved    krossveden    subst  mask  appell  eint  bu
 krossved    krossved      subst  mask  appell  eint  ub
 krossved    krossvedane   subst  mask  appell  fl    bu

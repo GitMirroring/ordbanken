@@ -237,6 +237,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 45D	pronomen, normal	pron pers 3 eint fem			noka	830
 45E	pronomen, normal	pron pers 3 eint mask fem			denne	1592
 45F	pronomen, normal	pron pers 2 fl hum			dokker	1593
+45G	pronomen, enkel	pron	objektsform		dykk	1682
 046	verb, normal	verb	svak vokalskifte_Y>U>U J-bortfall pre_uten_J pret_TE	fullst	drysje	17
 046K1	verb, normal	verb	svak vokalskifte_Y>U>U J-bortfall pre_uten_J pret_TE	fullst som 046, men med as-inf	drysje	1063
 46A	determinativ	det kvant			korgje	440
@@ -256,6 +257,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 48E	determinativ, enkel	det dem nøyt eint			dette	467
 48F	determinativ, enkel	det dem fl			desse	468
 48G	determinativ, <adj>	det forst <adj>	nøyt_0_flt_0	fullst	sjølv	1635
+48GA	determinativ, <adj>	det forst <adj>	nøyt0_flt_0	uten_plur	sjølv	1670
+48GB	determinativ, <adj>	det forst <adj>	nøyt_0_pl_e	utan_grad	sjølv	1671
 48H	determinativ, enkel	det dem nøyt eint			det	469
 48I	determinativ, <adj>	det forst <adj>		enkelttilfelle	eigen -	470
 48J	determinativ, <adj>	det forst <adj>		enkelttilfelle	eigen -	471
@@ -438,6 +441,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 153	verb, normal	verb	uten_attr	langform_av_152	have	75
 153K1	verb, normal	verb	uten_attr	langform_av_152 som 153, men med as-inf	have	1123
 154	verb, normal	verb	sterk vokalskifte_I>EI>I på_rotvokal suppletivV prespart_RK_ANDE	''overgang fra en tilstand til en annen'' enkelttilfelle	bli -	76
+154A	verb, normal	verb	sterk vokalskifte	"overgang fra en tilstand til en annen" enkelttilfelle	bli -	1654
 155	verb, normal	verb	sterk vokalskifte_I>EI>I på_rotvokal suppletivV prespart_RK_ANDE	''overgang fra en tilstand til en annen'' enkelttilfelle	bli -	77
 156	verb, normal	verb	sterk vokalskifte_I>EI>I	''drukne''	blive -	78
 156K1	verb, normal	verb	sterk vokalskifte_I>EI>I	''drukne'' som 156, men med as-inf	blive -	1124
@@ -734,7 +738,6 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 268K1	verb, normal	verb	sterk vokalskifte_I>A>E uten_attr	 som 268, men med as-inf	sitte -	1266
 268K2	verb, normal	verb	sterk vokalskifte_I>A>E uten_attr	 som 268KL, men med as-inf	sitte -	1267
 268KL	verb, normal	verb	sterk vokalskifte_I>A>E uten_attr		sitte -	931
-268å	adjektiv	adjektiv				1602
 269	verb, normal	verb	sterk vokalskifte_E>A>O J-bortfall pres_0	fullst	skjere -	161
 269K1	verb, normal	verb	sterk vokalskifte_E>A>O J-bortfall pres_0	fullst som 269, men med as-inf	skjere -	1268
 269K2	verb, normal	verb	sterk vokalskifte_E>A>O J-bortfall pres_0	fullst som 269KL, men med as-inf	skjere -	1269
@@ -1224,6 +1227,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 432	verb, st-verb	verb	på_st svak pret_DE J-bortfall forenkl		styggjast	354
 433	verb, st-verb	verb	på_st svak pret_A/TE på_T		ordskiftast -	355
 434	verb, st-verb	verb	på_st svak pret_TE		synast	356
+434A	verb, st-verb	verb	på_st svak pres ast pret est	blanda bøying	tynnast	1665
 435	verb, st-verb	verb	på_st svak pret_TE forenkl		dimmast -	357
 436	verb, st-verb	verb	på_st svak pret_TE J		likjast	358
 437	verb, st-verb	verb	på_st svak pret_TE forenkl J		tekkjast	359
@@ -1252,7 +1256,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 457	pronomen, normal	pron pers 2 fl hum			de	428
 458	pronomen, normal	pron pers 3 fl hum			dei	429
 459	pronomen, normal	pron refl eint/fl			seg	430
-460	pronomen, normal	pron pers eint hum			ein	431
+460	pronomen, normal	pron pers 3 eint hum			ein	431
 461	pronomen, normal	pron pers 2 fl høflig			De	432
 462	pronomen, normal	pron pers 3 eint mask			han -	433
 463	pronomen, normal	pron pers 3 eint fem			ho -	434
@@ -1296,17 +1300,25 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 510	adjektiv	adj	nøyt_0	fullst	svart	500
 511	adjektiv	adj	nøyt_0 u_gradbøy	fullst	synst	501
 515	adjektiv	adj <ordenstal>			første	502
+518	adjektiv	adj	suppletiv	enkelttilfelle	dårleg	1660
 519	adjektiv	adj		enkelttilfelle	verre	846
 520	adjektiv	adj	utskyt_A_05V_06V nøyt_0		heilag -	503
+525	adjektiv, ulik m/f	adj	u_gradbøying	enkelttilfelle	litenvoren	1672
 529	adjektiv	adj	nøyt_TT	einskilddøme	små -	1629
 530	adjektiv	adj	nøyt_TT	fullst	fri	504
 531	adjektiv	adj	02_0/E nøyt_TT	fullst	trå-	505
 532	adjektiv	adj	ubøy		aparte - 	506
 533	adjektiv	adj	02_0/E nøyt_0/TT	fullst	trendy -	507
+534	adjektiv	adj	utan komparasjon	gammal i sms	eldgammal	1655
+535	adjektiv	adj	utan komparasjon	gamal i samasetjingar	eldgamal	1656
+536	adjektiv	adj	nøyt_TT uten komparasjon som_530	adj på vokal i sms utan komparasjon	ansvarsfri	1668
+537	adjektiv	adj	nøyt_TT uten komparasjon pos_lik_531	adj på vokal i sms uten komparasjon	-blå	1669
 540	adjektiv	adj	nøyt_-T	fullst	frekk	508
 541	adjektiv	adj	bare pos nøyt_-t	bare pos	eventuell	1653
 550	adjektiv	adj	MM	fullst	tam	509
+551	adjektiv	adj	som 550 uten gradbøying	på  _M	tom i sms	1679
 553	adjektiv	adj	MM bare_positiv nøyt_0/T		omfram -	510
+554	adjektiv	adj		MM som 553_med gradbøying	hot	1680
 556	adjektiv	adj		enkelttilfelle	ymis	511
 557	adjektiv	adj		enkelttilfelle	emeritus	512
 558	adjektiv	adj			ufredt	513
@@ -1319,9 +1331,11 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 571	adjektiv	adj	på_E+ utskyt_E u_gradbøy	positiv	kapabel	1651
 572	adjektiv	adj	på_EN utskyt_E nøyt_--E/--I	fullst	kresen -	519
 572G	adjektiv	adj	på_EN utskyt_E nøyt_--E/--I u_gradbøy			1636
+572H	adjektiv	adj	på_EN utskyt_E nøyt_--ENT u_gradbøy	som 572G uten gradbøyning	andpusten	1661
 572T	adjektiv	adj	på_EN utskyt_E nøyt_--ENT til erstating for paradigmer fra i-mål	fullst	kresen -	1581
 573	adjektiv	adj	på_EN utskyt_E nøyt_--E/--I	fullst	kresen -	520
 575	adjektiv	adj	dobbeltkons_like på_ER utskyt_E forenkl	fullst	bitter	521
+575G	adjektiv	adj	dobbeltkons_like på_ER _EL utskyt_E forenkl	som 575 uten komparasjon	femdobbel	1673
 577	adjektiv	adj	dobbeltkons_like på_EN utskyt_E forenkl nøyt_--E/--I	fullst	guffen -	522
 577T	adjektiv	adj	dobbeltkons_like på_EN utskyt_E forenkl nøyt_--E/--I	fullst	guffen -	1582
 578	adjektiv	adj	dobbeltkons_like på_EN utskyt_E forenkl nøyt_--E/--I	fullst	guffen -	523
@@ -1357,6 +1371,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 617	adjektiv	adj	suppletiv uten_02 uten_nøyt	dobbeltform_av_618	mye	548
 618	adjektiv	adj	suppletiv	dobbeltform_av_617	mykje	549
 619	adjektiv	adj		fullst enkelttilfelle	vond	550
+620	adjektiv	adj	uten bf_og_pl	enkelttilfelle	mykjen	1666
+620A	adjektiv, ulik m/f	adj	enkelttilfelle		mykjen	1667
 621	adjektiv	adj	uten_positiv			847
 622	adjektiv	adj	uten_positiv redusertend_supV	enkelttilfelle	undre -	551
 623	adjektiv	adj	uten_positiv redusertend_sup		øvre	552
@@ -1380,6 +1396,11 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 654	adjektiv	adj	uten_positiv	dobbeltform_av_652 enkelttilfelle	bakare -	569
 661	adjektiv, ulik m/f	adj	på_EN bare_positiv	enkelttilfelle	liveigen	570
 662	adjektiv, ulik m/f	adj	på_EN bare_positiv	enkelttilfelle	liveigen	571
+663	adjektiv, ulik m/f	adj	uten gradbøying	liten i sms	ørliten	1674
+664	adjektiv, ulik m/f	adj	uten gradbøying	liten i sms	ørliten	1675
+665	adjektiv, ulik m/f	adj	uten gradbøying	liten i sms	ørliten	1676
+666	adjektiv, ulik m/f	adj	uten gradbøying	liten i sms	ørliten	1677
+667	adjektiv, ulik m/f	adj	uten gradbøying	liten i sms	ørliten	1678
 669	adjektiv, adverbtype	adj <adv>			lenge	835
 670	adjektiv, adverbtype	adv		regelmessig	svint	586
 671	adjektiv, adverbtype	adv			lenge	587
@@ -1389,6 +1410,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 675	adjektiv, adverbtype	adv	på_E	m gradbøying	ofte -	1632
 676	adjektiv, adverbtype	adv		enkelttilfelle, m gradbøying	langt	1637
 677	adjektiv, adverbtype	adv			nær	1643
+678	adjektiv, adverbtype	adv		enkelttilfelle	ille	1658
+679	adjektiv, adverbtype	adv		eneklttilfelle	gjerne	1659
 680	adverb	adv			akkurat	591
 681	adjektiv, adverbtype	adv		enkeltilfelle	lenge	1625
 683	adjektiv, adverbtype	adv			sjeldan	592
@@ -1413,6 +1436,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 708	substantiv	subst mask appell		enkelttilfelle UNORM	messias	857
 710	substantiv	subst mask appell	plur_0 bplur_I	fullst	ting -	609
 711	substantiv	subst mask appell	plur_0 bplur_A	fullst	øre -	610
+715	substantiv	subst mask appell	med bindestrek uten_plur	regulær sg	EDB	1662
+716	substantiv	subst mask appell	uten_plural	regulær singular	alzheimer	1663
 720	substantiv	subst mask appell	utskyt_E_03_04	fullst	regel	611
 721	substantiv	subst mask appell	forenkl utskyt_E_03_04	fullst	tittel	612
 722	substantiv	subst mask appell	utskyt_A_03_04	fullst	aftan	613
@@ -1467,11 +1492,12 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 779	substantiv	subst mask appell	fransk	fullst	monsieur	658
 780	substantiv	subst mask appell	uten_sing		opptøyar	659
 781	substantiv	subst mask appell	plur_0/ER bplur_ENE	fullst enkelttilfelle	pagina -	660
+781A	substantiv	subst mask appell	plur_0/AR bplur_ANE	fullst enkelttilfelle	pagina -	1657
 782	substantiv	subst mask appell	omlyd_O/Ø på_ER utskyt_E_03_04	fullst	broder	661
 783	substantiv	subst mask appell	uten_sing		leggings	662
 784	substantiv	subst mask appell	plur_S bplur_ANE engelsk	fullst	centime -	663
 785	substantiv	subst mask appell	plur_S bplur_ANE engelsk	fullst	paperback	664
-785A	substantiv	subst mask appell	plur_S bplur_ENE engelsk	fullst enkelttilfelle	scrapbook	1631
+785A	substantiv	subst mask appell	plur_S bplur_ENE engelsk	fullst	scrapbook	1631
 786	substantiv	subst mask appell	på_OR plur_ES bplur_ES latin	fullst enkelttilfelle	doctor	665
 787	substantiv	subst mask appell	på_Y plur_-IES bplur_-IES	fullst enkelttilfelle	royalty -	666
 788	substantiv	subst mask appell	engelsk	fullst enkelttilfelle	gentleman	667
@@ -1493,6 +1519,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 804	substantiv	subst nøyt appell	på_US plur_0/-ERA bplur_A/ANE/--ERA/--ERAA latin	fullst	genus -	684
 805	substantiv	subst nøyt appell		fullst	wc -	685
 806	substantiv	subst nøyt appell		fullst	wc -	686
+807	substantiv	subst nøyt appell	uten plural	regulær singular	bor	1664
 808	substantiv	subst nøyt appell			auge	851
 809	substantiv	subst nøyt appell	plur_0/ER bplur_A/ENE	fullst	skrift -	687
 810	substantiv	subst nøyt appell		fullst	datum -	688
@@ -1502,6 +1529,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 815	substantiv	subst nøyt appell	på_EL utskyt_A_02V_03V_04V plur_0/AR bplur_A/ANE	fullst	møbel -	692
 816	substantiv	subst nøyt appell	på_EL utskyt_A_02V_03V_04V plur_0/AR bplur_A/ANE	fullst	møbel -	693
 817	substantiv	subst nøyt appell	på_EL utskyt_A_02V_03V_04V plur_0/AR bplur_A/ANE	fullst	møbel -	694
+818	substantiv	substantiv	plur_AR bplur_ANE	fullst	ne	1681
 822	substantiv	subst nøyt appell	på_ER utskyt_E_02V_04V forenkl	fullst	gitter -	695
 823	substantiv	subst nøyt appell	på_ER utskyt_E_04V forenkl	fullst	siffer -	696
 825	substantiv	subst nøyt appell	på_ER utskyt_E_02V	fullst	mørker -	697
@@ -1627,7 +1655,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 983	substantiv	subst fem appell	omlyd_"/Ø	fullst	nót -	815
 985	substantiv	subst fem appell	bf_A, plur_S bf plur_ENE	fullst, eng plur. UNORM!	scrapbook	1630
 989	substantiv, ubøy	subst fem appell	ubøy		callgirl	816
-990	substantiv, ubøy	subst appell	ubøy	ubøyd	april	817
+990	substantiv, ubøy	subst appell ubøy	ubøy	ubøyd	april	817
 991	substantiv	subst appell	uten_sing		skuler	818
 992	substantiv	subst appell	uten_sing		regalia	819
 994	substantiv, ubøy	subst prop gen			Jesu	823
@@ -1637,4 +1665,3 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 1002	prefiks	pref			aero-	1612
 1003	i samansetting	i sms			avls-	1613
 1004	symbol	symb			Al	1614
-3333	adjektiv	adjektiv				1618

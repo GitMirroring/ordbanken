@@ -56,6 +56,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 45C	pronomen, enkel	pron pers 3 fl			disse	611
 45D	pronomen, normal	pron pers 3 ent mask hum			' n	641
 45E	pronomen, enkel	pron pers 3 ent fem			inga	643
+45F	pronomen, enkel	pron	objektsform		dem	813
 046	verb, normal	verb	pret_suffiks pret_GDE	fullst	vie -	24
 047	verb, normal	verb	pret_suffiks pret_-GDE perf_-GD	fullst	sløye -	25
 47A	determinativ, enkel	det poss		Kan slås sammen	hans	309
@@ -74,6 +75,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 48F	determinativ, enkel	det dem fem ent			den	630
 049	verb, normal	verb	pret_suffiks på_rotvokal pass_ES pret_DDE perf_TT	fullst	inneha -	27
 49A	determinativ, enkel	det forst <adj>			selv	341
+49AB	determinativ, <adj>	det forst <adj>		enekltilfelle	sjøl	810
+49AC	determinativ, <adj>	det forst <adj>		eneklttilfelle	sjøl	811
 49B	determinativ, enkel	det be			selve	342
 49C	determinativ	det kvant	ent		halvannen	343
 49D	determinativ	det kvant	ent		halvannen	344
@@ -89,6 +92,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 49N	determinativ	det kvant	uttr med_dobbel_bøying_fem_éi	enkelttilfelle	mang én	752
 49P	determinativ	det kvant	uttr med_dobbel_bøying	enkelttilfelle	mang en	753
 49Q	determinativ	det kvant	uttr med_dobbel_bøying_fem_ei	enkelttilfelle	mang en	754
+49R	determinativ, <adj>	det dem <adj>		enkelttilfelle	annen	808
+49AA	determinativ, <adj>	det forst <adj>		enkelttilfelle	selv	809
 050	verb, normal	verb	pret_suffiks pret_0 perf_T	fullst	løpe -	28
 051	verb, normal	verb	pret_suffiks pret_0 perf_ET	fullst	løpe -	29
 052	verb, normal	verb	sterk ikke_vokalskifte forenkl pret_0 perf_D	fullst	hogge -	30
@@ -400,12 +405,12 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 457	pronomen, normal	pron pers 2 fl hum			dere	292
 458	pronomen, normal	pron pers 3 fl			de	293
 459	pronomen, normal	pron refl			seg	294
-460	pronomen, enkel	pron pers ent hum nom			man	297
+460	pronomen, enkel	pron pers 3 ent hum nom			man	297
 461	pronomen, normal	pron pers 3 fl høflig			De	298
 462	pronomen, normal	pron pers 3 ent mask hum			han	299
 463	pronomen, enkel	pron pers 3 ent mask fem			den	300
 464	pronomen, enkel	pron res fl hum			hverandre	301
-465	pronomen, enkel	pron pers ent hum			en	640
+465	pronomen, enkel	pron pers 3 ent hum			en	640
 466	pronomen, enkel	pron sp hum			hvem	302
 467	pronomen, enkel	pron sp			hva	303
 468	pronomen, enkel	pron sp poss hum			hvis	304
@@ -515,6 +520,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 631	adjektiv	adj	uten_positiv	Enkeltilfelle m gradbøy	fler	779
 632	adjektiv	adj	omlyd_Å>Æ	enkelttilfelle, m gradbøying	få	390
 633	adjektiv	adj	Uten_gradbøying	enkelttilfelle	annen	796
+634	adjektiv	adj	suppletiv_bøyning	enkelttilfelle	dårlig	804
 640	adjektiv, adverbtype	adv		enkelttilfelle, m gradbøying	lenge	715
 641	adjektiv, adverbtype	adv		ordinær, m gradbøying	fort	716
 642	adjektiv, adverbtype	adv		enkelttilfelle, m gradbøying	lenge	717
@@ -554,6 +560,8 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 677	adjektiv, adverbtype	adj <adv>	på_E	m gradbøying	ofte	401
 678	adjektiv, adverbtype	adj <adv>	suppletiv	m gradbøying	gjerne	402
 679	adjektiv, adverbtype	adj <adv>		enkelttilfelle, m gradbøying	titt	403
+680	adjektiv, adverbtype	adv		enkelttilfelle	ille	802
+681	adjektiv, adverbtype	adv		enkelttilfelle	gjene	803
 686	adjektiv, adverbtype	adj <adv>		enkelttilfelle, m gradbøying	nær -	405
 689	adjektiv, adverbtype	adj <adv>		enkelttilfelle, m gradbøying	langt	406
 690	adjektiv, adverbtype	adj <adv>	redusertend_sup, m gradbøying	på_IG	nødig	407
@@ -562,7 +570,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 693	subjunksjon	sbu			at	410
 694	interjeksjon	interj			hysj	411
 695	adverb	adv	ubøyelig		akkurat	412
-696	subjunksjon	inf-merke			å	413
+696	infinitivsmerke	inf-merke			å	413
 697	konjunksjon	konj <adv>			både	414
 698	subjunksjon	sbu <spørreartikkel>			mon	415
 699	konjunksjon	CLB konj			og	620
@@ -574,7 +582,9 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 705	substantiv	subst mask appell	på_OS fl_ub_--ER fl_be_--ENE gresk	fullst enkelttilfelle	daktylos	420
 706	substantiv	subst mask appell	på_OS fl_ub_-ER fl_be_-ENE gresk	fullst enkelttilfelle	heros	421
 707	substantiv	subst mask appell	ub en É%	fullst	hellebardér	659
+708	substantiv	subst mask appell	uten plural	regulær sg	EDB	805
 709	substantiv	subst mask appell	fl_ub_E tysk	fullst enkelttilfelle	bundsforvant	642
+710	substantiv	subst mask appell	uten plural	regulær singular	alzheimer	806
 711	substantiv	subst mask appell	på_ER fl_ub_ER fl_be_NE	fullst	skriver -	422
 712	substantiv	subst mask appell	på_ER fl_ub_E	fullst	skriver -	423
 713	substantiv	subst mask appell	på_ER fl_ub_0	fullst	meter	424
@@ -651,6 +661,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 789	substantiv	subst appell	bare_ub	enkelttilfelle	ars	734
 790	substantiv, ubøy	subst mask appell ubøy		ubøyd	barsok	498
 791	substantiv	subst mask appell		bare_ent_be	søten	499
+792	substantiv	subst mask appell	på_OR plur_ES bplur_ES latin	fullst enkelttilfelle	frater -	812
 795	substantiv, ubøy	subst mask prop			Per	500
 800	substantiv	subst nøyt appell	fl_ub_0 fl_be_A	fullst	tak -	501
 801	substantiv	subst nøyt appell	fl_ub_ER fl_be_A	fullst	granul -	502
@@ -740,6 +751,7 @@ PARADIGME_ID	BOY_GRUPPE	ORDKLASSE	ORDKLASSE_UTDYPING	FORKLARING	DOEME	ID
 884	substantiv	subst nøyt appell	utskyt_03_04 fl_ub_ER fl_be_A	bare_fl	%møbler	746
 885	substantiv	subst nøyt appell		enkelttilfelle	sekulum	797
 886	substantiv	subst nøyt appell		enkelttilfelle	sekulum	798
+889	substantiv	subst nøyt appell	uten plural	regulær singular	bor	807
 890	substantiv, ubøy	subst nøyt appell ubøy		ubøyd	norrønt	571
 895	substantiv, ubøy	subst nøyt prop		ent_be	Atlanterhavet	572
 900	substantiv	subst fem appell		fullst	dør	573
