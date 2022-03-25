@@ -114326,7 +114326,7 @@
 12786	c-lykel	c-lyklar	subst mask appell fl ub normert	720	3
 12786	c-lykel	c-lyklane	subst mask appell fl bu normert	720	4
 12788	cm	cm	symb subst normert	000	0
-12788	cm	cm.	symb subst  unormert	000	0
+12788	cm	cm.	symb subst unormert	000	0
 12789	c-moll	c-moll	subst mask appell eint ub normert	700	1
 12789	c-moll	c-mollen	subst mask appell eint bu normert	700	2
 12789	c-moll	c-mollar	subst mask appell fl ub normert	700	3
@@ -173806,7 +173806,7 @@
 19264	ev	evi	subst nøyt appell fl bu klammeform	810	4
 19266	ev.	ev	fork adv normert	000	0
 19266	ev.	ev.	fork adv normert	000	0
-19266	ev.	evt.	fork adv  unormert	000	0
+19266	ev.	evt.	fork adv unormert	000	0
 19268	eva	eva	subst fem appell eint ub normert	900	1
 19268	eva	evaa	subst fem appell eint bu normert	900	2
 19268	eva	evaer	subst fem appell fl ub normert	900	3
@@ -184575,9 +184575,9 @@
 20468	fekjøp	fekjøpi	subst nøyt appell fl bu klammeform	810	4
 20469	f.eks.	f eks	fork prep+subst adv @ADV normert	000	0
 20469	f.eks.	f.eks.	fork prep+subst adv @ADV normert	000	0
-20469	f.eks.	f. eks.	fork prep+subst adv @ADV  unormert	000	0
-20469	f.eks.	feks	fork prep+subst adv @ADV  unormert	000	0
-20469	f.eks.	feks.	fork prep+subst adv @ADV  unormert	000	0
+20469	f.eks.	f. eks.	fork prep+subst adv @ADV unormert	000	0
+20469	f.eks.	feks	fork prep+subst adv @ADV unormert	000	0
+20469	f.eks.	feks.	fork prep+subst adv @ADV unormert	000	0
 20470	fekt	fekt	subst mask appell eint ub normert	700	1
 20470	fekt	fekten	subst mask appell eint bu normert	700	2
 20470	fekt	fektar	subst mask appell fl ub normert	700	3
@@ -427882,7 +427882,7 @@
 45660	keton	keton	subst nøyt appell fl ub klammeform	810	3
 45660	keton	ketoni	subst nøyt appell fl bu klammeform	810	4
 45661	kg	kg	symb subst normert	000	0
-45661	kg	kg.	symb subst  unormert	000	0
+45661	kg	kg.	symb subst unormert	000	0
 45662	kgl.	kgl	fork adj normert	000	0
 45662	kgl.	kgl.	fork adj normert	000	0
 45663	kgl.res.	kgl res	fork subst appell normert	000	0
@@ -451588,8 +451588,8 @@
 48023	klåved	klåvedane	subst mask appell fl bu normert	700	4
 48024	km	km	symb subst normert	000	0
 48026	km/t	km/t	fork subst normert	000	0
-48026	km/t	km/t.	fork subst  unormert	000	0
-48026	km/t	km/time	fork subst  unormert	000	0
+48026	km/t	km/t.	fork subst unormert	000	0
+48026	km/t	km/time	fork subst unormert	000	0
 48028	kna	kna	verb inf <trans1> klammeform	090K1	1
 48028	kna	kna	verb inf <trans1> normert	090	1
 48028	kna	knar	verb pres <trans1> klammeform	090K1	3
@@ -585604,7 +585604,7 @@
 62713	mye	meir	adj komp normert	617	5
 62713	mye	mest	adj sup ub normert	617	6
 62713	mye	meste	adj sup bu normert	617	7
-62714	mykje	meire	adj komp  unormert	000	0
+62714	mykje	meire	adj komp unormert	000	0
 62714	mykje	mykje	adj pos m/f ub eint normert	618	1
 62714	mykje	mykje	adj pos fl normert	618	2
 62714	mykje	mykje	adj pos bu eint normert	618	3
@@ -966680,7 +966680,7 @@
 101469	tykken	tyknare	adj komp normert	578	5
 101469	tykken	tyknast	adj sup ub normert	578	6
 101469	tykken	tyknaste	adj sup bu normert	578	7
-101471	tykkast	tottest	verb pret <st-verb>  unormert	000	0
+101471	tykkast	tottest	verb pret <st-verb> unormert	000	0
 101471	tykkast	tykkas	verb inf <st-verb> klammeform	43Q	1
 101471	tykkast	tykkes	verb pres <st-verb> klammeform	43Q	2
 101471	tykkast	tyktes	verb pret <st-verb> klammeform	43Q	4
@@ -966697,7 +966697,7 @@
 101473	tykkjast	tykkjest	verb pres <st-verb> normert	437	2
 101473	tykkjast	tyktest	verb pret <st-verb> normert	437	4
 101473	tykkjast	tykst	verb perf-part <st-verb> normert	437	5
-101474	tykke	totte	verb pret <predik2> <trans12/om> <trans2> <trans11/på>  unormert	000	0
+101474	tykke	totte	verb pret <predik2> <trans12/om> <trans2> <trans11/på> unormert	000	0
 101474	tykke	tykke	verb inf <predik2> <trans12/om> <trans2> <trans11/på> klammeform	041K1	1
 101474	tykke	tykke	verb inf <predik2> <trans12/om> <trans2> <trans11/på> normert	041	1
 101474	tykke	tykka	verb inf <predik2> <trans12/om> <trans2> <trans11/på> klammeform	041K1	2
@@ -1052119,7 +1052119,7 @@
 110970	vilje	viljen	subst mask appell eint bu normert	702	2
 110970	vilje	viljar	subst mask appell fl ub normert	702	3
 110970	vilje	viljane	subst mask appell fl bu normert	702	4
-110971	vilje	vilde	verb pret <aux1/infinitiv> <trans1> <trans2> <ditrans1>  unormert	000	0
+110971	vilje	vilde	verb pret <aux1/infinitiv> <trans1> <trans2> <ditrans1> unormert	000	0
 110971	vilje	vilje	verb inf <aux1/infinitiv> <trans1> <trans2> <ditrans1> klammeform	122K1	1
 110971	vilje	vilje	verb inf <aux1/infinitiv> <trans1> <trans2> <ditrans1> normert	122	1
 110971	vilje	vilja	verb inf <aux1/infinitiv> <trans1> <trans2> <ditrans1> klammeform	122K1	2
@@ -1094878,8 +1094878,8 @@
 116602	noen	noen	det kvant fem eint normert	48C	2
 116602	noen	noe	det kvant nøyt eint normert	48C	3
 116602	noen	noen	det kvant fl normert	48C	4
-116603	nokon	noken	det kvant fl  unormert	000	0
-116603	nokon	noken	det kvant mask eint  unormert	000	0
+116603	nokon	noken	det kvant fl unormert	000	0
+116603	nokon	noken	det kvant mask eint unormert	000	0
 116603	nokon	nokon	det kvant mask eint klammeform	48B	1
 116603	nokon	nokon	det kvant mask eint normert	48A	1
 116603	nokon	nokor	det kvant fem eint klammeform	48B	2
@@ -1095526,7 +1095526,7 @@
 117176	annenkvar	annenkvar	det kvant mask eint normert	49C	1
 117176	annenkvar	annakvar	det kvant fem eint normert	49C	2
 117176	annenkvar	annakvart	det kvant nøyt eint normert	49C	3
-117178	mange	fleir	adj komp  unormert	000	0
+117178	mange	fleir	adj komp unormert	000	0
 117178	mange	mange	adj pos fl normert	616	2
 117178	mange	mange	adj pos bu eint normert	616	3
 117178	mange	fleire	adj komp normert	616	5
@@ -1103992,7 +1103992,7 @@
 122957	ovundrar	ovundrarar	subst mask appell fl ub normert	700	3
 122957	ovundrar	ovundrarane	subst mask appell fl bu normert	700	4
 122958	på glid	på glid	prep+subst adv @ADV normert	000	0
-122958	på glid	på gli	prep+subst adv @ADV  unormert	000	0
+122958	på glid	på gli	prep+subst adv @ADV unormert	000	0
 122959	stritte	stritte	verb inf klammeform	001K1	1
 122959	stritte	stritte	verb inf normert	001	1
 122959	stritte	stritta	verb inf klammeform	001K1	2
@@ -1105887,9 +1105887,9 @@
 123191	SU	Su	fork subst prop normert	000	0
 123192	siv.ing.	Siv.ing.	fork subst <tittel> normert	000	0
 123192	siv.ing.	siv.ing.	fork subst <tittel> normert	000	0
-123192	siv.ing.	Siv. Ing.	fork subst <tittel>  unormert	000	0
-123192	siv.ing.	Siv. ing.	fork subst <tittel>  unormert	000	0
-123192	siv.ing.	siv. ing.	fork subst <tittel>  unormert	000	0
+123192	siv.ing.	Siv. Ing.	fork subst <tittel> unormert	000	0
+123192	siv.ing.	Siv. ing.	fork subst <tittel> unormert	000	0
+123192	siv.ing.	siv. ing.	fork subst <tittel> unormert	000	0
 123193	Os	Os	subst prop normert	997	0
 123194	råk	råk	subst fem appell eint ub normert	900	1
 123194	råk	råka	subst fem appell eint bu normert	900	2
@@ -1110797,7 +1110797,7 @@
 123402	fred.	fred.	fork subst mask appell normert	000	0
 123403	laurd.	lørd.	fork subst mask appell normert	000	0
 123404	sønd.	sønd.	fork subst mask appell normert	000	0
-123405	cognac	cognac	subst mask appell eint ub  unormert	000	0
+123405	cognac	cognac	subst mask appell eint ub unormert	000	0
 123406	v.g.s.	v.g.s.	fork subst mask appell normert	000	0
 123407	fung.	fung.	fork adj normert	000	0
 123408	knock out	knock out	subst mask appell eint ub normert	704	1
@@ -1110834,7 +1110834,7 @@
 123415	trøkk	trøkket	subst nøyt appell eint bu normert	810	2
 123415	trøkk	trøkk	subst nøyt appell fl ub normert	810	3
 123415	trøkk	trøkki	subst nøyt appell fl bu normert	810	4
-123416	iflg.	iflg.	fork prep  unormert	000	0
+123416	iflg.	iflg.	fork prep unormert	000	0
 123417	kasakhstansk	kasakhstansk	adj pos m/f ub eint normert	510	1
 123417	kasakhstansk	kasakhstanske	adj pos fl normert	510	2
 123417	kasakhstansk	kasakhstanske	adj pos bu eint normert	510	3
@@ -1110866,7 +1110866,7 @@
 123428	stand-up	stand-up	adj pos bu eint unormert	532	3
 123428	stand-up	stand-up	adj pos nøyt ub eint unormert	532	4
 123429	siv. ing.	siv. ing.	fork subst <tittel> normert	000	0
-123429	siv. ing.	siv.ing.	fork subst <tittel>  unormert	000	0
+123429	siv. ing.	siv.ing.	fork subst <tittel> unormert	000	0
 123430	ex. phil.	ex. phil.	fork subst appell normert	000	0
 123431	smæsje	smæsje	verb inf klammeform	001K1	1
 123431	smæsje	smæsje	verb inf normert	001	1
@@ -1110923,7 +1110923,7 @@
 123439	offroad sykkel	offroad syklar	subst mask appell fl ub normert	721	3
 123439	offroad sykkel	offroad syklane	subst mask appell fl bu normert	721	4
 123440	prod. nr.	prod. nr.	fork subst nøyt appell unormert normert	000	0
-123440	prod. nr.	prod.nr.	fork subst nøyt appell unormert  unormert	000	0
+123440	prod. nr.	prod.nr.	fork subst nøyt appell unormert unormert	000	0
 123441	sund.	sund.	fork subst mask appell normert	000	0
 123442	kvard.	kvard.	fork subst mask appell normert	000	0
 123443	mærd	mærd	subst mask appell eint ub normert	700	1
