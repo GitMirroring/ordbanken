@@ -2,6 +2,7 @@
 
 # Fjern eventuelle gamle testresultat
 rm -f testresultat/*
+mkdir -p testresultat
 
 # Køyr alle testane
 while IFS='	' read -r filnamn argument
