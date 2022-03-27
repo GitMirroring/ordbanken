@@ -23,6 +23,7 @@ mappe="/usr/local/share/ordbanken"
 fargekod=1   # Fargelegg resultatet.
 fargetvang=0 # Men ikkje fargelegg dersom utdata går til eit
              # røyr (med mindre brukaren tvingar det gjennom).
+lemma=1      # Oppslagsordet er eit lemma, ikkje ei bøying.
 html=0       # Vis tekst og ikkje HTML.
 regular=0    # Ikkje bruk regulære uttrykk.
 grpord=1     # Grupper ord som standard.
@@ -58,8 +59,8 @@ export POSIXLY_CORRECT=1
 
 # Vis informasjon om korleis skriptet skal brukast.
 bruk() {
-echo 'Bruk: ordbanken [VAL] grunnord [KRITERIUM1] [KRITERIUM2] ...
-Slår opp ordet «grunnord» i fullformsordlista til Norsk ordbank,
+echo 'Bruk: ordbanken [VAL] oppslagsord [KRITERIUM1] [KRITERIUM2] ...
+Slår opp ordet «oppslagsord» i fullformsordlista til Norsk ordbank,
 med eventuell filtrering etter eitt eller fleire kriterium.
 '
 
@@ -68,6 +69,8 @@ echo \
   -s, --sprak=SPRÅKKODE	Vel ordliste, der SPRÅKKODE er nn for
    	nynorsk (standard) eller nb for bokmål.
   -e, --eksempel	Vis eksempel på bruk, samt nokre tips.
+  -l, --lemma	Oppslagsordet er eit lemma/grunnord (standard).
+  -b, --bøying	Oppslagsordet er ei bøying, ikkje eit lemma.
   -f, --fargekod	Fargekod resultatet (standard).
   -F, --ikkje-fargekod	Ikkje fargekod resultatet.
   -g, --grupper-ord	Grupper oppslaga etter ord (standard).
@@ -158,6 +161,12 @@ Ikkje grupper resultata etter bøyingsparadigme:
 
 Verken grupper på ord eller bøyingsparadigme:
   ordbanken -GP spele
+  
+Som standard vert det slått opp i lista med
+grunnord (lemma) i ordboka, men ein kan òg
+slå opp i lista med ordbøyingar i staden for:
+  ordbanken --bøying spurt
+  ordbanken -b spurt
 
 Viss oppføringa startar med ein bindestrek, må
 me bruka «--» for å skilja argument og oppslagsord:
@@ -229,11 +238,21 @@ ordbanken --sprak n
 og bokstaven «n» vart lagd til.)
 
 $ ordbanken -[tab]
--e                  --html              -snn
---eksempel          --ikkje-fargekod    --sprak
--f                  -r                  --tekst
---fargekod          --regulært-uttrykk  -v
---hjelp             -snb                --versjon
+-b                         --ikkje-grupper-ord
+--bøying                   --ikkje-grupper-paradigme
+-e                         -l
+--eksempel                 --lemma
+-F                         -P
+-f                         -p
+--fargekod                 -r
+-G                         --regulært-uttrykk
+-g                         -snb
+--grupper-ord              -snn
+--grupper-paradigme        --sprak
+-h                         --tekst
+--hjelp                    -v
+--html                     --versjon
+--ikkje-fargekod           
 (Liste over alle moglege argument vart vist.)
 
 $ ordbanken --sprak nn ym[tab]
@@ -275,8 +294,8 @@ har «oppslag» som førsteledd.'
 }
 
 # Hent kommandolinjevala.
-val=$(getopt -n "$0" --options="s:ehvfFgGpPr" \
-      --longoptions="sprak:,eksempel,hjelp,versjon,fargekod,ikkje-fargekod,grupper-ord,ikkje-grupper-ord,grupper-paradigme,ikkje-grupper-paradigme,regulært-uttrykk,tekst,html" -- "$@")
+val=$(getopt -n "$0" --options="s:ehvlbfFgGpPr" \
+      --longoptions="sprak:,eksempel,hjelp,versjon,lemma,bøying,fargekod,ikkje-fargekod,grupper-ord,ikkje-grupper-ord,grupper-paradigme,ikkje-grupper-paradigme,regulært-uttrykk,tekst,html" -- "$@")
 ret=$?
 
 eval set -- "$val"
@@ -294,6 +313,8 @@ while true; do
     -h | --hjelp )  bruk; exit 0 ;;
     -v | --versjon )  versjon; exit 0 ;;
     -e | --eksempel )  eksempel; exit 0 ;;
+    -l | --lemma ) lemma=1 ;;
+    -b | --bøying ) lemma=0 ;;
     -f | --fargekod) fargekod=1; fargetvang=1 ;;
     -F | --ikkje-fargekod ) fargekod=0 ;;
     -g | --grupper-ord) grpord=1 ;;
@@ -358,15 +379,22 @@ fi
 # Viss me har eit regulært uttrykk, bruk «gawk» (som er mykje
 # tregare enn «look», som me kan bruka elles.
 hentOppslag() {
+  if [ $lemma = 1 ]
+  then
+    oppslagskolonne=1 # Lemmakolonnen
+  else
+    oppslagskolonne=2 # Bøyingskolonnen
+  fi
   if [ $regular = 1 ]
   then
-    oppslagstekst="$(gawk -F '\t' '{ if ( $1 ~ '/"$1"/') {print $0}}' "$ordbok")"
-  elif [ $LOOK_FINST -eq 0 ] # Viss me ikkje har eit regulært uttrykk,
-                             # bruk «look» om det finst, og «gawk» elles.
+    oppslagstekst="$(gawk -F '\t' '{ if ( $'$oppslagskolonne' ~ '/"$1"/') {print $0}}' "$ordbok")"
+  elif [ $LOOK_FINST -eq 0 ] && [ $oppslagskolonne -eq 1 ] # Viss me ikkje har eit regulært uttrykk og
+                                                         # me ser i førstekolonnen (grunnord), bruk
+                                                         # «look» om det finst, og «gawk» elles.
   then
     oppslagstekst="$($LOOK_PROG -- "$1	" "$ordbok")"
   else
-    oppslagstekst="$(gawk -F '\t' '{ if ( $1 == '\""$1"\"') {print $0}}' "$ordbok")"
+    oppslagstekst="$(gawk -F '\t' '{ if ( $'$oppslagskolonne' == '\""$1"\"') {print $0}}' "$ordbok")"
   fi
   echo "$oppslagstekst"
 }

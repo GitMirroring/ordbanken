@@ -13,6 +13,12 @@ Versjon 2022-XX-YY
 
 – Oppdatert til ny versjon av Norsk ordbank (versjon 2022-02-01).
 
+– Støtte for direkteoppslag på bøyingar, ikkje berre grunnord.
+  Eksempel: ordbanken --bøying spurt
+  Dette vil finna alle tilfelle der eit ord har bøyinga «spurt»,
+  dvs. substantivet «spurt», imperativforma av «å spurte» og
+  perfektum partisipp av «å spørje».
+
 – Oppdaterte lenkjene i HTML-resultatvisinga til å visa til
   dei nye nettordbøkene (https://ordbokene.no/).
 

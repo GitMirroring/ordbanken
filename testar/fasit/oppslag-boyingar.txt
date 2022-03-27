@@ -1,0 +1,6 @@
+spurt   spurt  subst  mask         appell  eint  ub
+===                                              
+spurte  spurt  verb   imp                        
+===                                              
+spørje  spurt  adj    <perf-part>  nøyt    ub    eint
+spørje  spurt  verb   perf-part                  

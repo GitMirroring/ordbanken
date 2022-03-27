@@ -48,11 +48,34 @@ _ordbanken_finn_sprak()
   echo "$sprak"
 }
 
+# Finn ut kva oppslagskolonne me skal bruka
+# (1 for lemma og 2 for bøyingar)
+_finn_oppslagskolonne()
+{
+  kolonne=1 # Standard er oppslag på lemma viss ein ikkje har valt noko anna
+  
+  # Det *siste* valet av lemma vs. bøying
+  # overstyrer ev. tidlegare val
+  for (( i=0; i < ${#COMP_WORDS[@]}-1; i++ ))
+  do
+    lemma_arg=${COMP_WORDS[i]}
+    case $lemma_arg in
+      --lemma|-l ) kolonne=1;;
+      --bøying|-b ) kolonne=2;;
+    esac
+  done
+  
+  echo "$kolonne"
+}
+
 # Hent alle orda frå gjeldande språk som begynner med teksten under skrivemerket.
 _ordbanken_hent_ord()
 {
   # Må først finna ut kva språk me har.
   sprak=$(_ordbanken_finn_sprak)
+  
+  # Må så sjå om me slår opp eit lemma eller ei bøying
+  oppslagskolonne=$(_finn_oppslagskolonne)
 
   # Mappa der ordbankfilene ligg.
   local ordbanken_mappe
@@ -78,13 +101,14 @@ _ordbanken_hent_ord()
   then
     LOOK_PROG=$(command -v look) # Sjekk om programmet «look» finst.
     LOOK_FINST=$?
-    if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «grep» elles.
+    if [ $LOOK_FINST -eq 0 ] && [ "$oppslagskolonne" = 1 ] # Bruk «look» om programmet finst og me slår opp grunnord, «awk» elles.
     then
-      forslag=$(LC_ALL=C $LOOK_PROG -- "$oppslagsord" "$fil")
+      forslag=$(LC_ALL=C $LOOK_PROG -- "$oppslagsord" "$fil" | cut -f1)
     else
-      forslag=$(LC_ALL=C grep -- "^$oppslagsord" "$fil")
+      forslag=$(LC_ALL=C gawk -F'\t' \
+      '{ if ( $'"$oppslagskolonne"' ~ '\""^$oppslagsord"\"') {print $'"$oppslagskolonne"'}}' "$fil")
     fi
-    echo "$forslag" | cut -f1 | uniq \
+    echo "$forslag" | uniq \
     | sed -e "{" -e 's#\\#\\\\#g' -e "s#'#\\\'#g" -e 's#"#\\\"#g' -e "}"
   fi
 }
@@ -95,6 +119,9 @@ _ordbanken_hent_klassar()
 {
   # Må først finna ut kva språk me har.
   sprak=$(_ordbanken_finn_sprak)
+  
+  # Må så sjå om me slår opp eit lemma eller ei bøying
+  oppslagskolonne=$(_finn_oppslagskolonne)
   
   LOOK_PROG=$(command -v look) # Sjekk om programmet «look» finst.
   LOOK_FINST=$?
@@ -113,11 +140,11 @@ _ordbanken_hent_klassar()
   fil="$ordbanken_mappe/fullform_$sprak.dat"
   if [ -r "$fil" ] && [ -n "$oppslagsord" ]
   then
-    if [ $LOOK_FINST -eq 0 ] # Bruk «look» om programmet finst, «gawk» elles.
+    if [ $LOOK_FINST -eq 0 ] && [ "$oppslagskolonne" = 1 ] # Bruk «look» om programmet finst og me slår opp grunnord, «awk» elles.
     then
       oppslag="$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" "$fil")"
     else
-      oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $1 == '\""$oppslagsord"\"') {print $0}}' "$fil")"
+      oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $'"$oppslagskolonne"' == '\""$oppslagsord"\"') {print $0}}' "$fil")"
     fi
     # Forklaring:
     #   gawk: Fjern dei to talkodane på slutten av kvar linje
@@ -200,6 +227,7 @@ _ordbanken()
     strekargument+='-F	--ikkje-fargekod	-g	--grupper-ord	-G	--ikkje-grupper-ord	'
     strekargument+='-p	--grupper-paradigme	-P	--ikkje-grupper-paradigme	-r	'
     strekargument+='--regulært-uttrykk	--tekst	--html	'
+    strekargument+='-l	--lemma	-b	--bøying	'
     strekargument+='-h	--hjelp	-v	--versjon'  
     COMPREPLY=( $( compgen -W "$strekargument" -- "$cur") )
   else
