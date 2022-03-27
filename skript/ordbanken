@@ -19,7 +19,7 @@
 #     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 # Nokre nødvendige variablar, samt standardverdiar.
-mappe="/usr//share/ordbanken"
+mappe="/usr/local/share/ordbanken"
 fargekod=1   # Fargelegg resultatet.
 fargetvang=0 # Men ikkje fargelegg dersom utdata går til eit
              # røyr (med mindre brukaren tvingar det gjennom).
