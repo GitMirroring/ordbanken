@@ -1,13 +1,13 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Karl Ove Hufthammer <karl@huftis.org>, 2016, 2018, 2019.
+# Karl Ove Hufthammer <karl@huftis.org>, 2016, 2018, 2019, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-07-03 21:30+0200\n"
-"PO-Revision-Date: 2019-04-06 09:48+0200\n"
+"POT-Creation-Date: 2022-04-02 12:12+0200\n"
+"PO-Revision-Date: 2022-04-02 12:10+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
 "Language: nn\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 18.12.3\n"
+"X-Generator: Lokalize 21.12.3\n"
 
 #: ../appdata/ordbanken.appdata.xml.in.h:1 ../ordbanken.desktop.in.h:1
 msgid "Ordbanken"
@@ -38,19 +38,19 @@ msgstr ""
 
 #: ../appdata/ordbanken.appdata.xml.in.h:4
 msgid ""
-"It has bash completion support, and includes all the needed dictionary "
-"files, which are part of the Norsk ordbank project, currently maintained by "
-"the Department of Linguistic, Literary and Aesthetic studies at the "
-"University of Bergen and by the Language Council of Norway. These are the "
-"same dictionary files that are used for the inflection search at the "
-"electronic versions of the dictionaries Nynorskordboka and Bokmålsordboka."
+"It has bash completion support and includes all the needed dictionary files, "
+"which are part of the Norsk ordbank project, currently maintained by "
+"Språksamlingane at the University of Bergen and by the Language Council of "
+"Norway. These are the same dictionary files that are used for the inflection "
+"search at the electronic versions of the dictionaries Nynorskordboka and "
+"Bokmålsordboka."
 msgstr ""
 "Det har støtte for autofullføring (via «bash completion»), og alle "
 "nødvendige ordlistefiler følgjer med. Ordlistefilene er ein del av "
-"prosjektet Norsk ordbank, som vert vedlikehalde av Institutt for "
-"lingvistiske, litterære og estetiske studium ved Universitetet i Bergen og "
-"av Språkrådet. Det er dei same ordlistene som vert brukte ved oppslag på "
-"ordbøyingar i dei elektroniske utgåvene av Nynorskordboka og Bokmålsordboka."
+"prosjektet Norsk ordbank, som vert vedlikehalde av Språksamlingane ved "
+"Universitetet i Bergen og av Språkrådet. Det er dei same ordlistene som vert "
+"brukte ved oppslag på ordbøyingar i dei elektroniske utgåvene av "
+"Nynorskordboka og Bokmålsordboka."
 
 #: ../appdata/ordbanken.appdata.xml.in.h:5
 msgid ""
