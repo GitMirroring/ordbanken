@@ -3,23 +3,25 @@ import QtQuick.Controls 2.4 as QtControls    // For bruk av ScrollView
 import QtQuick.Layouts 1.1                   // For plassering av alle elementa
 import QtWebEngine 1.1                       // For HTML-vising
 import org.kde.plasma.core 2.0 as PlasmaCore // For datamotoren som kallar «ordbanken»
-import org.kde.plasma.components 2.0 as PlasmaComponents // KDE-alternativ til standardkomponentar
+import org.kde.plasma.components 3.0 as PlasmaComponents // KDE-alternativ til standardkomponentar
 
 // Hovudvindauge
 Item {
     id: rot
-    width: 600 // Brei som standard, for å få plass til alle kontrollane
+    width: 640 // Brei som standard, for å få plass til alle kontrollane
     height: 400
     clip: true // For å unngå at tekst til avkryssingsboksar går utanfor vindauget
     
-    // Grupper etter ord og paradigme som standard
+    // Grupper etter ord og paradigme som standard, og slå opp lemma
     property var arg_ord: "--grupper-ord"
     property var arg_paradigme: "--grupper-paradigme"
+    property var arg_type_oppslagsord: "--lemma"
     
     // Køyring av programfila «ordbanken»
     PlasmaCore.DataSource {
         engine: "executable"
         connectedSources: ["ordbanken --html " + arg_ord + " " +
+                           arg_type_oppslagsord + " " + 
                            arg_paradigme + " -- '" + 
                            ord.text.replace(/'/g, "’").replace(/ +/g, "' '") + "'"]
         interval: 0 // Oppdater (berre) når «ord.text» vert endra
@@ -48,11 +50,6 @@ Item {
         anchors.left: parent.left
         anchors.right: parent.right
         
-        // Først ei rad med søke- og avkryssingsboksar
-        RowLayout {
-            id: knapprad
-            spacing: 2*units.smallSpacing
-            
             // Søkefelet
             PlasmaComponents.TextField {
                 id: ord
@@ -64,9 +61,51 @@ Item {
 
             }
             
+            // Så ei rad med søke- og avkryssingsboksar
+            RowLayout {
+                id: knapprad
+                spacing: PlasmaCore.Units.mediumSpacing
+                
+            QtControls.ButtonGroup {
+                id: type_oppslagsord
+            }
+            
+            // Tekstforklaring/innleiingstekst til radioknappane
+            PlasmaComponents.Label {
+                text: "Oppslag:"
+            }
+
+            // Val av oppslag på lemma eller bøyingar
+            QtControls.RadioButton {
+                id: type_oppslagsord_lemma
+                text: "Grunnord"
+                checked: true
+                QtControls.ButtonGroup.group: type_oppslagsord
+                onClicked:{
+                    if(type_oppslagsord_lemma.checked)
+                        arg_type_oppslagsord="--lemma"
+                }
+            }
+            
+            QtControls.RadioButton {
+                id: type_oppslagsord_boying
+                text: "Bøyingar"
+                checked: false
+                QtControls.ButtonGroup.group: type_oppslagsord
+                onClicked:{
+                    if(type_oppslagsord_boying.checked)
+                        arg_type_oppslagsord="--bøying"
+                }
+            }
+            
+            // Lite mellomrom mellom dei to valgruppene
+            Item {
+                width: PlasmaCore.Units.mediumSpacing
+            }
+            
             // Tekstforklaring/innleiingstekst til avkryssingsboks
             PlasmaComponents.Label {
-                text: "Grupper etter:"
+                text: "Gruppering:"
             }
             
             // Avkryssingsboks for ordgruppering
@@ -117,7 +156,7 @@ Item {
                 WebEngineView {
                     anchors.fill: parent
                     id: resultat
-                    zoomFactor: units.devicePixelRatio
+                    zoomFactor: PlasmaCore.Units.devicePixelRatio
                 } // Slutt WebEngineView
             } // Slutt ScrollView
         } // Slutt rad
