@@ -3,9 +3,8 @@ STØRRE ENDRINGAR I ORDBANKEN
 
 Her er oversikt over alle større/viktige/synlege endringar
 i programmet. I tillegg er det gjort mange småendringar. Sjå
-SVN-loggen for fullstendig oversikt over desse, for eksempel
-med denne kommandoen:
-  svn log --verbose svn://svn.sv.gnu.org/ordbanken | less
+Git-loggen for fullstendig oversikt over desse:
+https://git.savannah.nongnu.org/cgit/ordbanken.git/log/
 
 
 Versjon 2022-XX-YY
@@ -27,6 +26,10 @@ Versjon 2022-XX-YY
 
 – Oppdaterte lenkjene i HTML-resultatvisinga til å visa til
   dei nye nettordbøkene (https://ordbokene.no/).
+
+– Bytte versjonskontrollsystem frå Subversion til Git.
+  For tilgang til nyaste utviklingsversjon av programmet, køyr:
+  git clone https://git.savannah.nongnu.org/git/ordbanken.git
 
 – Forbetra dokumentasjon og metadata.
 
