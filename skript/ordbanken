@@ -463,8 +463,6 @@ resultat=$(echo "$oppslag" \
 | sed 's/^	\+//' | sed 's/	\+$//' \
 | uniq)
 
-#| gawk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2="" }; print $0}' \
-
 # Skriv til slutt ut resultatet. Anten i HTML-format:
 if [ $html = 1 ]
 then
