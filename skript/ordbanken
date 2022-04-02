@@ -36,7 +36,7 @@ then
 fi
 
 # Versjonsnummer og copyright-år.
-versjon='2020-09-10'
+versjon='2022-04-02'
 copyar='2008–2013, 2016, 2018–2020, 2022'
 
 # Namn og e-post til forfattar og adresse for feilrapportar.

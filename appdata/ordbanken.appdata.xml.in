@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Copyright 2016, 2018–2019 Karl Ove Hufthammer <karl@huftis.org> -->
+<!-- Copyright 2016, 2018–2019, 2022 Karl Ove Hufthammer <karl@huftis.org> -->
 <component type="desktop">
  <id>org.huftis.ordbanken</id>
  <launchable type="desktop-id">ordbanken.desktop</launchable>
