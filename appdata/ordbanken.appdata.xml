@@ -11,9 +11,9 @@
  <summary xml:lang="nb">Slå opp ordbøyinger på norsk</summary>
  <summary xml:lang="nn">Slå opp ordbøyingar på norsk</summary>
  <description>
-     <p>Ordbanken is an easy-to-use program for looking up and filtering entries in the full form lexicons (inflection dictionaries) for Norwegian Nynorsk and Norwegian Bokmål, and for displaying them in a variety of formats, including HTML.</p>
-     <p xml:lang="nb">Ordbanken er et brukervennlig program for oppslag og filtrering av oppføringer i fullformsordlistene for nynorsk og bokmål, og for å vise dem i ulike format, også HTML.</p>
-     <p xml:lang="nn">Ordbanken er eit brukarvenleg program for oppslag og filtrering av oppføringar i fullformsordlistene for nynorsk og bokmål, og for å visa dei i ulike format, også HTML.</p>
+     <p>Ordbanken is an easy-to-use program for looking up and filtering entries in the full form lexicons (inflection dictionaries) for Norwegian Nynorsk and Norwegian Bokmål, and for displaying them in plaintext or HTML.</p>
+     <p xml:lang="nb">Ordbanken er et brukervennlig program for oppslag og filtrering av oppføringer i fullformsordlistene for nynorsk og bokmål, og for å vise dem som tekst eller HTML.</p>
+     <p xml:lang="nn">Ordbanken er eit brukarvenleg program for oppslag og filtrering av oppføringar i fullformsordlistene for nynorsk og bokmål, og for å visa dei i som tekst eller HTML.</p>
  
      <p>It has bash completion support and includes all the needed dictionary files, which are part of the Norsk ordbank project, currently maintained by Språksamlingane at the University of Bergen and by the Language Council of Norway. These are the same dictionary files that are used for the inflection search at the electronic versions of the dictionaries Nynorskordboka and Bokmålsordboka.</p>
      <p xml:lang="nb">Det har støtte for autofullføring (via «bash completion»), og alle nødvendige ordlistefiler følger med. Ordlistefilene er en del av prosjektet Norsk ordbank, som blir vedlikeholdt av Språksamlingane ved Universitetet i Bergen og av Språkrådet. Det er de samme ordlistene som blir brukt ved oppslag på ordbøyinger i de elektroniske utgavene av Nynorskordboken og Bokmålsordboken.</p>

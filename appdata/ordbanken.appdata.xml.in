@@ -11,7 +11,7 @@
      <_p>Ordbanken is an easy-to-use program for looking up and filtering
      entries in the full form lexicons (inflection dictionaries) for
      Norwegian Nynorsk and Norwegian Bokmål, and for displaying them in
-     a variety of formats, including HTML.</_p>
+     plaintext or HTML.</_p>
  
      <_p>It has bash completion support and includes all the needed dictionary files,
      which are part of the Norsk ordbank project, currently maintained by Språksamlingane

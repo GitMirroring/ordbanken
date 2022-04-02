@@ -29,8 +29,7 @@ msgstr ""
 msgid ""
 "Ordbanken is an easy-to-use program for looking up and filtering entries in "
 "the full form lexicons (inflection dictionaries) for Norwegian Nynorsk and "
-"Norwegian Bokmål, and for displaying them in a variety of formats, including "
-"HTML."
+"Norwegian Bokmål, and for displaying them in plaintext or HTML."
 msgstr ""
 
 #: ../appdata/ordbanken.appdata.xml.in.h:4
