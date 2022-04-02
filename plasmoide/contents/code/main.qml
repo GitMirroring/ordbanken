@@ -46,6 +46,7 @@ Item {
     
     // Vis kontrollar og resultat nedover
     ColumnLayout {
+        id: hovudkolonne
         width: parent.width
         anchors.left: parent.left
         anchors.right: parent.right
@@ -149,7 +150,7 @@ Item {
             // Legg til rullefelt om nødvendig
             QtControls.ScrollView {
                 width: rot.width
-                height: rot.height - knapprad.height
+                height: rot.height - knapprad.height - ord.height - 2*hovudkolonne.spacing
                 anchors.bottom: parent.bottom
                 
                 // Vising av søkeresultat som HTML
