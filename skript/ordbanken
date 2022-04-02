@@ -387,14 +387,14 @@ hentOppslag() {
   fi
   if [ $regular = 1 ]
   then
-    oppslagstekst="$(gawk -F '\t' '{ if ( $'$oppslagskolonne' ~ '/"$1"/') {print $0}}' "$ordbok")"
+    oppslagstekst=$(gawk -F '\t' '$'$oppslagskolonne' ~ /'"$1"'/' "$ordbok")
   elif [ $LOOK_FINST -eq 0 ] && [ $oppslagskolonne -eq 1 ] # Viss me ikkje har eit regulært uttrykk og
                                                          # me ser i førstekolonnen (grunnord), bruk
                                                          # «look» om det finst, og «gawk» elles.
   then
-    oppslagstekst="$($LOOK_PROG -- "$1	" "$ordbok")"
+    oppslagstekst=$($LOOK_PROG -- "$1	" "$ordbok")
   else
-    oppslagstekst="$(gawk -F '\t' '{ if ( $'$oppslagskolonne' == '\""$1"\"') {print $0}}' "$ordbok")"
+    oppslagstekst=$(gawk -F '\t' '$'$oppslagskolonne' == "'"$1"'"' "$ordbok")
   fi
   echo "$oppslagstekst"
 }

@@ -142,9 +142,9 @@ _ordbanken_hent_klassar()
   then
     if [ $LOOK_FINST -eq 0 ] && [ "$oppslagskolonne" = 1 ] # Bruk «look» om programmet finst og me slår opp grunnord, «awk» elles.
     then
-      oppslag="$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" "$fil")"
+      oppslag=$(LC_ALL=C $LOOK_PROG -- "$oppslagsord	" "$fil")
     else
-      oppslag="$(LC_ALL=C gawk -F'\t' '{ if ( $'"$oppslagskolonne"' == '\""$oppslagsord"\"') {print $0}}' "$fil")"
+      oppslag=$(LC_ALL=C gawk -F'\t' '$'"$oppslagskolonne"' == "'"$oppslagsord"'"' "$fil")
     fi
     # Forklaring:
     #   gawk: Fjern dei to talkodane på slutten av kvar linje
