@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "karl@huftis.org",
+                "Name": "Karl Ove Hufthammer"
+            }
+        ],
+        "Category": "Language",
+        "Description": "Look up word inflections for Norwegian",
+        "Icon": "ordbanken",
+        "Id": "org.huftis.ordbanken",
+        "License": "GPLv3+",
+        "Name": "Ordbanken",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "2.0",
+        "Website": "https://huftis.org/artiklar/ordbanken/"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

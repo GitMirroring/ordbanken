@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-02 12:12+0200\n"
+"POT-Creation-Date: 2025-07-25 13:37+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,4 +62,19 @@ msgstr ""
 
 #: ../ordbanken.desktop.in.h:4
 msgid "Norwegian;Nynorsk;Bokmål;Bokmal;words;dictionary;"
+msgstr ""
+
+#: plasmoide/package/metadata.json
+msgctxt "Name"
+msgid "Ordbanken"
+msgstr ""
+
+#: plasmoide/package/metadata.json
+msgctxt "Description"
+msgid "Look up word inflections for Norwegian"
+msgstr ""
+
+#: plasmoide/package/metadata.json
+msgctxt "Authors Name"
+msgid "Karl Ove Hufthammer"
 msgstr ""

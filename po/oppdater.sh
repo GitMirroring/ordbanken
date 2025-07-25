@@ -21,6 +21,17 @@
 intltool-update --pot --gettext-package=ordbanken
 intltool-update --gettext-package=ordbanken nn
 intltool-update --gettext-package=ordbanken nb
+
+# Treng Scripty frå https://invent.kde.org/sysadmin/l10n-scripty
+# La mappe_scripty visa til mappa der Scripty er lasta ned
+python3 $mappe_scripty/createjsoncontext.py ../plasmoide/package/metadata.json .. > ordbanken-plasmoide.pot
+msgcat --use-first ordbanken.pot ordbanken-plasmoide.pot > ordbanken-alt.pot
+mv ordbanken-alt.pot ordbanken.pot
+rm ordbanken-plasmoide.pot
+
+msgmerge --previous --update --backup=none nn.po ordbanken.pot
+msgmerge --previous --update --backup=none nb.po ordbanken.pot
+
 cd ..
 intltool-merge --xml-style po appdata/ordbanken.appdata.xml.in appdata/ordbanken.appdata.xml
 intltool-merge --desktop-style po ordbanken.desktop.in ordbanken.desktop

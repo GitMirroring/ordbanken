@@ -36,7 +36,7 @@ DATA_PREFIX=$(INST_PREFIX)/share/ordbanken
 DOC_PREFIX=$(INST_PREFIX)/share/doc/packages/ordbanken
 
 # Kor plasmoiden skal installerast:
-PLASMOID_PREFIX=$(INST_PREFIX)/share/plasma/plasmoids/ordbanken-plasmoid
+PLASMOID_PREFIX=$(INST_PREFIX)/share/plasma/plasmoids/org.huftis.ordbanken
 
 # Namna på ordlistefilene:
 DICT_FILES=$(wildcard fullformsliste_*.txt)
@@ -95,20 +95,15 @@ install: all
 	@echo
 
 # Installer plasmoiden, ikon og andre GUI-ting:
-install-kde-gui: ordbanken.desktop plasmoide/metadata.desktop plasmoide/contents/code/main.qml
+install-kde-gui: plasmoide/package/metadata.json plasmoide/package/contents/ui/main.qml
 	@echo
 	@echo "Installerer KDE-brukargrensesnitt til mappa «$(PLASMOID_PREFIX)»."
-	@mkdir -p $(PLASMOID_PREFIX)/contents/code
-	@echo 'plasmoide/metadata.desktop -> '$(PLASMOID_PREFIX)/metadata.desktop
-	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)
-	@echo 'plasmoide/contents/code/main.qml -> '$(PLASMOID_PREFIX)/contents/code/main.qml
-	@cp -f plasmoide/contents/code/main.qml $(PLASMOID_PREFIX)/contents/code
-	@echo 'plasmoide/metadata.desktop -> '$(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
-	@mkdir -p $(PLASMOID_PREFIX)/../../services
-	@cp -f plasmoide/metadata.desktop $(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
 	@echo 'ordbanken.desktop -> '$(INST_PREFIX)/share/applications/ordbanken.desktop
 	@mkdir -p $(INST_PREFIX)/share/applications
 	@cp -f ordbanken.desktop $(INST_PREFIX)/share/applications
+	@mkdir -p $(PLASMOID_PREFIX)
+	@echo 'plasmoide/package/ -> '$(PLASMOID_PREFIX)
+	@cp -rf plasmoide/package/* $(PLASMOID_PREFIX)/
 	@echo "Installerer ikon"
 	@mkdir -p $(INST_PREFIX)/share/icons/hicolor
 	@chmod 755 $(INST_PREFIX)/share/icons/hicolor
@@ -162,7 +157,6 @@ uninstall:
 	@echo "Fjernar dokumentasjonsfilene i $(DOC_PREFIX)"
 	@rm -rf $(DOC_PREFIX)
 	@echo "Fjernar plasmoiden i $(PLASMOID_PREFIX)"
-	@rm -f $(PLASMOID_PREFIX)/../../services/ordbanken-plasmoid.desktop
 	@rm -rf $(PLASMOID_PREFIX)
 	@echo "Fjernar appdatafila $(INST_PREFIX)/share/metainfo/org.huftis.ordbanken.appdata.xml"
 	@rm -f $(INST_PREFIX)/share/metainfo/org.huftis.ordbanken.appdata.xml

@@ -1,12 +1,15 @@
-import QtQuick 2.0                           // Standardkomponent ein alltid må ha
-import QtQuick.Controls 2.4 as QtControls    // For bruk av ScrollView
-import QtQuick.Layouts 1.1                   // For plassering av alle elementa
-import QtWebEngine 1.1                       // For HTML-vising
-import org.kde.plasma.core 2.0 as PlasmaCore // For datamotoren som kallar «ordbanken»
-import org.kde.plasma.components 3.0 as PlasmaComponents // KDE-alternativ til standardkomponentar
+import QtQuick 2.15                           // Standardkomponent ein alltid må ha
+import QtQuick.Controls as QtControls    // For bruk av ScrollView
+import QtQuick.Layouts                   // For plassering av alle elementa
+import QtWebEngine                       // For HTML-vising
+import org.kde.plasma.plasma5support as Plasma5Support // For datamotoren som kallar «ordbanken»
+import org.kde.plasma.core as PlasmaCore // For ulike måleeiningar/standardstorleikar
+import org.kde.plasma.components as PlasmaComponents // KDE-alternativ til standardkomponentar
+import org.kde.plasma.plasmoid
+
 
 // Hovudvindauge
-Item {
+PlasmoidItem {
     id: rot
     width: 640 // Brei som standard, for å få plass til alle kontrollane
     height: 400
@@ -18,7 +21,7 @@ Item {
     property var arg_type_oppslagsord: "--lemma"
     
     // Køyring av programfila «ordbanken»
-    PlasmaCore.DataSource {
+    Plasma5Support.DataSource {
         engine: "executable"
         connectedSources: ["ordbanken --html " + arg_ord + " " +
                            arg_type_oppslagsord + " " + 
@@ -99,9 +102,9 @@ Item {
                 }
             }
             
-            // Lite mellomrom mellom dei to valgruppene
+            // Litt mellomrom mellom dei to valgruppene
             Item {
-                width: PlasmaCore.Units.mediumSpacing
+                width: PlasmaCore.Units.largeSpacing
             }
             
             // Tekstforklaring/innleiingstekst til avkryssingsboks
@@ -123,6 +126,11 @@ Item {
                     else
                         arg_ord="--ikkje-grupper-ord"
                 }
+            }
+            
+            // Litt mellomrom mellom dei to valgruppene
+            Item {
+                width: PlasmaCore.Units.mediumSpacing
             }
             
             // Avkryssingsboks for paradigmegruppering
@@ -158,7 +166,7 @@ Item {
                     anchors.fill: parent
                     id: resultat
                     zoomFactor: PlasmaCore.Units.devicePixelRatio
-                } // Slutt WebEngineView
+                } // Slutt WebEngineQuick
             } // Slutt ScrollView
         } // Slutt rad
     } // Slutt kolonne

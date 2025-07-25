@@ -7,6 +7,13 @@ Git-loggen for fullstendig oversikt over desse:
 https://git.savannah.nongnu.org/cgit/ordbanken.git/log/
 
 
+Versjon XXXX-YY-ZZ
+──────────────────
+
+– Det grafiske brukargrensesnittet er porta til KF6, slik
+  at det fungerer med Plasma 6 (Qt 6).
+
+
 Versjon 2022-04-02
 ──────────────────
 
