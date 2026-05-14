@@ -13,6 +13,9 @@ Versjon XXXX-YY-ZZ
 – Det grafiske brukargrensesnittet er porta til KF6, slik
   at det fungerer med Plasma 6 (Qt 6).
 
+– Koding av spesialteikn i lenkjer til nettordbøkene
+  ved eksport til HTML-format fungerer igjen skikkeleg.
+
 
 Versjon 2022-04-02
 ──────────────────

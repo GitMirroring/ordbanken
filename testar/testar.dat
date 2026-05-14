@@ -36,3 +36,5 @@ regexp-kunstord	-r "^k[ru].*o.d$"
 regexp-nb-vokalar	-snb -r "[aeiouyæøå]{5}"
 oppslag-boyingar	--bøying spurt
 oppslag-boyingar-kort	-b spurt
+spesialteikn-html-koding-aksentar	--html tête-à-tête
+spesialteikn-html-koding-skrastrek	--html km/t

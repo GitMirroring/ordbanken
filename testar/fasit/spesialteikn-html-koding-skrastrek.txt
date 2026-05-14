@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nn" xml:lang="nn">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Fullformsordliste (nynorsk): km/t</title>
+  <style type="text/css">
+    body                 { font-family: sans-serif; }
+    table                { border-collapse: collapse; }
+    tr:first-child td    { padding-top: 1.5em; }
+    tbody:first-child td { padding-top: 0; }
+    tr.nyttparadigme     { border-top: 1px dotted silver; }
+    td + td              { padding-left: 2em; }
+    body, :link, :visited { color: black; }
+    :link, :visited        { font-style: italic; }
+    .mask   { text-shadow: 0px 0px 0.1em royalblue; }
+    .fem    { text-shadow: 0px 0px 0.1em red; }
+    .mf     { text-shadow: 0px 0px 0.1em limegreen; }
+    .noyt   { text-shadow: 0px 0px 0.1em darkorange; }
+  </style>
+</head>
+
+<body>
+  <table>
+    <tbody>
+      <tr>
+        <td><a href="https://ordbokene.no/nn/km%2ft">km/t</a></td></td>
+        <td>km/t</td>
+        <td>fork</td>
+        <td>subst</td>
+      </tr>
+      <tr class="nyttparadigme">
+        <td><a href="https://ordbokene.no/nn/km%2ft">km/t</a></td></td>
+        <td>km/t</td>
+        <td>symb</td>
+        <td>symb</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+
+</html>

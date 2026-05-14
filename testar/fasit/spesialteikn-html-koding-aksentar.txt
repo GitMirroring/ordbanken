@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html 
+     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nn" xml:lang="nn">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Fullformsordliste (nynorsk): tête-à-tête</title>
+  <style type="text/css">
+    body                 { font-family: sans-serif; }
+    table                { border-collapse: collapse; }
+    tr:first-child td    { padding-top: 1.5em; }
+    tbody:first-child td { padding-top: 0; }
+    tr.nyttparadigme     { border-top: 1px dotted silver; }
+    td + td              { padding-left: 2em; }
+    body, :link, :visited { color: black; }
+    :link, :visited        { font-style: italic; }
+    .mask   { text-shadow: 0px 0px 0.1em royalblue; }
+    .fem    { text-shadow: 0px 0px 0.1em red; }
+    .mf     { text-shadow: 0px 0px 0.1em limegreen; }
+    .noyt   { text-shadow: 0px 0px 0.1em darkorange; }
+  </style>
+</head>
+
+<body>
+  <table>
+    <tbody>
+      <tr class="mask">
+        <td><a href="https://ordbokene.no/nn/t%c3%aate%2d%c3%a0%2dt%c3%aate">tête-à-tête</a></td></td>
+        <td>tête-à-têten</td>
+        <td>subst</td>
+        <td>mask</td>
+        <td>appell</td>
+        <td>eint</td>
+        <td>bu</td>
+      </tr>
+      <tr class="mask">
+        <td><a href="https://ordbokene.no/nn/t%c3%aate%2d%c3%a0%2dt%c3%aate">tête-à-tête</a></td></td>
+        <td>tête-à-tête</td>
+        <td>subst</td>
+        <td>mask</td>
+        <td>appell</td>
+        <td>eint</td>
+        <td>ub</td>
+      </tr>
+      <tr class="mask">
+        <td><a href="https://ordbokene.no/nn/t%c3%aate%2d%c3%a0%2dt%c3%aate">tête-à-tête</a></td></td>
+        <td>tête-à-têtane</td>
+        <td>subst</td>
+        <td>mask</td>
+        <td>appell</td>
+        <td>fl</td>
+        <td>bu</td>
+      </tr>
+      <tr class="mask">
+        <td><a href="https://ordbokene.no/nn/t%c3%aate%2d%c3%a0%2dt%c3%aate">tête-à-tête</a></td></td>
+        <td>tête-à-têtar</td>
+        <td>subst</td>
+        <td>mask</td>
+        <td>appell</td>
+        <td>fl</td>
+        <td>ub</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+
+</html>
