@@ -418,8 +418,8 @@ then
   # ord som inneheld skråstrekar og andre spesialteikn.)
   echo "$oppslagVerb" | gawk '/^$everb	$ord	verb	inf/'
   ordidar=$(echo "$oppslagVerb" | gawk -F'\t' \
-            "/^$(echo "$everb" | sed 's!\([]\*\$\/&[]\)!\\\1!g')\t$(echo "$ord" | \
-            sed 's!\([]\*\$\/&[]\)!\\\1!g')\tverb\tinf/{print "'"\t"$(NF-1)"\t[^\t]\\+$\n"'";}" \
+            "/^$(echo "$everb" | sed -E 's!([]\*\$\/&[])!\\\1!g')\t$(echo "$ord" | \
+            sed -E 's!([]\*\$\/&[])!\\\1!g')\tverb\tinf/{print "'"\t"$(NF-1)"\t[^\t]\\+$\n"'";}" \
            | grep -v '^$')
 
   # Viss det fanst nokon slike ord, legg dei til i søkjeresultata
@@ -460,7 +460,7 @@ resultat=$(echo "$oppslag" \
           {if ($2 != paradigme && paradigme != "" && "'$grppara'"=="1") {print "---"}};
         ordid=$1; paradigme=$2; print $0 }' \
 | gawk -F'\t' 'BEGIN {OFS="\t"} { if ($1 != "===" && $1 != "---") { $1=$2="" }; print $0}' \
-| sed 's/^	\+//' | sed 's/	\+$//' \
+| sed -E 's/^	+//' | sed -E 's/	+$//' \
 | uniq)
 
 # Skriv til slutt ut resultatet. Anten i HTML-format:
@@ -582,10 +582,10 @@ fi
 if [ $fargekod = 1 ]
 then
 resultat=$(echo "$resultat" \
-| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(mask\)\b\(.*\)/\1[1;34m\2[0m\3/g' \
-| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(fem\)\b\(.*\)/\1[1;35m\2[0m\3/g' \
-| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(m\/f\)\b\(.*\)/\1[1;32m\2[0m\3/g' \
-| sed 's/\(   *[^ ]\{1,\}.*  .*\)\b\(nøyt\)\b\(.*\)/\1[1;33m\2[0m\3/g')
+| sed -E 's/(   *[^ ]+.*   *)(mask)(.*)/\1[1;34m\2[0m\3/g' \
+| sed -E 's/(   *[^ ]+.*   *)(fem)(.*)/\1[1;35m\2[0m\3/g' \
+| sed -E 's/(   *[^ ]+.*   *)(m\/f)(.*)/\1[1;32m\2[0m\3/g' \
+| sed -E 's/(   *[^ ]+.*   *)(nøyt)(.*)/\1[1;33m\2[0m\3/g')
 fi
 
 # Skriv til slutt ut resultat.

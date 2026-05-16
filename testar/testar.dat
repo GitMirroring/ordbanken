@@ -36,5 +36,10 @@ regexp-kunstord	-r "^k[ru].*o.d$"
 regexp-nb-vokalar	-snb -r "[aeiouyæøå]{5}"
 oppslag-boyingar	--bøying spurt
 oppslag-boyingar-kort	-b spurt
+talord-fem-ikkje-fargekod	--fargekod fem
+talord-fem-ikkje-fargekod-html	--fargekod --html fem
+fargekod-fleire-ord	--fargekod "rock and roll"
+fargekod-genus-ulike-kolonnar	--fargekod noko
+fargekod-genus-ulike-kolonnar-html	--fargekod --html noko
 spesialteikn-html-koding-aksentar	--html tête-à-tête
 spesialteikn-html-koding-skrastrek	--html km/t

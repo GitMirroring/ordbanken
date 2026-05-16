@@ -1,0 +1,6 @@
+noko  noko  pron  pers   3     eint  [1;33mnøyt[0m  akk
+noko  noko  pron  pers   3     eint  [1;33mnøyt[0m  nom
+===                                        
+noko  noko  det   kvant  fl                
+noko  noko  det   kvant  [1;35mfem[0m   eint        
+noko  noko  det   kvant  [1;34mmask[0m  eint        
