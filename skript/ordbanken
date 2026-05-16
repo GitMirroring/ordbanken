@@ -475,7 +475,7 @@ else
   urlsprakkode="bm"
 fi
 
-# Lag sjølve tabellen, men lenkjer til nettordbøkene, og med fargekoding.
+# Lag sjølve tabellen, med lenkjer til nettordbøkene, og med fargekoding.
 html=$(echo "$resultat" \
 | gawk -F'\t' -v urlsprakkode=$urlsprakkode 'BEGIN { OFS="\t" } {
 gsub("<", "\\&lt;", $0)
