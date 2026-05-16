@@ -12,16 +12,16 @@ Versjon XXXX-YY-ZZ
 
 – Det grafiske brukargrensesnittet er porta til KF6, slik
   at det fungerer med Plasma 6 (Qt 6).
-  
+
 – Programmet gjev ikkje lenger åtvaringar når det vert brukt
   saman med GNU sed versjon 4.10. Åtvaringane var på forma
   «advarsel: bruk av «\(» i «s»-kommandoen er ikke portabel»,
   og grunnen var ein feil i GNU sed, ikkje i ordbanken.
-  
+
   Dei teknisk interesserte kan sjå denne meldinga og resten av
   diskusjonstråden for fleire detaljar:
   https://lists.gnu.org/archive/html/bug-sed/2026-05/msg00002.html
-  
+
   Sjølv om feilen ikkje var i ordbanken, er det gjort endringar
   der for å omgå problemet. Vanleg bruk skal altså ikkje lenger
   gje åtvaringar. Men ved bruk av «--html» vil ein framleis få
