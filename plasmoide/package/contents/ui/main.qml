@@ -3,7 +3,7 @@ import QtQuick.Controls as QtControls    // For bruk av ScrollView
 import QtQuick.Layouts                   // For plassering av alle elementa
 import QtWebEngine                       // For HTML-vising
 import org.kde.plasma.plasma5support as Plasma5Support // For datamotoren som kallar «ordbanken»
-import org.kde.plasma.core as PlasmaCore // For ulike måleeiningar/standardstorleikar
+import org.kde.kirigami as Kirigami // For ulike måleeiningar/standardstorleikar
 import org.kde.plasma.components as PlasmaComponents // KDE-alternativ til standardkomponentar
 import org.kde.plasma.plasmoid
 
@@ -15,44 +15,47 @@ PlasmoidItem {
     height: 400
     clip: true // For å unngå at tekst til avkryssingsboksar går utanfor vindauget
     
-    // Grupper etter ord og paradigme som standard, og slå opp lemma
-    property var arg_ord: "--grupper-ord"
-    property var arg_paradigme: "--grupper-paradigme"
-    property var arg_type_oppslagsord: "--lemma"
-    
-    // Køyring av programfila «ordbanken»
-    Plasma5Support.DataSource {
-        engine: "executable"
-        connectedSources: ["ordbanken --html " + arg_ord + " " +
-                           arg_type_oppslagsord + " " + 
-                           arg_paradigme + " -- '" + 
-                           ord.text.replace(/'/g, "’").replace(/ +/g, "' '") + "'"]
-        interval: 0 // Oppdater (berre) når «ord.text» vert endra
+    // Vis kontrollar og resultat nedover
+    fullRepresentation: ColumnLayout {
+        id: hovudkolonne
+        Layout.fillWidth: true
+        Layout.fillHeight: true
         
-        // Når me får nye søkeresultat (som skjer kvar gong søkefeltet
-        // vert oppdatert eller ein endrar grupperingsinnstillingane),
-        // oppdater HTML-visinga (eller gøym ho heilt
-        // dersom søkefeltet er tomt)
-        onNewData:{
-            if(ord.text != "") {
-                resultat.loadHtml(data.stdout)
-                resultatrad.visible = true
-            }
-            else {
-                // Merk at me gøymer HTML-ruta *før* me tømmer ho,
-                // då det gjev eit meir responsivt brukargrensesnitt
-                resultatrad.visible = false
-                resultat.loadHtml("")
+        // Grupper etter ord og paradigme som standard, og slå opp lemma
+        property var arg_ord: "--grupper-ord"
+        property var arg_paradigme: "--grupper-paradigme"
+        property var arg_type_oppslagsord: "--lemma"
+        property var gammaltekst
+        
+        // Køyring av programfila «ordbanken»
+        Plasma5Support.DataSource {
+            engine: "executable"
+            connectedSources: ["ordbanken --html " + arg_ord + " " +
+                            arg_type_oppslagsord + " " + 
+                            arg_paradigme + " -- '" + 
+                            ord.text.replace(/'/g, "’").replace(/ +/g, "' '") + "'"]
+            interval: 0 // Oppdater (berre) når «ord.text» vert endra
+            
+            // Når me får nye søkeresultat (som skjer kvar gong søkefeltet
+            // vert oppdatert eller ein endrar grupperingsinnstillingane),
+            // oppdater HTML-visinga (eller gøym ho heilt
+            // dersom søkefeltet er tomt)
+            onNewData:{
+                if(ord.text != "") {
+                    gammaltekst = data.stdout
+                    resultat.loadHtml(gammaltekst)
+                    fyllrad.visible = false
+                    resultatrad.visible = true
+                }
+                else {
+                    // Merk at me gøymer HTML-ruta *før* me tømmer ho,
+                    // då det gjev eit meir responsivt brukargrensesnitt
+                    resultatrad.visible = false
+                    fyllrad.visible = true
+                    resultat.loadHtml("")
+                }
             }
         }
-    }
-    
-    // Vis kontrollar og resultat nedover
-    ColumnLayout {
-        id: hovudkolonne
-        width: parent.width
-        anchors.left: parent.left
-        anchors.right: parent.right
         
             // Søkefelet
             PlasmaComponents.TextField {
@@ -62,13 +65,12 @@ PlasmoidItem {
                 clearButtonShown: true   // Vis knapp for å tømma feltet
                 Layout.minimumWidth: 200 // Søkefeltet må alltid vera synleg
                 Layout.fillWidth: true
-
             }
             
             // Så ei rad med søke- og avkryssingsboksar
             RowLayout {
                 id: knapprad
-                spacing: PlasmaCore.Units.mediumSpacing
+                spacing: Kirigami.Units.mediumSpacing
                 
             QtControls.ButtonGroup {
                 id: type_oppslagsord
@@ -104,7 +106,7 @@ PlasmoidItem {
             
             // Litt mellomrom mellom dei to valgruppene
             Item {
-                width: PlasmaCore.Units.largeSpacing
+                width: Kirigami.Units.largeSpacing
             }
             
             // Tekstforklaring/innleiingstekst til avkryssingsboks
@@ -130,7 +132,7 @@ PlasmoidItem {
             
             // Litt mellomrom mellom dei to valgruppene
             Item {
-                width: PlasmaCore.Units.mediumSpacing
+                width: Kirigami.Units.mediumSpacing
             }
             
             // Avkryssingsboks for paradigmegruppering
@@ -150,22 +152,28 @@ PlasmoidItem {
             }
         }
         
+        Row {
+            id: fyllrad
+            Layout.fillHeight: true  // Fyller nedover, slik at alt ovanfor vert skubba oppover
+        }
+        
         // Rad for vising av søkeresultata
         Row {
             id: resultatrad
-            visible: false // Gøym rada før brukaren har søkt
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            visible: true // Gøym rada før brukaren har søkt
 
             // Legg til rullefelt om nødvendig
             QtControls.ScrollView {
-                width: rot.width
-                height: rot.height - knapprad.height - ord.height - 2*hovudkolonne.spacing
-                anchors.bottom: parent.bottom
+                width: parent.width
+                height: parent.height
                 
                 // Vising av søkeresultat som HTML
                 WebEngineView {
                     anchors.fill: parent
                     id: resultat
-                    zoomFactor: PlasmaCore.Units.devicePixelRatio
+                    zoomFactor: 1
                 } // Slutt WebEngineQuick
             } // Slutt ScrollView
         } // Slutt rad

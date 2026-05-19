@@ -1,6 +1,6 @@
 [Desktop Entry]
 _Name=Ordbanken
-Exec=plasmawindowed ordbanken-plasmoid
+Exec=plasmawindowed org.huftis.ordbanken
 Type=Application
 Icon=ordbanken
 _GenericName=Dictionary
