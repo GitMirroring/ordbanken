@@ -12,7 +12,7 @@ Versjon XXXX-YY-ZZ
 
 – Det grafiske brukargrensesnittet er porta til KF6, slik
   at det fungerer med Plasma 6 (Qt 6).
-  
+
   Merk at, av tekniske grunnar, må ein fjerna eventuelle
   eksisterande «Ordbanken»-skjermelement og leggja dei til
   på nytt for at dei skal fungera.
