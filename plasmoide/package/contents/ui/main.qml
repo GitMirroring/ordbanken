@@ -58,11 +58,10 @@ PlasmoidItem {
         }
         
             // Søkefelet
-            PlasmaComponents.TextField {
+            Kirigami.SearchField {
                 id: ord
                 focus: true
                 placeholderText: "Skriv inn ordet du vil sjå bøyinga til …"
-                clearButtonShown: true   // Vis knapp for å tømma feltet
                 Layout.minimumWidth: 200 // Søkefeltet må alltid vera synleg
                 Layout.fillWidth: true
             }
