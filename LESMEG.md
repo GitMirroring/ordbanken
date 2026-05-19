@@ -74,7 +74,7 @@ Viss du brukar KDE/Plasma, kan du installera eit grafisk
 brukargrensesnitt og eit såkalla «skjermelement»
 (ein «widget»). Skriv `make install-kde-gui` (typisk som
 rotbrukar), eventuelt `make install-gui PREFIX=adresse`.
-Avslutt så med `kbuildsycoca5` (som vanleg brukar).
+Avslutt så med `kbuildsycoca6` (som vanleg brukar).
 No skal programmet vera tilgjengeleg i programmenyen
 og i skjermelementmenyen. Sistenemnde finn du ved å
 høgreklikka på skrivebordet og velja «Legg til 
