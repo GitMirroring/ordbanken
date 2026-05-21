@@ -1,7 +1,7 @@
 #!/bin/sh
 # oppdater.sh – Oppdater omsettingsfiler og kopier omsettingar til filer som brukar dei.
 #
-# Copyright © 2016, 2020 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2016, 2020, 2025 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #

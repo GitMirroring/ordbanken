@@ -1,6 +1,6 @@
 # Ordbanken – Skript og fullformsordlister for oppslag i Norsk ordbank.
 #
-# Copyright © 2008, 2009, 2010, 2011, 2012, 2016 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008, 2009, 2010, 2011, 2012, 2016, 2018, 2025 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #

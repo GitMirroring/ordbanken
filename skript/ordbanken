@@ -1,7 +1,7 @@
 #!/bin/sh
 # ordbanken – oppslag i Norsk ordbank etter ord som tilfredstiller visse kriterium.
 #
-# Copyright © 2008–2013, 2016, 2018–2020, 2022 Karl Ove Hufthammer <karl@huftis.org>.
+# Copyright © 2008–2013, 2016, 2018–2020, 2022, 2026 Karl Ove Hufthammer <karl@huftis.org>.
 #
 #     This file is part of Ordbanken.
 #
@@ -36,8 +36,8 @@ then
 fi
 
 # Versjonsnummer og copyright-år.
-versjon='2022-04-02'
-copyar='2008–2013, 2016, 2018–2020, 2022'
+versjon='2026-05-21'
+copyar='2008–2013, 2016, 2018–2020, 2022, 2026'
 
 # Namn og e-post til forfattar og adresse for feilrapportar.
 adresse_forfattar='Karl Ove Hufthammer <karl@huftis.org>'
